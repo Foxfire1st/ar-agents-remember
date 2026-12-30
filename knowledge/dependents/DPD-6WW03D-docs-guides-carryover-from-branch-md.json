@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0b0419690d12100ee208d0d34680df87b9edb6fb",
-    "commit": "995a84835c85c216acc71e6f2ff0802b326792d1",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "Audited docs/guides/carryover-from-branch.md at post-sync code tree 0b0419690d12: touched stands_on file (memory/carryover.py) received only a behavior-preserving dict[str, Any] annotation for Pyrefly 1.5.0; carryover workflow and trailers remain accurate.",
-    "task": "261125-DEP-L8",
+    "statement": "docs/guides/carryover-from-branch.md remains accurate after L3 C4d qualified target-branch lookups and added pull-request default-branch fallback in worktrees/modules/guidance.py without changing carryover planning, apply, or carryover-pending gating.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/guides/carryover-from-branch.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 8,
+  "revision": 9,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/memory/carryover_documents.py"
     },
     {
-      "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+      "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
     },
@@ -57,14 +57,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T04:34:14+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

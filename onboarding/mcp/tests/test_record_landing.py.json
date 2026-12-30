@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "993371cd6de2eee7ee14e16291fee164fd2f1764",
-            "content": "sha256:4e4d866b3428e2209155e6d7906e9642b5a2ed1502e96a5ef83ba58e63cbaab3",
+            "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
+            "content": "sha256:5c6b2947240a34ea28f076811ff3ecdfe0d8e9f3d7f7472bd8615876975df202",
             "locator": {
               "kind": "file"
             }
@@ -18,15 +18,14 @@
       ]
     },
     "11": {
-      "note": "Checkpointed series never upgraded into a reclaimable integration",
+      "note": "Open checkpointed series refuses non-empty `checkpoint=False` with `master-not-completed` while keeping empty-commit queries idempotent\n\nAnchor: `test_a_checkpointed_series_is_not_upgraded_into_a_reclaimable_integration`",
       "targets": [
         {
           "anchor": {
-            "blob": "993371cd6de2eee7ee14e16291fee164fd2f1764",
-            "content": "sha256:daf344a50081beffabf6589adfa9b2f2b9a7a71220cab33d03da4007adbcd809",
+            "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
+            "content": "sha256:5c6b2947240a34ea28f076811ff3ecdfe0d8e9f3d7f7472bd8615876975df202",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_checkpointed_series_is_not_upgraded_into_a_reclaimable_integration"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -34,15 +33,14 @@
       ]
     },
     "7": {
-      "note": "External-memory series contract over real code and memory repos",
+      "note": "External-memory series contract over real code and memory repos with `Completed` leaf fixture\n\nAnchor: `_fixture`",
       "targets": [
         {
           "anchor": {
-            "blob": "993371cd6de2eee7ee14e16291fee164fd2f1764",
-            "content": "sha256:f97fe83dfb32444de63267b0a1be9bd1ace11e127d81d8d414cff10c70dd5d33",
+            "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
+            "content": "sha256:5c6b2947240a34ea28f076811ff3ecdfe0d8e9f3d7f7472bd8615876975df202",
             "locator": {
-              "kind": "symbol",
-              "name": "_fixture"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -54,7 +52,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "993371cd6de2eee7ee14e16291fee164fd2f1764",
+            "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
             "content": "sha256:15f390f86c4ae9671cef50d7c4a0f0ae4b84e6c919de69f99bda15797c84d7ca",
             "locator": {
               "kind": "symbol",
@@ -70,7 +68,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "993371cd6de2eee7ee14e16291fee164fd2f1764",
+            "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
             "content": "sha256:5054ef7c824978099338d3618bdd5c1614b374c29bc7bd04c04590c99d763251",
             "locator": {
               "kind": "symbol",

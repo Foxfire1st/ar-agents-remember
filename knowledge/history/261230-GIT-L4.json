@@ -1,0 +1,699 @@
+{
+  "closed": true,
+  "leaf": "261230-GIT-L4",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-30T18:24:55+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261230-GIT-L4",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26123004-f7b0-4000-8003-261230000004",
+      "task": "261230-GIT"
+    },
+    "reviewer": {
+      "at": "2026-12-30T18:24:55+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261230-GIT-L4",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26123004-f7b0-4000-8002-261230000004",
+      "task": "261230-GIT"
+    },
+    "round": 1,
+    "tree": "ae3326b868e69ce336d878e4fa87c0608b9dbfa7",
+    "verdictRef": "notes/reports/reviewer/26123004-f7b0-4000-8002-261230000004/role-launch/261230-GIT-L4-R1-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:65cc66261b2ccc6d4f9ad793bada67001040f3bd7a89b6d6b4b20aadb3dec6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4YYGA9",
+      "items": [
+        "sha256:7fe42b7c955e9a7d931f3749b6c85bb0dbd03865356a47ff941d66972dbdd364"
+      ],
+      "reason": "docs/reference/mcp-tools.md updated only worktree/sync/landing/reopen/finalize prose; five-minute recheck, window-scoped suppressions, and early release documentation is unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-553M70",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members of FAM-FD58VB after re-anchoring INV-6ZZXV3 and shifting verbatim INV-VEGPXX lines in docs/reference/mcp-tools.md; provider-limit early reset and suppression guarantee and routes are unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:15e9f35d30888772e7f1a46555bc0382d5f35c98ebd0202dd86ea14e56e766dd",
+            "locator": {
+              "end": 709,
+              "kind": "line_range",
+              "start": 704
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:15e9f35d30888772e7f1a46555bc0382d5f35c98ebd0202dd86ea14e56e766dd",
+            "locator": {
+              "end": 654,
+              "kind": "line_range",
+              "start": 649
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-CEDSYE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5KJE3D",
+      "items": [],
+      "reason": "Re-anchored RLZ-CEDSYE after upstream line insertions in docs/reference/mcp-tools.md shifted the verbatim memory record_review lines from 649-654 to 704-709; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-J4MDWS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-70CVMP",
+      "items": [],
+      "reason": "Confirmed mcp/README.md remains accurate with zero edits after docs/reference/mcp-tools.md reconciliation in 261230-GIT-L4; no MCP tool group names or tool names were added, removed, or renamed.",
+      "revision": 58,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "af7e24797104f1907be33d981f8fcebfd6dbc420",
+            "content": "sha256:1bf890217f1168c705a1f73b2452f7240dda8738bc98f1afbef8d9520d42bf40",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "1531017d26f4f799419a1d59204a84a649b923b4",
+            "content": "sha256:db9010838486c33cacf07febffbc33fc50136d39a2001c495adbd476bcff039f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:65cc66261b2ccc6d4f9ad793bada67001040f3bd7a89b6d6b4b20aadb3dec6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        },
+        {
+          "after": {
+            "blob": "9d79e4c7bb6c26b47170e548ba176a7e4ba46d2d",
+            "content": "sha256:0cc68fd891fa54b6e42eeb778a99d7564ab8a0ce6f6c288a59760fc11caa919c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8YF7R6",
+      "items": [
+        "sha256:f61e6009b3381ebf26cbab065d62eb7da7aa39be9bc180671afa91d255598c43"
+      ],
+      "reason": "docs/features.md, docs/reference/knowledge-system.md, and docs/reference/mcp-tools.md updated only worktree landing/sync/debt/reopen prose; all twelve knowledge_read views and text-bearing reply documentation is unchanged.",
+      "revision": 3,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "af7e24797104f1907be33d981f8fcebfd6dbc420",
+            "content": "sha256:1bf890217f1168c705a1f73b2452f7240dda8738bc98f1afbef8d9520d42bf40",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "1531017d26f4f799419a1d59204a84a649b923b4",
+            "content": "sha256:db9010838486c33cacf07febffbc33fc50136d39a2001c495adbd476bcff039f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        },
+        {
+          "after": {
+            "blob": "9d79e4c7bb6c26b47170e548ba176a7e4ba46d2d",
+            "content": "sha256:0cc68fd891fa54b6e42eeb778a99d7564ab8a0ce6f6c288a59760fc11caa919c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C4GD6G",
+      "items": [
+        "sha256:dbd48e28ad6f46a7a708a53e814851978779a1323df7fd795cef65cccc22efa5"
+      ],
+      "reason": "docs/features.md and docs/reference/knowledge-system.md updated only worktree landing/sync/debt prose; multi-language anchoring, AR_LANGUAGE_CACHE, and languages.json overrides documentation is unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:dcb8284fcc1232af8fd4ffcb07378fc99d243cff2c098333a64a2622d9037709",
+            "locator": {
+              "end": 465,
+              "kind": "line_range",
+              "start": 457
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:dcb8284fcc1232af8fd4ffcb07378fc99d243cff2c098333a64a2622d9037709",
+            "locator": {
+              "end": 453,
+              "kind": "line_range",
+              "start": 445
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-6VTKE9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DQ8HZ7",
+      "items": [],
+      "reason": "Re-anchored RLZ-6VTKE9 after upstream line insertions in docs/reference/mcp-tools.md shifted the verbatim continued code-side sync commit-check lines from 445-453 to 457-465; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-RXGZM9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KYECFT",
+      "items": [
+        "sha256:5a903a01df7278fbcb4f3a1fa56f87d3ec109d36be58ac717c345cfb752898da"
+      ],
+      "reason": "Reconciled docs/reference/worktrees-c09.md against landed L1-L3 Landing Serialization CAS/refresh/refusal and local debt clearing, strict sync_log ancestry probing, worktree_record_landing/partial-landings/retire_master contracts, dual origin unrecorded-landing refs, unconditional abandon guards, --untracked-files=all cleanliness, OID-bound branch retirement, and series task_reopen re-cut spine and deterministic tombstone verification.",
+      "revision": 32,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MTFEAZ",
+      "items": [
+        "sha256:11c556c31e0c36c22bc448dc5c1b55bd5fa1ea1465b58b39d347e5e3c0882f05"
+      ],
+      "reason": "Reconciled docs/reference/knowledge-system.md against landed L1-L3 sync validator timing, worktree_record_landing judged-code non-regression and refs/heads/ reachability, post-landing-debt.json and contract.stale_entries clearing/retirement/reopen rules, strict sync_log ancestry probing, and adopted sync merge/fast-forward validation.",
+      "revision": 43,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:563bbc6888dfa22df8038b24b75e806252388b5b4bffd7e0233b14be55694a0f",
+            "locator": {
+              "end": 1030,
+              "kind": "line_range",
+              "start": 1023
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:563bbc6888dfa22df8038b24b75e806252388b5b4bffd7e0233b14be55694a0f",
+            "locator": {
+              "end": 975,
+              "kind": "line_range",
+              "start": 968
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-MBHWX0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MWMSRA",
+      "items": [],
+      "reason": "Re-anchored RLZ-MBHWX0 after upstream line insertions in docs/reference/mcp-tools.md shifted the verbatim D987 reset-delivery ceiling lines from 968-975 to 1023-1030; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-W48HES"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PWKN81",
+      "items": [
+        "sha256:0b92699df02c410fbdbb1bac6c7f6f379ac04eb09d5c674f917bc41579b47b1d"
+      ],
+      "reason": "Reconciled docs/reference/mcp-tools.md against landed L1-L3 worktree_sync, unconditional worktree_abandon guards, OID-bound branch retirement, worktree_integrate/checkpoint CAS recovery keys, worktree_record_landing strict OID/checkpoint/debt contracts, task_reopen re-cut spine and standalone PR reopen, and bypass-to-default sprint PR finalize parity.",
+      "revision": 61,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-QM45DN",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members of FAM-7ZPFMC after re-anchoring INV-3ZXAD9 and shifting verbatim INV-J4MDWS lines in docs/reference/mcp-tools.md; Consolidator lifecycle guarantee and routes are unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "deferralIds": [
+        "DFR-RG4Q2F"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SVJ994",
+      "items": [
+        "sha256:72738f084c698e54ccdfa7ece10797f9ffa18623506dff4ee0decc337b4d49e0"
+      ],
+      "reason": "Reconciled docs/features.md landing bullet (lines 246-260) against landed L1-L3 integration CAS/refresh/refusal behavior and re-deferred unchanged pre-base DFR-M5HAHC (now lines 298-300 and 316-317) onto the L4 candidate blob.",
+      "revision": 55,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:65cc66261b2ccc6d4f9ad793bada67001040f3bd7a89b6d6b4b20aadb3dec6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T0FNR0",
+      "items": [
+        "sha256:85e4edac9736415dffc11dd63e105834550a02a1d11934002ce05e2c95e7e2d2"
+      ],
+      "reason": "docs/reference/mcp-tools.md updated only worktree/sync/landing/reopen/finalize prose; 9 roles, 10 operations, and consolidation surface documentation is unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:59eeeec3502e8128a2c9a6f76d34e861adeb73a7678e98a73d353f1f55cca66b",
+            "locator": {
+              "end": 1023,
+              "kind": "line_range",
+              "start": 1014
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:59eeeec3502e8128a2c9a6f76d34e861adeb73a7678e98a73d353f1f55cca66b",
+            "locator": {
+              "end": 968,
+              "kind": "line_range",
+              "start": 959
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-KPHK0W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W5RFHB",
+      "items": [],
+      "reason": "Re-anchored RLZ-KPHK0W after upstream line insertions in docs/reference/mcp-tools.md shifted the verbatim provider-limit suppression lines from 959-968 to 1014-1023; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-VEGPXX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c7540979d3a62a3a624f13deb0b007ef6ba180b93b928c00f2fd5e0070564323",
+            "locator": {
+              "end": 572,
+              "kind": "line_range",
+              "start": 570
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:c7540979d3a62a3a624f13deb0b007ef6ba180b93b928c00f2fd5e0070564323",
+            "locator": {
+              "end": 522,
+              "kind": "line_range",
+              "start": 520
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-WA23J8"
+        },
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:0e7e68f341dd314364c32fd2ef4c5d6ba80ffdae6155d99d40f9774fba6f454f",
+            "locator": {
+              "end": 518,
+              "kind": "line_range",
+              "start": 516
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:0e7e68f341dd314364c32fd2ef4c5d6ba80ffdae6155d99d40f9774fba6f454f",
+            "locator": {
+              "end": 468,
+              "kind": "line_range",
+              "start": 466
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-YKJ4F4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WTXH1W",
+      "items": [],
+      "reason": "Re-anchored RLZ-YKJ4F4 (466-468 -> 516-518) and RLZ-WA23J8 (520-522 -> 570-572) after upstream line insertions in docs/reference/mcp-tools.md shifted the verbatim tool-log guidance lines; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-EA3Q5S"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9d79e4c7bb6c26b47170e548ba176a7e4ba46d2d",
+            "content": "sha256:0cc68fd891fa54b6e42eeb778a99d7564ab8a0ce6f6c288a59760fc11caa919c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-HX636Z"
+        },
+        {
+          "after": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "content": "sha256:65cc66261b2ccc6d4f9ad793bada67001040f3bd7a89b6d6b4b20aadb3dec6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-Q26ZAJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XZ9DZZ",
+      "items": [
+        "sha256:a42bb2c7b34fc48d2632dbfd5adaa010921f434bd5f5d8dce3d01d01d4a72f61"
+      ],
+      "reason": "docs/reference/knowledge-system.md and docs/reference/mcp-tools.md updated only worktree landing/sync/debt/reopen prose; curator ingestion doctrine, single-read budgets, and certification consumer registration are unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ce12ca45d34125adb5aaf3927c85ef289f589e1afd63642bbc955f2d0ccf831e",
+      "record": "DPD-9K25G8",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-30T18:15:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123004-f7b0-4000-8003-261230000004",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:87d62275b83b9a8ba5f94731b78a0b06fb6d43d3841da4d38fecf278c57ebe70",
+      "record": "DPD-EG5TYT",
+      "revision": 55,
+      "writer": {
+        "at": "2026-12-30T18:15:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123004-f7b0-4000-8003-261230000004",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:f4694574e8df1c9cde635c0f443f3e991839f35173d765e81564411deac00ecd",
+      "record": "DPD-Q4APMS",
+      "revision": 58,
+      "writer": {
+        "at": "2026-12-30T18:15:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123004-f7b0-4000-8003-261230000004",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:b942799e678cf6c7e5321e4d82df201a2585b6d13806613c39e7c24ecd949d19",
+      "record": "DPD-TXRND9",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-30T18:15:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123004-f7b0-4000-8003-261230000004",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:eb00099a3779cdeae693c3596fdb068c726629b09fbac3ba6470fe91817da13c",
+      "record": "DPD-X6G7K3",
+      "revision": 61,
+      "writer": {
+        "at": "2026-12-30T18:15:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123004-f7b0-4000-8003-261230000004",
+        "task": "261230-GIT"
+      }
+    }
+  ]
+}

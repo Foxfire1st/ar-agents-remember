@@ -123,7 +123,9 @@ The closeout door first allows the recorded candidate tree itself. For a differe
 
 
 
+
 - Exact accepted and recovered pair identities and source-branch reintegration predicates have shared owners. [9]
+
 - Both coherence assessment projections delegate supplied per-record measurements to the binding owner. [10]
 
 

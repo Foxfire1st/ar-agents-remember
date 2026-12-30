@@ -15,3 +15,4 @@ End-to-end integration tests in the `integration` lane exercising the explicit c
 ## Evidence
 
 - End-to-end checkpoint producer, read-only preview, push gate, integration gate, and record landing assertions contrast explicit `checkpoint=True` cutoff admission against unchanged `checkpoint=False` final refusal. [1]
+

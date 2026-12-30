@@ -12,7 +12,7 @@
   ],
   "exclusions": [
     "Synchronization from the line's own source branches (the ordinary route).",
-    "The contract's code and memory base pair, which this route leaves unchanged."
+    "The contract's code and memory base pair, which this route leaves unchanged (an incomplete atomic-series summary names the exact lagging leg(s) and directs the follow-up sync without sync_source, while cancel refuses indeterminate finalization undo)."
   ],
   "id": "INV-STH8F0",
   "origin": {
@@ -26,27 +26,20 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "worktree_sync with sync_source=\"repository-default\" syncs a master line from the repository's default branch: it pins the default tips under the sync key's default-source refs, keeps the contract's base pair unchanged, appends one sync-log entry naming the source branches, commits and heads, resumes and cancels from the journal alone (a live default check only on continue), and cancel removes only its own entry.",
   "supersedes": [],
+  "title": "Repository-default sync preserves contract bases and journal-only cancel",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L60",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
   }
 }

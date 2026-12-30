@@ -1,13 +1,32 @@
 {
   "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+        "content": "sha256:cfe199041d06c60a1fc984ab204726b6273d2ae31753d7928b941d59dabf814d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_commit_missing_from_source"
+        }
+      },
+      "id": "RLZ-Q23YFK",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Qualifies source_branch with local_branch_ref before checking whether a recorded landing commit is still reachable on the source branch.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "`completed_integration_reopen` evaluates the two actual output commits against their source branches.",
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
             "content": "sha256:62f704cac6900dbfd1b4e43abecc352e11a895eb1038917191e81657f399f7e7",
             "locator": {
               "kind": "symbol",
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
             "content": "sha256:b2dadab64589901aea0924d3b60418f336ddc0bb2bbdcdee9cc7116b2d1a0da5",
             "locator": {
               "kind": "symbol",
@@ -39,7 +58,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
             "content": "sha256:3e9d441c541d853d81afa71cb4d64be8b65044c26d0d5c5ec9a4b266de81be89",
             "locator": {
               "kind": "symbol",
@@ -55,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
             "content": "sha256:62f704cac6900dbfd1b4e43abecc352e11a895eb1038917191e81657f399f7e7",
             "locator": {
               "kind": "symbol",
@@ -71,11 +90,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
             "content": "sha256:b2dadab64589901aea0924d3b60418f336ddc0bb2bbdcdee9cc7116b2d1a0da5",
             "locator": {
               "kind": "symbol",
               "name": "_completed_memory_is_unlanded"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_commit_missing_from_source` qualifies `source_branch` via `local_branch_ref` before proving whether a recorded landing commit is reachable on the source branch.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+            "content": "sha256:cfe199041d06c60a1fc984ab204726b6273d2ae31753d7928b941d59dabf814d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_commit_missing_from_source"
             }
           },
           "kind": "code"

@@ -347,12 +347,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:656888b6f80fc1973338abb55a25f4b33bd3eba3d5b4a221a5bfafaf5ce12860",
             "locator": {
-              "end": 230,
+              "end": 345,
               "kind": "line_range",
-              "start": 220
+              "start": 335
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -360,12 +360,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:2687647418b48afe4b8cfec5618f187a16e0078a69bbc57bccac22cd70965336",
             "locator": {
-              "end": 147,
+              "end": 161,
               "kind": "line_range",
-              "start": 133
+              "start": 147
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -471,12 +471,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:9f8b7a4ba270891e6f05d9540ed477e99960ee0f65093c72c0dadad7200588ab",
             "locator": {
-              "end": 129,
+              "end": 143,
               "kind": "line_range",
-              "start": 129
+              "start": 143
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

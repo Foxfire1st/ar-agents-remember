@@ -62,15 +62,14 @@
       ]
     },
     "12": {
-      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.",
+      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.\n\nAnchor: `REPOSITORY_TEST_INPUT_CONSUMERS`",
       "targets": [
         {
           "anchor": {
-            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
-            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:6a15b9a0808858d91ad84dd3154a226e2ce767d00d0a1b1b9feed51ee630d1d9",
             "locator": {
-              "kind": "symbol",
-              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+              "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -329,7 +328,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
             "content": "sha256:c3566bb76d04bb29fb5df72925d693a3e7a0aaa01f9c4f0c1603935ac690ea1c",
             "locator": {
               "end": 78,
@@ -368,8 +367,8 @@
         },
         {
           "anchor": {
-            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
-            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+            "content": "sha256:7af3bd7afd1ab2882758d37c4be4b03b00fcfc3d186e9339d30b6015f397e0a4",
             "locator": {
               "kind": "file"
             },

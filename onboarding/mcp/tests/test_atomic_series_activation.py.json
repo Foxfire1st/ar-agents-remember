@@ -190,12 +190,12 @@
         },
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:ea05cd69d2800a2c3aa4fabb826af781496ab06d3aa7a199b00d121bda4f49f4",
             "locator": {
-              "end": 486,
+              "end": 624,
               "kind": "line_range",
-              "start": 472
+              "start": 610
             },
             "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
           },
@@ -203,12 +203,12 @@
         },
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:d859ade20e14875fb6e8933036d66394899f9ba1d0037a0d02155fcbd2bf2516",
             "locator": {
-              "end": 527,
+              "end": 665,
               "kind": "line_range",
-              "start": 489
+              "start": 627
             },
             "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
           },

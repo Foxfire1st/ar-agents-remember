@@ -77,12 +77,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:a2a2454e1947ffd3d03307915445591e5de5c91998f87c361735ecc4c3064ac6",
             "locator": {
-              "end": 154,
+              "end": 155,
               "kind": "line_range",
-              "start": 154
+              "start": 155
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },
@@ -164,12 +164,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:18316d86a1aa11fbf719fe3f2a028c141ce603c2f52cfaf49058ec5bffeb7e5e",
             "locator": {
-              "end": 535,
+              "end": 658,
               "kind": "line_range",
-              "start": 535
+              "start": 658
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

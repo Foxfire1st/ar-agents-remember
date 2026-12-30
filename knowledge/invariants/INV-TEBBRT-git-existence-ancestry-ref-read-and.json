@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans seven worktree modules (git, integration_branch_authority, integration_branch_repository, unrecorded, sync_transaction_authority, integration_ref_transaction, reopen_series), is guarded by a real-Git unreadable-repo test, and prevents corrupt repositories from silently looking absent or unlanded."
+  },
+  "applicability": "Branch existence, commit ancestry, ref resolution, and default-branch probes in integration_branch_authority, integration_branch_repository, unrecorded landing debt, sync_transaction_authority, integration_ref_transaction, and reopen_series.",
+  "conditions": [
+    "Only clean Git exit code 1 with empty stderr indicates a genuinely absent branch, ref, or non-ancestor relationship.",
+    "Non-zero rc-128 or stderr-bearing Git errors on unreadable repositories or corrupt objects raise fail-closed errors (RuntimeError, IntegrationBranchAuthorityError, SyncGitProofError, or explicit reopen blockers) instead of returning False or None."
+  ],
+  "exclusions": [
+    "Legitimate absence of optional refs such as missing origin/HEAD, dangling symbolic refs, or non-existent branch names where Git returns rc 1 with empty stderr.",
+    "Deferred worktree_contract.py _parse_sync_log hardening."
+  ],
+  "id": "INV-TEBBRT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c4a_unreadable_git_repo_and_objects_fail_closed"
+      ],
+      "path": "261230-GIT-L3-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R03@v1 C4a",
+    "leaf": "261230-GIT-L3",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Git existence, ancestry, ref-read, and default-branch probes across integration_branch_authority, integration_branch_repository, unrecorded landing debt, sync_transaction_authority, integration_ref_transaction, and reopen_series fail closed on unreadable repositories or rc-128 Git errors instead of treating corruption as absent or False.",
+  "supersedes": [],
+  "title": "Git existence, ancestry, and default-branch probes fail closed on errors",
+  "writer": {
+    "at": "2026-12-30T12:11:08+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
+}

@@ -1,0 +1,3596 @@
+{
+  "closed": true,
+  "leaf": "261230-GIT-L3",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:019e6cd7fe8b8b45f7d672a0955c25b73229d71e7caa0267a1ed477c939267ae",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26123003-f7b0-4000-8002-261230000003/role-launch/261230-GIT-L3-R1-formal-replay.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-3Q6AC4",
+          "packageRevision": 3,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:fbb8eaacd8bf93a00bd8a6dfb8f6d8620152a99cd07924503bba6552305e613e"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:1171b1609c8d365ec304145dd84f941b00ca218c327b48ed744ccba344246fe0",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26123003-f7b0-4000-8002-261230000003/role-launch/261230-GIT-L3-R1-formal-replay.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-6CSPMT",
+          "packageRevision": 3,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:3e0f11064f96eb0ba5cc92aa8bda1a8559e64ea1b7cb545d3751d3b1ebd926cb"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:ccae141c7bf0d84b84b80ba2feeae984d0776a54b1516121fcaec0f83a1dd92e",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26123003-f7b0-4000-8002-261230000003/role-launch/261230-GIT-L3-R1-formal-replay.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-AYBCNV",
+          "packageRevision": 2,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:3f2671a626205bafd04010f29d486124cf22f5d53ffc761cc039d9b873bd11f1"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:7f88d2b6ef88c02b647a9b7e36feab9f91b71a017a56bd473407522ebcc8b2fa",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26123003-f7b0-4000-8002-261230000003/role-launch/261230-GIT-L3-R1-formal-replay.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-GF0BK4",
+          "packageRevision": 2,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:4e05d65bf7a170aa520bbcd084dbc3cff2951cb67d17922bf4aeb18f74adf9d1"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-30T12:37:59+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261230-GIT-L3",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26123003-f7b0-4000-8003-261230000003",
+      "task": "261230-GIT"
+    },
+    "reviewer": {
+      "at": "2026-12-30T12:37:59+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261230-GIT-L3",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26123003-f7b0-4000-8002-261230000003",
+      "task": "261230-GIT"
+    },
+    "round": 1,
+    "tree": "19d8d7d028daea3ce19fa1c4ff9a9a8c5690493c",
+    "verdictRef": "notes/reports/reviewer/26123003-f7b0-4000-8002-261230000003/role-launch/261230-GIT-L3-R1-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-00Q1N3",
+      "items": [
+        "sha256:3bda314c82165d871a031fca0e696ce26947828cc3bd27e2ec0949f8d80a8e1b"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
+            "content": "sha256:64693929574ab10df13e7e69bf4bb4e4a91e89b825515927d98a9606c6a7c040",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_side_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "before": {
+            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "content": "sha256:e8450e277cc9701d4ec689d2ae3f1924ead0459c5437c30c02df741e6f3baacf",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_side_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "id": "RLZ-DBH07E"
+        },
+        {
+          "after": {
+            "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
+            "content": "sha256:50df1723b80fb4c3ef2eef19547104ddac3b8e858f871d12f55c09fbf9510438",
+            "locator": {
+              "kind": "symbol",
+              "name": "side_record"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "before": {
+            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "content": "sha256:d028a8fe2bfab6fd2a9097ac6cfd8f5d7dafa4043a48a071b7c2b2d22ed3da61",
+            "locator": {
+              "kind": "symbol",
+              "name": "side_record"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "id": "RLZ-JDBC36"
+        },
+        {
+          "after": {
+            "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+            "content": "sha256:5a07a5772b242746f4179f8843849398a4a4da5df7aa05b3ac14e8740fd23d43",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-R3CA82"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0BJC7P",
+      "items": [
+        "sha256:ffeb5106573b760fd0a494ef883e79069cc27e1a101a6d6d797b7d4296433922"
+      ],
+      "reason": "sync_transaction_authority.py wrapped require_ancestor into SyncGitProofError and landing_answer_shapes.py added C3 CAS keys; repository-default sync base preservation and journal-only cancel semantics are unchanged.",
+      "revision": 2,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0W0XPE",
+      "items": [
+        "sha256:02f5f7a0dd8b049eef471527ab6ce0188bcac9bbda770c9d5f2829723e178f53"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
+            "content": "sha256:68d1fd7ef834745c45e316761110a0fdc5a61a23223542ede222c29d3238c942",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+          },
+          "before": {
+            "blob": "bcb0a4aeea66ec242883d723a49fff39d4c8ae0d",
+            "content": "sha256:5b68fd4bf220abc249cb68679d13410b781f5d209bd50bec5e982c841a8725f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+          },
+          "id": "RLZ-KCH5N2"
+        },
+        {
+          "after": {
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:1ae11880ebfa0a16083fd01066845758aff5f5aa913145977dc2c000ad3f73c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "before": {
+            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "content": "sha256:8fd67c397445441c28b3ce4a4fc39c661594807fb95f040d3ac3fb14f141eadd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "id": "RLZ-RSCVS1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0YGZY7",
+      "items": [
+        "sha256:d4c17138eaed3ad9e83336182ddd5dfaf522155ca801ac9c68fa5e4b21bf4486"
+      ],
+      "reason": "abandon.py qualified branch refs via local_branch_ref and finalize.py aligned PR target matching via _landed_code_target; outside-scratch removal and reporting semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-BDYV4D"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1004TE",
+      "items": [
+        "sha256:a61798875621481fb82ad79bb60210849eb7ae42ec85a9f7ede264d4189e63f8"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/reopen_reset.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:a61798875621481fb82ad79bb60210849eb7ae42ec85a9f7ede264d4189e63f8"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 2
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-15K89D",
+      "items": [
+        "sha256:2c3afa4e32bac0def49ed451232a6442824b604e7198040d17bc17e942f83cd4"
+      ],
+      "reason": "Examined all seven members after INV-M36NT5's touched anchor in integrate.py; file-briefs refresh and start-notice guarantee and routes hold unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:ba9e276a2137cee49d47e7d51491f44ce452a75e2be0c3fc898da11948fcc8c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1S0XGD",
+      "items": [
+        "sha256:c94816686d34a29bfe32fcec5d8e1830b750393d4b4b3ad78c6b009f2dea8d0e"
+      ],
+      "reason": "mcp/certification-profile-v1.json whole-file anchor moved only for the authorized v3.8.3 lockDigest/configurationDigest/profileDigest refresh; curator ingestion doctrine, single-read budgets, and test_l2_it2_coherence.py consumer registration are untouched.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-27DY63",
+      "items": [
+        "sha256:b8bdf876a01cdc67e878d88ce08a82ed8f224cfdc94a3b21d45848c0bd7eeff2"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/reopen_reset.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:b8bdf876a01cdc67e878d88ce08a82ed8f224cfdc94a3b21d45848c0bd7eeff2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2FWREY",
+      "items": [
+        "sha256:e05018bd7c38657604341543523643a0dc526e0cc2e292c810f60d2fcbdadcd7"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:e05018bd7c38657604341543523643a0dc526e0cc2e292c810f60d2fcbdadcd7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-30CZPZ",
+      "items": [
+        "sha256:08c247fdf2eb91cbd3d4b77d2e88728e733fb98d85c24e75fe9eda02114aaca2"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/reopen_reset.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+          "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/reopen_reset.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-39RMQ0",
+      "items": [
+        "sha256:b0c5c3bcdaff6e699bc78c358d158759c3a079c1b07e401b6f5de5ed8c69d017"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:b0c5c3bcdaff6e699bc78c358d158759c3a079c1b07e401b6f5de5ed8c69d017"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:e63ffb43cba3a0ea39022e0caac6e20a0ea8c47d31b240131dc3d1363ddb7e56",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:3683a46bce5572f9c93bdf5648e5a190e625f89096f9fece018ff4916539eba0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-P4NXAA"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3B7D53",
+      "items": [
+        "sha256:525a8065eaac9faf209c25b9ba0b740fdf6e0031971ea13d4a9aed8cd94270f8"
+      ],
+      "reason": "reopen_series.py, evidence-lifecycle.toml, and test-evidence-lanes.toml changed for C1/C4e and L3 test registration; outside-scratch generation ownership and path derivation are unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3C8TPD",
+      "items": [],
+      "reason": "docs/design/python-test-evidence.md remains accurate after L3 added --untracked-files=all in master_full_check.py::dirty_series_worktrees and C3 CAS refusal payload wiring in integrate.py without changing certifying evidence authority or run_strict_code_quality_gate callers.",
+      "revision": 8,
+      "subject": "DPD-6ZHCCN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:ba9e276a2137cee49d47e7d51491f44ce452a75e2be0c3fc898da11948fcc8c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-43XKCF",
+      "items": [
+        "sha256:da573b3c3019065903b974fabe32168f41118840e43db747862504416c02f6d1"
+      ],
+      "reason": "mcp/certification-profile-v1.json only refreshed lockDigest, configurationDigest, and profileDigest for v3.8.3; Pyrefly python-typecheck rail execution is unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4M8XNJ",
+      "items": [],
+      "reason": "docs/workflows.md remains accurate across its high-level reopen, landing, pull-request recording, finalization, and unrecorded-landing workflows after L3 C1-C4e hardened guidance.py, finalize.py, record_landing.py, integrate.py, unrecorded.py, and reopen_series.py without contradicting any documented workflow rule.",
+      "revision": 32,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4S06E5",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/kernel/primitives/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "2debe9d93169b0b15e519624f18ac24f11a0c88e",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4ZJBS4",
+      "items": [
+        "sha256:94430185cf68221cb6080db740f04d6aabaed5c0e9f15775a5865100eaeeed5a"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+          "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-51BADT",
+      "items": [
+        "sha256:2222a6e93b2cb2367f6f73a1e33c854a9711168f3ce7d11e7a4c0655f0274aa1"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-51PR50",
+      "items": [],
+      "reason": "CONTRIBUTING.md remains accurate after registering the L3 integration test in mcp/tests/test-evidence-lanes.toml, refreshing mcp/certification-profile-v1.json digests for v3.8.3, and adding C3/C4a checkout-refresh and fail-closed CAS hardening in integration_ref_transaction.py without altering commit-check or certification rules.",
+      "revision": 82,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-533HFG",
+      "items": [],
+      "reason": "docs/reference/repository-certification-profile.md remains accurate after refreshing mcp/certification-profile-v1.json lockDigest, configurationDigest, and profileDigest values alongside the v3.8.3 bump in mcp/pyproject.toml.",
+      "revision": 39,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5VN1M6",
+      "items": [
+        "sha256:191ee5a789aed0207047c87026758c74c38d493a03f1ddf7c899a7e8cee0d77f"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-639K1A",
+      "items": [
+        "sha256:5840544d732ce730e151c02e4cd3570457065d1c6d2c8098eefed35f66c04a5d"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/git.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+          "path": "mcp/src/agents_remember/worktrees/modules/git.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/git.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-690ZK4",
+      "items": [
+        "sha256:c9366beef8889eb260812d28af6631f8ef6afc5ba128c48056c2759c90b632cb"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/integration/closeout/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6CN8NZ",
+      "items": [
+        "sha256:e135278029b3959d42876537598a6d2ddd43746ed5633edff69309706bd96c51"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+          "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+        },
+        {
+          "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+          "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+        },
+        {
+          "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7J8AD0",
+      "items": [
+        "sha256:4fa8f5d6e730248dc0f9d4205b251e09c9b594c39c01ec8be39f1b7f77d42ec0"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/finalize.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+          "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/finalize.py"
+    },
+    {
+      "considered": [
+        "FAM-0TR1G5",
+        "FAM-61DY2V",
+        "FAM-GE1MEV",
+        "FAM-NQQP2T",
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-7JZ78J",
+      "items": [
+        "sha256:7359b3458eea3b334770584c7165019191d672e8d3187049c9b9ad070e1d889d"
+      ],
+      "reason": "Fail-closed Git existence, ancestry, and default-branch probe error handling is a cross-cutting Git I/O invariant rather than part of an existing family's joint guarantee.",
+      "revision": 1,
+      "subject": "membership:INV-TEBBRT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7QD7WX",
+      "items": [
+        "sha256:64bb146be26c877dbb52a096b06ded397e8ec8561f3c294cfdc110b3351c976c"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/reopen_reset.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:64bb146be26c877dbb52a096b06ded397e8ec8561f3c294cfdc110b3351c976c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7SEBGG",
+      "items": [
+        "sha256:31ba0c32900094d4e3947cbd8292173cd7dee67c28dca858af4d31a1fb46339c"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/application/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+          "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-81CVCN",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/kernel/primitives/version.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "2debe9d93169b0b15e519624f18ac24f11a0c88e",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-829XP9",
+      "items": [
+        "sha256:3a3f8861158ae646386161fdca389603f0e51d015924532afa61b9b641ff2318"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:3a3f8861158ae646386161fdca389603f0e51d015924532afa61b9b641ff2318"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8RPFQ3",
+      "items": [
+        "sha256:053c7f0467859beb059ac148ba893e5836f1da80bdf269810987d4b27f92f034"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:053c7f0467859beb059ac148ba893e5836f1da80bdf269810987d4b27f92f034"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9082DA",
+      "items": [
+        "sha256:e2bff4194ed906a81afa79c9541a4841590b5ff73e778211549464d15590fb5f"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/abandon.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
+          "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/abandon.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-96AXQJ",
+      "items": [
+        "sha256:d1bb0a1acc5bfce7642f2e9237f586629c82f14c5debbb75eae79f08b314675a"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:d1bb0a1acc5bfce7642f2e9237f586629c82f14c5debbb75eae79f08b314675a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9ARJH7",
+      "items": [
+        "sha256:70e4b8a1bc84be4a815485a771903ad7aff3ccb790615996f66384398be3354d",
+        "sha256:7959686a1646e53a91d5577ff9777eb78e7b972e3b5e2947f2f731a7e558b8b1",
+        "sha256:ea97e7d2608e7ab04048d1288f3d559fe23eef44f9ef772292196b0864115d4d"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/integration_ref_state.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/integration_ref_state.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9CC9HN",
+      "items": [
+        "sha256:9335c9f20c751f1fc7cf83e36df6b896e551a7cf0ef812820f2bad7790bc0845"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/modules/guidance.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:9335c9f20c751f1fc7cf83e36df6b896e551a7cf0ef812820f2bad7790bc0845"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:ba9e276a2137cee49d47e7d51491f44ce452a75e2be0c3fc898da11948fcc8c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9CP9MN",
+      "items": [
+        "sha256:22e16492beb33871e0e28e6d4a32c92f9906a08e6938410e7248141a09fe13cb"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed all 28 rail lockDigests and profileDigest for the v3.8.3 mcp/uv.lock update; Dagger Playwright image tag and lock-digest tracking rule are unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A3NWDS",
+      "items": [
+        "sha256:75c7773493a260b4cce7d66c86b694412e297dcebf3dffd5b92cf97e4a27a8e0"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/sync_transaction_authority.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A65TT1",
+      "items": [
+        "sha256:5acc991727019af97f5fe3872b60ec6cf1e4d381928585312bd4b0920bb203d5"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ABM8AT",
+      "items": [
+        "sha256:676fb1e5b6002f9856fdc01b89db105fcd9fa02285258df26e753d4170681a8c"
+      ],
+      "reason": "Delete-only hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py removing superseded helper/import or inline error handling replaced by C3/C4a fail-closed helpers.",
+      "subject": "hunk:sha256:676fb1e5b6002f9856fdc01b89db105fcd9fa02285258df26e753d4170681a8c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "935e068a68300e008c797980f499b3d37424793a",
+            "content": "sha256:a2b5e45da7827acd593355681afce05afe72d3b0c9e39f0d1de3b88919526f1e",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+            "content": "sha256:56cab5109df94d939b451047c6f422b82f9d37d94fdce09bdef0588d96c54de2",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-AYWF5Y",
+      "items": [
+        "sha256:1e3bd1b0a3a595b007de80423d357f7e776eb2eaf9e6c7c981e9f061aea27519"
+      ],
+      "reason": "README.md Status line 187 was updated from 3.8.2 to 3.8.3 in lockstep with mcp/pyproject.toml; public Status version invariant holds unchanged.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:7a6e2fe02bdc8f1947f285a3a2dfeee9bbddfe30e84831292379f6948cf55701",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c1_recut_spine_closure_later_drift_and_deterministic_tombstone"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-H8QN2X"
+        },
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:015c91b7de09cb215ede3e29e40105009ccdcc2ec08f57390ac1510dbcb5214a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c4e_uncleaned_standalone_pr_master_reopens_and_propagates_preview_failure"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-PC8990"
+        },
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:044cf65dbc5453c8d02a590ade71242afee5382ec467a3236c976607a67db7ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c1_recut_and_reconstructed_oid_bound_rollback"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-PJBV6V"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:209512f51fb0563362d0b205978742bcba1105c32ef718ccddaa5e62744dae11",
+            "locator": {
+              "end": 915,
+              "kind": "line_range",
+              "start": 883
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:3dd4f96b7afc9c9c35585cd2c36563477260376121836cdc7d643bc963f76e0c",
+            "locator": {
+              "end": 915,
+              "kind": "line_range",
+              "start": 883
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-1S0T4E"
+        },
+        {
+          "after": {
+            "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
+            "content": "sha256:5868231a8c962c11146ea1621160e5ae86ee514feb46058b9f5986d21094c480",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminal_cleanup_contract_authority"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
+          },
+          "before": {
+            "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
+            "content": "sha256:6683f97489ba414cd4386011d5eb5e60c20d9c68fedbd4138885ade6718ef7f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminal_cleanup_contract_authority"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
+          },
+          "id": "RLZ-BJ65H3"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:f55cadcc2927546a9d5ccd8aec9731f21a00b4ee07801f141cb994281559bb3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_completed_uncleaned_series"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": "absent",
+          "id": "RLZ-BT20YS"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:d974112f47ed98746b9b7c75589e37a1a31c02a312a6fa0db5d38f09f91ea29d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_series_ref_recut"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:0fd35b3b9092dc0f7ef9930f23bea5d7aa77c32456a658a7bfc0dd2c566b62c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_series_ref_recut"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-GJA4YH"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:564041ca06c32438ecc0692ee5a68eafb3968985edf9d9875a3ba2f4e6ba1320",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SeriesReopenPublication"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": "absent",
+          "id": "RLZ-GXZ20M"
+        },
+        {
+          "after": {
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+            "content": "sha256:ecc5b586d1edb487a17d216fbf85b6625cb6c78cbee7205677f28a9149dae947",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_sanctioned_reopen_reset"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+          },
+          "before": "absent",
+          "id": "RLZ-J327PG"
+        },
+        {
+          "after": {
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+            "content": "sha256:6f4dc59ee065fce0d58b67a1e58155387481ba78378c1edd20637ee803aa3cd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_series_recut_reopened_contract"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+          },
+          "before": "absent",
+          "id": "RLZ-SZGCZG"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:527260cade662c29c46281e44faaf3d301cf0a82ba9df76344965b18a89cd9b0",
+            "locator": {
+              "end": 880,
+              "kind": "line_range",
+              "start": 853
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:313c8f3cae382805c86aeb249d01e37e61533562cfc59acac0abbd6090cf170f",
+            "locator": {
+              "end": 880,
+              "kind": "line_range",
+              "start": 853
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-ZPYW83"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-B06MJD",
+      "items": [
+        "sha256:7279c50fa1641b2a6d318e7f4ea86fba6dc481ea566fd0d78377ad65a41bc60d"
+      ],
+      "reason": "Clarified INV-M3N2Y5 per GIT-R03@v1 C1 and C4e: re-cut series reopen advances contract bases and appends one deterministic reopen-recut sync_log entry for re-cut legs only, terminal archive verification accepts sanctioned re-cut tombstones by immutable commit-DAG ancestry, branch rollback is OID-bound for both re-cut and reconstructed legs, and uncleaned standalone PR-landed masters are admitted for collection with preview-failure propagation. Evidence (GIT-R03-C1-C4e-reopen): mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c1_recut_spine_closure_later_drift_and_deterministic_tombstone",
+      "revision": 3,
+      "subject": "INV-M3N2Y5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BR4020",
+      "items": [
+        "sha256:6a68bc5d59e8a8af4f99e449a58fae6357e496324dfd17dbb3c7a707ccccaaa9"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/reopen_series.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+          "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/reopen_series.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:ba9e276a2137cee49d47e7d51491f44ce452a75e2be0c3fc898da11948fcc8c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CARZ84",
+      "items": [
+        "sha256:5f8562ea6e9755bbcd190c9c2639acba2f273a5bdace4a81c23632848929d713"
+      ],
+      "reason": "mcp/certification-profile-v1.json whole-file anchor moved only for the v3.8.3 digest refresh; Python 3.14 minor and uv minor symlink verification without invoking uv is unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CEPV0E",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated onboarding:mcp/pyproject.toml prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:486e269e2622d3e7e06c30106f5d7f20358de0d6a7354e78b23c1aacd8107d05",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:1e6b14a490b70fd8e4145559072ade322d8b602b11b93e4201399444720734a5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        },
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:2443746dd620502b19e21e32a4ab07f0327e05d6b8b25f49dc302116cfa64381",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:57396a38cc2ca5d5fb105e2501872358994b96ac1873d827bf1e22a7790ea5d5",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-NWT7HW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CF4WHN",
+      "items": [
+        "sha256:1011564be50bce75341dae922d664079997b36c3ea0da28aacdd7973256f6c9c"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed selectors[0].configurationDigest and canonical profileDigest to match ownership_configuration_digest() and the canonical profile; consumer-set equality invariant holds unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CGNCES",
+      "items": [
+        "sha256:1a8646993c895c076003ac95623f89f012f3cd56f93fc726b71550d4e3ef6ce1"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:1a8646993c895c076003ac95623f89f012f3cd56f93fc726b71550d4e3ef6ce1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CP0R84",
+      "items": [
+        "sha256:08b3b6f4a6346871ece3489c469344a02e452e6766402a95dcb8ef79d2f46fd1"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:08b3b6f4a6346871ece3489c469344a02e452e6766402a95dcb8ef79d2f46fd1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:486e269e2622d3e7e06c30106f5d7f20358de0d6a7354e78b23c1aacd8107d05",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:1e6b14a490b70fd8e4145559072ade322d8b602b11b93e4201399444720734a5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:e1dce1204b0fcd595c109bf3c4d7b82a9903199e69453ac5fdbe0c8b67688bdd",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:dd064d12ffd24fbd7216964efa034d30e0c604e8aa6dcdda7fe333ceb766b301",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-D781NN",
+      "items": [
+        "sha256:06311eab2a5e8017b2937635ead6100830cff263c198ad066655133e49d4769d"
+      ],
+      "reason": "All 28 rail lockDigest values and profileDigest in mcp/certification-profile-v1.json were regenerated from the updated mcp/uv.lock and dashboard/package-lock.json; dual-lock digest invariant holds unchanged.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ECXM03",
+      "items": [
+        "sha256:2c75f7275b667bd436e52ab4f48ffdf2e3ec3560d60d2bdd4c1e05146b9e839e",
+        "sha256:a8c4303a3cf3491848e9b003af6fab43484f9032c5fa1bac55af12f0e899940d",
+        "sha256:cbfa903f6e6e518abe78407bfdd1a7db2c6ad1cf6e1598d4022e83a293b920f8"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EDJSJD",
+      "items": [
+        "sha256:a514081b77278a169e742d9ff771c732ce3d65a8a9a7eac48c3fbe6d776ec559"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:19735057ee3ff383c07fcde7d7253a0f0119517ebc7d1b3ce6265594f8bc7231",
+            "locator": {
+              "kind": "symbol",
+              "name": "_readiness"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "before": {
+            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "content": "sha256:6c6aec573c4ff9721f7e01774ce1209e1d193bc8d4937fa129b571abdd959a1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_readiness"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "id": "RLZ-0670N9"
+        },
+        {
+          "after": {
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:541a7e9d0b25bf5f7125a82cf3911c2e017c33c0d8730800e3ef54b461f3faec",
+            "locator": {
+              "kind": "symbol",
+              "name": "_external_memory_landed"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+          },
+          "before": {
+            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "content": "sha256:808af339ef2537727e431891f3658f361e9b861d6f72ce788f130a447eb08edf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_external_memory_landed"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+          },
+          "id": "RLZ-VK7CNJ"
+        },
+        {
+          "after": {
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:474ca1a89338d1360c21c761f763eeafd2b9cc1ada2b861ec88e091e2f243d8d",
+            "locator": {
+              "kind": "symbol",
+              "name": "pr_landed_standalone_blockers"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+          },
+          "before": {
+            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "content": "sha256:51aec3ccf5d578ba6cb61eb96fd62f5813fa316de031840716994448e17ae694",
+            "locator": {
+              "kind": "symbol",
+              "name": "pr_landed_standalone_blockers"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+          },
+          "id": "RLZ-Y4NY9Z"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-EWT3CQ",
+      "items": [
+        "sha256:c77b644e5a76dad5c0e3feb3e00ccba44c2095ab2e5cf64da09e731dba97a67a"
+      ],
+      "reason": "standalone_pr_landing.py qualified source branch refs with local_branch_ref and finalize.py aligned non-standalone PR target matching; PR-landed standalone master readiness blockers remain unchanged.",
+      "revision": 1,
+      "subject": "INV-H93WMT"
+    },
+    {
+      "considered": [
+        "FAM-0TR1G5",
+        "FAM-61DY2V",
+        "FAM-GE1MEV",
+        "FAM-NQQP2T",
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-F3X05N",
+      "items": [
+        "sha256:db15ae9be94df9712f692fc1f15837512ccc78a96c3bfdb7787f68ae0f58722b"
+      ],
+      "reason": "Explicit --untracked-files=all porcelain status enforcement is a standalone worktree cleanliness invariant rather than part of an existing family's joint guarantee.",
+      "revision": 1,
+      "subject": "membership:INV-B10MZH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FCW8D5",
+      "items": [
+        "sha256:b267172a6ea282df19d29a98acd9056895778f38a08f80e71c094038b35af67a"
+      ],
+      "reason": "Updated onboarding:mcp/tests/tool_answer_l111_test_support.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "f7f9cb14afe0897905b1e330a85c3b18666fe1b1",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/tool_answer_l111_test_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+            "content": "sha256:7af3bd7afd1ab2882758d37c4be4b03b00fcfc3d186e9339d30b6015f397e0a4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+            "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+            "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FDGX5H",
+      "items": [
+        "sha256:6aaf21a4528b0cad66b2bed41e4d47475dc184b9df255540fd5f58acf4006db1"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock only bumped package version 3.8.2 -> 3.8.3; mcp>=2.3.0,<3 constraint and 2.x resolution are unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-G01GZB",
+      "items": [],
+      "reason": "docs/install/pi.md remains accurate because L3 only added C3 integration CAS recovery keys to LANDING_KEPT_KEYS in application/landing_answer_shapes.py without modifying Pi install or role-launch behavior.",
+      "revision": 26,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/git.py"
+          },
+          "before": {
+            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/git.py"
+          },
+          "id": "RLZ-3T98VE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-G76CEY",
+      "items": [
+        "sha256:2ec9ccf39d87cffae46f0ff56f706c8faa741ba99167fe440b0ccb639018b227"
+      ],
+      "reason": "Retired invariant anchored whole-file to modules/git.py; head_text_or_none and worklist_view remain removed.",
+      "revision": 1,
+      "subject": "INV-5FC4T6"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GC0S1V",
+      "items": [],
+      "reason": "docs/guides/carryover-from-branch.md remains accurate after L3 C4d qualified target-branch lookups and added pull-request default-branch fallback in worktrees/modules/guidance.py without changing carryover planning, apply, or carryover-pending gating.",
+      "revision": 9,
+      "subject": "DPD-6WW03D"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H5R1N4",
+      "items": [
+        "sha256:ee533be12e699f111a9288fc2259419d42ae7a1743a2ae5f41f2bda018903682"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/terminal_validation.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "26b978a44610eccb768b119d244b59c16c741284",
+          "path": "mcp/src/agents_remember/worktrees/modules/terminal_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/terminal_validation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:8757cd1b8c87acd519bc9153a8a7e80c5dff9d8cb53b02b38bf196f1b30520d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c4c_unrecorded_checks_both_origin_source_and_origin_default"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-HB42B6"
+        },
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:a7052eab3cbbb448780917a278b15d9158751f7a4106e63819821771c592b026",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c4d_bypass_to_main_sprint_pr_finalize_and_carryover_parity"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-P26QGB"
+        },
+        {
+          "after": {
+            "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
+            "content": "sha256:c3dc77669a3c5f3732abe18f6395862580def074ff449c920f6d9158d019b21b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_matching_upstream_ref"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-26RHK3"
+        },
+        {
+          "after": {
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:adeaf5111fc383b6daa1a86baef475c349ea104b3cac8532eb1eae1288c4483f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landed_code_target"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "before": "absent",
+          "id": "RLZ-7WM7XR"
+        },
+        {
+          "after": {
+            "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
+            "content": "sha256:1571f88a512fb1f67eaa16e4c2440b823536db1e16fe9901ae59192167b8e0f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_record_landing_transition"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": {
+            "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+            "content": "sha256:57753b7c7e809ed8072b290d75eff355386642f67b56e2dd6ba71311db3f6231",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_record_landing_transition"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "id": "RLZ-9T97EJ"
+        },
+        {
+          "after": {
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:7c6de8c01f7598501043f2f8e4458baaf147789c66ca01911822a5926494c949",
+            "locator": {
+              "kind": "symbol",
+              "name": "matched_landing_target_branch"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+          },
+          "before": "absent",
+          "id": "RLZ-DDBH9E"
+        },
+        {
+          "after": {
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:f1651685608373d02cdc14f9103646df67be499b7a3fe0a0d37fdf929d3d0fc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "carryover_done"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+          },
+          "before": {
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
+            "locator": {
+              "kind": "symbol",
+              "name": "carryover_done"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+          },
+          "id": "RLZ-J8BKXG"
+        },
+        {
+          "after": {
+            "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
+            "content": "sha256:c30ac0d58f9a6d491abf0de2c4f8c4c2bfb97fb7c78e396519f5fc60b618f504",
+            "locator": {
+              "kind": "symbol",
+              "name": "_upstream_ref_candidates"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-YN96SX"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JRNZF1",
+      "items": [
+        "sha256:690bed163c8b822e7f23030a25c2f6bd33030be6630a7f643bb57e1f21e04295"
+      ],
+      "reason": "Clarified INV-XTCNNG per GIT-R03@v1 C4c, C4d, and C4a: unrecorded landing detection checks both refs/remotes/origin/<source_branch> and refs/remotes/origin/<default> per leg with fail-closed ancestry checks, and closed PR carryover/finalize share matched_landing_target_branch supporting bypass-to-default sprint PRs while keeping non-PR local merges bound to source_branch. Evidence (GIT-R03-C4cd-unrecorded-carryover): mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c4c_unrecorded_checks_both_origin_source_and_origin_default",
+      "revision": 4,
+      "subject": "INV-XTCNNG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JYZ10D",
+      "items": [
+        "sha256:3b0f2078ad324a0f0679233baf62f6f1c2731a9cf0422baf5d87f1965bf0cf9a"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
+          "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:efde887ed16dd5378242c706d1469a5e721c37030b5ec8daba941941092f82a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c3_hook_refusal_surfaces_git_refusal_without_claiming_moved"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-ATMADR"
+        },
+        {
+          "after": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:15c3a88f7170309ec0e8c259be6ca2832950c6c2497663c182c26b0bbf57e03e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c3_memory_cas_race_refreshes_code_checkout_and_preserves_unrelated_edit"
+            },
+            "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-FWVMHZ"
+        },
+        {
+          "after": {
+            "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+            "content": "sha256:5a07a5772b242746f4179f8843849398a4a4da5df7aa05b3ac14e8740fd23d43",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1KPE18"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:0b3586a288a2b2c50af17d551ee6cca51f4fcc4c8af73ef15eb59ea9f5946321",
+            "locator": {
+              "kind": "symbol",
+              "name": "_try_refresh_code_checkout"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2GXEGV"
+        },
+        {
+          "after": {
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:2cc86bb1a0b2bf2c2263e68b4f002a0001a5df8d463c09cbfb4f541ad7d349aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_integration_edge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-515FHY"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:1eaecde881be226903a84acb8896f7535c06d4647442496308df23ca1e19f4ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compare_and_swap_ref"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-8GV45Q"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:d3c036449f8aa6b0d0204388eef12222dcca95e7e6b72fdde578d8ae2d088ab9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_cas"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ANBGEW"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:ac369fe43848bc49729d4f34548fa8335f0ea50d1cf6548fab1cd0c46eb9d68a",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntegrationRefRace"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-C9T53X"
+        },
+        {
+          "after": {
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+            "content": "sha256:0c7aafa7e24e1f9a548e2afd6c0cfe7f3f04a605bdd456fec0e23263f4556e69",
+            "locator": {
+              "kind": "symbol",
+              "name": "classify_integration_cas_failure"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_state.py"
+          },
+          "before": "absent",
+          "id": "RLZ-M69SBB"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:ecff0663466239a7f6b01858dfc92932e3c3412e10a0fe404275ee938c04f98d",
+            "locator": {
+              "kind": "symbol",
+              "name": "refresh_owned_checkout"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Q0MZT5"
+        },
+        {
+          "after": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:59f5899a186e5efe6e85e444165637c580ca276eaf1529104e089345610b0e08",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_local_branch_at_oid"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/git.py"
+          },
+          "before": "absent",
+          "id": "RLZ-SS0SWT"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:1bf078a37269643c0a517cf9b878a9193c9313f4e62aaeb7414a128a4f30623a",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_integrated_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-WGFA6N"
+        },
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:ef6a1eb2f7182b91e4fe03a641f72db7ba843f3cab876f8ce5224375d851e627",
+            "locator": {
+              "kind": "symbol",
+              "name": "_diff_quiet_matches"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZNCQ7J"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K6WQ28",
+      "items": [],
+      "reason": "Clarified INV-0T84PZ per GIT-R03@v1 C3 and C1/C2: integration ref publication refreshes owned code checkouts immediately after code CAS before memory CAS with no reverse-CAS on the retained code ref, classifies failureKind (ref-moved vs git-refusal) retaining verbatim Git stderr and codeRefLanded/codeCheckoutRefreshed across integrate/checkpoint payloads, and classifies OID-bound local branch deletion refusals without mislabeling refusals as movement. Evidence (GIT-R03-C3-ref-cas): mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c3_memory_cas_race_refreshes_code_checkout_and_preserves_unrelated_edit",
+      "revision": 2,
+      "subject": "INV-0T84PZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KCSKRT",
+      "items": [
+        "sha256:7f117aeda7c1e98bec770764f3a2a4cdac0241b1a17efebc156fc9ca57cd3696"
+      ],
+      "reason": "Only test-evidence-lanes.toml and evidence-lifecycle.toml gained registration for the new L3 integration test module; silent turn-end notification and wake policy is untouched.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
+            "content": "sha256:f7086890a48b5f7756feaf4a7264507795f40ec96c0ed1e46a1c81160a71bb5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landed_work_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+          },
+          "before": {
+            "blob": "bcb0a4aeea66ec242883d723a49fff39d4c8ae0d",
+            "content": "sha256:0e9e766c8340ff7875bf5d51602b28b28bf4db298606c2722b49ec966c455513",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landed_work_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+          },
+          "id": "RLZ-1DBGV0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KFQR11",
+      "items": [
+        "sha256:76627191dd9bbb5677597c84474d1023c38e43d6a40f68137eb2df0ccece5540"
+      ],
+      "reason": "abandon.py::_landed_work_fact qualified work and line branch names via local_branch_ref; Git ancestry observation semantics and landedWork attachment rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-275CEN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KKZ2B5",
+      "items": [
+        "sha256:cd00c0c50c225593475404fb8f65a9daffec9abddc27350b28eee0d3e6ecbf35"
+      ],
+      "reason": "mcp/tests/evidence-lifecycle.toml and mcp/tests/test-evidence-lanes.toml cleanly registered the new L3 integration test module with zero duplicate or deleted entries; catalog retention invariant holds unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KNYJ2K",
+      "items": [
+        "sha256:87ec6ef0aba9e7bf471d0c8f2924a26f538970ad40db148f847aaf9795595062"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/modules/guidance.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:87ec6ef0aba9e7bf471d0c8f2924a26f538970ad40db148f847aaf9795595062"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+            "content": "sha256:2a9dbdb22e5258a4997230dbdced2bb95b7638e6c36b39076609763022c231ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_branch_if_merged_into"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+          },
+          "before": {
+            "blob": "049ba22ee42762f40b121e45e21f8d67eccc21c7",
+            "content": "sha256:61f23ecf8b6df3709541f9f1b81ebd1a9f93b58f804f56a55ba8742d225d8159",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_branch_if_merged_into"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+          },
+          "id": "RLZ-ANPHSK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KYGWVX",
+      "items": [
+        "sha256:0cd84c95d94655d677cb461f970171dbb46889b6fdb79c56f3301382a0b00e7a"
+      ],
+      "reason": "terminal_branch_retirement.py shrank cleanly while adding OID-bound branch deletion; archive, copies, and cleanup size rails hold unchanged.",
+      "revision": 1,
+      "subject": "INV-YETAXG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-M29SYE",
+      "items": [
+        "sha256:0837f28a9979d55e86c514fd590537a137ef3d2f6934f06862659cf0cdee8247"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/modules/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
+          "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
+        },
+        {
+          "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+          "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+        },
+        {
+          "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+          "path": "mcp/src/agents_remember/worktrees/modules/git.py"
+        },
+        {
+          "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+          "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+        },
+        {
+          "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+          "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+        },
+        {
+          "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+        },
+        {
+          "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+          "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+        },
+        {
+          "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+          "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+        },
+        {
+          "blob": "26b978a44610eccb768b119d244b59c16c741284",
+          "path": "mcp/src/agents_remember/worktrees/modules/terminal_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M4QHVV",
+      "items": [
+        "sha256:96eea23d5d1ef88cf625c9ebdaf68c534c474c2f8a8d650477ca487dacaae08b"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:96eea23d5d1ef88cf625c9ebdaf68c534c474c2f8a8d650477ca487dacaae08b"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0T84PZ",
+          "revision": 2
+        },
+        {
+          "id": "INV-0XMNQZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-49E649",
+          "revision": 5
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-89A5AN",
+          "revision": 1
+        },
+        {
+          "id": "INV-9ZBTVA",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKPPE",
+          "revision": 1
+        },
+        {
+          "id": "INV-BEYEV2",
+          "revision": 1
+        },
+        {
+          "id": "INV-D2HZQ8",
+          "revision": 2
+        },
+        {
+          "id": "INV-FYZQK0",
+          "revision": 1
+        },
+        {
+          "id": "INV-G0Y4VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-GSEMMW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HR2JKQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HWAWFT",
+          "revision": 5
+        },
+        {
+          "id": "INV-KTMBMN",
+          "revision": 1
+        },
+        {
+          "id": "INV-MS9BMJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-N5RBFK",
+          "revision": 1
+        },
+        {
+          "id": "INV-WC2EYG",
+          "revision": 1
+        },
+        {
+          "id": "INV-WV1YQE",
+          "revision": 3
+        },
+        {
+          "id": "INV-XN0FG8",
+          "revision": 3
+        },
+        {
+          "id": "INV-YZ45D7",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZGFZXT",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-MYAQSX",
+      "items": [
+        "sha256:693614bf920d94eabefa627bb2fd720aaf1e5804c98dcbd17bca7f8db0c922b1"
+      ],
+      "reason": "Examined all twenty-three members after clarifying INV-0T84PZ (r2) and re-anchoring INV-2Q8RPR; gated leaf publication guarantee and existing routes (which already cover application and worktrees) hold unchanged.",
+      "revision": 8,
+      "subject": "FAM-61DY2V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+            "content": "sha256:5a07a5772b242746f4179f8843849398a4a4da5df7aa05b3ac14e8740fd23d43",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-02XYSJ"
+        },
+        {
+          "after": {
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:0bb93bd08991084688b4a70ecb089f328107f497cd7eace1a39d610497a887ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reachability_refusal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:b56d5c4053474c8a5b20196ea6b418de56be00f6aae1bcd4d5c31c0e20d3f350",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reachability_refusal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-E5CDA4"
+        },
+        {
+          "after": {
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
+            "content": "sha256:564041ca06c32438ecc0692ee5a68eafb3968985edf9d9875a3ba2f4e6ba1320",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SeriesReopenPublication"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:6229dc732f87b01ca9d98e0d3c93f304df42ae3aeefe1376f03cb5a7c5d03447",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SeriesReopenPublication"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-HN8YCA"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MYWAQ0",
+      "items": [
+        "sha256:4c9d6ff2dfb52c37274c74273478b6f4164982b088df8508a0e07c851bcaef47"
+      ],
+      "reason": "record_landing.py qualified landing target refs with local_branch_ref, landing_answer_shapes.py added C3 CAS keys, and reopen_series.py added OID-bound branch rollback; post-merge master stale-debt staging and retirement carryover semantics are unchanged.",
+      "revision": 6,
+      "subject": "INV-6H0QQG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+            "content": "sha256:2e946758d2950a30bf7095e311597a797cf87d5e143c8ebe9c84ce1c3e843fa6",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:c7c021909f16d1d8b564b392f399d71cf4d323f25ec5c146f62dc49971523420",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+            "content": "sha256:3f4f22cf09dffd7e62646364871138ef62f6ac1c7acfd24c511d3dd34831b253",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:884d8bab6b8981b5693f8ce2d95e04110e633c1720496354f13e0c1e6f1923cf",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "2debe9d93169b0b15e519624f18ac24f11a0c88e",
+            "content": "sha256:9761788fca27cd66554308b014f72983af819720e41bbdb9c16bd29104c9d6b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "bf1d659ecffa42e381a775ef85f115c490a03efa",
+            "content": "sha256:2c4e7e14507e15f7e3533cbaba4d26eb498dcd7de1376242c0a8df01ac4a6119",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-N2EF91",
+      "items": [
+        "sha256:e7275208e998dd2507fa9882397b2cde59784e2357db0b06676df11e76c6088b"
+      ],
+      "reason": "mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py were bumped in lockstep from 3.8.2 to 3.8.3; the single-version-identity invariant continues to hold unchanged.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N4J4TJ",
+      "items": [
+        "sha256:21e68b05e9194d1e1c9803d124df5e0ab84dba517c7c3d5c1d37fef74a09f3db"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
+          "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P3EZBM",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Reviewed onboarding:mcp/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PAMWF1",
+      "items": [
+        "sha256:08bb5b77d8d0b3858896cb515a20989eecd6830918afd8f3876d7ddd487414df",
+        "sha256:47049ef8b657de88be918f6a1221a8a5033d809674dbf18a68bd66800ea855f5",
+        "sha256:91cfc7089274c61f93658b1c87af7208191b5ffaae6b51b2e866a793cf06791b",
+        "sha256:9625f20e67ef00f778e68864828c97dec33ee49ccd2325dd01d23cd508b133d4",
+        "sha256:9ee746ab6ad052f782a6ec6516d8a2093ea15ddb17c7a041576820737bc4b24c"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "a803f8ffa9bf42e64df3c9029bc5eda4fb9960e4",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PEDDCV",
+      "items": [
+        "sha256:23ceb13aed7b97c450e77b4bfa5fae7634500d61e0c2718c8efce443cb7fc8e4"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/record_landing.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+          "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/record_landing.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PNFS70",
+      "items": [
+        "sha256:9030905a72f257d8bc5c7588173b2f5c0a9d9902b3b5d6fb9058d10d17e1b178"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:9030905a72f257d8bc5c7588173b2f5c0a9d9902b3b5d6fb9058d10d17e1b178"
+    },
+    {
+      "considered": [
+        "FAM-0TR1G5",
+        "FAM-61DY2V",
+        "FAM-GE1MEV",
+        "FAM-NQQP2T",
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-Q3XFV8",
+      "items": [
+        "sha256:a9d3ef6623acf01d98c837234d2efc3f11fcfb8ac30c079981565bf3802a6712"
+      ],
+      "reason": "Local-branch ref qualification and OID-bound branch deletion is a standalone Git safety invariant across worktree retirement and reachability callers rather than part of an existing family's joint guarantee.",
+      "revision": 1,
+      "subject": "membership:INV-DBS980"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q607CM",
+      "items": [
+        "sha256:2fc06a62e5a85c891f9f3bf278870a7fb3a4f5c70bf2f480273855a2a78e1f00"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/landing_answer_shapes.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+          "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/landing_answer_shapes.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Q9M6Y3",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md against the authorized v3.8.3 lockDigest, configurationDigest, and profileDigest refresh; card prose remains accurate with refreshed digest line anchors.",
+      "sources": [
+        {
+          "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QHBCQQ",
+      "items": [],
+      "reason": "docs/design/python-pytest-bootstrap.md remains accurate after registering mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py in the integration lane of mcp/tests/test-evidence-lanes.toml (with DPD-ZT8YY7's line-range anchor updated from lines 951-953 to 952-954).",
+      "revision": 84,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BZXP67",
+          "revision": 2
+        },
+        {
+          "id": "INV-CWFT4B",
+          "revision": 1
+        },
+        {
+          "id": "INV-H93WMT",
+          "revision": 1
+        },
+        {
+          "id": "INV-SK1G68",
+          "revision": 1
+        },
+        {
+          "id": "INV-V6R1JB",
+          "revision": 1
+        },
+        {
+          "id": "INV-XTCNNG",
+          "revision": 4
+        }
+      ],
+      "id": "ROW-R35126",
+      "items": [
+        "sha256:9e1b629a277137d787f241153248cfd8d412f1d2a9fd3609f47b988cd04decd7"
+      ],
+      "reason": "Examined all six members after clarifying INV-XTCNNG (r4) and re-anchoring INV-H93WMT; PR-landed standalone master end-route guarantee and existing routes hold unchanged.",
+      "revision": 2,
+      "subject": "FAM-GE1MEV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R3S1RR",
+      "items": [
+        "sha256:6a85babba15183d76e5e2e34a753bf110208213f2ef88278efaa94cf110113ba"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/reopen_reset.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:6a85babba15183d76e5e2e34a753bf110208213f2ef88278efaa94cf110113ba"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+            "content": "sha256:2a9dbdb22e5258a4997230dbdced2bb95b7638e6c36b39076609763022c231ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_branch_if_merged_into"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+          },
+          "before": {
+            "blob": "049ba22ee42762f40b121e45e21f8d67eccc21c7",
+            "content": "sha256:61f23ecf8b6df3709541f9f1b81ebd1a9f93b58f804f56a55ba8742d225d8159",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_branch_if_merged_into"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/terminal_branch_retirement.py"
+          },
+          "id": "RLZ-55VYD7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RP1BSW",
+      "items": [
+        "sha256:4f8ce4ead67db136eedaf639b8dcecde2a2ed66f1f9c5427cad8a515292f20cf"
+      ],
+      "reason": "Retired size-limit invariant anchored to terminal_branch_retirement.py; all modified modules remain strictly under 1,200 lines.",
+      "revision": 1,
+      "subject": "INV-8FSQZJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RV8H9K",
+      "items": [
+        "sha256:e8dec60f518a2683c9dfe51f508cd04201dd00ed8b778ae89c04ce3e5c4c6af4"
+      ],
+      "reason": "Delete-only hunk in mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py removing superseded helper/import or inline error handling replaced by C3/C4a fail-closed helpers.",
+      "subject": "hunk:sha256:e8dec60f518a2683c9dfe51f508cd04201dd00ed8b778ae89c04ce3e5c4c6af4"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-3BGCAT",
+          "revision": 5
+        },
+        {
+          "id": "INV-3FA4VG",
+          "revision": 2
+        },
+        {
+          "id": "INV-42JKF9",
+          "revision": 1
+        },
+        {
+          "id": "INV-5JEN5D",
+          "revision": 1
+        },
+        {
+          "id": "INV-6DFQ9P",
+          "revision": 3
+        },
+        {
+          "id": "INV-78GNBA",
+          "revision": 2
+        },
+        {
+          "id": "INV-9CSYZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-HAQRFD",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSJZS0",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0J963",
+          "revision": 1
+        },
+        {
+          "id": "INV-WJWSZ9",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-RWZY9B",
+      "items": [
+        "sha256:28181aee0ebd3c430714794c4f5d603b38324a10a841174e1f4011e8c4cd0997"
+      ],
+      "reason": "Examined all twelve members after re-anchoring INV-2Q8RPR in integration_ref_transaction.py; exact-pair landing admission guarantee and routes hold unchanged.",
+      "revision": 5,
+      "subject": "FAM-NQQP2T"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-S3XB4W",
+      "items": [
+        "sha256:2a90c49fc38b483ba02eeda843811d17101b42aa86e5a12a75037d464d91c50e"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/worktrees/integration/overview against the 261230-GIT-L3 changes; route-level prose remains accurate with only mechanical citation anchor refreshes.",
+      "sources": [
+        {
+          "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+        },
+        {
+          "blob": "a803f8ffa9bf42e64df3c9029bc5eda4fb9960e4",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py"
+        },
+        {
+          "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_state.py"
+        },
+        {
+          "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+        },
+        {
+          "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+        },
+        {
+          "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+          "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SFMWNR",
+      "items": [
+        "sha256:c06056724af600d2648de1d3db24f1cdcaf879245771bde0b2a222517076ef25"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+          "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SMSSGE",
+      "items": [
+        "sha256:3b0b542d2768ad212f1bbef0cf4e169b5b3c0a1e37224a7d96d9e195ff0d0c96"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/sync_transaction_authority.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:3b0b542d2768ad212f1bbef0cf4e169b5b3c0a1e37224a7d96d9e195ff0d0c96"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-STHTWZ",
+      "items": [
+        "sha256:9523db28de7756dc983e96b1cd11a6c525d4f092ddbd650acc5b5b989f10ba64"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/integrate.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+          "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/integrate.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:74113cd6975395f3c8112a63a373a9c65ca1a7ee76ff95e9a90e349bfd2c6692",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_integration_ref_move"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "before": {
+            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+            "content": "sha256:24e12699bc99b02f9647b58f906a950093f8553c98e8668a8898b0f1b855b0bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_integration_ref_move"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
+          },
+          "id": "RLZ-GKV710"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T6SCMP",
+      "items": [
+        "sha256:4e9b204197f1aef6ea1756bc16b81da74b115e2ef946ef105094f00e73b794d2"
+      ],
+      "reason": "integration_ref_transaction.py::prepare_integration_ref_move replaced is_ancestor with fail-closed require_ancestor; pre-commit hook admission and Commit-Check-Pass semantics are unchanged.",
+      "revision": 5,
+      "subject": "INV-2Q8RPR"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TV1QJD",
+      "items": [],
+      "reason": "docs/concepts.md remains accurate after L3 bumped mcp/pyproject.toml to 3.8.3, added sanctioned series re-cut reopen-reset verification in lifecycle_enclosure_terminal.py, and made branch existence checks fail-closed in integration_branch_authority.py.",
+      "revision": 49,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
+            "content": "sha256:5a07a5772b242746f4179f8843849398a4a4da5df7aa05b3ac14e8740fd23d43",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "LANDING_KEPT_KEYS"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-9YA8HJ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V1MG36",
+      "items": [
+        "sha256:8d78e4cc3b8c2205b56adb2a41135912b47c2cd8dbbedb78e5b1063fe591535a"
+      ],
+      "reason": "application/landing_answer_shapes.py only added four C3 CAS keys to worktree_integrate and worktree_checkpoint_landing; sync parked-work omission protection is untouched.",
+      "revision": 1,
+      "subject": "INV-RNX24H"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V1VV0F",
+      "items": [],
+      "reason": "docs/design/python-evidence-system.md remains accurate after adding mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py to the integration lane in test-evidence-lanes.toml and its derived consumers in evidence-lifecycle.toml.",
+      "revision": 73,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VYQSFH",
+      "items": [
+        "sha256:3a10767d1e5c62b2d227bcc30fbac5fc53aa6d5ce742706df97c779fd710fd59"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:3a10767d1e5c62b2d227bcc30fbac5fc53aa6d5ce742706df97c779fd710fd59"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-W27K2V",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members after re-anchoring INV-Y2SXDZ in mcp/certification-profile-v1.json; single Python 3.14 runtime guarantee and routes hold unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W80Z09",
+      "items": [
+        "sha256:424a85a5756e5debaac823e651906b3acdd87869d64793fce590972964ff7c57",
+        "sha256:8ed071ac6e8c3a30963c62acc7ca143ffe7b28079b75cd31a0ea36adfb16cf0f"
+      ],
+      "reason": "Authored file card and sidecar for the new 261230-GIT-L3 C1-C4e real-Git integration test module.",
+      "sources": [
+        {
+          "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+          "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-JACVC8"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WCPC53",
+      "items": [
+        "sha256:9f7c1e9a175b5060810af66eadbc551ee673049fd1f323ed78f70e765626b9de"
+      ],
+      "reason": "README.md line 187 is updated cleanly to 3.8.3 matching mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py, record_landing.py C2 local_branch_ref qualification leaves all README claims intact, and pre-base lines 80-82 remain untouched and re-deferred under owner 261112-BUG onto the L3 candidate blob.",
+      "revision": 43,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WRK0HG",
+      "items": [
+        "sha256:2d1ce7b5c04041ff71557474f2a27be9acd0927f74dc23fb878c8a7dc6ac3456"
+      ],
+      "reason": "Test-support key-description dictionary entries in _L111_USES documenting the four C3 CAS keys already governed under INV-0T84PZ.",
+      "subject": "hunk:sha256:2d1ce7b5c04041ff71557474f2a27be9acd0927f74dc23fb878c8a7dc6ac3456"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WRXQG7",
+      "items": [
+        "sha256:3e9c26850b79a29bc92470ad0caeb8496f4da9b93c755e6e195618b3c24167ee"
+      ],
+      "reason": "Import, type-annotation, or helper-wiring hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py supporting C1-C4e invariants without introducing a separate invariant.",
+      "subject": "hunk:sha256:3e9c26850b79a29bc92470ad0caeb8496f4da9b93c755e6e195618b3c24167ee"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+            "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+            "content": "sha256:7af3bd7afd1ab2882758d37c4be4b03b00fcfc3d186e9339d30b6015f397e0a4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XA4HYN",
+      "items": [
+        "sha256:b35f37d220c9cd4198aaf38bccd81566f50d73f98dc7e8c8ba5da808516106a9"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock only bumped package version 3.8.2 -> 3.8.3; all dependency constraint ranges remain unchanged.",
+      "revision": 2,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XFZ29A",
+      "items": [
+        "sha256:ce801d8bba5dba32e46a5553b95feb803fde9b630d23f97af41fe493742cbe89"
+      ],
+      "reason": "Delete-only hunk in mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py removing superseded helper/import or inline error handling replaced by C3/C4a fail-closed helpers.",
+      "subject": "hunk:sha256:ce801d8bba5dba32e46a5553b95feb803fde9b630d23f97af41fe493742cbe89"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y11PVY",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test-evidence-lanes.toml prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YCFDQH",
+      "items": [
+        "sha256:edba894eba12b65352111bf151710f87d686f609203038c1c639652ba97fe49f"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/worktrees/modules/guidance.py prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+          "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/guidance.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZC799B",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated onboarding:mcp/tests/evidence-lifecycle.toml prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+            "content": "sha256:ba9e276a2137cee49d47e7d51491f44ce452a75e2be0c3fc898da11948fcc8c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZQFC7M",
+      "items": [
+        "sha256:701d80b1c00aaa2913243a920988a5d331a053352cb7b5733b1dd3e8333fb179"
+      ],
+      "reason": "mcp/certification-profile-v1.json digests were renewed against current sources and mcp/tests/test-evidence-lanes.toml registered the new integration test module; surviving rail and catalog rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZT9R1W",
+      "items": [
+        "sha256:aeb06dab38a6a35b2a39421582d990c233c367e603e1df3085d6844da1875b92"
+      ],
+      "reason": "Updated onboarding:mcp/tests/overview prose and refreshed citations to match the 261230-GIT-L3 (GIT-R03@v1) candidate implementation.",
+      "sources": [
+        {
+          "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+          "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+        },
+        {
+          "blob": "f7f9cb14afe0897905b1e330a85c3b18666fe1b1",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:2cc86bb1a0b2bf2c2263e68b4f002a0001a5df8d463c09cbfb4f541ad7d349aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_integration_edge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "before": {
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:72a5d352622a67db33849bebedfe7484518be7becf23d9e463549ab86e8ac299",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_integration_edge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "id": "RLZ-1PYXHB"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZYAW6N",
+      "items": [
+        "sha256:6f61c3e3f06e48577313cbc3231c5ee6fd1af0fd8cc820d0f0cc523debd6bd60"
+      ],
+      "reason": "integrate.py::_publish_integration_edge delegated IntegrationRefRace payloads to race.command_payload; post-finalization briefs refresh and advisory briefsProblem semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-M36NT5"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:fe980f823040fd14e167f6c882ffda5ecf6daec8db996555c40fb95921117117",
+      "record": "DPD-2B7PTY",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:d50f47cfa55e6b9e5f140c989fd1d5086791ec7eb8b99ed59f4b64a181c7cb9e",
+      "record": "DPD-6WW03D",
+      "revision": 9,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:9a7ecdbc6afb21a1f4bddd78a0466bd8cd2179625483a26d2effdd395cbb42b9",
+      "record": "DPD-6ZHCCN",
+      "revision": 8,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:38a6570a26df915057c8ce0115461b0ef773a94c742744fb8aaa45905e57a04c",
+      "record": "DPD-71WYH4",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:352c70fa6004d784f0e4fa76d6c606d5dadb3a4af79286255aa255eb2ac4e2ad",
+      "record": "DPD-78737N",
+      "revision": 82,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:77bea7a819208d706c0fa1cd7bfb7e6d2e1b7f250142ec64be1c180036681d4e",
+      "record": "DPD-CZBR1Q",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:7da41f5138d4196f683de526c8bba81fe8d1e7e7b37c963f98067ca2e86a3b79",
+      "record": "DPD-FR0VZP",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:63fa69dfa5fd29270ad7188d7d523261a2f3dac9eda0a55158e7313708ed55da",
+      "record": "DPD-XAARS1",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:08528d29ddee17bf6724b39eb9a1bee3412047a74aae4f9cd85820d67a6873b7",
+      "record": "DPD-ZMQ523",
+      "revision": 73,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:d2dc0eb9cb7ea3a7f24ea135b62b6f1aa8c7a75f8db5633826db2e71b9019be8",
+      "record": "DPD-ZT8YY7",
+      "revision": 84,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:2a2e4cbccc2fed47c28e45ec7be5b0fbf4cf34a5432bd71dc60d11b3c5469d5c",
+      "record": "FCL-0PMHBN",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:5d07223460840da104a62578ae5a25f48ab82bca0b0c1ad734bcd407a26f790d",
+      "record": "FCL-4E1X9Z",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:8370dafde0f1b758931468aa2882715af08887dba4284f7d30289a773f8394d2",
+      "record": "FCL-4RTYN2",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:4ec6975cdc7ad1f4636b9aed0a792dfa5ce20c9d872267c74f4bf0d312dd4072",
+      "record": "FCL-4YAJVW",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:d489ffdbcd1ca21a38a80f2094385292f1d20d6df7ef9f1fd0c4cfa7dc34dfa8",
+      "record": "FCL-8E6QTZ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:5550e6cdb41d0383e21a456cb84349c49bfa010d57b8db7efff4b4b7885e5ff0",
+      "record": "FCL-JD900E",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:8bb5136ef49c1efd91200b161e359398c851ba7c7d4ba86c9a0dee5bd45da527",
+      "record": "FCL-PPSC3T",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae4d3c95e8aec2984b324a50595f49be2fc08a1903b001eef8f71b29f5894441",
+      "record": "FCL-SNWJJB",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:aab6459ccb8a3f519c75f9e75c983f52941a651e123ffb62ce2dfb7716156e9f",
+      "record": "FCL-VHHQGP",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:d94e53285c8b615bbdd626f8a6280fece1274812db38f001ac0832a3bfe45662",
+      "record": "FCL-YE8Q4E",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:8204df6afa058f0e5585cca91dbbe16b142784e1eea0e3bacee43e37b664b80a",
+      "record": "FCL-YW45EE",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:26732e6e25d65d8ab33c7c01d008898b62e4af229a68bb24b3a188f5b3c13b84",
+      "record": "FCL-YZB9W9",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:414fd1bd1e796926f55afaad103fea2c9852923d205107220ab5d4e799c0f08d",
+      "record": "INV-0T84PZ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:3f0d8b629be94afc147e82dd53105e401182f111b3fe77db287e388b5d6761ff",
+      "record": "INV-B10MZH",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:cf953a47680dfaf570e7bb643c28a304ae8f4d045c19c84188df44ea19695add",
+      "record": "INV-DBS980",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:c5d7d99a5c099afb0deadfb4f72d89d733ed939b1a7f3322a4aedd0fce6de366",
+      "record": "INV-M3N2Y5",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:625c53d2c781f436118484067cec69eb11ffdeddb854f283216f606d2161a07f",
+      "record": "INV-TEBBRT",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:f8a9a645f380184bd74db48d91ce39bedce49883c05a92162b5241e3b85fccfb",
+      "record": "INV-XTCNNG",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-30T12:11:08+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:667407882c160ccd14d0654640ec07691c8d472bad1b6ab3a86eed794ce63ef5",
+      "record": "PPK-3Q6AC4",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:13c048d74d252bf54139afe6b4e77374504c07cf61f3915362e6e750b7599e61",
+      "record": "PPK-6CSPMT",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:1b5520b1e58a9707d22e894a703df74e976e8e0451c66dc737f40b0056feed6f",
+      "record": "PPK-AYBCNV",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:b3c06ce6bff13bdc8e294de8cd7642d77f18ac3bbdfdd0d15815f44ae38ace7d",
+      "record": "PPK-GF0BK4",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T12:19:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123003-f7b0-4000-8003-261230000003",
+        "task": "261230-GIT"
+      }
+    }
+  ]
+}

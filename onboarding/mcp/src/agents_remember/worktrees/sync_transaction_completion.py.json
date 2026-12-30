@@ -124,12 +124,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
             "content": "sha256:3401f2f91ab76ec7f4f9b52fe61723f033a00f9b2a8e9de0f336ca87a14dca47",
             "locator": {
-              "end": 112,
+              "end": 114,
               "kind": "line_range",
-              "start": 83
+              "start": 85
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

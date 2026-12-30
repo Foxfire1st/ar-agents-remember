@@ -107,7 +107,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:656888b6f80fc1973338abb55a25f4b33bd3eba3d5b4a221a5bfafaf5ce12860",
             "locator": {
               "kind": "symbol",
@@ -119,12 +119,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:1a47259c93d114ae5f9f094ac5cd3537012434d42944e406beb755899538e76f",
             "locator": {
-              "end": 226,
+              "end": 341,
               "kind": "line_range",
-              "start": 216
+              "start": 331
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

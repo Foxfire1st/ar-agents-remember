@@ -16,8 +16,10 @@ Completed external-memory reopening compares the newly accepted memory-content c
 
 `preview_integration_reopen` projects whether dirty or prospective code/memory output would need
 another plane-owned integration. `completed_integration_reopen` evaluates the exact produced code and
-memory-content commits against the recorded source branches. It reopens only when new
-content is not yet landed; a no-op or already-landed closeout preserves completed state.
+memory-content commits against the recorded source branches via `_commit_missing_from_source`, which
+qualifies `source_branch` with `local_branch_ref` (`refs/heads/<branch>`) so colliding tags cannot
+spoof source reachability. It reopens only when new content is not yet landed; a no-op or
+already-landed closeout preserves completed state.
 
 The helpers keep code and external-memory decisions separate so coverage and failure evidence name
 the affected leg directly. They inspect ancestry but never move a branch, mutate the contract, or
@@ -50,6 +52,8 @@ The following current source boundaries establish the ledger-retirement behavior
 - Preview distinguishes prospective code and memory reopen effects. (`preview_integration_reopen`) [3]
 - Completed output is evaluated per code and memory leg. (`completed_integration_reopen`) [4]
 - Memory reopening requires changed content and an unlanded memory-content commit. (`_completed_memory_is_unlanded`) [5]
+
+- `_commit_missing_from_source` qualifies `source_branch` via `local_branch_ref` before proving whether a recorded landing commit is reachable on the source branch. [6]
 
 ### Cross-Repo References
 

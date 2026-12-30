@@ -1,0 +1,1894 @@
+{
+  "closed": true,
+  "leaf": "261230-GIT-L2",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:7f88d2b6ef88c02b647a9b7e36feab9f91b71a017a56bd473407522ebcc8b2fa",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-GF0BK4",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:4e05d65bf7a170aa520bbcd084dbc3cff2951cb67d17922bf4aeb18f74adf9d1"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-30T10:16:59+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261230-GIT-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26123002-f7b0-4000-8003-261230000002",
+      "task": "261230-GIT"
+    },
+    "reviewer": {
+      "at": "2026-12-30T10:16:59+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261230-GIT-L2",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26123002-f7b0-4000-8002-261230000002",
+      "task": "261230-GIT"
+    },
+    "round": 1,
+    "tree": "2bc0b553edac8a3501c3bf7b2711dbb66ff6a869",
+    "verdictRef": "notes/reports/reviewer/26123002-f7b0-4000-8002-261230000002/role-launch/261230-GIT-L2-M1-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-00JTMK",
+      "items": [
+        "sha256:2573e16c0a2a7cd36371b402fd7d9750da6fe49069b9c4ee6cd3e046b956e90f"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:2573e16c0a2a7cd36371b402fd7d9750da6fe49069b9c4ee6cd3e046b956e90f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-055HEX",
+      "items": [
+        "sha256:3f91d57dec089eadac48348c103a340f844e95707efe2baaea2cc3c72af9f90f"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_recovery.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0BBE1J",
+      "items": [
+        "sha256:436a36acb76691202f8866cb27bd082cbfe25644ba004517f2e6e10a92b4ee38"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:436a36acb76691202f8866cb27bd082cbfe25644ba004517f2e6e10a92b4ee38"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0F57VA",
+      "items": [
+        "sha256:5e5777ec3e734816b1cb80822fc308ea11c9318ebd94aaeb03cfc7b95426d4bd"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:5e5777ec3e734816b1cb80822fc308ea11c9318ebd94aaeb03cfc7b95426d4bd"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0GBMXQ",
+      "items": [
+        "sha256:f1008ee38cf461222815978c7f107ffa9f0c740d7637faed447ca2ca13ac1716"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
+            "content": "sha256:a144d84574a9bf942588131814ea8ea702ed46a3cdb841b62734751786b51695",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recover_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "before": {
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:9bdf79f0a04fb919cae29d06ddad576b1c37fc0efd8afd1f82c9e25e788a6b22",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recover_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "id": "RLZ-1Y5967"
+        },
+        {
+          "after": {
+            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "content": "sha256:e8450e277cc9701d4ec689d2ae3f1924ead0459c5437c30c02df741e6f3baacf",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_side_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "before": {
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:7ded4584d75bd0d66abef0c4dea9f4c6c024cc3571ddbc44584e112b0ab463e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_side_from_refs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "id": "RLZ-DBH07E"
+        },
+        {
+          "after": {
+            "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
+            "content": "sha256:df4fbc1197518d445323b692ae67a6ec139cfef9676869d9ea9c6e7ad6fe6359",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recover_complete_sides_around_partial_authority"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "before": {
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:fd0e23734436b2909e009702074052701c260e24c095433ec2fedd77e52d2859",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recover_complete_sides_around_partial_authority"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "id": "RLZ-NQNK3S"
+        },
+        {
+          "after": {
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+            "content": "sha256:4a3900ed912e641f72476ea3572c6034cecf687b1104e56db897f9e4c8fa9a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "RepositoryDefaultSource"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+          },
+          "before": {
+            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "content": "sha256:dbafdeeb4773d95bc2f9b608bf1c3c51890a1b5f112de7af0ab4eb778fcbb219",
+            "locator": {
+              "kind": "symbol",
+              "name": "RepositoryDefaultSource"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+          },
+          "id": "RLZ-ZGN18N"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-13JTSW",
+      "items": [
+        "sha256:9a0554a9cf0e2cce0eb7e23901c952206ec360e7cf63a412deb450b222ab59f0"
+      ],
+      "reason": "Clarified INV-STH8F0 exclusions per GIT-R02@v1 (B1 narrowed, B4d): repository-default base preservation is unchanged, incomplete atomic-series summaries name exact lagging legs, and cancel refuses indeterminate finalization undo.",
+      "revision": 2,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1GV2NE",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated or authored mcp/tests/evidence-lifecycle.toml onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1TW8R7",
+      "items": [
+        "sha256:cbc05c60586deb29b4479e0c1a5a560756ae958892889c77b86eced81467e359",
+        "sha256:f7821576846060c321e13325a50ad6b68a6a71a61935efa236f3594045b5ed3d"
+      ],
+      "reason": "Updated or authored mcp/tests/test_sync_git_hygiene_and_recovery.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+          "path": "mcp/tests/test_sync_git_hygiene_and_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sync_git_hygiene_and_recovery.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+            "content": "sha256:eb1c8598ad340b1467d8bbe5bc4d215005c767fb8253907f0d11a79b36fd442c",
+            "locator": {
+              "kind": "symbol",
+              "name": "parked_wip_failures"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+          },
+          "before": {
+            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "content": "sha256:f0dff9c8e1941e3fa32c0dd46a1446b8119fd22cd943fec5624cd6dd9d81dd4d",
+            "locator": {
+              "kind": "symbol",
+              "name": "parked_wip_failures"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+          },
+          "id": "RLZ-2ME18J"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1XTCEF",
+      "items": [
+        "sha256:1eaab9d0d2dfce9a3a1c8d6f36ecb3176aebcf93a7c1c6eb60baad87af559bab"
+      ],
+      "reason": "Added executable mode-bit comparison alongside byte comparison in _proof.py::parked_wip_failures; native reapply merge content expectation meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-0HTVY3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-23JWWK",
+      "items": [
+        "sha256:f681e2ab62f54736da86f5bdc5ca148df2cb29f365650d0b785ea874ccbb08c0"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2SZ1D8",
+      "items": [
+        "sha256:b58d093858526c7a5184980353c28b2dda6939f282d9c9645a48bdc2642dc2e4"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_source_strategy.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:b58d093858526c7a5184980353c28b2dda6939f282d9c9645a48bdc2642dc2e4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-35VY9M",
+      "items": [
+        "sha256:ec8e7fc8b5e6c4e5f0623fd618cd3b520692946ce5bb1e07b7cf5041a394bafe"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "6a8a9963d79ff72d76edf04c1926188afda3c7c8",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3EXGB4",
+      "items": [
+        "sha256:40f6e54b3cbabfe2fc506b8dff9a36a421a30e8d38f0d6c46bd34f90c9587f2b"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "828e23c571526023bd26e657171aa08202163370",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3NB3Y2",
+      "items": [
+        "sha256:01d0428ddf24abb0f1ce0d3e0f9d592a32aac5f42114af2ff6b1055952e2e465"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:01d0428ddf24abb0f1ce0d3e0f9d592a32aac5f42114af2ff6b1055952e2e465"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3YVK8V",
+      "items": [
+        "sha256:75c7773493a260b4cce7d66c86b694412e297dcebf3dffd5b92cf97e4a27a8e0"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_authority.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-52DFPN",
+      "items": [
+        "sha256:b5bd7365cc9b7a164cb216e615cb80e04132ac8e8148a906258a34be0aa6e40a"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:b5bd7365cc9b7a164cb216e615cb80e04132ac8e8148a906258a34be0aa6e40a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5QVARD",
+      "items": [
+        "sha256:ed350f667024e5013c963344ad61344803397bf3d03f4d70a0fae340880e9d16"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:ed350f667024e5013c963344ad61344803397bf3d03f4d70a0fae340880e9d16"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7SRH59",
+      "items": [],
+      "reason": "CONTRIBUTING.md remains accurate after registering the three new GIT-R02@v1 sync regression test modules in mcp/tests/test-evidence-lanes.toml.",
+      "revision": 81,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+            "content": "sha256:ed54c92b525d3af015524fad95f4c77f72d40948538b3523e714ca6e29e9f84f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_adopt_orphaned_park"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+          },
+          "before": {
+            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+            "content": "sha256:b324cefbad32ee6d8cdd8418b18b586210afdb9004b4b4bb31f91408613ab2ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "_adopt_orphaned_park"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+          },
+          "id": "RLZ-75V3HH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8VPRPR",
+      "items": [
+        "sha256:f37755e91d14e5588ca851eeabb950baa1d00eb0bb1f8c88b885acdf99dd185d"
+      ],
+      "reason": "Added --no-renames to git stash show in _adopt_orphaned_park; own-park stash identity meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-83SQ72"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8X5YF9",
+      "items": [
+        "sha256:e2f832836c92003115c0a6efd79bb40a715de6d6597d26fd14635a504788befd"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:e2f832836c92003115c0a6efd79bb40a715de6d6597d26fd14635a504788befd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JBJ4SQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-92QRMJ",
+      "items": [
+        "sha256:4a727469132db65e21c250e0b2a4685a77684f11144a206b6b34ea5799267e7b"
+      ],
+      "reason": "Registered test_sync_series_cancel_and_adopted_validation.py in REPOSITORY_TEST_INPUT_CONSUMERS; curator ingestion doctrine meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9F9HH0",
+      "items": [
+        "sha256:823c462e049d6970a331597e247c7d36d633c6259a91850434ae2b1cb5b19983"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_parking.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:823c462e049d6970a331597e247c7d36d633c6259a91850434ae2b1cb5b19983"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9VC2N2",
+      "items": [
+        "sha256:770e7db33ca5ddfd5afb6440a5a49450f41f3786e4f8bfb1c253a7b9a99df505"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:770e7db33ca5ddfd5afb6440a5a49450f41f3786e4f8bfb1c253a7b9a99df505"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A53V91",
+      "items": [
+        "sha256:a2a9ba1447445824dfdcb657ad471c6066b77ea567734e2583162cd6944060cd"
+      ],
+      "reason": "Reviewed code_quality/overview.md after registering one new sync test consumer in dependency_ownership.py; area contracts and overview prose remain accurate unchanged.",
+      "sources": [
+        {
+          "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-A7VVXM",
+      "items": [],
+      "reason": "docs/design/python-pytest-bootstrap.md remains accurate after adding the three GIT-R02@v1 sync test modules to unit-regression in test-evidence-lanes.toml.",
+      "revision": 83,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ABDM8P",
+      "items": [
+        "sha256:a5e4c0e17dfceaad3380c4958fb778f28956b4ad4a1929c733317a31cca54a61"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:a5e4c0e17dfceaad3380c4958fb778f28956b4ad4a1929c733317a31cca54a61"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ACWKEH",
+      "items": [
+        "sha256:addf601ccca542c1828346b0c3d884f14d6b95d199059180ebd4e49f5eec9ac6"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:addf601ccca542c1828346b0c3d884f14d6b95d199059180ebd4e49f5eec9ac6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BGVMPJ",
+      "items": [
+        "sha256:0ff9704b2e73e1afd4ac4d24200118434fb7d4575d7d098eb30f2512bb4b647a"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:0ff9704b2e73e1afd4ac4d24200118434fb7d4575d7d098eb30f2512bb4b647a"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C17XW6",
+      "items": [
+        "sha256:27d276a9d96f2a1d2a37d4809bbefacd3482d80adeaa604fc04f3fe5585435a1"
+      ],
+      "reason": "Reviewed test_worktree_sync_knowledge_merge.py.md after minor setup/assertion updates for adopted-merge validation compatibility; existing card accurately describes the suite.",
+      "sources": [
+        {
+          "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
+          "path": "mcp/tests/test_worktree_sync_knowledge_merge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_worktree_sync_knowledge_merge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C9YYDD",
+      "items": [
+        "sha256:77539271540a860473aa6c9e5286131a6f987ad0d27471c7fbf3b98906ee2186"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+          "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CN5DSK",
+      "items": [
+        "sha256:aad99b0f6530998cce1a6beb60782cc857036ec76e6b8e547f33804d92f1ae8f"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:aad99b0f6530998cce1a6beb60782cc857036ec76e6b8e547f33804d92f1ae8f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CRY710",
+      "items": [
+        "sha256:007bcb43bfaa1a4a342d48439ed93d4394807b05fc38191a22b670d0fb29ef38"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:007bcb43bfaa1a4a342d48439ed93d4394807b05fc38191a22b670d0fb29ef38"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CTCHBV",
+      "items": [
+        "sha256:62e4801ba3dfa727a68ff1cd616c3d7b35f6f42a517b87ab6823916f206e0137"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:62e4801ba3dfa727a68ff1cd616c3d7b35f6f42a517b87ab6823916f206e0137"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DP3STC",
+      "items": [
+        "sha256:3fcb6c8aa4a3617ac147bb784c75af8cb31e54e6f1edecba5cbf5b7a38ef0859"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DR0YKX",
+      "items": [
+        "sha256:b5ad8441f4ea96db4ae87fedf30db372c9c095f81c1badb4ac4bb2ae6c889c88"
+      ],
+      "reason": "Registered the three new GIT-R02@v1 sync test modules in test-evidence-lanes.toml; catalog existence invariant meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E917S0",
+      "items": [
+        "sha256:e5228d499ff30488224e4e9966d769d433cf82e6db1d48f10ddfede762f8a603"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:e5228d499ff30488224e4e9966d769d433cf82e6db1d48f10ddfede762f8a603"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ECDQ12",
+      "items": [
+        "sha256:8be7a2db31f249f7ae9bed1260b0a526e0f00b9e9d1a88415a31de7dab805f66"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:8be7a2db31f249f7ae9bed1260b0a526e0f00b9e9d1a88415a31de7dab805f66"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ECJ3TZ",
+      "items": [
+        "sha256:1f64b88e672021ca92de84705c4d8d8f97a37be0d9bd714e62aa75b6394c055e"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EWF240",
+      "items": [
+        "sha256:6898d1d09292b2beea0b0ecc206e922b49914d8b76773fd0bb70731433e04d38"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+          "path": "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FGS01W",
+      "items": [
+        "sha256:9a5d4163d186dc5f44312c8c34f03eec6e91890f4cec60a34fb56977ac2644ca"
+      ],
+      "reason": "Updated or authored mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FQZRZB",
+      "items": [
+        "sha256:5f01224ecf66d89de2ba9e46b8b3d4191b4a86c7c3c017d14894aafe968de05f"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:5f01224ecf66d89de2ba9e46b8b3d4191b4a86c7c3c017d14894aafe968de05f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G0YPD0",
+      "items": [
+        "sha256:033107e314ed32f86f6bcaa0c2c379f239f17f4e45f47016e986ef77317d4863"
+      ],
+      "reason": "Updated or authored mcp/tests/overview onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+          "path": "mcp/tests/test_sync_activation_policy.py"
+        },
+        {
+          "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+          "path": "mcp/tests/test_sync_git_hygiene_and_recovery.py"
+        },
+        {
+          "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+          "path": "mcp/tests/test_sync_series_cancel_and_adopted_validation.py"
+        },
+        {
+          "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
+          "path": "mcp/tests/test_worktree_sync_knowledge_merge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GQM899",
+      "items": [
+        "sha256:c4d2133e0b419610b2df132900290ca870907f5c5d4cf0384fb41ccd5ad5f0e2"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:c4d2133e0b419610b2df132900290ca870907f5c5d4cf0384fb41ccd5ad5f0e2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H98PYB",
+      "items": [
+        "sha256:5acc5f8b2be8fa05a4b194356f5e3fb50e30fca6a4632e680e1c5799badc7189"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:5acc5f8b2be8fa05a4b194356f5e3fb50e30fca6a4632e680e1c5799badc7189"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:dd6537b7671f023cfda24451c27c78d7b6a45b6abeb9dc67c4924d11fb9dab39",
+            "locator": {
+              "kind": "symbol",
+              "name": "continue_side_merge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+          },
+          "before": {
+            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "content": "sha256:40fd6d48db5c42b6820b6f48019fea5fc76b152aebdfbae402fc7135175d721d",
+            "locator": {
+              "kind": "symbol",
+              "name": "continue_side_merge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+          },
+          "id": "RLZ-JKH04A"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HEXCR9",
+      "items": [
+        "sha256:95f7241d157d1429a3e91d1f5d1d8b07219b84ffc308b573c4f88567e7894743"
+      ],
+      "reason": "Added validate_adopted_side_merge check before adopting already-committed heads in continue_side_merge; continued bounded code-side commit meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-RMEPCX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "content": "sha256:79a72f3efebe6830222642069fd7d256e73d12d674d2c3691c46a5ff6d1973e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_cancelled_wip"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "before": {
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:922996d688a0da0b1b5ea5a4a8a115a7bbc3a4d464e26834da27e36fa9a9613c",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_cancelled_wip"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "id": "RLZ-0TVE2Z"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HQK877",
+      "items": [
+        "sha256:14066079e2ef5718113855cc1a3b90ef46e0cc0c3a6a42597878e9a162dbbf63"
+      ],
+      "reason": "Clarified INV-T46B5W per GIT-R02@v1 (B4a-e): cancel restoration preserves renamed paths (--no-renames), executable mode bits (100644/100755), raw binary CRLF/bare-CR save-first patches, proven ref recovery, and unconditional owned-untracked reapply discard after save-first in partial-pin cancel.",
+      "revision": 4,
+      "subject": "INV-T46B5W"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HS3JA8",
+      "items": [
+        "sha256:cd7641ee371d31d23b10e82d08075764311f37e26f9e087b267b0bd4dfa4121d"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:cd7641ee371d31d23b10e82d08075764311f37e26f9e087b267b0bd4dfa4121d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J9PX8R",
+      "items": [
+        "sha256:7fd6d8f376a87c42e452f2c50e82a4468bd285cdbc5bbc405bdb06d901afa8ce"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:7fd6d8f376a87c42e452f2c50e82a4468bd285cdbc5bbc405bdb06d901afa8ce"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K7R5Q9",
+      "items": [
+        "sha256:f3800a37ce99c56aa87f934f51038772bdc353560fc4bde95dce57ee0cf046e9"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:f3800a37ce99c56aa87f934f51038772bdc353560fc4bde95dce57ee0cf046e9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K80389",
+      "items": [
+        "sha256:2405212523bfebbfe47ad17f61443dc3af0723613685267155514f6bb2ed6bce"
+      ],
+      "reason": "Catalog files evidence-lifecycle.toml and test-evidence-lanes.toml registered the three new GIT-R02@v1 sync test modules; private scratch root invariant meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KBGAX7",
+      "items": [
+        "sha256:58f271a2e66fbf43d4ece096963f29483aaff58aa75fca15daffb00db9400d1a"
+      ],
+      "reason": "Updated or authored mcp/tests/test_sync_activation_policy.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+          "path": "mcp/tests/test_sync_activation_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sync_activation_policy.py"
+    },
+    {
+      "considered": [
+        "FAM-1SEJYW"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-M514QW",
+      "items": [
+        "sha256:7a1b046c21ac203f34fea6bcbc0823bdbbe184b2011f5858ada441e1646eda8a"
+      ],
+      "reason": "Incomplete-series lagging-leg summary presentation (INV-3KMSVR) is a standalone operator-guidance invariant outside FAM-1SEJYW's parked-work restoration and cancellation guarantee; its pure lag classifier is still formally verified alongside B2/B3 in PPK-GF0BK4/FCL-YZB9W9.",
+      "revision": 1,
+      "subject": "membership:INV-3KMSVR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MCMGYC",
+      "items": [
+        "sha256:b4569a6a3347d1ebbe2bfeec1b7a6fc30ffef81187b5dbf152054bab4dd4bfcc"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_authority.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:b4569a6a3347d1ebbe2bfeec1b7a6fc30ffef81187b5dbf152054bab4dd4bfcc"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HTVY3",
+          "revision": 1
+        },
+        {
+          "id": "INV-8NGD56",
+          "revision": 1
+        },
+        {
+          "id": "INV-9FP5Z8",
+          "revision": 2
+        },
+        {
+          "id": "INV-AT7WXW",
+          "revision": 2
+        },
+        {
+          "id": "INV-CMQTZF",
+          "revision": 2
+        },
+        {
+          "id": "INV-D637WA",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-N2PG1C",
+      "items": [
+        "sha256:4e10cbc9e8a62d632db71ce3cbc684a968ffd7be49fe06640ad5e74f3c3778e8"
+      ],
+      "reason": "Examined all 6 members after re-anchoring INV-0HTVY3 (mode-bit check added beside byte comparison in parked_wip_failures); family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-NTRHET"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P04XZT",
+      "items": [
+        "sha256:32b067cb9de53f3063be99bbb4bde22d06e7a55e802ca92d7319e6980278dcab"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:32b067cb9de53f3063be99bbb4bde22d06e7a55e802ca92d7319e6980278dcab"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PFN4EF",
+      "items": [
+        "sha256:4983a7aa07d73389ddfb77a2e84f34ac578898fe0488ecd6dfd871ae5f44d7e8"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:4983a7aa07d73389ddfb77a2e84f34ac578898fe0488ecd6dfd871ae5f44d7e8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PXE307",
+      "items": [
+        "sha256:06705901362707a49c3f00fc277f82887b0ff517e6def3907d8886c518f02ba9"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:06705901362707a49c3f00fc277f82887b0ff517e6def3907d8886c518f02ba9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+          },
+          "before": {
+            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "content": "sha256:691854ebf532f96932243d0f7f49dc7f27aa159869516f5188d0519ded49a651",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+          },
+          "id": "RLZ-1HZCA0"
+        },
+        {
+          "after": {
+            "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+            "content": "sha256:f4cf614d9a97e32e525563d2872e34f2c5af626bba638a32a37f21b091799817",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+          },
+          "before": {
+            "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
+            "content": "sha256:86cbb8a8a61e16ed437a24129dcb3b085836fbed93c9f6549f4cc5ca62772e6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+          },
+          "id": "RLZ-3ZBGM7"
+        },
+        {
+          "after": {
+            "blob": "828e23c571526023bd26e657171aa08202163370",
+            "content": "sha256:cb1c90e0a5453a91b91c9fedd9166ab8739b05dd7d78f4b65735bc00229970e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "before": {
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "id": "RLZ-YA5QN6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PZKSJK",
+      "items": [
+        "sha256:428e4376fc59b3bce9eb2417228eb0a858f845d434f57f09acd6766d70a97ec0"
+      ],
+      "reason": "Wired validate_adopted_side_merge into _merge.py, __init__.py, and sync_transaction.py while preserving MIK-R198 rule 7 repairDebt reporting; converted memory publication refusal meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-033XSD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-04KNZY",
+          "revision": 1
+        },
+        {
+          "id": "INV-2FMHMB",
+          "revision": 1
+        },
+        {
+          "id": "INV-5T59JJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-60465Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-70577K",
+          "revision": 3
+        },
+        {
+          "id": "INV-83SQ72",
+          "revision": 1
+        },
+        {
+          "id": "INV-AADV7Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-JZRBBJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-MS6H65",
+          "revision": 1
+        },
+        {
+          "id": "INV-T46B5W",
+          "revision": 4
+        },
+        {
+          "id": "INV-YVP7RQ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-QM02KX",
+      "items": [
+        "sha256:edea0ee0faba5c22bc14a5a1db696f3820b4b940a2058c0f4a6200dd5b99283b"
+      ],
+      "reason": "Strengthened FAM-1SEJYW per GIT-R02@v1: added focused B2 (atomic-series reconciling -> vacant cancel release) and B3 (adopted-merge committed-output validation) invariants, clarified INV-T46B5W (B4a-e), re-anchored INV-70577K and INV-83SQ72, examined all members, and backed the pure sync_activation_policy.py core with Bend2 formal proof package PPK + 3 FCL claims + 3 accepted ASM premises.",
+      "revision": 4,
+      "subject": "FAM-1SEJYW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R7T17Q",
+      "items": [
+        "sha256:c3f52873b406c20f3474a3fa2caa24420a0bb2da05a65419059d40ff32bc93f3"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/overview onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+        },
+        {
+          "blob": "6a8a9963d79ff72d76edf04c1926188afda3c7c8",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py"
+        },
+        {
+          "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py"
+        },
+        {
+          "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+        },
+        {
+          "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+        },
+        {
+          "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S722R4",
+      "items": [
+        "sha256:e17a47e7591a977bd473d4065946a763a091055b04a10d0170fe1b53b0059e5c"
+      ],
+      "reason": "Registered the three new GIT-R02@v1 sync test modules in evidence-lifecycle.toml and test-evidence-lanes.toml without duplicate identity; catalog invariant meaning unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SCWPFE",
+      "items": [
+        "sha256:2fc9a6448b78727cfc570f3f6cf2415e88340e6da28519946ebde3b683291743"
+      ],
+      "reason": "Updated or authored mcp/tests/test_sync_series_cancel_and_adopted_validation.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+          "path": "mcp/tests/test_sync_series_cancel_and_adopted_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sync_series_cancel_and_adopted_validation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SDDFH1",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated or authored mcp/tests/test-evidence-lanes.toml onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-0D0535"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SX4FWC",
+      "items": [
+        "sha256:d02e13b194adb74c04dfd67a1513a16b02422dc2449e0db8cfaa062222d75741"
+      ],
+      "reason": "Registered test_sync_series_cancel_and_adopted_validation.py in REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] matching observed source consumers; ownership invariant meaning unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T491SB",
+      "items": [],
+      "reason": "docs/design/python-evidence-system.md remains accurate after registering the three GIT-R02@v1 sync test modules in evidence-lifecycle.toml, test-evidence-lanes.toml, and dependency_ownership.py.",
+      "revision": 72,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TG47FH",
+      "items": [
+        "sha256:20469f18a5fbf5c95905953b63b0b16fcb9c71f3de109a5a44f3127399da0295"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/activation/overview onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+          "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+        },
+        {
+          "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+          "path": "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/activation/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "content": "sha256:ec0c8cbc417340f5256e783ce4e0f753173c9ac9f0604465345264a472ef8a1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "89c6662a55c2f7dccbd8063760d3668d868fa0d2",
+            "content": "sha256:2cb09dbaeec55c0667a884838307c70b05d153a24d9927d9aa6ce10e2338cd02",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TMMKW9",
+      "items": [
+        "sha256:adc3c1d3524437650df2ac017feddd9446d8b0fbe470b2c2b940d9b262947bdb"
+      ],
+      "reason": "Catalog files evidence-lifecycle.toml and test-evidence-lanes.toml registered the three new GIT-R02@v1 sync test modules; silent turn-end wake policy meaning unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TMV0NR",
+      "items": [
+        "sha256:b4790acdeddfe0be65f33c9d089317fd4f4831854896c3b39d6397db85ab0634"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:b4790acdeddfe0be65f33c9d089317fd4f4831854896c3b39d6397db85ab0634"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VCEFTQ",
+      "items": [
+        "sha256:3f18f42e2a1b69596112391f54ce45f1a486d21808ddd470b90956f7fe949970"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_source_strategy.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:3f18f42e2a1b69596112391f54ce45f1a486d21808ddd470b90956f7fe949970"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VKXE8Z",
+      "items": [
+        "sha256:12d698f8ed6b7d301d8f5fab6276146a578d50d1e06cae28c28b93c3e378db39"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:12d698f8ed6b7d301d8f5fab6276146a578d50d1e06cae28c28b93c3e378db39"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VNJ426",
+      "items": [
+        "sha256:20cfd4cce2057d2dc52bde49ec91713b10a962b1b3cc08b684dedc39862cccf4"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:20cfd4cce2057d2dc52bde49ec91713b10a962b1b3cc08b684dedc39862cccf4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VP4RPH",
+      "items": [
+        "sha256:86f30b15fca05652688280c96d18d30b2a437c59aca2800aaf8d8ff6ae7b9ac6"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_source_strategy.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+          "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WSZ688",
+      "items": [
+        "sha256:f76da84d3ac7fedab83c711472033e6fde37547517fa4a75865ac3e783482387"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/overview onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+          "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+        },
+        {
+          "blob": "828e23c571526023bd26e657171aa08202163370",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+        },
+        {
+          "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        },
+        {
+          "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+        },
+        {
+          "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WWZTFE",
+      "items": [],
+      "reason": "docs/workflows.md remains accurate: sync_source='repository-default' continues to keep both recorded bases unchanged (INV-STH8F0) while GIT-R02@v1 hardens cancel release, adopted-merge validation, and sync Git hygiene/recovery.",
+      "revision": 31,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+            "content": "sha256:eb1c8598ad340b1467d8bbe5bc4d215005c767fb8253907f0d11a79b36fd442c",
+            "locator": {
+              "kind": "symbol",
+              "name": "parked_wip_failures"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+          },
+          "before": {
+            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "content": "sha256:f0dff9c8e1941e3fa32c0dd46a1446b8119fd22cd943fec5624cd6dd9d81dd4d",
+            "locator": {
+              "kind": "symbol",
+              "name": "parked_wip_failures"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+          },
+          "id": "RLZ-72V1QQ"
+        },
+        {
+          "after": {
+            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "content": "sha256:43f1a116cf25aad481546ff072deec8e02b38fef1e0242f6b9fc2497a4f3efdc",
+            "locator": {
+              "kind": "symbol",
+              "name": "stashed_parked_paths"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+          },
+          "before": {
+            "blob": "b661a6c9bf04035c5782cae0bf7d827a96d3456b",
+            "content": "sha256:694fd038d560342382cc7d66b9678fd8e4e0e1b5c6bdfc5da66417dc165dcb02",
+            "locator": {
+              "kind": "symbol",
+              "name": "stashed_parked_paths"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+          },
+          "id": "RLZ-YGPCHM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X4WKS6",
+      "items": [
+        "sha256:649df21e05d6e675199670887e59277baf1b86cfbd3a3a35d341d717b30ea454"
+      ],
+      "reason": "Added --no-renames in stashed_parked_paths and executable mode check in parked_wip_failures; complete own-park restoration proof meaning unchanged.",
+      "revision": 3,
+      "subject": "INV-70577K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XCVPM8",
+      "items": [
+        "sha256:a514081b77278a169e742d9ff771c732ce3d65a8a9a7eac48c3fbe6d776ec559"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XGZF26",
+      "items": [
+        "sha256:dd6c46bdffbf6bf752389dc0f688985939a7a005a6c3da7cc3ed443a2cb0912a"
+      ],
+      "reason": "Updated or authored mcp/src/agents_remember/worktrees/sync_transaction_parking.py onboarding card and refreshed citation anchors to reflect GIT-R02@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y5H1F8",
+      "items": [
+        "sha256:064378e4ea7b1c881fa003fb6a1194e79b3a55d60f46fd336925907392c4fa32"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:064378e4ea7b1c881fa003fb6a1194e79b3a55d60f46fd336925907392c4fa32"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y7DCYJ",
+      "items": [
+        "sha256:a26b17faa248ef9fb70aa700e39fd08575fb3ab2b8dbcba291168a404d45455b"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_source_strategy.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:a26b17faa248ef9fb70aa700e39fd08575fb3ab2b8dbcba291168a404d45455b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JEMM0K"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YCNG7E",
+      "items": [
+        "sha256:2d214849217e7303636aa630e0d2d758ff5b047accd46a10868e8e36f446a9c4"
+      ],
+      "reason": "Added certification-profile test consumer in dependency_ownership.py; layers.toml four-consumer declaration meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-YYFPVG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YG6SV2",
+      "items": [
+        "sha256:d433a1370f0d70431b715e2e6d8a0be4ffb46450bb6062d14b5db386a92ec8e9"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:d433a1370f0d70431b715e2e6d8a0be4ffb46450bb6062d14b5db386a92ec8e9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YN7P6T",
+      "items": [
+        "sha256:3322c0cc45c5b88ebc15d89cd67fa9940a5651edaf9b4bfe74db19fb38b6002d"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:3322c0cc45c5b88ebc15d89cd67fa9940a5651edaf9b4bfe74db19fb38b6002d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YP7HJG",
+      "items": [
+        "sha256:30faaeabe6f0e3a66182977a78d08d9d1ead282f39579d26231399f8aceec042"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:30faaeabe6f0e3a66182977a78d08d9d1ead282f39579d26231399f8aceec042"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z2RERM",
+      "items": [
+        "sha256:40a567b75dac65cc4de61a83e144e70c186beb0aac314313c439844cbb90e968"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:40a567b75dac65cc4de61a83e144e70c186beb0aac314313c439844cbb90e968"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZDDPN7",
+      "items": [
+        "sha256:cab6c39233c2b15fef516ce8ad5ab31582b1083a5882b0f8310ce6ee6c5d2bd0"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/sync_transaction_recovery.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:cab6c39233c2b15fef516ce8ad5ab31582b1083a5882b0f8310ce6ee6c5d2bd0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZSZS6T",
+      "items": [
+        "sha256:7c9626c7aa924b4c73814aa6446ea851a044bf890797811ce8e372744926af63"
+      ],
+      "reason": "Import, helper, or B4a-e physical Git hygiene/recovery hunk in mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py supporting GIT-R02@v1 whose normative guarantees are realized on the owning policy and enforcement symbols of FAM-1SEJYW, INV-T46B5W, INV-STH8F0, and the new B1/B2/B3 invariants.",
+      "subject": "hunk:sha256:7c9626c7aa924b4c73814aa6446ea851a044bf890797811ce8e372744926af63"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:408106919ebae77b9233b129fbac20d17e29976bb6e1321cf332536ead2fd25d",
+      "record": "ASM-CEM268",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:c31b33b71cf1d1d7d13f9b1cbabb83c315f0136f8607971591e0bd9072a454b6",
+      "record": "ASM-S2WKC5",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:e7266f5e16abb8b75c8973e409994135a214e45f1fdd5aea935927401ffb9a70",
+      "record": "ASM-XXFQDR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:4d337f42afb945cc341a5b539cbcd28fcba6e3802c652ad5c361adf8b5f4bb4f",
+      "record": "DPD-78737N",
+      "revision": 81,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:45ec922e01b3d1bafb3987d93a5aac2770df3ecba6da5657e7c7ad932e6fdba6",
+      "record": "DPD-XAARS1",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:d3f874450bce75d76284096c60ee51d5392c97bbf485349f55bf4a30e66d7fc5",
+      "record": "DPD-ZMQ523",
+      "revision": 72,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:4cc0ce4fdbdfbca529960e16ebec81c36b31b7f78efd9954e44d4b1b1cd99c8f",
+      "record": "DPD-ZT8YY7",
+      "revision": 83,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:62c8e45736e66b04258dd6ead2f51d439a683a2c4b2e86671163b72d76ce8c36",
+      "record": "FAM-1SEJYW",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:633caf3749d541e5bbb882d6b6e41e7031ddd3c4142c20ecd21b5d1cd02b669d",
+      "record": "FCL-4RTYN2",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:68558c27a62f8b23adf1c6f3fdf0a0d80d819cb6dace2103804e9f03d51ca341",
+      "record": "FCL-SNWJJB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:b445e66ab37af39d465d09a30b8001d7b61b49a6bc1c0673529abf21f6440fb2",
+      "record": "FCL-YZB9W9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:3e43f2fe813c00fda1373434a9ddaac76ebc74bf0d99971bbc0b3473384baf50",
+      "record": "INV-3KMSVR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:0c0650c9213d85c88734db29b2622dbe55d36f755f32e94184ea051f1e9b15ba",
+      "record": "INV-5T59JJ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:33ab1f15f3119297b62bc0b9549a87d77452a11e6615fba41ac99056d49eeb08",
+      "record": "INV-60465Y",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:5ff88c3349a4a8e1d979ebb6d3ce296dbab17f0c4e486bc93a7f97d9d11fa822",
+      "record": "INV-STH8F0",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:e4666b131b9b9c8e5ccd34023dbb39fec878b7344bc224ea4f3f6b1496183cdd",
+      "record": "INV-T46B5W",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-30T09:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:743a58c835939c3e1bb3c0c6ec8cb93554fca07a6bc2e740b29e79994cc33b21",
+      "record": "PPK-GF0BK4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T10:00:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123002-f7b0-4000-8003-261230000002",
+        "task": "261230-GIT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "assumptions": [
+    "ASM-XXFQDR",
+    "ASM-CEM268",
+    "ASM-S2WKC5"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py",
+    "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py",
+    "mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py",
+    "mcp/src/agents_remember/worktrees/sync_transaction.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness and exact soundness of evaluate_adopted_merge_admission and can_clear_validation_refusal: parent mismatch always returns RefuseParentMismatch; memory merges with tracked memory.md, conflict/crossing markers, or failed MIK-R22 validation always refuse and never admit or clear validationRefusal; memory merge admission implies all four guards hold; memory fast-forwards require validator pass; runnable-hook code merges without verified commit-check return RefuseCodeCommitCheck while hookless or verified code merges admit; and can_clear_validation_refusal == True implies side == Memory and evaluate_adopted_merge_admission == AdmitCompleted.",
+    "targetId": "FAM-1SEJYW",
+    "targetRevision": 4,
+    "uncoveredClauses": [
+      "Git parent-shape inspection (exact_created_head), tracked memory.md/marker/MIK-R22 tree inspection (_observe_committed_memory_merge), and scratch-worktree hook replay (verify_committed_code_merge_check) (covered by ASM b2 and real-Git tests).",
+      "Physical Git merge execution, repairDebt persistence, and WIP/stash restoration outside the finite policy core (covered by ASM b3 and real-Git tests).",
+      "L3 fail-closed Git probe hardening (sync_transaction_authority.py) and --untracked-files=all cleanliness enforcement (sync_transaction_git/_read.py) reinforce the I/O adapter boundary outside the pure finite sync_activation_policy.py core without altering policy decision transitions (verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py)."
+    ]
+  },
+  "declarationDigest": "sha256:061e1d1c1368816f4624166c12f354b695be3af9cd8ff32d74b1557d6fec4f65",
+  "declarationName": "fam_1sejyw_adopted_merge_validation_soundness",
+  "dependsOnClaims": [],
+  "id": "FCL-4RTYN2",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-fam-1sejyw-adopted-merge",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-GF0BK4",
+  "revision": 2,
+  "schema": "ar-formal-claim/v1",
+  "title": "FAM-1SEJYW Adopted-merge validation & validationRefusal guard soundness (B3)",
+  "writer": {
+    "at": "2026-12-30T12:19:31+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
+}

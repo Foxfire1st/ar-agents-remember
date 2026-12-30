@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
-        "content": "sha256:c7c021909f16d1d8b564b392f399d71cf4d323f25ec5c146f62dc49971523420",
+        "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+        "content": "sha256:2e946758d2950a30bf7095e311597a797cf87d5e143c8ebe9c84ce1c3e843fa6",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
-        "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+        "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+        "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
-        "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+        "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+        "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
-        "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+        "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+        "content": "sha256:220760eee6ef72e23b4d43b3fced605d044fbf6a605b7ea5598dbd9f650d8945",
         "locator": {
           "kind": "file"
         }
@@ -74,12 +74,12 @@
   ],
   "references": {
     "2": {
-      "note": "The lock records the editable Agents Remember distribution, its Python requirement and its resolved dependencies.",
+      "note": "The lock records the editable Agents Remember distribution (`3.8.3`), its Python requirement and its resolved dependencies.",
       "targets": [
         {
           "anchor": {
-            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
-            "content": "sha256:81f4aa88c355f890e355c0482ba6aca5333cc028f89f6391a733118d256eee6a",
+            "blob": "63583714e9fdfa8812b0a7fc2a3bdad2508fbb3d",
+            "content": "sha256:ed9b667033d72bead1cb622380d745925d91e0688b7cb58af3a901ecd530c774",
             "locator": {
               "end": 20,
               "kind": "line_range",

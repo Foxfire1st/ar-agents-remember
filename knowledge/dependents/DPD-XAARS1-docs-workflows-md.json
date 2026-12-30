@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "6d90f7f8f44d972badacbf1281108aaab0ffb00c",
-    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "Verified workflows.md task reopen, closeout, and pull-request workflow guidance remains accurate after adding verified multi-generation archive reconstruction and ArchiveOnly isolation.",
-    "task": "261229-RPN-L1",
+    "statement": "docs/workflows.md remains accurate across its high-level reopen, landing, pull-request recording, finalization, and unrecorded-landing workflows after L3 C1-C4e hardened guidance.py, finalize.py, record_landing.py, integrate.py, unrecorded.py, and reopen_series.py without contradicting any documented workflow rule.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,17 +56,17 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+      "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
     },
     {
-      "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+      "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
     },
     {
-      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+      "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -121,7 +121,7 @@
       "path": "system/defaults/examples/memory-repo/task-publication.md"
     },
     {
-      "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+      "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
     },
@@ -146,7 +146,7 @@
       "path": "mcp/src/agents_remember/application/worktree_tool_requests.py"
     },
     {
-      "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+      "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
     },
@@ -156,17 +156,17 @@
       "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
     },
     {
-      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+      "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
     {
-      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
     },
     {
-      "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+      "blob": "e58c15d3e4df5a9508bf39da3f14d56656e1a8ea",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
     },
@@ -194,14 +194,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T00:01:12+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261229-RPN-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
-    "task": "261229-RPN"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

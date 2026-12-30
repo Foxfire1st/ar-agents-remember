@@ -224,7 +224,9 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - Retained reference account (no fresh execution or acceptance inferred): A mid-flight selection reports the stuck contract and both exits, and a succeeding pass beside it never reports its own success state. [19]
 - Retained reference account (no fresh execution or acceptance inferred): Checkpoint captures the current code and memory branch tips without a ledger mapping prerequisite. [20]
 - Retained reference account (no fresh execution or acceptance inferred): Consumer source rows are derived only from Git attribution. [21]
+
 - Retained reference account (no fresh execution or acceptance inferred): Real memory source ancestry remains a landing requirement. [22]
+
 
 - Converted memory uses structural file plan. [27]
 - Retained reference account (no fresh execution or acceptance inferred): Exact series rule retained in extracted owner. [28] [29] [30] [32]
@@ -298,7 +300,9 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - Abandoned rows omit required enclosures, while existing contracts still parse and completed landings refuse. [88]
 - Chain enumerates additions and bounds ancestry admission to positions inside the step. [89]
 - Pause checks removed memory mode, exact series identity and observed vacancy. [92]
+
 - Series reopen preserves landing on reconstruction and tolerates missing/unreadable task document as a report fact. [93]
+
 - Retirement refuses unfinished/unreadable current authority and selects remedies by locator availability. [94]
 - Terminal archival (`archive_terminal_agents`, `terminal_agents.py:12-49`) forwards `dry_run` and derives blockers (`terminal_agent_blockers`, `:38-49`) that can block worktree-group removal in `prepare_terminal_group`, while `cli/role_launch_archive.py` owns preview (`dry_run`) and leaf vs non-leaf seat ownership rules. [95]
 
@@ -351,7 +355,7 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - Only a retained merge commit failure enters hook diagnosis. [111]
 
 
-- Retained reference account (no fresh execution or acceptance inferred): The sync driver retains content conflicts for continuation, permits only continue or cancel as resolution actions, and validates a staged retained merge before completing it; knowledge content is resolved in the memory worktree, not through an authored-reconcile action. [16]
+- Retained reference account (no fresh execution or acceptance inferred): The sync driver retains content conflicts for continuation, permits only continue or cancel as resolution actions, and validates a staged or already-committed retained merge before completing it; knowledge content is resolved in the memory worktree, not through an authored-reconcile action. [16]
 
 
 
@@ -363,9 +367,14 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - The commit itself runs through the shared bounded owner. [122]
 
 - Completed closeout alone freezes history; the latest owner attempt is closed with reversible exact-byte restoration. [90]
+
 - `master_document_base` resolves a master's standing document base from `sync_log` ancestry (with `repository-default` and `original_base_pair` fallback), and `landing_document_answer` passes it with `series_contract` on `master_end=True`. [123]
 
+
+
 - Retained reference account (no fresh execution or acceptance inferred): The child-admission seal is deleted: the parent-series helper is now resolution only and no lifecycle cell refuses a leaf. [11]
+
+
 
 
 - `worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`. [124]

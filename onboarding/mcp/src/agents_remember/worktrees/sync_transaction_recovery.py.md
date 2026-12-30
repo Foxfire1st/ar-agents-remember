@@ -39,10 +39,19 @@ response carries, so a successful sync reports its report identity and alignment
 
 Unreadable or identity-invalid journals fail closed until explicit cancel. Cancellation first
 archives exact raw bytes or an opaque nonregular entry. With no refs it writes terminal quarantine
-and explicitly makes no heads-restored claim. With refs it reconstructs complete sides, proves
-rollback, and cancels; a default-source ref marks the rebuilt record as a repository-default generation, so that cancel deletes that ref too, and the partial-authority path deletes it as well; partial authority restores only complete provable sides and returns bounded
-manual-repair evidence for what remains. Missing journals follow the same ref-proof path. Terminal
-cleanup is idempotent and republishes strict bytes after residue removal.
+and explicitly makes no heads-restored claim. With refs, `_recover_from_refs` reconstructs complete
+sides with proven `plan`, proven `resultHead` (`_recovered_side_with_head`), reconciled skip state
+(`_reconcile_recovered_skip`), and a non-colliding next generation (`_next_recovery_generation`
+above prior `sync-cancel-generation-*` directories rather than hardcoded `1`), proves rollback and
+owned contract undo before writing recovery state, and cancels; a default-source ref marks the
+rebuilt record as a repository-default generation, so that cancel deletes that ref too, and the
+partial-authority path deletes it as well. `_recover_complete_sides_around_partial_authority`
+adopts orphaned parks, assesses every complete side, runs save-first on unattributable later work,
+and in `_rollback_partial_recovery_side` unconditionally discards owned untracked reapply output
+whenever `assessment.needs_discard or side.wipState == "restore-conflict"` (even after save-first)
+before `rollback_side` and `restore_single_cancelled_wip`, returning bounded manual-repair evidence
+for any incomplete side. Missing journals follow the same ref-proof path. Terminal cleanup is
+idempotent and republishes strict bytes after residue removal.
 
 Cancellation prechecks every participating side before journal mutation, including pinned heads, live stash ownership and retained worktree/index fingerprints. The precheck first requires each side's recorded stash to be this sync's own park; a recorded entry another sync parked refuses before any rollback, naming both entries, and no `continue` or `cancel` can then return the work: the refusal gives the way back by hand. Both assessment paths use the Git owner's one native reapply expectation; recovery adds no alternate merge result. Later and unproved work is saved in verified binary patches, paths and untracked mirrors before discard and cancelling. Successful cancellation names saved files/digests and deduplicates the assessments' native merge faults in its cancelled summary; unknown attribution is not adopted as transaction output. A save/readback failure returns sync-cancel-save-failed with the unchanged phase and cancel retry. A failure after saving but during discard returns sync-cancel-saved-discard-failed, retains the saved artifacts and directs cancel retry; it is not a promise that no earlier discard occurred. Neither later work nor a native merge fault alone imposes the retired refusal/resolve-and-continue route.
 
@@ -88,7 +97,9 @@ No external Domain Documentation entries are configured. Source and test asserti
 
 - Only terminal transactions retire their exact restored stashes. [10]
 
+
 - Ref reconstruction and contract/base constraints come from the sync authority module. [2]
+
 
 
 - Rollback proof is centralized in the Git module. [3]

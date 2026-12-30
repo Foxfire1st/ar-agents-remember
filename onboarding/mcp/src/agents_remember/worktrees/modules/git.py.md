@@ -24,7 +24,7 @@ An unchanged stat-matching file is not reconverted solely because attributes, fi
 `require_git` reports failed commands through transport-safe diagnostics while preserving the
 runner's raw successful output. The removed local runner is not restored: repository-selector
 scrubbing, standard-input ownership, encoding, and timeout policy stay in `kernel.git_command`.
-Branch resolution uses explicit local refs, and repository identity uses Git's shared object store. Landing callers use `require_readable_commit` and `require_ancestor`: only ancestry return codes 0/1 mean true/false; a failed object or ancestry read refuses with the caller's input name rather than acting absent.
+Branch resolution uses explicit local refs (`local_branch_ref`), and repository identity uses Git's shared object store. Landing and authority callers use `require_branch_exists` (rc 1 with empty stderr means absent; other failures raise), `require_readable_commit`, and `require_ancestor`: only ancestry return codes 0/1 mean true/false; a failed object or ancestry read refuses with the caller's input name rather than acting absent. `delete_local_branch_at_oid` enforces a strict checked-out worktree guard (`_checked_out_worktree_strict` over `worktree list --porcelain -z`) before `git update-ref -d refs/heads/<branch> <expected_oid>`, returning a `BranchDeleteResult` that distinguishes `already-absent`, `moved`, and Git refusal text (`_classify_branch_delete_failure`) without deleting concurrently moved refs. `ensure_worktree` uses `require_branch_exists` and qualifies `source_branch` via `local_branch_ref` in `worktree add -b` while keeping existing-branch checkout on the bare branch name so HEAD never detaches.
 
 `worktree_candidate_tree(..., exclude_paths=())` uses a private temporary index per observation. It
 seeds from HEAD, removes excluded entries before materialization, stages through an exclusion-aware
@@ -32,9 +32,10 @@ pathspec, writes the tree, and removes its scratch directory. The real index rem
 The root cache uses `MEMORY_CACHE_EXCLUDE`; other explicit exclusions use their corresponding root
 pathspecs. This avoids treating an ignored cache literal as an explicit add request.
 
-`has_changes`, `worktree_dirty`, and `require_clean` accept the same explicit exclusions.
-`contract_has_worktree_changes` excludes `memory.md` only on the memory side. Real content dirt
-remains visible.
+`has_changes`, `worktree_dirty`, and `require_clean` accept the same explicit exclusions and always
+pass `--untracked-files=all` in `_status_args` so `status.showUntrackedFiles=no` cannot hide
+untracked files. `contract_has_worktree_changes` excludes `memory.md` only on the memory side. Real
+content dirt remains visible.
 
 `stage_worktree_content(repo, *, exclude_paths=(), index_path=None)` removes derived index entries
 and stages actual content without reading those paths. With `index_path` every step runs through
@@ -146,6 +147,8 @@ No additional configured cross-repository evidence.
 
 
 - Capture orchestration delegates private-copy materialization and exclusion pathspecs to their actual owner. [25]
+
+- `require_branch_exists`, `delete_local_branch_at_oid`, `_status_args`, and `ensure_worktree` enforce fail-closed branch checks, checked-out-guarded OID-bound branch deletion, `--untracked-files=all` status queries, and `local_branch_ref` source qualification. [29]
 
 
 

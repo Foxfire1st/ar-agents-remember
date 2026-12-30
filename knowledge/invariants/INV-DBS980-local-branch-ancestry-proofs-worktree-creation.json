@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans seven worktree modules (terminal_branch_retirement, terminal_validation, record_landing, git, integration_reopen, standalone_pr_landing, abandon), is guarded by two real-Git integration tests, and prevents colliding tags or concurrent tip movement from deleting unmerged commits or spoofing landing reachability."
+  },
+  "applicability": "Local branch ancestry proofs, new-branch worktree creation from source refs, and terminal local branch retirement across worktree operations.",
+  "conditions": [
+    "Bare local branch names are qualified through the shared local_branch_ref helper (refs/heads/<branch>) before is_ancestor and git worktree add -b across terminal_branch_retirement, terminal_validation, record_landing, git.ensure_worktree, integration_reopen, standalone_pr_landing, and abandon.",
+    "delete_branch_if_merged_into resolves proven_oid via branch_commit(repo, branch) before proving ancestry into local_branch_ref(target_ref) or kept-line OIDs and deletes strictly bound to proven_oid via checked-out-guarded delete_local_branch_at_oid."
+  ],
+  "exclusions": [
+    "Commit OID arguments (already unambiguous hashes) and explicit refs/... inputs, which pass through without re-prefixing.",
+    "Existing-branch git worktree add <path> <branch>, which keeps the bare branch name so HEAD checks out the branch instead of detaching."
+  ],
+  "id": "INV-DBS980",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c2_colliding_tags_cannot_spoof_retirement_landing_worktree_or_abandon"
+      ],
+      "path": "261230-GIT-L3-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+    "leaf": "261230-GIT-L3",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Local branch ancestry proofs, worktree creation source refs, and branch retirement qualify bare local branch names with local_branch_ref (refs/heads/<branch>) so colliding tags cannot spoof Git checks, and terminal branch retirement binds deletion to the exact proven commit OID via delete_local_branch_at_oid.",
+  "supersedes": [],
+  "title": "Local-branch ref qualification and OID-bound terminal branch retirement",
+  "writer": {
+    "at": "2026-12-30T12:11:08+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
+}

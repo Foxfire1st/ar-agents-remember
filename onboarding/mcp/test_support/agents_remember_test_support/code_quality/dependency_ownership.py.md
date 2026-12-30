@@ -61,7 +61,7 @@ The source owners below establish these file-local behaviors; this read does not
 
 
 
-- The layering declaration names all four consumers [7]
+- The layering declaration names all four consumers and the certification-profile declaration matches the observed test consumers. [7]
 
 
 

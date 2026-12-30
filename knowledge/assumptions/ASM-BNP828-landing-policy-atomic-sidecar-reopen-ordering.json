@@ -1,0 +1,108 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:54bc1f8559decd908a7bc6225a32ce0018f295ab52488d81fc043aea720fe160",
+      "reason": "Unchanged from Round 1 accepted assessment; the R2 delta does not touch sidecar/reopen/integrate ordering.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123001-f7b0-4000-8002-261230000001/role-launch/261230-GIT-L1-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:54bc1f8559decd908a7bc6225a32ce0018f295ab52488d81fc043aea720fe160",
+      "candidateRef": "code-tree:dc0459773e7e1528158bb16a7ff3116aa376145b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123001-f7b0-4000-8001-261230000001/role-launch/261230-GIT-L1-worker-26123001-f7b0-4000-8001-261230000001.md"
+      },
+      "role": "worker",
+      "summary": "Sidecar archival, legacy-first unlinking, and rollback restoration on local POSIX filesystems preserve exact pre-reopen bytes on publication failure and never leave stale prior-generation debt or partial-landing acknowledgements attached to a reopened or cleanly integrated contract.",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "basis": "archive_and_clear_reopen_sidecars snapshots original bytes, writes timestamped backups, and unlinks legacy-before-canonical copies inside _SeriesReopenPublication.publish, while restore_reopen_sidecars and _restore revert both sidecars and re-cut branches on failure; integrate.py clears post-landing debt before recording final integration.",
+  "id": "ASM-BNP828",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-XTCNNG"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-6H0QQG"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:6d5482938e2f4ba320b3df4bfa59582fd6c8cce7b9d1aaba757e1b97c2a12f11",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+        "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+        "content": "sha256:3683a46bce5572f9c93bdf5648e5a190e625f89096f9fece018ff4916539eba0",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "asm-a3-atomic-sidecar-reopen-ordering",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "proposition": "Sidecar archival, legacy-first unlinking, and rollback restoration on local POSIX filesystems preserve exact pre-reopen bytes on publication failure and never leave stale prior-generation debt or partial-landing acknowledgements attached to a reopened or cleanly integrated contract.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

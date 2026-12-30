@@ -313,12 +313,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
             "content": "sha256:eef13987a34229cd649ed3696f96e29fac806a2224f5b4e826951aa8a4314f2b",
             "locator": {
-              "end": 249,
+              "end": 253,
               "kind": "line_range",
-              "start": 199
+              "start": 203
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -370,12 +370,12 @@
         },
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
-            "content": "sha256:0c11fcff6195044f5e7a0daa9b55ddc584f959f77a33b19da0485d00d159931b",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+            "content": "sha256:612e40d8d767ece203dba6186263a4d839bb136407e0055239d35dfc648faca7",
             "locator": {
-              "end": 112,
+              "end": 115,
               "kind": "line_range",
-              "start": 13
+              "start": 14
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
           },

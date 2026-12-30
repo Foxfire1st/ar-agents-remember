@@ -5,7 +5,7 @@
     ],
     "justification": "Own-park identity, complete restoration, independent ownership assessment, saved-byte preservation, truthful progress and terminal stash retirement jointly prevent loss of original parked work or later owner bytes; no single member supplies that combined recovery guarantee."
   },
-  "guarantee": "A managed sync parks, proves and restores only a stash entry proven to be its own park: the park takes the entry its own push created without reading the stack top every worktree shares, restore and cancel refuse a recorded entry another sync parked before anything moves, and its own entries are dropped by commit. It proves complete parked restoration using the actual native reapply. At an admitted stop it returns the original paired heads and exact parked work with the original index partition, preserving later or unproved owner bytes in durably written saved artifacts before discard. It never adopts failed attribution as ownership, retains the recorded stash until terminal recovery, and reports actual paths, saved-file digests or a truthful retained save/discard stop. Foreign history and missing authority remain separate refusals. Fresh saves use durable atomic writes and record SHA-256 of the written payload; recovery of prior completed manifests reopens and verifies their named bytes. Fresh-save durability is not an independent reread of every artifact.",
+  "guarantee": "A managed sync parks, proves and restores only a stash entry proven to be its own park: the park takes the entry its own push created without reading the stack top every worktree shares, inventories preserve both rename source and destination paths (--no-renames), restore and cancel refuse a recorded entry another sync parked before anything moves, and its own entries are dropped by commit. It proves complete parked restoration using the actual native reapply and compares executable file modes (100644/100755) alongside content when core.filemode is enabled. Sync merges pass explicit --ff-only or -c merge.ff=true --no-ff options and exact_created_head enforces plan-strict parents; no already-committed merge is adopted as completed or allowed to clear validationRefusal until parent shape, tracked memory.md absence, conflict/crossing marker absence, MIK-R22 tree validation, and runnable-hook code commit-check provenance pass. At an admitted stop it returns the original paired heads and exact parked work with the original index partition, preserving later or unproved owner bytes in durably written raw binary saved artifacts before discard (including owned untracked reapply discard and orphan park adoption on partial-pin recovery and proven plan/generation/skip/owned-undo ref recovery). Cancelling a reconciling atomic-series sync transitions reconciling -> vacant only for the exact selected owner on an admitted settled/absent/prior-completed outcome when zero active transaction, pins, orphaned work, or unresolved conflicts remain, while missing permanent leaf checkouts remain fail-closed. It never adopts failed attribution as ownership, retains the recorded stash until terminal recovery, and reports actual paths, saved-file digests or a truthful retained save/discard stop. Foreign history and missing authority remain separate refusals. Fresh saves use durable atomic writes and record SHA-256 of the written payload; recovery of prior completed manifests reopens and verifies their named bytes. Fresh-save durability is not an independent reread of every artifact.",
   "id": "FAM-1SEJYW",
   "members": [
     "INV-70577K",
@@ -16,7 +16,9 @@
     "INV-MS6H65",
     "INV-83SQ72",
     "INV-AADV7Q",
-    "INV-2FMHMB"
+    "INV-2FMHMB",
+    "INV-5T59JJ",
+    "INV-60465Y"
   ],
   "origin": {
     "handoff": {
@@ -26,21 +28,21 @@
     "leaf": "260928-MIK-L153",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "routes": [
     "mcp/src/agents_remember/worktrees"
   ],
   "schema": "ar-family/v1",
   "title": "Parked work restoration and safe sync cancellation",
   "writer": {
-    "at": "2026-11-30T22:36:03+01:00",
+    "at": "2026-12-30T09:57:18+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L78",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
-    "task": "261112-BUG"
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
   }
 }

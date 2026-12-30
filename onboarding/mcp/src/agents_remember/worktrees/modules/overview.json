@@ -174,10 +174,9 @@
         {
           "anchor": {
             "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
-            "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
+            "content": "sha256:e718e46b42b12eae9f76bd0e06f20a3640f8a97335501db43dac97d61cb4b2ef",
             "locator": {
-              "kind": "symbol",
-              "name": "integration_gate_block"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integration_gate.py"
           },
@@ -185,11 +184,10 @@
         },
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_landing_request"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -198,15 +196,14 @@
       ]
     },
     "106": {
-      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.\n\nAnchor: `_readiness`",
+      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before OID canonicalization and `already-recorded` checks.",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:08e76557fb4ca3feab53bfdd51a8e60b349caa2db39ac500f6c97f636a96af27",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_early_record_state"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -214,8 +211,8 @@
         },
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:8fd67c397445441c28b3ce4a4fc39c661594807fb95f040d3ac3fb14f141eadd",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:1ae11880ebfa0a16083fd01066845758aff5f5aa913145977dc2c000ad3f73c5",
             "locator": {
               "kind": "file"
             },
@@ -471,7 +468,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -552,7 +549,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:5da92fb48d671caaa4fe5c767a4069b245373302dc1ba7710c5ce6e55df46734",
             "locator": {
               "kind": "symbol",
@@ -582,12 +579,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:c37e22cd9045bf316672d3f14d7db587ddb38016375cc167cbb8505504c2f669",
             "locator": {
-              "end": 652,
+              "end": 655,
               "kind": "line_range",
-              "start": 652
+              "start": 655
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -595,12 +592,12 @@
         },
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
             "content": "sha256:6b07e133e66d9ec197e2e3653376660ad025d9a1d1bfeaf57ce417de960562d5",
             "locator": {
-              "end": 41,
+              "end": 45,
               "kind": "line_range",
-              "start": 41
+              "start": 45
             },
             "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
           },
@@ -735,8 +732,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -747,12 +744,12 @@
       ]
     },
     "30": {
-      "note": "**Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Final memory staging removes and excludes the cache.\n\nAnchor: `stage_worktree_content`",
+      "note": "**Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Final memory staging removes and excludes the cache.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
               "kind": "file"
             },
@@ -763,15 +760,14 @@
       ]
     },
     "31": {
-      "note": "Carryover completion is actual memory ancestry.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Carryover completion is actual memory ancestry.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
-              "kind": "symbol",
-              "name": "carryover_done"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -1319,7 +1315,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -1387,7 +1383,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:b97684cc2ac76c4fccebf4b9798b3174f988a5b6ff37fa0aa659ddeafa089b67",
             "locator": {
               "kind": "symbol",
@@ -1462,12 +1458,12 @@
       ]
     },
     "60": {
-      "note": "The finalization result carries the archive step's skip for a series contract.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The finalization result carries the archive step's skip for a series contract.",
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:c7fa554ad00bd52e24cd21defb7531dc7805736f0f38e054b0fa9eb2f36e1da0",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:de65700cc1dd60925e89f9210420cd3f705a26a3540a7ab578cbe34e7fae7de5",
             "locator": {
               "kind": "symbol",
               "name": "_finalized_result"
@@ -1483,7 +1479,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:103e227873dd44c7a39e41d3501ffd4894d3bf88901ee6f9c4003e40c0290f60",
             "locator": {
               "kind": "symbol",
@@ -1496,12 +1492,12 @@
       ]
     },
     "62": {
-      "note": "**Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Staging writes a private index file when asked; otherwise the worktree's own index.\n\nAnchor: `stage_worktree_content`",
+      "note": "**Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Staging writes a private index file when asked; otherwise the worktree's own index.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
               "kind": "file"
             },
@@ -1660,8 +1656,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -1693,8 +1689,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -1705,12 +1701,12 @@
       ]
     },
     "71": {
-      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh.",
+      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, clears staged post-landing debt on clean final integration, and runs advisory `briefs/` refresh.",
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -1725,23 +1721,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_knowledge_gate_refusal"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
-            "locator": {
-              "kind": "symbol",
-              "name": "_landing_request"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -1750,27 +1733,14 @@
       ]
     },
     "73": {
-      "note": "Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan.\n\nAnchor: `carryover_done`, `_post_integration_phase`",
+      "note": "Carryover proves both named code and memory ancestries (using current post-checkpoint closeout commits when advancing past a checkpoint); missing carryover routes to a recovery-leaf plan.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
-              "kind": "symbol",
-              "name": "carryover_done"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
-            "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -1779,12 +1749,12 @@
       ]
     },
     "75": {
-      "note": "Private candidate capture preserves index-time evidence and explicitly limits conversion-rule rereads. Existing historical descriptions retain their own source extent; the moved helper and shared entry are the current owners.\n\nAnchor: `worktree_candidate_tree` `_tree_from_index_copy`",
+      "note": "Private candidate capture preserves index-time evidence and explicitly limits conversion-rule rereads. Existing historical descriptions retain their own source extent; the moved helper and shared entry are the current owners.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
               "kind": "file"
             },
@@ -1826,12 +1796,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:52b5c0761eb8d202bf1a85e9e7aee1041bb145fcefaa0de93e0be6ea0a9c9664",
             "locator": {
-              "end": 140,
+              "end": 143,
               "kind": "line_range",
-              "start": 47
+              "start": 50
             },
             "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
           },
@@ -1888,7 +1858,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:a49a9c54c5362e6d72020b6b913bbb89e032b6b1b422a3b457811dfe1887d4dc",
             "locator": {
               "kind": "symbol",

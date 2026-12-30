@@ -470,8 +470,8 @@
         },
         {
           "anchor": {
-            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
-            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+            "content": "sha256:7af3bd7afd1ab2882758d37c4be4b03b00fcfc3d186e9339d30b6015f397e0a4",
             "locator": {
               "kind": "file"
             },

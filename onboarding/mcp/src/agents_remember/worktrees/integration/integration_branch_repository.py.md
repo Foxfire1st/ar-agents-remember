@@ -10,7 +10,7 @@ Resolves the exact Git repository and local-branch facts consumed by integration
 
 ## Code Commentary
 
-The module canonicalizes local branch spellings and symbolic aliases, resolves remote-only code default authority, admits the exact initialized external-memory default when its ref exists, and enumerates linked worktrees that own a canonical local branch. Each query fails closed when Git cannot prove the requested identity.
+The module canonicalizes local branch spellings and symbolic aliases, resolves remote-only code default authority, admits the exact initialized external-memory default when its ref exists, and enumerates linked worktrees that own a canonical local branch. Each query fails closed when Git cannot prove the requested identity: both `memory_repository_default_branch` and `_remote_repository_default_branch` distinguish genuine absence (rc 1 with empty stderr) from unreadable/non-Git repository errors (rc 128 or stderr-bearing failures) and raise `RuntimeError` on corrupt repositories rather than falling back to a default guess.
 
 ## Invariants And Boundaries
 
@@ -24,7 +24,7 @@ The module canonicalizes local branch spellings and symbolic aliases, resolves r
 ### Repo-Internal References
 
 - Canonical local-branch identity rejects ambiguous symbolic authority. [1]
-- Code and external-memory default resolvers keep their authority sources distinct. [2]
+- Code and external-memory default resolvers keep their authority sources distinct and fail closed on non-Git or unreadable repository errors. [2]
 - Linked-worktree enumeration reports exact canonical branch owners. [3]
 
 ### Documentation References

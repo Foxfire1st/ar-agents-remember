@@ -4,7 +4,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+        "content": "sha256:efea6547d2add9881869a536d27c8a30dbe67ef07f119f95f8e1f07690350ae5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_series_cancel_safety_facts"
+        }
+      },
+      "id": "RLZ-0FJ5BA",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Gathers live active transaction, pin, orphaned-work, and active-phase unresolved-conflict facts on the series contract before consulting evaluate_series_cancel_release.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
         "content": "sha256:16b21c9de9fdde48820d2058649ab371a83e711f9443d3c5587bbdc21f97abbf",
         "locator": {
           "kind": "symbol",
@@ -22,7 +40,43 @@
     },
     {
       "anchor": {
-        "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+        "content": "sha256:9dce466aff644029e10f17c376079702e7298cce500ff8923ec3c0cc49886b5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_incomplete_series_result"
+        }
+      },
+      "id": "RLZ-N4JYFZ",
+      "invariant": "INV-3KMSVR",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Production activation caller computing exact code and memory lag against source_pair(current), formatting the incomplete-series summary via sync_activation_policy, and returning follow-up nextArgs without sync_source while leaving INV-STH8F0 repository-default base preservation untouched.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+        "content": "sha256:1bef5d7a6e9a63f84bd77e9698a7d7bbf8e4beebe67d8566eab9209ef42dab62",
+        "locator": {
+          "kind": "symbol",
+          "name": "_cancelled_series_release"
+        }
+      },
+      "id": "RLZ-NBKTKW",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Enforces evaluate_series_cancel_release to release reconciling to vacant on admitted cancel outcomes (including prior sync-already-completed generations without rollback) and refuses release when any safety guard or owner check fails.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
         "content": "sha256:16b21c9de9fdde48820d2058649ab371a83e711f9443d3c5587bbdc21f97abbf",
         "locator": {
           "kind": "symbol",
@@ -40,12 +94,12 @@
     },
     {
       "anchor": {
-        "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
         "content": "sha256:7d408a3a29d447bfa1a6e8532b9b8c6530113cdb5554d0d3152661269451e5c5",
         "locator": {
-          "end": 431,
+          "end": 569,
           "kind": "line_range",
-          "start": 431
+          "start": 569
         }
       },
       "id": "RLZ-X8HQW3",
@@ -105,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:473c0a0178a7b9e87bd85c7e51eea422cac4082a9d871b4faa4eed7f7580bd31",
             "locator": {
               "kind": "symbol",
@@ -116,7 +170,7 @@
         },
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:4408cc221f9399b160d5dd9880955c4b5643c5c40e81b90f3a4b0884e764ed59",
             "locator": {
               "kind": "symbol",
@@ -132,7 +186,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:82a0467e81acda8134452cb44246bd38e3d67121d07bc23793e8ba7e05db8703",
             "locator": {
               "kind": "symbol",
@@ -144,23 +198,12 @@
       ]
     },
     "4": {
-      "note": "The internal sync driver publishes reconciling, proves continue/cancel ownership, and advances only this contract to active.",
+      "note": "The internal sync driver publishes reconciling, proves continue/cancel ownership, delegates cancel release and incomplete-series summary formatting to `sync_activation_policy`, and advances only this contract to active.\n\nAnchor: `_sync_selected_atomic_series_under_authority`",
       "targets": [
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
-            "content": "sha256:e370a21edb86ff0f1d487a2fed9f7cca1822251cc79b10321aaa4baceb876842",
-            "locator": {
-              "kind": "symbol",
-              "name": "_sync_selected_atomic_series_under_authority"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
-            "content": "sha256:42e83d5cfaf2d6426cb931620db3de42c4edf50ce01a7e68af4f60edf23bbf31",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+            "content": "sha256:f34e8295692fae46798b5abb21d206f00c443491f97f3120e1c004929149d50a",
             "locator": {
               "kind": "file"
             }
@@ -174,7 +217,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:ea05cd69d2800a2c3aa4fabb826af781496ab06d3aa7a199b00d121bda4f49f4",
             "locator": {
               "kind": "symbol",
@@ -185,7 +228,7 @@
         },
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
             "content": "sha256:d859ade20e14875fb6e8933036d66394899f9ba1d0037a0d02155fcbd2bf2516",
             "locator": {
               "kind": "symbol",
@@ -201,7 +244,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "blob": "828e23c571526023bd26e657171aa08202163370",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",

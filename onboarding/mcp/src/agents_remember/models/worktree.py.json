@@ -384,7 +384,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0450ad19de9c08324068b95056edf728d7763768219c299691fd23cf2dd46830",
             "locator": {
               "kind": "symbol",
@@ -396,7 +396,7 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:89712cc3131e102fe7887d38d583a9957a3f97397b4e13fc906df2c9c31b0202",
             "locator": {
               "kind": "symbol",
@@ -408,7 +408,7 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:ea3e2a4130eb4039ac289d9472a1a4ded5214f10cd463859d0f003be5834dd7b",
             "locator": {
               "kind": "symbol",
@@ -420,7 +420,7 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:c64f57395d1828f7f8384621ea303b6872410158fdffd50e7913ab06aa8737fd",
             "locator": {
               "end": 14,
@@ -801,7 +801,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bcb0a4aeea66ec242883d723a49fff39d4c8ae0d",
+            "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
             "content": "sha256:8d8150576e3db60eb49d356cca3468bd453a435e5b39ac9eef850e8111fa4a6a",
             "locator": {
               "kind": "symbol",
@@ -853,7 +853,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0450ad19de9c08324068b95056edf728d7763768219c299691fd23cf2dd46830",
             "locator": {
               "kind": "symbol",
@@ -870,7 +870,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:89712cc3131e102fe7887d38d583a9957a3f97397b4e13fc906df2c9c31b0202",
             "locator": {
               "kind": "symbol",
@@ -1027,8 +1027,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-            "content": "sha256:257e118e96448a59223151c2e99fb055cbceb4b967244c6e2cec442c8a631f67",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+            "content": "sha256:b2aaaf2605ca2cfeb8ea9258906e99fe90f3f1882cf1beaf3d3d33dc28217b33",
             "locator": {
               "kind": "file"
             },
@@ -1039,15 +1039,14 @@
       ]
     },
     "152": {
-      "note": "The post-integration phase routes the outcome after integration was attempted (blocked, or landed with carryover/cleanup).",
+      "note": "**Retained historical source account — superseded by the current contract:** The post-integration phase routes the outcome after integration was attempted (blocked, or landed with carryover/cleanup).",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

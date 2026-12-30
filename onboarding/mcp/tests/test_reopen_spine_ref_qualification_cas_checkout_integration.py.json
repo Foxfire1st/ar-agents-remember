@@ -1,0 +1,255 @@
+{
+  "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:6fcd4df62d2b952fdfbd14e3e489183a67fc7d33f5ac07978dd667ef844e9471",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c4a_unreadable_git_repo_and_objects_fail_closed"
+        }
+      },
+      "facet": "Corrupt or unreadable Git repositories and objects raise fail-closed errors across branch-existence, default-branch, publication-scope, unrecorded-landing, sync-authority, and reopen probes.",
+      "id": "PRF-3TFFXM",
+      "invariant": "INV-TEBBRT",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4a",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:d4286adb5f0250b94dec80db76f135974f2527506733919ed2b74608182c4a8f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c2_oid_bound_branch_delete_refuses_concurrent_move_and_checked_out"
+        }
+      },
+      "facet": "OID-bound branch deletion refuses both a concurrently moved branch tip and a checked-out worktree.",
+      "id": "PRF-9MVV91",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:efde887ed16dd5378242c706d1469a5e721c37030b5ec8daba941941092f82a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c3_hook_refusal_surfaces_git_refusal_without_claiming_moved"
+        }
+      },
+      "facet": "Refusing update hook surfaces state integration-ref-update-refused, failureKind git-refusal, and verbatim hook stderr without claiming the branch moved.",
+      "id": "PRF-ATMADR",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:15c3a88f7170309ec0e8c259be6ca2832950c6c2497663c182c26b0bbf57e03e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c3_memory_cas_race_refreshes_code_checkout_and_preserves_unrelated_edit"
+        }
+      },
+      "facet": "Memory CAS race retains the landed code ref, refreshes the owned code checkout cleanly, preserves unrelated edits with codeCheckoutRefreshed=False, and surfaces codeRefLanded.",
+      "id": "PRF-FWVMHZ",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:7a6e2fe02bdc8f1947f285a3a2dfeee9bbddfe30e84831292379f6948cf55701",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c1_recut_spine_closure_later_drift_and_deterministic_tombstone"
+        }
+      },
+      "facet": "Re-cut series reopen advances bases and sync_log deterministically, passes archive reopen-reset verification while rejecting tampered OIDs, keeps reconstructed legs free of invented sync, and keeps landed_chain_refusal green after later drift.",
+      "id": "PRF-H8QN2X",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "GIT-R03-C1-C4e-reopen",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:8757cd1b8c87acd519bc9153a8a7e80c5dff9d8cb53b02b38bf196f1b30520d7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c4c_unrecorded_checks_both_origin_source_and_origin_default"
+        }
+      },
+      "facet": "Unrecorded landing detection catches both sprint-super landings on origin/<super> and direct-to-default landings on origin/main.",
+      "id": "PRF-HB42B6",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R03-C4cd-unrecorded-carryover",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:a7052eab3cbbb448780917a278b15d9158751f7a4106e63819821771c592b026",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c4d_bypass_to_main_sprint_pr_finalize_and_carryover_parity"
+        }
+      },
+      "facet": "Bypass-to-main sprint PR masters pass carryover_done and finalize reporting targetBranch=main while non-PR local integrations remain refused.",
+      "id": "PRF-P26QGB",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R03-C4cd-unrecorded-carryover",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:015c91b7de09cb215ede3e29e40105009ccdcc2ec08f57390ac1510dbcb5214a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c4e_uncleaned_standalone_pr_master_reopens_and_propagates_preview_failure"
+        }
+      },
+      "facet": "Uncleaned standalone PR-landed atomic masters reopen cleanly while cleanup preview failures propagate and sprint-commanded unclosed masters stay blocked.",
+      "id": "PRF-PC8990",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "GIT-R03-C1-C4e-reopen",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:044cf65dbc5453c8d02a590ade71242afee5382ec467a3236c976607a67db7ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c1_recut_and_reconstructed_oid_bound_rollback"
+        }
+      },
+      "facet": "OID-bound rollback removes created re-cut and reconstructed branches only at their exact created OID and preserves a concurrently moved branch.",
+      "id": "PRF-PJBV6V",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "GIT-R03-C1-C4e-reopen",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:6cbbfbc6f5e1c3c0165c737c948b943257a400e8dda215d70f791410a297f976",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c4b_show_untracked_files_no_still_detects_untracked_and_preserves_memory_exclusion"
+        }
+      },
+      "facet": "Untracked files are still detected across git.py, sync_transaction_git/_read.py, and master_full_check.py when status.showUntrackedFiles=no is configured while memory.md remains excluded.",
+      "id": "PRF-SCPG0G",
+      "invariant": "INV-B10MZH",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4b",
+        "leaf": "261230-GIT-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+        "content": "sha256:0ef7f376b7d9996f8a801455b4d1ebcf78e079e4fcd71fe402cca283c71cf161",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c2_colliding_tags_cannot_spoof_retirement_landing_worktree_or_abandon"
+        }
+      },
+      "facet": "Colliding tags named after work or source branches cannot spoof retirement deletion, record_landing reachability, ensure_worktree, integration_reopen, standalone PR blockers, or abandon landedWork.",
+      "id": "PRF-STXG5W",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The integration suite exercises real-Git regressions for series reopen re-cut spine closure, OID-bound rollback, `local_branch_ref` ref qualification, OID-bound branch deletion, retained-code checkout refresh, CAS refusal classification, fail-closed Git probes, `--untracked-files=all`, dual upstream unrecorded checks, bypass-to-`main` PR finalize/carryover parity, and uncleaned standalone PR master reopen.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+            "content": "sha256:6a528f18f4ab801764aae0b4bdd46f2837f1a588b7752b1eb1ac3a4b0d689f8c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The module is registered in the `integration` evidence lane and in the settings-guard and Node-lockfile exact consumer lists of `evidence-lifecycle.toml`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
+            "locator": {
+              "end": 885,
+              "kind": "line_range",
+              "start": 885
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
+            "locator": {
+              "end": 731,
+              "kind": "line_range",
+              "start": 731
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
+            "locator": {
+              "end": 3549,
+              "kind": "line_range",
+              "start": 3549
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

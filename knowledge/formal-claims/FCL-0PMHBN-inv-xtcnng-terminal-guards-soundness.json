@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    "ASM-FNM327",
+    "ASM-NR4MKM"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py",
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py",
+    "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness and soundness of terminal guards: non-empty checkpoint=False calls on an open Series master refuse with RefuseMasterNotCompleted from NotStarted, Blocked, and Checkpointed (while empty-commit queries on Checkpointed remain AlreadyRecordedCheckpointed), master_can_record_final holds iff taskDocReadable && !hasOpenSubtasks, and evaluate_abandon_guard unconditionally refuses Completed/Checkpointed Series (RefuseSeriesLanded) and Completed Leaf (RefuseLeafLanded) for all values of force and taskStatusIsCompleted.",
+    "targetId": "INV-XTCNNG",
+    "targetRevision": 4,
+    "uncoveredClauses": [
+      "Task-document JSON parsing in unrecorded.py::is_master_final_completed and can_record_final_master.",
+      "Worktree branch deletion, task-stage planning, and structured refusal payload formatting in integration_branch_authority.py, abandon.py, and state_refusals.py.",
+      "Disabled-contract and contract-abandoned ordering in record_landing.py::_resolve_landed_commits.",
+      "L3 I/O probe and detached-HEAD hardening (fail-closed Git probes via _git_probe/resolve_ref/is_ancestor, refs/heads/ branch qualification, and branchless detached-HEAD currentness/carryover observation in unrecorded.py, record_landing.py, guidance.py, integration_branch_authority.py, standalone_pr_landing.py, finalize.py, and integrate.py) operates outside the pure landing_policy.py core and is verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py."
+    ]
+  },
+  "declarationDigest": "sha256:4c0f2f8003fca8a9f9f01630964a899c11683271d8c1e7c98d93790a7687af9d",
+  "declarationName": "inv_xtcnng_terminal_guards_soundness",
+  "dependsOnClaims": [],
+  "id": "FCL-0PMHBN",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-xtcnng-terminal-guards",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-AYBCNV",
+  "revision": 2,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-XTCNNG Open-master final refusal (A3d/A3e) and unconditional abandon guard (A5)",
+  "writer": {
+    "at": "2026-12-30T12:19:31+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
+}

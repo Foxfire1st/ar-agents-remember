@@ -1891,12 +1891,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:7d21b4b91cc06b4564b507277a082a02550f797f8dd8c8671cfd9ab47c0b816a",
             "locator": {
-              "end": 335,
+              "end": 357,
               "kind": "line_range",
-              "start": 307
+              "start": 329
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
           },
@@ -2154,7 +2154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -4174,7 +4174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,

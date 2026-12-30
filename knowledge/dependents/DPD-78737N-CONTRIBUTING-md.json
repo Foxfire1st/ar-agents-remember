@@ -1,10 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5f430c8e63247a9d65f1813f839cc3a772068259",
-    "commit": "1c81352377beacde951e250d6041406b3e32ca5b",
-    "role": "architect",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate after merging 261229-RPN-L1 (series_chain test-evidence-lanes.toml entries) and 261112-BUG-L114 (v3.8.2 mcp/certification-profile-v1.json digests).",
-    "task": "261112-BUG-L114"
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "role": "curator",
+    "statement": "CONTRIBUTING.md remains accurate after registering the L3 integration test in mcp/tests/test-evidence-lanes.toml, refreshing mcp/certification-profile-v1.json digests for v3.8.3, and adding C3/C4a checkout-refresh and fail-closed CAS hardening in integration_ref_transaction.py without altering commit-check or certification rules.",
+    "task": "261230-GIT-L3",
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -16,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 80,
+  "revision": 82,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -55,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+      "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -75,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+      "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -165,7 +166,7 @@
       "path": "mcp/src/agents_remember/package_data/host-session-environment.json"
     },
     {
-      "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+      "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
     },
@@ -209,5 +210,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-30T12:11:08+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
 }

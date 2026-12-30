@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "035e2386173c66efc419c25600f4e928df42c17d",
-    "commit": "577058fc8ddaf6078e971c8cc13d9fa8c49a1161",
+    "codeTree": "4b13c5bb253e0035fd61fa451c89559be3ce9831",
+    "commit": "5c5dddf907469690348b74d810820a0ca59cf2a1",
     "role": "curator",
-    "statement": "Confirmed docs/reference/mcp-tools.md against 261222-FV3-L7 registration/{core,tasks,worktrees}.py docstring compaction and 261222-FV3-L8 _DECLARED_FIELDS curator_coherence rows (resolving DFR-X1NTDP).",
-    "task": "261222-FV3-L8",
+    "statement": "Confirmed docs/reference/mcp-tools.md matches landed L1-L3 worktree_sync lagging-leg/adopted-merge/cancel-release/hygiene contracts, unconditional abandon-landed-master/abandon-landed-leaf refusals, refs/heads/-qualified OID-bound branch retirement, worktree_integrate and worktree_checkpoint_landing CAS/refresh/refusal keys, worktree_record_landing strict OID/monotonic checkpoint/master-not-completed/debt rules, task_reopen re-cut spine and standalone PR reopen, and bypass-to-default sprint PR finalize parity.",
+    "task": "261230-GIT-L4",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 60,
+  "revision": 61,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -203,7 +203,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
     {
-      "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
+      "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
     },
@@ -283,7 +283,7 @@
       "path": "mcp/src/agents_remember/application/tool_response.py"
     },
     {
-      "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
+      "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
     },
@@ -313,12 +313,12 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
     },
     {
-      "blob": "bcb0a4aeea66ec242883d723a49fff39d4c8ae0d",
+      "blob": "a0bf280d278873f15ca52d4ebbf72895419b0f87",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
     },
     {
-      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+      "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -372,7 +372,7 @@
     },
     {
       "anchor": {
-        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+        "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
         "content": "sha256:17a7d71678f73331b855d34651afd5b6d482dcd202ef6c383205ab26fc74adc2",
         "locator": {
           "kind": "symbol",
@@ -384,7 +384,7 @@
     },
     {
       "anchor": {
-        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+        "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
         "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
         "locator": {
           "kind": "symbol",
@@ -406,7 +406,7 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:51adacb2027131fa579aafdcce7d397f57ddd50f264b97247df97d0bb7e3e4f0",
         "locator": {
           "kind": "symbol",
@@ -595,12 +595,12 @@
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py"
     },
     {
-      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+      "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
     {
-      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
     },
@@ -611,14 +611,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T20:33:37+01:00",
+    "at": "2026-12-30T18:15:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L8",
+    "leaf": "261230-GIT-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8008-261222000001",
-    "task": "261222-FV3"
+    "seat": "26123004-f7b0-4000-8003-261230000004",
+    "task": "261230-GIT"
   }
 }

@@ -259,7 +259,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
+            "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
             "content": "sha256:1fb83d46e72586f1b54476a1d68c3866972fc7ece9171f599f0e71cd85424edc",
             "locator": {
               "kind": "symbol",
@@ -276,8 +276,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -292,7 +292,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
             "content": "sha256:1f9d9c2cc7b1d5dcaf46f62a5e3083fc69886f9fe7935064467e8af535d84ba8",
             "locator": {
               "kind": "symbol",
@@ -304,8 +304,8 @@
         },
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:24e12699bc99b02f9647b58f906a950093f8553c98e8668a8898b0f1b855b0bd",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:74113cd6975395f3c8112a63a373a9c65ca1a7ee76ff95e9a90e349bfd2c6692",
             "locator": {
               "kind": "symbol",
               "name": "prepare_integration_ref_move"
@@ -316,8 +316,8 @@
         },
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:5a6cedc45ba08d5522b39500a5837e87c92f1c7250b8f818ec9b958f682c0b7a",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:1bf078a37269643c0a517cf9b878a9193c9313f4e62aaeb7414a128a4f30623a",
             "locator": {
               "kind": "symbol",
               "name": "merge_integrated_commits"
@@ -328,8 +328,8 @@
         },
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:ce05f5fc145f185024d1aaa326734f49e026a14f2940a5bf83b6393b04abe7e9",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:f13d21923e5c2bb9903eba5a77ef6aef688c57f4bf13571c594cb76a1f779a91",
             "locator": {
               "kind": "file"
             },
@@ -674,8 +674,20 @@
       ]
     },
     "26": {
-      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result`",
+      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:0afd302bcef7414ad5aad30607ccc626405b2bcf3f9caf16f217482702c319f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "finalize_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
@@ -691,21 +703,8 @@
         },
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:7972b4c3a85720af04c1adbcc0d7821ffdc3785b6c25d8fc7f510e6bd3f92317",
-            "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 47
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -720,7 +719,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "blob": "828e23c571526023bd26e657171aa08202163370",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",
@@ -737,12 +736,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
-            "content": "sha256:0c11fcff6195044f5e7a0daa9b55ddc584f959f77a33b19da0485d00d159931b",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+            "content": "sha256:612e40d8d767ece203dba6186263a4d839bb136407e0055239d35dfc648faca7",
             "locator": {
-              "end": 112,
+              "end": 115,
               "kind": "line_range",
-              "start": 13
+              "start": 14
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
           },
@@ -880,15 +879,14 @@
       ]
     },
     "35": {
-      "note": "`standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, and the `contract-abandoned` refusal, and `integration_branch_authority.py` admits that class on `worktree_cleanup` before `Completed` while preserving `worktree_abandon`.",
+      "note": "`standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, strict hex OID canonicalization (`canonicalize_commit_oid`), and `contract-abandoned` refusal; `landing_debt/landing_policy.py` owns the pure zero-IO A1–A5 decision core, and `integration_branch_authority.py` admits PR-landed standalone masters on `worktree_cleanup` before `Completed` while unconditionally refusing `worktree_abandon` on landed series and completed leaves.",
       "targets": [
         {
           "anchor": {
-            "blob": "75c5226c60f160a59221424c4a1d0167c8707cc0",
-            "content": "sha256:da5e8204c929403132b05ce03e55522f1b01fbdbb3aa1b4c683117aba43b5e44",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:fb6e450020152b3b61bda76b8c3fa188a36fad9ec240b96c7037eb14535850df",
             "locator": {
-              "kind": "symbol",
-              "name": "is_pr_landed_standalone_candidate"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
           },
@@ -896,25 +894,23 @@
         },
         {
           "anchor": {
-            "blob": "75c5226c60f160a59221424c4a1d0167c8707cc0",
-            "content": "sha256:51aec3ccf5d578ba6cb61eb96fd62f5813fa316de031840716994448e17ae694",
+            "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
+            "content": "sha256:c5226ef353d6552b8cc7a49a0f959aebb358560bc53c57b8e0416955355de774",
             "locator": {
-              "kind": "symbol",
-              "name": "pr_landed_standalone_blockers"
-            },
-            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
-            "content": "sha256:d7b9e66f6a600ab02723ce52819df9b3de74fab29893827e117b1a3e4bf39fac",
-            "locator": {
-              "kind": "symbol",
-              "name": "_require_series_task_terminal"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:70b21a3f00ca7e379111a3d156c1727a01e8308d06f0462619534fdb5ee4c954",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
           },
           "kind": "code"
         }
@@ -1145,7 +1141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
             "content": "sha256:1f9d9c2cc7b1d5dcaf46f62a5e3083fc69886f9fe7935064467e8af535d84ba8",
             "locator": {
               "kind": "symbol",
@@ -1158,12 +1154,12 @@
       ]
     },
     "9": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Only actual memory ancestry determines this integration proof.  > - Retained reference account (no fresh execution or acceptance inferred): Direct memory writes exclude the consumer cache.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Only actual memory ancestry determines this integration proof.",
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:ef564c710b907427001e9603a40253491e4142e02a3a221ae967282adf1b550c",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:bd5d1437f0f5cf9090bb538b920161fd4daaa31e974eef9ce887388f72f3b1f3",
             "locator": {
               "kind": "symbol",
               "name": "require_integrated_memory_ancestry"

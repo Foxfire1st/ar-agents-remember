@@ -1,10 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5f430c8e63247a9d65f1813f839cc3a772068259",
-    "commit": "1c81352377beacde951e250d6041406b3e32ca5b",
-    "role": "architect",
-    "statement": "Confirmed docs/reference/knowledge-system.md remains accurate after merging 261229-RPN-L1 (multi-generation archived leaf chain in landing.py and document_staleness.py) and 261112-BUG-L114 (Git-visible .gitignore-respecting inventory in landing_report.py).",
-    "task": "261112-BUG-L114"
+    "codeTree": "4b13c5bb253e0035fd61fa451c89559be3ce9831",
+    "commit": "5c5dddf907469690348b74d810820a0ca59cf2a1",
+    "role": "curator",
+    "statement": "Confirmed docs/reference/knowledge-system.md matches landed L1-L3 validator timing (before committing or adopting sync memory merges/fast-forwards), worktree_record_landing judged-code non-regression and refs/heads/ reachability, post-landing-debt.json and contract.stale_entries clearing/retirement/reopen rules, strict sync_log base ancestry probing, and adopted already-committed memory merge/fast-forward validation.",
+    "task": "261230-GIT-L4",
+    "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
@@ -16,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -261,7 +262,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
     {
-      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+      "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -373,7 +374,7 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:7d21b4b91cc06b4564b507277a082a02550f797f8dd8c8671cfd9ab47c0b816a",
         "locator": {
           "kind": "symbol",
@@ -475,12 +476,12 @@
       "path": "mcp/src/agents_remember/application/knowledge_integrity_answer.py"
     },
     {
-      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+      "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
     {
-      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
     },
@@ -489,5 +490,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-30T18:15:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123004-f7b0-4000-8003-261230000004",
+    "task": "261230-GIT"
+  }
 }

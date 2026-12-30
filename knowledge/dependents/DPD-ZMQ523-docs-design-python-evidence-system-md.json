@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "79d916e6fb10a9cc4e87e03d4405910b881c016a",
-    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "Re-confirmed docs/design/python-evidence-system.md remains accurate against final code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 unused certification-profile consumer lines from mcp/tests/evidence-lifecycle.toml (blob 440ab2121ffaee5f990c801fd70352d8de458019).",
-    "task": "261229-RPN-L1",
+    "statement": "docs/design/python-evidence-system.md remains accurate after adding mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py to the integration lane in test-evidence-lanes.toml and its derived consumers in evidence-lifecycle.toml.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 71,
+  "revision": 73,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/cadence_runner.py"
     },
     {
-      "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+      "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
     },
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+      "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+      "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T01:11:18+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261229-RPN-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
-    "task": "261229-RPN"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

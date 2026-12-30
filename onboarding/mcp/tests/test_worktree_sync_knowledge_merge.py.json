@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+        "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
+        "content": "sha256:28e8a23e4c7bd132e4f7ee3f74c7c6c6a47ad5156fdae6fad194aa2c906ae2b7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_adoption_recomputes_the_debt_for_a_fast_forward_as_well_as_a_merge"
+        }
+      },
+      "facet": "Proves adopted memory fast-forwards and merges validate before completion while preserving recorded repairDebt.",
+      "id": "PRF-CVY44W",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
         "content": "sha256:57f128955beb75a87bdc6e4d9800c356257fbc269852e479e2f6fb747415350a",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+        "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
         "content": "sha256:acef561348b46ecff2e9dce4bba1fb04fafe63eda12863db2a4ed95ec3bd296f",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+        "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
         "content": "sha256:fbbbc04db8c079221668a668c9cfe4220c5cae0e88f6af1adda6c19825ad551c",
         "locator": {
           "kind": "symbol",
@@ -60,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+            "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
             "content": "sha256:0ca05062d98be318419f086d9d6c8b47c44378e729567dbc580bc686b2b59219",
             "locator": {
               "kind": "symbol",
@@ -76,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+            "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
             "content": "sha256:acef561348b46ecff2e9dce4bba1fb04fafe63eda12863db2a4ed95ec3bd296f",
             "locator": {
               "kind": "symbol",
@@ -92,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+            "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
             "content": "sha256:fbbbc04db8c079221668a668c9cfe4220c5cae0e88f6af1adda6c19825ad551c",
             "locator": {
               "kind": "symbol",
@@ -108,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f6361ede28ef52e79be1e54ad2f10000a84ed1c",
+            "blob": "4be4f50d85bd5904bdc33591138cfaaf958404e2",
             "content": "sha256:57f128955beb75a87bdc6e4d9800c356257fbc269852e479e2f6fb747415350a",
             "locator": {
               "kind": "symbol",

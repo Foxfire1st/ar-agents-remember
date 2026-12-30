@@ -1,0 +1,304 @@
+{
+  "path": "mcp/tests/test_sync_series_cancel_and_adopted_validation.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:78dad52127e8ecece1c7dff74708f0ce52fc07329be7560a623c7c5f413f2d98",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b1_incomplete_series_result_names_exact_lagging_legs"
+        }
+      },
+      "facet": "Proves _incomplete_series_result names code-only, memory-only, and both lagging legs in real Git while preserving INV-STH8F0 base immutability.",
+      "id": "PRF-3AW091",
+      "invariant": "INV-3KMSVR",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:b60324c2892124f1e29ee3766a02832108f1ac6e62595c1d936b26745b0a0280",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b2_series_cancel_releases_reconciling_after_preflight_refusal_with_absent_sync_dir"
+        }
+      },
+      "facet": "Proves series cancel cleanly releases reconciling -> vacant when temporary .sync/* directories are absent after preflight refusal.",
+      "id": "PRF-4NV9SS",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:8305e47885fe19e474f3cfd78cdaefca9d38bfb04fdbc40204f4b297f18147c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b2_series_cancel_releases_reconciling_after_prior_completed_generation"
+        }
+      },
+      "facet": "Proves series cancel cleanly releases reconciling -> vacant after a prior sync-already-completed generation without rollback.",
+      "id": "PRF-57ADY3",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:65377ad69e5d6d462e73e3f8f3aa60ef30d379418ab1e63a85485ca0b3d917bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b3_genuine_crash_after_valid_memory_commit_still_adopts_cleanly"
+        }
+      },
+      "facet": "Proves genuine crash adoption after a valid memory merge commit still succeeds cleanly.",
+      "id": "PRF-67RT6H",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:6cf13fb2e99e6561a936f2a6f4ff48d79a85c6b3205bb2d28e49dfed0b6617b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b3_unverified_manual_code_commit_with_runnable_hook_is_refused"
+        }
+      },
+      "facet": "Proves an unverified manual code merge commit under a runnable pre-commit hook is refused on adoption.",
+      "id": "PRF-78HNM6",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:ef4358d2baa216d80f9db4ca99f298aeaef8359b28c1c274a1b05dbc3a2828bb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b3_valid_stamped_and_hookless_code_commits_adopt_cleanly"
+        }
+      },
+      "facet": "Proves stamped runnable-hook code commits and hookless code commits still adopt cleanly.",
+      "id": "PRF-87F9E1",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:cf0ff4560ba0804ae4d81c20ce5d6e4bf35ea25385e9af8837eee38c0adff8a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b2_series_cancel_refuses_release_on_active_pins_or_wrong_owner"
+        }
+      },
+      "facet": "Proves series cancel keeps reconciling state when active pins exist or another owner calls.",
+      "id": "PRF-F39VM8",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:1a24139b002b9683f04badbdaa08659cab54308b411d77a372df490c7dad4d60",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b2_permanent_leaf_missing_checkout_or_unreadable_stash_fails_closed"
+        }
+      },
+      "facet": "Proves missing permanent leaf checkouts or unreadable stash lists remain fail-closed SyncGitProofError.",
+      "id": "PRF-H9X166",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:e4b0e22925df1a71b9c9b9ef5c929a5223516109a2cbe93b9a20a36a1efb4d31",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b3_manual_commit_with_crossing_conflict_marker_is_refused_and_preserves_refusal"
+        }
+      },
+      "facet": "Proves a manual memory merge commit carrying crossing-conflict markers is refused on resume/continue while preserving validationRefusal.",
+      "id": "PRF-HFM5BQ",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+        "content": "sha256:6890ce2b35350456bbfa500ad704481949b098ff5444e9e2d3718243b74b8e5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_b3_manual_commit_tracking_memory_md_is_refused_preserving_validation_refusal"
+        }
+      },
+      "facet": "Proves a manual memory merge commit tracking memory.md is refused while preserving validationRefusal.",
+      "id": "PRF-Q1R5WG",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "B1 real-Git test verifies exact lagging-leg naming and `INV-STH8F0` two-pass `repository-default` preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:78dad52127e8ecece1c7dff74708f0ce52fc07329be7560a623c7c5f413f2d98",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b1_incomplete_series_result_names_exact_lagging_legs"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "B2 real-Git tests verify reconciling-to-vacant release on absent `.sync/*` and prior completed generations, refusal on active pins or wrong owner, and fail-closed missing permanent checkouts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:b60324c2892124f1e29ee3766a02832108f1ac6e62595c1d936b26745b0a0280",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b2_series_cancel_releases_reconciling_after_preflight_refusal_with_absent_sync_dir"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:8305e47885fe19e474f3cfd78cdaefca9d38bfb04fdbc40204f4b297f18147c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b2_series_cancel_releases_reconciling_after_prior_completed_generation"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:cf0ff4560ba0804ae4d81c20ce5d6e4bf35ea25385e9af8837eee38c0adff8a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b2_series_cancel_refuses_release_on_active_pins_or_wrong_owner"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:1a24139b002b9683f04badbdaa08659cab54308b411d77a372df490c7dad4d60",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b2_permanent_leaf_missing_checkout_or_unreadable_stash_fails_closed"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "B3 real-Git tests verify adopted-merge validation refuses invalid/crossing/tracked-ledger memory commits and unverified runnable-hook code commits while admitting valid crash recovery and hookless repos.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:e4b0e22925df1a71b9c9b9ef5c929a5223516109a2cbe93b9a20a36a1efb4d31",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b3_manual_commit_with_crossing_conflict_marker_is_refused_and_preserves_refusal"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:6890ce2b35350456bbfa500ad704481949b098ff5444e9e2d3718243b74b8e5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b3_manual_commit_tracking_memory_md_is_refused_preserving_validation_refusal"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:65377ad69e5d6d462e73e3f8f3aa60ef30d379418ab1e63a85485ca0b3d917bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b3_genuine_crash_after_valid_memory_commit_still_adopts_cleanly"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:6cf13fb2e99e6561a936f2a6f4ff48d79a85c6b3205bb2d28e49dfed0b6617b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b3_unverified_manual_code_commit_with_runnable_hook_is_refused"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b57f06a46c637802fcca76109913349c92bcad1d",
+            "content": "sha256:ef4358d2baa216d80f9db4ca99f298aeaef8359b28c1c274a1b05dbc3a2828bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b3_valid_stamped_and_hookless_code_commits_adopt_cleanly"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

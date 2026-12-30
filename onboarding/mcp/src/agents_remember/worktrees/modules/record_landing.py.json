@@ -4,7 +4,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:bd4ae6aeddc6a62f377d215db6970d88fd91921b965c9724b37f726b694bb34c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_early_record_state"
+        }
+      },
+      "id": "RLZ-02RPAY",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Runs evaluate_record_landing_transition before any sidecar or contract mutation (A3b/d/e).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
         "locator": {
           "kind": "symbol",
@@ -22,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -40,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:14b228b732da468732859a66d16f33897b46dd47d9cfbc2f9525cd9cd9b914c3",
         "locator": {
           "kind": "symbol",
@@ -94,7 +112,25 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:30f086435f8d827fbb1c0abdac04c98989d65c8f0d061f31a44649ba618157cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_landed_commits"
+        }
+      },
+      "id": "RLZ-6YRFT3",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Enforces disabled/abandoned checks followed by strict hex OID canonicalization on both commit arguments (A3a).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:59a4fe4fee8af4b702649d4cc248ec30b123ef54cfb72f2e4791870c347b3356",
         "locator": {
           "kind": "symbol",
@@ -112,8 +148,26 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:55adf4c2ee8dfff3be5957dcab026e750803042c26762386d861cc44d56423e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_recorded_success_result"
+        }
+      },
+      "id": "RLZ-942Y22",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Carries canonical stored integrated commit OIDs from updated contract through success response and brief refresh (A3a).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -130,8 +184,8 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -148,8 +202,8 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:0f5551b99de2e85d8765361e23f54f3b02e3d7b079e8932688777152538da6c5",
         "locator": {
           "kind": "symbol",
           "name": "_landing_request"
@@ -166,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
         "locator": {
           "kind": "symbol",
@@ -184,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
         "locator": {
           "kind": "symbol",
@@ -202,8 +256,8 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:b56d5c4053474c8a5b20196ea6b418de56be00f6aae1bcd4d5c31c0e20d3f350",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:0bb93bd08991084688b4a70ecb089f328107f497cd7eace1a39d610497a887ab",
         "locator": {
           "kind": "symbol",
           "name": "_reachability_refusal"
@@ -220,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -238,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:cf2d4c323236ec89354e29501b35e9c572da2779c9592d316d71462f2fd4e630",
         "locator": {
           "kind": "symbol",
@@ -256,7 +310,7 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
         "locator": {
           "kind": "symbol",
@@ -274,8 +328,26 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:17e8bf9ad6f664957606bd64ddeafa790faaaf650acd66c46b888e6153fa1763",
+        "locator": {
+          "kind": "symbol",
+          "name": "_debt_payload_fields"
+        }
+      },
+      "id": "RLZ-N4ZB2D",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Surfaces staleEntries on checkpoint=True dry-run and apply payloads whenever stale entries exist (A4).",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -292,7 +364,61 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:b28be067c50ad8ee25052c7afa471b44b9f72ca042ac3f18b3816da22431b73b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_judged_master_code"
+        }
+      },
+      "id": "RLZ-QQFJ5G",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Gathers Git ancestry and closeout-memory facts unconditionally when integrated_code_commit is non-empty and delegates to select_judged_master_code (A1).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:7e8cc79a3c4a299deee8caa0ab27bc6f954015737a00c9920c3435ba8c7ade83",
+        "locator": {
+          "kind": "symbol",
+          "name": "_already_recorded_result"
+        }
+      },
+      "id": "RLZ-VWQHRJ",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Surfaces contract staleEntries on checkpoint retries without exposing crash-staged final post-landing-debt sidecars (A4).",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+        "content": "sha256:0bb93bd08991084688b4a70ecb089f328107f497cd7eace1a39d610497a887ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reachability_refusal"
+        }
+      },
+      "id": "RLZ-X1230T",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Qualifies both code and memory landing target branches with local_branch_ref before proving recorded landing commit reachability.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:4345c2c58f5c54041cbf932abe94f765dfb6578d54ccb671a37deffb0bf832d9",
         "locator": {
           "kind": "symbol",
@@ -310,12 +436,12 @@
     },
     {
       "anchor": {
-        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
         "content": "sha256:3b2a90cb32395dc1a1c7b3701617509140f1eb431089229b29b3fcfcc10eb899",
         "locator": {
-          "end": 499,
+          "end": 595,
           "kind": "line_range",
-          "start": 493
+          "start": 589
         }
       },
       "id": "RLZ-XJG9AA",
@@ -429,7 +555,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -445,7 +571,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
             "locator": {
               "kind": "symbol",
@@ -457,15 +583,14 @@
       ]
     },
     "19": {
-      "note": "`_landing_request` sets `master_end=True` and `document_base=master_document_base(contract, code_commit=code, memory_commit=memory_commit)` for series contracts (and `None` for leaves).",
+      "note": "`_landing_request` delegates judged code selection to `_judged_master_code` (`select_judged_master_code`), sets `master_end=True` and `document_base=master_document_base(...)` for final series recordings, and sets `master_end=False` / `document_base=None` for leaves or checkpoints.\n\nAnchor: `_landing_request`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_landing_request"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -473,23 +598,22 @@
       ]
     },
     "20": {
-      "note": "`record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`.\n\nAnchor: `abandoned_contract_reason`",
+      "note": "`_resolve_landed_commits` refuses disabled and abandoned contracts with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before OID canonicalization and `already-recorded` checks without overwriting `cleanup: abandoned`.\n\nAnchor: `_resolve_landed_commits`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:08e76557fb4ca3feab53bfdd51a8e60b349caa2db39ac500f6c97f636a96af27",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_early_record_state"
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "75c5226c60f160a59221424c4a1d0167c8707cc0",
-            "content": "sha256:947407482bd0b30ce261b5f8328869b47698296578de64095b8e343538f08ee3",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:fb6e450020152b3b61bda76b8c3fa188a36fad9ec240b96c7037eb14535850df",
             "locator": {
               "kind": "file"
             },
@@ -500,15 +624,14 @@
       ]
     },
     "21": {
-      "note": "Advisory post-recording `briefs/` refresh attaches `briefsProblem` on recorded PR landings.",
+      "note": "Advisory post-recording `briefs/` refresh attaches `briefsProblem` on recorded PR landings.\n\nAnchor: `record_landing_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "record_landing_result"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -520,7 +643,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
             "locator": {
               "kind": "symbol",
@@ -531,7 +654,7 @@
         },
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
             "content": "sha256:4345c2c58f5c54041cbf932abe94f765dfb6578d54ccb671a37deffb0bf832d9",
             "locator": {
               "kind": "symbol",
@@ -543,15 +666,14 @@
       ]
     },
     "5": {
-      "note": "The handler consults the landing preconditions before dry/apply publication and retains the actual code and memory facts.",
+      "note": "The handler resolves canonical hex OIDs, consults transition and landing preconditions (including `local_branch_ref`-qualified reachability in `_reachability_refusal`) before dry/apply publication, and retains the actual code and memory facts.\n\nAnchor: `record_landing_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "record_landing_result"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -559,24 +681,12 @@
       ]
     },
     "6": {
-      "note": "The shared writer this route calls, and the cell it publishes. (`record_landed_integration`) Anchor: `record_landed_integration`",
+      "note": "The shared writer this route calls, and the cell it publishes.\n\nAnchor: `record_landed_integration`",
       "targets": [
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
-            "locator": {
-              "kind": "symbol",
-              "name": "record_landed_integration"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-            "content": "sha256:257e118e96448a59223151c2e99fb055cbceb4b967244c6e2cec442c8a631f67",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+            "content": "sha256:b2aaaf2605ca2cfeb8ea9258906e99fe90f3f1882cf1beaf3d3d33dc28217b33",
             "locator": {
               "kind": "file"
             },
@@ -587,12 +697,12 @@
       ]
     },
     "7": {
-      "note": "The local route that already recorded its own landing. (`_integrated_result`)",
+      "note": "The local route that already recorded its own landing.\n\nAnchor: `_integrated_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -603,15 +713,14 @@
       ]
     },
     "8": {
-      "note": "The `already-recorded` guard covers `completed` contracts and still-open `checkpointed` standing masters (via `_checkpointed_is_already_recorded`), while permitting a final-completed `checkpointed` master to upgrade to `completed` via `checkpoint=False` and an open standing master to advance via a new `checkpoint=True` pair.",
+      "note": "`_early_record_state` delegates `already-recorded`, open-master `master-not-completed` (A3d/A3e), and `checkpoint-not-monotonic` (A3b) decisions to `evaluate_record_landing_transition` and `landing_policy.evaluate_checkpoint_record_transition`.\n\nAnchor: `_early_record_state`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:8b4f1ece1370189d6203119d5b1297a36f0e07b32fe34f7c273989f877e06480",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_checkpointed_is_already_recorded"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -619,15 +728,14 @@
       ]
     },
     "9": {
-      "note": "The checkpointed summary preserves its still-open state and names `worktree_integrate` as its completion route.",
+      "note": "`_recorded_success_result` reads canonical integrated commit OIDs from the updated contract and preserves checkpointed still-open summaries.\n\nAnchor: `_recorded_success_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:4261876746e18bb87c4b3aead11e0da85cbb6caa63d170382816f61496f0a419",
+            "blob": "958bda7aa26ed1c8315abf58d8126222e529d455",
+            "content": "sha256:b7ceeb9033d90ff5e92951471f1d5d6b9755737ce98b85736d3b985b81d1848f",
             "locator": {
-              "kind": "symbol",
-              "name": "_recorded_success_result"
+              "kind": "file"
             }
           },
           "kind": "code"

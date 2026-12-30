@@ -1074,7 +1074,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The landing-report module (`mcp/tests/test_landing_report.py`) is selected in unit-regression; registration is not execution. [1722]
 
 - Settings refusal compares account home or earliest observed home before returning a write path. [1724]
+
 - The retained production ref transaction checks protected heads, ancestry and exact landing output. [1728]
+
 - The bounded timing scanner reads its named support roots and excludes waits.py. [1730]
 
 - The module states that an addressed task body reads only the named documents and preserves the corpus projection. [1736]
@@ -1221,7 +1223,10 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The lifecycle catalog declares `test_landing_report.py` among the consumers of `_user_settings_guard.py`, `curator_coherence_test_support.py` and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. `ENVELOPE_LOSING_RAISERS` is empty; the sweep compares its observed error-arm population with that pin, no executable `STATE_DEPENDENT_RAISERS` or ambient lifecycle-state matrix remains in the sweep support, entry-point world or sweep module, and `lifecycle_finalize_task` has an ordinary contract-addressed dry-run request in the main benign table. [1908]
+
+
 
 
 
@@ -1249,7 +1254,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
+
 
 
 
@@ -1279,7 +1288,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
+
 
 
 
@@ -1309,7 +1324,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
+
 
 
 
@@ -1339,7 +1360,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
+
 
 
 
@@ -1369,7 +1396,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
+
 
 
 
@@ -1399,7 +1432,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
+
 
 
 
@@ -1428,6 +1467,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
 
 
@@ -1442,4 +1484,12 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
 - `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression`, `test_curation_pipeline_rails.py` is registered in `architecture-fitness`, and all sixteen are declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]
+
+
+
+- `mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py` covers real-Git regressions for series reopen re-cut spine closure and OID-bound rollback, `local_branch_ref` ref qualification and OID-bound branch deletion, retained-code checkout refresh and CAS refusal classification, fail-closed Git probes, `--untracked-files=all` status checks, dual `origin/<source>`/`origin/<default>` unrecorded landing detection, bypass-to-`main` PR finalize/carryover parity, and uncleaned standalone PR master reopen; registered in `integration` and the lifecycle catalog's settings-guard and Node-lockfile rows. [1932]
+

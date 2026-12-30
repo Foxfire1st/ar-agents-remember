@@ -110,7 +110,9 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Direct projections derive current controls and recovery facts. Older closeout and integration projections preserve their saved outcome and state for audit. [7]
 
 - Retained reference account (no fresh execution or acceptance inferred): The landing output carrier has only code and memory-content commits. [8]
+
 - Retained reference account (no fresh execution or acceptance inferred): Only actual memory ancestry determines this integration proof. [9]
+
 > - Retained reference account (no fresh execution or acceptance inferred): Direct memory writes exclude the consumer cache. [10] [11]
 
 - Retained reference account (no fresh execution or acceptance inferred): The disposable snapshot copies the index with its time. [12]
@@ -121,10 +123,14 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Preview parent admission requires explicit dry run, an absent nonsymlink path and the same series identity proof. [16]
 
 
+
 - Public integration evaluates handover and converted knowledge before ancestry preview/apply. [17]
 
 
+
+
 - Landing admits two outputs and performs ordered CAS, retaining partial code landing on memory race. Anchor: `IntegratedCommits` `prepare_integration_ref_move` `merge_integrated_commits` [18]
+
 
 - Checkpoint publication requires the captured candidate and revalidates it against live capture. [19]
 
@@ -153,15 +159,20 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Direct memory writes exclude the consumer cache. [11]
 
 
-- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result` [26]
+
+- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. [26]
+
 
 
 - Locator-manifest-journal authority and all publication I/O/state transitions. [3]
 
+
 - Reopen projection uses changed-output ancestry; exact source-head admission also accepts recorded checkpoint landings. [28]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): Direct landing recovery. [6]
 
 - The direct route records its normal publication result and then refreshes file briefs only for a newly made memory commit. [34]
 
-- `standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, and the `contract-abandoned` refusal, and `integration_branch_authority.py` admits that class on `worktree_cleanup` before `Completed` while preserving `worktree_abandon`. [35]
+
+- `standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, strict hex OID canonicalization (`canonicalize_commit_oid`), and `contract-abandoned` refusal; `landing_debt/landing_policy.py` owns the pure zero-IO A1–A5 decision core, and `integration_branch_authority.py` admits PR-landed standalone masters on `worktree_cleanup` before `Completed` while unconditionally refusing `worktree_abandon` on landed series and completed leaves. [35]

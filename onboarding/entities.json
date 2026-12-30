@@ -109,8 +109,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:24e12699bc99b02f9647b58f906a950093f8553c98e8668a8898b0f1b855b0bd",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:74113cd6975395f3c8112a63a373a9c65ca1a7ee76ff95e9a90e349bfd2c6692",
             "locator": {
               "kind": "symbol",
               "name": "prepare_integration_ref_move"
@@ -121,12 +121,12 @@
         },
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:ef564c710b907427001e9603a40253491e4142e02a3a221ae967282adf1b550c",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:a082637729b637ccdbf9b67618f0d2e8a7e06488449e5581ffb8f32183bb0aa5",
             "locator": {
-              "end": 318,
+              "end": 420,
               "kind": "line_range",
-              "start": 303
+              "start": 398
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
           },
@@ -139,21 +139,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:3a9ed852bded5a0be69300f9238acb27569c8e4621028fc2de9200cdf5ef2c08",
-            "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 198
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:f1651685608373d02cdc14f9103646df67be499b7a3fe0a0d37fdf929d3d0fc1",
             "locator": {
               "kind": "symbol",
               "name": "carryover_done"
@@ -273,12 +260,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:71ee01a215fe8e64333a9a45e032d20811a4c94da97c8138cbf2ed2f46d80bac",
             "locator": {
-              "end": 317,
+              "end": 320,
               "kind": "line_range",
-              "start": 243
+              "start": 246
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -286,12 +273,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
             "locator": {
-              "end": 745,
+              "end": 749,
               "kind": "line_range",
-              "start": 705
+              "start": 709
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

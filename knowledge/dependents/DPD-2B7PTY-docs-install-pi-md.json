@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "docs/install/pi.md remains accurate after L112 centralized host_seat exclusion helpers in application/agent_binding.py without altering Pi role-agent launching.",
-    "task": "261112-BUG-L112",
+    "statement": "docs/install/pi.md remains accurate because L3 only added C3 integration CAS recovery keys to LANDING_KEPT_KEYS in application/landing_answer_shapes.py without modifying Pi install or role-launch behavior.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/named_choices.py"
     },
     {
-      "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+      "blob": "c45839be0c7ae1252fb44981f4251a3f0a950b86",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T13:34:41+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

@@ -22,6 +22,8 @@ This route owns contract-scoped activation for durable atomic-master work. It se
 
 `atomic_series_activation_release.py` publishes durable vacancy only for an exact recorded selection. `atomic_series_activation_terminal.py` bridges successful, non-dry-run terminal series operations to exact release; unreadable or unproven selection evidence is preserved rather than repaired by cleanup.
 
+`sync_activation_policy.py` is the pure, zero-IO policy core shared between production callers and the Bend2 formal proof package (`knowledge/formal-sources/sync_activation_policy/PROOF.bend`): it owns `evaluate_series_cancel_release` (`reconciling -> vacant` only for the exact selected owner on a settled/absent/prior-completed cancel outcome with zero active transaction, pins, orphaned work, or unresolved conflicts), `evaluate_adopted_merge_admission` + `can_clear_validation_refusal`, and `classify_incomplete_series_lag` + `format_incomplete_series_summary`.
+
 ## How It Is Built
 
 1. Atomic-master bootstrap, used by manager dispatch and first-leaf start, enters the selecting reconciliation transaction. Attaching an ordinary leaf with a parent series also activates that parent. Direct series attach observes activation and checks terminal cleanup, branch existence, and lineage; it does not itself select or reconcile the series.
@@ -40,6 +42,7 @@ This route owns contract-scoped activation for durable atomic-master work. It se
 | `activation/atomic_series_activation_release.py` | [`atomic_series_activation_release.py.md`](atomic_series_activation_release.py.md) | covered | Exact per-contract durable vacancy |
 | `activation/atomic_series_activation_terminal.py` | [`atomic_series_activation_terminal.py.md`](atomic_series_activation_terminal.py.md) | covered | Terminal exact-release bridge |
 | `activation/atomic_series_activation_transaction.py` | [`atomic_series_activation_transaction.py.md`](atomic_series_activation_transaction.py.md) | covered | Reconciliation-before-exposure transaction |
+| `activation/sync_activation_policy.py` | [`sync_activation_policy.py.md`](sync_activation_policy.py.md) | covered | Pure zero-IO series cancel-release, adopted-merge admission, and incomplete-lag policy core |
 
 ## Invariants And Boundaries
 
@@ -77,7 +80,7 @@ The following pre-existing verification note is retained as metadata, outside th
 
 
 
-- Selecting sync checks exact participating source bases before active exposure; incomplete memory retains its own refusal state. [8]
+- Selecting sync checks exact participating source bases before active exposure; incomplete bases name the exact lagging leg(s) via `sync_activation_policy` and retain `reconciling`. [8]
 
 
 > Retained earlier citation wording: - Bootstrap and parent-leaf attach select; direct series attach only observes activation and checks resume prerequisites. [9]

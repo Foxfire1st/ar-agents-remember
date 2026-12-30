@@ -585,12 +585,12 @@
       ]
     },
     "8": {
-      "note": "Selection fetches evidence outside integration authority, re-reads the exact contract under authority, and delegates reconciliation; the focused transaction keeps the selected series reconciling until the exact current source pair is proven before active exposure.\n\nAnchor: `activate_atomic_series_contract` `reconcile_selected_series_under_authority` `sync_selected_atomic_series_under_authority` `_sync_selected_atomic_series_under_authority`",
+      "note": "Selection fetches evidence outside integration authority, re-reads the exact contract under authority, and delegates reconciliation; the focused transaction keeps the selected series reconciling until the exact current source pair is proven before active exposure.\n\nAnchor: `activate_atomic_series_contract`; `reconcile_selected_series_under_authority`; `sync_selected_atomic_series_under_authority`; `_sync_selected_atomic_series_under_authority`",
       "targets": [
         {
           "anchor": {
-            "blob": "80877588e0a3d187d2937065266942c9c8c15a2e",
-            "content": "sha256:42e83d5cfaf2d6426cb931620db3de42c4edf50ce01a7e68af4f60edf23bbf31",
+            "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+            "content": "sha256:f34e8295692fae46798b5abb21d206f00c443491f97f3120e1c004929149d50a",
             "locator": {
               "kind": "file"
             },

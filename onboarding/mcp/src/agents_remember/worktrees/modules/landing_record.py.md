@@ -24,7 +24,7 @@ the one that matters when someone later decides a half-finished master's work wa
 
 ### Logic
 
-The shared landing record contains strategy, code commit, and optional memory-content commit. The contract writer persists exactly those real outputs for both final and checkpoint landings; the downstream ledger is not an additional landed ref or an integration-completion cell. On a checkpoint (`checkpoint=True`), a nonempty `stale_entries` amends the contract while an empty tuple passes `None` and leaves prior debt untouched; on a final landing (`checkpoint=False`), `stale_entries` is passed directly (including an empty tuple) so a clean final landing explicitly clears prior checkpoint `stale_entries` instead of leaking phantom debt. The argument is separate from the three-field `LandedIntegration` output record.
+The shared landing record contains strategy, code commit, and optional memory-content commit. The contract writer persists exactly those real outputs for both final and checkpoint landings; the downstream ledger is not an additional landed ref or an integration-completion cell. For both checkpoints (`checkpoint=True`) and final landings (`checkpoint=False`), `record_landed_integration` evaluates `landing_policy.evaluate_stale_entries_action(has_stale_entries=bool(stale_entries))` and passes `effective_stale` (`tuple(stale_entries)` or `()`) directly into `ContractCells`, so a clean repeat checkpoint or clean final landing explicitly clears `contract.stale_entries` to `()` instead of preserving stale debt from an earlier checkpoint. The argument is separate from the three-field `LandedIntegration` output record.
 
 The landed facts travel as one frozen record,
 `LandedIntegration(strategy, code_commit, memory_content_commit="")`
@@ -102,24 +102,26 @@ The following current source boundaries establish the ledger-retirement behavior
 
 - `LandedIntegration` contains strategy, code commit, and optional memory-content commit. [1]
 
-- `record_landed_integration` writes the same actual outputs for final and checkpoint landing states. Anchor: `record_landed_integration` [2]
+- `record_landed_integration` writes the same actual outputs for final and checkpoint landing states and passes exact `effective_stale` (`()` when clean) via `evaluate_stale_entries_action`. [2]
 
 - The cell, code/memory commit pair, and strategy this function writes are declared here. (`integration_strategy`; `integrated_code_commit`; `integrated_memory_content_commit`) [3]
 - The landed facts this writer now takes as one frozen record. (`LandedIntegration`) [4]
 
 
-- The local final route calls this writer instead of amending the contract inline. (`_integrated_result`) [5]
+- The local final route calls this writer instead of amending the contract inline. [5]
 
 
+- The local checkpoint route calls the same writer with `checkpoint=True`. [6]
 
-- The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`) [6]
 
+- The pull-request route calls the same writer. [7]
 
-- The pull-request route calls the same writer. (`record_landed_integration(`) [7]
 
 > Retained earlier citation wording: - Cleanup refuses until this cell reads completed — which is what keeps a checkpoint from being reclaimed. (`integration_status`) [8]
 
-- The series abandon guard reads the same cell before retiring a master's branch and refuses on `checkpointed` as well as `completed`. (`_require_series_task_terminal`) [9]
+
+- The series abandon guard reads the same cell before retiring a master's branch and unconditionally refuses on `checkpointed` as well as `completed`. [9]
+
 
 ### Cross-Repo References
 

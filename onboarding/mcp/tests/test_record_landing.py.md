@@ -10,17 +10,17 @@ Locks the pull-request landing route and the ways it must refuse, and the termin
 
 ## Code Commentary
 
-`_fixture` creates real code and memory repositories with `main`, `super` and `ar/master` branches, then builds an external-memory series contract over both, so the route's own logic is what is under test against a fully-backed contract. `_commit_on` commits on a named branch and returns the SHA the route records; `_record` is the explicitly-typed approved-call shorthand. `RecordLandingTests` holds seven cases: the happy path setting `completed` with the `pr` label and exact commit, the nowhere-landed anti-fabrication refusal, approval and commit-argument gates, dry-run silence, idempotent repeat, and the checkpointed series never upgrading into a reclaimable integration.
+`_fixture` creates real code and memory repositories with `main`, `super` and `ar/master` branches, then builds an external-memory series contract over both (with its leaf marked `Completed` for final-recording admission under A3d), so the route's own logic is what is under test against a fully-backed contract. `_commit_on` commits on a named branch and returns the SHA the route records; `_record` is the explicitly-typed approved-call shorthand. `RecordLandingTests` pins the happy path setting `completed` with the `pr` label and exact commit, the nowhere-landed anti-fabrication refusal, approval and commit-argument gates, dry-run silence, idempotent repeat, and open checkpointed series refusing premature final promotion (`master-not-completed`) while keeping empty-commit read-only queries idempotent.
 
 ## Evidence
 
 
 ### Current Source-Inspection References
 
-- External-memory series contract over real code and memory repos [7]
+- External-memory series contract over real code and memory repos with `Completed` leaf fixture [7]
+
 - Approved-call shorthand with typed arguments [8]
 - Landed commit sets the terminal cell with the pr label [9]
 
 - Nowhere-landed commit refused, cell untouched [10]
-
-- Checkpointed series never upgraded into a reclaimable integration [11]
+- Open checkpointed series refuses non-empty `checkpoint=False` with `master-not-completed` while keeping empty-commit queries idempotent [11]

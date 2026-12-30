@@ -76,12 +76,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
             "content": "sha256:11dc123b5aea780e250e25816f2595c33acabe2cfa9800b858604e73a3abe0c0",
             "locator": {
-              "end": 722,
+              "end": 726,
               "kind": "line_range",
-              "start": 722
+              "start": 726
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -94,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f5583dd08a581786d6b82c0db4d7e2076ac3706",
+            "blob": "26b978a44610eccb768b119d244b59c16c741284",
             "content": "sha256:14a7a0e1cc6220100244fd30aea138bd522964c0f806c848ff0de89ab225474a",
             "locator": {
               "end": 309,
@@ -112,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f5583dd08a581786d6b82c0db4d7e2076ac3706",
+            "blob": "26b978a44610eccb768b119d244b59c16c741284",
             "content": "sha256:8424233502692b60fd86497878b882868fb53aa145e1d6c593f2afc4bbc08357",
             "locator": {
               "end": 240,
@@ -125,7 +125,7 @@
         },
         {
           "anchor": {
-            "blob": "4f5583dd08a581786d6b82c0db4d7e2076ac3706",
+            "blob": "26b978a44610eccb768b119d244b59c16c741284",
             "content": "sha256:acf98397d55298efdb27b76b7e3f26b054f6e5c193da5698d55efddd151ded17",
             "locator": {
               "end": 657,
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f5583dd08a581786d6b82c0db4d7e2076ac3706",
+            "blob": "26b978a44610eccb768b119d244b59c16c741284",
             "content": "sha256:0b9b6d4b1fd29ec03c9a55e9c758a9f12f17c5731aa05d3055213cc91a0f5b07",
             "locator": {
               "end": 256,

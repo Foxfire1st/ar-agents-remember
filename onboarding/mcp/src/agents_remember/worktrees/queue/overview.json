@@ -376,12 +376,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:24e12699bc99b02f9647b58f906a950093f8553c98e8668a8898b0f1b855b0bd",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:9e97649ec453841f5dfd43855058f7c55c631b474eab304174b9462bec4f5df0",
             "locator": {
-              "end": 228,
+              "end": 271,
               "kind": "line_range",
-              "start": 151
+              "start": 182
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_transaction.py"
           },
@@ -467,12 +467,12 @@
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:0dea96a726455405845cbf45a7b8569bc8b409a1790058d485bcb0685d70cc41",
             "locator": {
-              "end": 979,
+              "end": 1102,
               "kind": "line_range",
-              "start": 900
+              "start": 1023
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-        "content": "sha256:691854ebf532f96932243d0f7f49dc7f27aa159869516f5188d0519ded49a651",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
         "locator": {
           "kind": "file"
         }
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:dd6537b7671f023cfda24451c27c78d7b6a45b6abeb9dc67c4924d11fb9dab39",
+        "locator": {
+          "kind": "symbol",
+          "name": "continue_side_merge"
+        }
+      },
+      "id": "RLZ-3B2FVH",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Calls validate_adopted_side_merge when MERGE_HEAD is absent on resolution continue so manual git commit --no-verify cannot bypass validation or clear validationRefusal.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:3d76a4038e121b79f73db2cd20e5910d5cf7a7d4848f465fdae9d44d8432c833",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:6d9acb80e9fa246b2a26664452a8b1ca81fce26d91578019b2d9da128b76bab8",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:51adacb2027131fa579aafdcce7d397f57ddd50f264b97247df97d0bb7e3e4f0",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-        "content": "sha256:40fd6d48db5c42b6820b6f48019fea5fc76b152aebdfbae402fc7135175d721d",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:dd6537b7671f023cfda24451c27c78d7b6a45b6abeb9dc67c4924d11fb9dab39",
         "locator": {
           "kind": "symbol",
           "name": "continue_side_merge"
@@ -93,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:35b6dfe2162bced4641da9ad5c9fae4b5053d1e0c471c9dfec9c03018d4fcd66",
+        "locator": {
+          "kind": "symbol",
+          "name": "_existing_side_merge"
+        }
+      },
+      "id": "RLZ-MFPF65",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Calls validate_adopted_side_merge before returning an adopted completed side outcome on automatic resume.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:af6a482129ed902e37ddb6de27c933d70c5b5c3e60a3049d8963227c37f64d87",
         "locator": {
           "kind": "symbol",
@@ -111,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
         "content": "sha256:bb60decc8ca2383b68cf9e8ee9830d3402106c382e91a8868ae1463af0e7e7dc",
         "locator": {
           "kind": "symbol",
@@ -126,6 +162,24 @@
       },
       "rationale": "Applies sync_merge_commit_args to staged memory merges and rewinds HEAD, index, and sequencer files with SyncMergeCommitError if a memory hook mutates the staged tree (R8 Condition 2).",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:ce425055fa1d2a24992b722df444cbdb675c0540b225ebb8561573979c06aba1",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_adopted_side_merge"
+        }
+      },
+      "id": "RLZ-SHFG0X",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Shared committed-output validator inspecting committed parents, tracked memory.md, conflict markers/crossing debt, MIK-R22 tree validation, and code commit-check provenance before evaluating admission and raising on refusal.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -134,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:11535ae931a2c86ecf68cc4089c1760b6a1f17a12864ae4b057964394bdf3eb7",
             "locator": {
               "kind": "symbol",
@@ -150,7 +204,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:51adacb2027131fa579aafdcce7d397f57ddd50f264b97247df97d0bb7e3e4f0",
             "locator": {
               "kind": "symbol",
@@ -166,7 +220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:5d0b7fe598166a8d516a495891fcb8a52c8f98801fa5d78fd45604a292602a2a",
             "locator": {
               "kind": "symbol",
@@ -179,15 +233,14 @@
       ]
     },
     "12": {
-      "note": "`continue_side_merge` delegates a validated code-side merge to that bounded owner.",
+      "note": "`continue_side_merge` validates already-committed heads via `validate_adopted_side_merge` before adoption and delegates staged code-side commits to `commit_bounded_code_merge`.\n\nAnchor: `continue_side_merge`",
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-            "content": "sha256:40fd6d48db5c42b6820b6f48019fea5fc76b152aebdfbae402fc7135175d721d",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
             "locator": {
-              "kind": "symbol",
-              "name": "continue_side_merge"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -199,7 +252,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:bb60decc8ca2383b68cf9e8ee9830d3402106c382e91a8868ae1463af0e7e7dc",
             "locator": {
               "kind": "symbol",
@@ -211,15 +264,14 @@
       ]
     },
     "14": {
-      "note": "Non-conflicting code merges in `start_side_merge` run plain `git merge --no-edit` without a `Commit-Check-Pass` stamp, while memory merges stop `--no-commit` for staged validation and settlement.",
+      "note": "`start_side_merge` uses `_side_merge_command` (`--ff-only` vs `-c merge.ff=true --no-ff` with explicit commit or `--no-commit`) immune to user Git merge config, without a `Commit-Check-Pass` stamp on automatic code merges.\n\nAnchor: `start_side_merge`",
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-            "content": "sha256:b8e6e649d46fcc30946bc047b0462ae9397189f47658b61f76143e7224724564",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
             "locator": {
-              "kind": "symbol",
-              "name": "start_side_merge"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -231,7 +283,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:eb1fed75ae6bdd3627ae2f50b590865656ddb09e3c7080e05ebe45dd8aec1ea5",
             "locator": {
               "kind": "symbol",
@@ -247,7 +299,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:3d76a4038e121b79f73db2cd20e5910d5cf7a7d4848f465fdae9d44d8432c833",
             "locator": {
               "kind": "symbol",
@@ -263,7 +315,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:59e5621bcb2f50ca60d2eaef89cf80c645276f83ea5093578f4725f8ac04c453",
             "locator": {
               "kind": "symbol",
@@ -279,7 +331,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:0e6cf6d56529608b97be6084200c05095b9ad60ba8841fe6c95913845c7e7725",
             "locator": {
               "kind": "symbol",
@@ -295,7 +347,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:0b2d375f394beb24f307d5e12fbbdf23e88a25e56323f5ca82969204cb979de7",
             "locator": {
               "kind": "symbol",
@@ -307,15 +359,14 @@
       ]
     },
     "9": {
-      "note": "The shared merge comparison preserves diagnostics that match both sides and ambiguous framing evidence.",
+      "note": "`_merge_diff_findings` compares staged or committed merge diffs against both verified parents, preserving matching diagnostics and ambiguous framing evidence.\n\nAnchor: `_merge_diff_findings`",
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-            "content": "sha256:640d54f5d8461b73c58943a8b7bde273e0f2d43ee1fdcda4a37e3755d47ba2c2",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
             "locator": {
-              "kind": "symbol",
-              "name": "_staged_merge_findings"
+              "kind": "file"
             }
           },
           "kind": "code"

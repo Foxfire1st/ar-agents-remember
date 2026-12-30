@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
-        "content": "sha256:f0dff9c8e1941e3fa32c0dd46a1446b8119fd22cd943fec5624cd6dd9d81dd4d",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+        "content": "sha256:eb1c8598ad340b1467d8bbe5bc4d215005c767fb8253907f0d11a79b36fd442c",
         "locator": {
           "kind": "symbol",
           "name": "parked_wip_failures"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
-        "content": "sha256:f0dff9c8e1941e3fa32c0dd46a1446b8119fd22cd943fec5624cd6dd9d81dd4d",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+        "content": "sha256:eb1c8598ad340b1467d8bbe5bc4d215005c767fb8253907f0d11a79b36fd442c",
         "locator": {
           "kind": "symbol",
           "name": "parked_wip_failures"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:ead9177467d33bc0f2f62cb4653d289a22b28eb8209c2de7de9d6e6bf4439a77",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
         "locator": {
           "kind": "symbol",
@@ -111,12 +111,12 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:8c04b6e2a4e97bb802176ce3d5fb195090dda3602d9adb5dd9f2e9564bf4be00",
         "locator": {
-          "end": 453,
+          "end": 477,
           "kind": "line_range",
-          "start": 452
+          "start": 476
         }
       },
       "id": "RLZ-RQ65EE",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:9c67602676520e098b77030f0664b872540e16e96c7ee763d86d210136d00bdd",
         "locator": {
           "kind": "symbol",
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:1659b22f220a65f382a381277e8d6c34078f0f17377bb607f60c17619c023e49",
         "locator": {
           "kind": "symbol",
@@ -166,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
         "locator": {
           "kind": "symbol",
@@ -184,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:1659b22f220a65f382a381277e8d6c34078f0f17377bb607f60c17619c023e49",
         "locator": {
           "kind": "symbol",
@@ -202,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
         "content": "sha256:dfb2d5334628b408500c7a12dee63869ed34ffff6c267579ec3e148f14b5c2f1",
         "locator": {
           "kind": "symbol",
@@ -225,7 +225,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
             "content": "sha256:6d2beacdabb7c9d68f26cb758dfac5e86811f0592561eb025c05829e1b2c2cec",
             "locator": {
               "kind": "symbol",
@@ -237,15 +237,14 @@
       ]
     },
     "2": {
-      "note": "parked_wip_failures: qualified source contract.",
+      "note": "`parked_wip_failures` checks exact expected reapply content and executable file mode (`100644`/`100755`) when `core.filemode` is enabled.\n\nAnchor: `parked_wip_failures`",
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
-            "content": "sha256:f0dff9c8e1941e3fa32c0dd46a1446b8119fd22cd943fec5624cd6dd9d81dd4d",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+            "content": "sha256:fff777d5ce6fa752c144accfe949c77aa5116ca4bd0448750b7f62974d729437",
             "locator": {
-              "kind": "symbol",
-              "name": "parked_wip_failures"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -257,7 +256,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
             "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
             "locator": {
               "kind": "symbol",
@@ -273,7 +272,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
             "content": "sha256:739f328b6dd5ef2e5efab138a0caaf3153cf48df8a69116fb21020a98d26284a",
             "locator": {
               "kind": "symbol",
@@ -289,7 +288,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
             "content": "sha256:1517a804e2dee5af307d6cdc44a85031cc554d3573bc2c094d1a423948b7893f",
             "locator": {
               "kind": "symbol",
@@ -301,15 +300,14 @@
       ]
     },
     "6": {
-      "note": "cancelled_wip_restored: qualified source contract.",
+      "note": "`cancelled_wip_restored` verifies both exact content and executable file mode (`100644`/`100755`) for every parked path on cancel restoration.\n\nAnchor: `cancelled_wip_restored`",
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
-            "content": "sha256:e8b33442036281b5c90c219979674484a671631bb508b0317f555632b797559b",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+            "content": "sha256:fff777d5ce6fa752c144accfe949c77aa5116ca4bd0448750b7f62974d729437",
             "locator": {
-              "kind": "symbol",
-              "name": "cancelled_wip_restored"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -84,12 +84,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:59e5621bcb2f50ca60d2eaef89cf80c645276f83ea5093578f4725f8ac04c453",
             "locator": {
-              "end": 541,
+              "end": 778,
               "kind": "line_range",
-              "start": 521
+              "start": 758
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
           },

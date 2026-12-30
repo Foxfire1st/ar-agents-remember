@@ -142,7 +142,9 @@ Read the focused model card, then its producer and consumer references. Use the 
 
 - Measured binding status separates failure, disagreement and incomplete coverage. [17]
 
+
 - Finalization forwards supplied agent archive reports. [19]
+
 
 - The memory mutation snapshot preserves actual Git head and headTree while computing cache-excluded contentHeadTree, indexTree, candidateTree and status; removed prepared-memory reuse/output consumers are not current callers. [21]
 

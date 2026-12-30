@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:09679d2914c711e14f2e70f404cb1c97cea4010af291160b6ad138bedd0175b3",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:e2e71c6a5583f46cd16818c6ec93ee83d3c5ab5d846375c7cccc5f5a266cba39",
+        "locator": {
+          "kind": "symbol",
+          "name": "restore_reopen_sidecars"
+        }
+      },
+      "id": "RLZ-4BTD45",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Restores exact pre-reopen sidecar bytes and removes backups when series reopen publication fails (A4).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
         "locator": {
           "kind": "symbol",
@@ -93,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
-        "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:d041b3e67bda1cd71db1fff928cff92ef4d16d28f7caed26cdc1cba92a9a5b0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "archive_and_clear_reopen_sidecars"
+        }
+      },
+      "id": "RLZ-M3YQAR",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Snapshots, archives, and unlinks legacy-before-canonical post-landing-debt.json and partial-landings.json during real series reopen (A4).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:7617fcfeb188b1f19703f8820e5670588e86dafa9a0d574fc4472d4daf5728b2",
         "locator": {
           "kind": "symbol",
           "name": "post_landing_debt_for_retirement"
@@ -111,7 +147,43 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:98649ac6bf477781a70076111d62ea22e55ecbb8b5884244b671093153021931",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sidecar_matches_contract_landing"
+        }
+      },
+      "id": "RLZ-P9SWCZ",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Delegates post-landing-debt.json identity matching to landing_policy.sidecar_matches_contract_landing (A4).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:b2f153204d99a273ddff0ee1294ff9aa1959c25dff5c320f7ac76ddfefb4df0e",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_partial_landing_acknowledged"
+        }
+      },
+      "id": "RLZ-QAGKP2",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Validates stored partial-landings.json tip containment on read via partial_landing_row_acknowledges_tips (A3c).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
         "locator": {
           "kind": "symbol",
@@ -129,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:5652dce6a2a573411d978a779d1b41aace9f7fe0316b59896ee5b8c4a7436243",
         "locator": {
           "kind": "symbol",
@@ -147,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:1f4601612430ac072253357526ec29db3f866ac170fab78a491d33300cba3217",
         "locator": {
           "kind": "symbol",
@@ -165,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
         "content": "sha256:b35f0d9ff9c98424777f2fc0bb4d0fd5d6b25fbbf927eaa2f4ee80c50378349c",
         "locator": {
           "kind": "symbol",
@@ -188,7 +260,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
             "content": "sha256:1f4601612430ac072253357526ec29db3f866ac170fab78a491d33300cba3217",
             "locator": {
               "kind": "symbol",
@@ -199,7 +271,7 @@
         },
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
             "content": "sha256:5652dce6a2a573411d978a779d1b41aace9f7fe0316b59896ee5b8c4a7436243",
             "locator": {
               "kind": "symbol",
@@ -210,7 +282,7 @@
         },
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
             "content": "sha256:f57f75134ba04d2221aa0e881f54c2afb3c1707c0e12d58ffb4d1dd39fbbe6b3",
             "locator": {
               "kind": "symbol",
@@ -226,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
             "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
             "locator": {
               "kind": "symbol",
@@ -238,15 +310,14 @@
       ]
     },
     "3": {
-      "note": "`post_landing_debt_for_retirement` uses `read_contract_sidecar_with_bytes` and requires commit-pair agreement before surfacing `PostLandingDebt` and evidence bytes to retirement readiness.",
+      "note": "`post_landing_debt_for_retirement` uses `read_contract_sidecar_with_bytes` and `landing_policy` identity and fallback guards before surfacing `PostLandingDebt` and evidence bytes to retirement readiness, while reopen helpers archive, clear, and roll back prior-generation debt and partial-landing sidecars.\n\nAnchor: `post_landing_debt_for_retirement`; `archive_and_clear_reopen_sidecars`",
       "targets": [
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
-            "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:6d5482938e2f4ba320b3df4bfa59582fd6c8cce7b9d1aaba757e1b97c2a12f11",
             "locator": {
-              "kind": "symbol",
-              "name": "post_landing_debt_for_retirement"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -254,26 +325,14 @@
       ]
     },
     "4": {
-      "note": "`record_partial_landing` and `is_partial_landing_acknowledged` maintain bounded ancestor-pruned `.ar-sidecars/partial-landings.json` acknowledgements (`MAX_PARTIAL_LANDING_ACKS = 32`, legacy seeding only on canonical `ENOENT`) alongside checkpointed ancestor coverage.",
+      "note": "`record_partial_landing` and `is_partial_landing_acknowledged` maintain bounded ancestor-pruned `.ar-sidecars/partial-landings.json` acknowledgements (`MAX_PARTIAL_LANDING_ACKS = 32`, legacy seeding only on canonical `ENOENT`) and validate stored row tip containment via `partial_landing_row_acknowledges_tips`.\n\nAnchor: `record_partial_landing`; `is_partial_landing_acknowledged`",
       "targets": [
         {
           "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
-            "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:6d5482938e2f4ba320b3df4bfa59582fd6c8cce7b9d1aaba757e1b97c2a12f11",
             "locator": {
-              "kind": "symbol",
-              "name": "record_partial_landing"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
-            "content": "sha256:697e843ab2287119011eb2a55f9e53bd307721863b1b4faabfd03663d0008d49",
-            "locator": {
-              "kind": "symbol",
-              "name": "is_partial_landing_acknowledged"
+              "kind": "file"
             }
           },
           "kind": "code"

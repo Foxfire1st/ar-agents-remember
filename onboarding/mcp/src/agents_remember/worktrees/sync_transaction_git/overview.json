@@ -2,12 +2,12 @@
   "path": "mcp/src/agents_remember/worktrees/sync_transaction_git",
   "references": {
     "1": {
-      "note": "Compatibility exports preserve qualified implementation boundaries.",
+      "note": "Compatibility exports preserve qualified implementation boundaries, including `validate_adopted_side_merge`.",
       "targets": [
         {
           "anchor": {
-            "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
-            "content": "sha256:86cbb8a8a61e16ed437a24129dcb3b085836fbed93c9f6549f4cc5ca62772e6d",
+            "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+            "content": "sha256:f4cf614d9a97e32e525563d2872e34f2c5af626bba638a32a37f21b091799817",
             "locator": {
               "kind": "file"
             },
@@ -18,15 +18,14 @@
       ]
     },
     "10": {
-      "note": "The continuation delegates the code-side commit to that owner.",
+      "note": "The continuation validates already-committed merges via `validate_adopted_side_merge` and delegates staged code commits to `commit_bounded_code_merge`.\n\nAnchor: `continue_side_merge`",
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-            "content": "sha256:40fd6d48db5c42b6820b6f48019fea5fc76b152aebdfbae402fc7135175d721d",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
             "locator": {
-              "kind": "symbol",
-              "name": "continue_side_merge"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
           },
@@ -39,7 +38,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:8a16afcaa8f94522e925cf449c1df2879294f2f5afa800bb82ec74248dcd1b35",
             "locator": {
               "kind": "symbol",
@@ -51,7 +50,7 @@
         },
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:bb60decc8ca2383b68cf9e8ee9830d3402106c382e91a8868ae1463af0e7e7dc",
             "locator": {
               "kind": "symbol",
@@ -64,15 +63,14 @@
       ]
     },
     "2": {
-      "note": "Complete stash inventory is distinct from its display sample.",
+      "note": "Complete `--no-renames` stash inventory is distinct from its display sample.",
       "targets": [
         {
           "anchor": {
-            "blob": "b661a6c9bf04035c5782cae0bf7d827a96d3456b",
-            "content": "sha256:694fd038d560342382cc7d66b9678fd8e4e0e1b5c6bdfc5da66417dc165dcb02",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+            "content": "sha256:bbbbb39b879f22dc867a831e6685ce5a606dd5eadafc72b7925874ca2aed3b82",
             "locator": {
-              "kind": "symbol",
-              "name": "stashed_parked_paths"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
           },
@@ -85,7 +83,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "607a568d5c6d5500737fbc6b64acc74be1e7c6e5",
+            "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
             "content": "sha256:9760f9e90bffa86df3c9c2d10bcd85b1600ebc4c2247d661ac0658f254f9ce0f",
             "locator": {
               "kind": "symbol",
@@ -102,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2ac502f4c8e261b04d7ea2c1079845d00914c99",
+            "blob": "6a8a9963d79ff72d76edf04c1926188afda3c7c8",
             "content": "sha256:b7b96ba6ade3da19bcde3e0e460e5be1ac77d8dabda1ba183cdfc2cd4b21fc4d",
             "locator": {
               "kind": "symbol",
@@ -119,7 +117,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
             "content": "sha256:11535ae931a2c86ecf68cc4089c1760b6a1f17a12864ae4b057964394bdf3eb7",
             "locator": {
               "kind": "symbol",
@@ -132,15 +130,14 @@
       ]
     },
     "6": {
-      "note": "Successful absence from both Git holders selects mirroring; native binary patches preserve staged and unstaged state before rollback.",
+      "note": "Successful absence from both Git holders selects mirroring; native `run_git_bytes` binary patches preserve staged and unstaged state byte-for-byte before rollback.",
       "targets": [
         {
           "anchor": {
-            "blob": "b661a6c9bf04035c5782cae0bf7d827a96d3456b",
-            "content": "sha256:53c8825ec52b6721136ea620732cb9a7bc3de365dd59dbd6771bb02db4a80842",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+            "content": "sha256:bbbbb39b879f22dc867a831e6685ce5a606dd5eadafc72b7925874ca2aed3b82",
             "locator": {
-              "kind": "symbol",
-              "name": "_is_untracked"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
           },
@@ -148,11 +145,10 @@
         },
         {
           "anchor": {
-            "blob": "b2ac502f4c8e261b04d7ea2c1079845d00914c99",
-            "content": "sha256:5bb0ed5b3d496d15c7b339d0f8388f0571883d6b2c43997235225bd28ae25502",
+            "blob": "6a8a9963d79ff72d76edf04c1926188afda3c7c8",
+            "content": "sha256:33c189934808c1f8454d96f664509bc0548e78418eabb29b2bb9647f03a83bc3",
             "locator": {
-              "kind": "symbol",
-              "name": "_save_unproven_side"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py"
           },
@@ -161,15 +157,14 @@
       ]
     },
     "8": {
-      "note": "The shared staged comparison intersects path and diagnostic across the two pinned parents.",
+      "note": "`_merge_diff_findings` intersects path and diagnostic across the two pinned parents for staged or committed merges.\n\nAnchor: `_merge_diff_findings`",
       "targets": [
         {
           "anchor": {
-            "blob": "471a9f76e99d8340a77bafcb0863d7a9d9768548",
-            "content": "sha256:640d54f5d8461b73c58943a8b7bde273e0f2d43ee1fdcda4a37e3755d47ba2c2",
+            "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+            "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
             "locator": {
-              "kind": "symbol",
-              "name": "_staged_merge_findings"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
           },
@@ -182,7 +177,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:5d0b7fe598166a8d516a495891fcb8a52c8f98801fa5d78fd45604a292602a2a",
             "locator": {
               "kind": "symbol",

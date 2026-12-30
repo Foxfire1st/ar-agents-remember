@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
-        "content": "sha256:bbf5b49ae71ddc0ecf90b185b442cde47c15141c8da3cb8cd37a528f876b281d",
+        "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+        "content": "sha256:882e35fb9a534764d7197f913d1b4c31b0b4cc875cf7384b78daae5febdb5514",
         "locator": {
           "kind": "symbol",
           "name": "test_a_hand_merge_refuses_through_the_public_recorded_route"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
+        "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
         "content": "sha256:96b3761ce6d86a502a048db5a17f12d4acf6d9525608bca31a5718fc4a938069",
         "locator": {
           "kind": "symbol",
@@ -39,16 +39,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Recorded-master dispatch reaches the chain refusal for the actual foreign commit.\n\nAnchor: `` `test_a_foreign_commit_refuses_through_the_public_recorded_route` ``",
+      "note": "Recorded-master dispatch reaches the chain refusal for the actual foreign commit.",
       "targets": [
         {
           "anchor": {
-            "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
-            "content": "sha256:a4ec0bf50f90ddfc18aee71ad5bc13b2a92a10d76c1df597b37f2ff517b3740d",
+            "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+            "content": "sha256:ca8f6874a4c6c7d099088125c60f75f2b272ec729d9723d49a5ce3ef31b459e6",
             "locator": {
-              "end": 320,
-              "kind": "line_range",
-              "start": 294
+              "kind": "symbol",
+              "name": "test_a_foreign_commit_refuses_through_the_public_recorded_route"
             }
           },
           "kind": "test"
@@ -60,12 +59,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
+            "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
             "content": "sha256:67381ae22f66161c79ed036c96f6a6e665337a23cf9a8104a4ab900d36ffe371",
             "locator": {
-              "end": 539,
+              "end": 542,
               "kind": "line_range",
-              "start": 510
+              "start": 513
             }
           },
           "kind": "test"
@@ -77,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
+            "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
             "content": "sha256:96b3761ce6d86a502a048db5a17f12d4acf6d9525608bca31a5718fc4a938069",
             "locator": {
               "kind": "symbol",
@@ -89,12 +88,12 @@
       ]
     },
     "4": {
-      "note": "Original offending-commit identity pins remain on the staying public route calls. Complete world snapshots add refusal-footprint preservation; they are not a new executed rollback result.\n\nAnchor: `n/a` (whole-file witness; or `` `_snapshot` ``)",
+      "note": "Original offending-commit identity pins remain on the staying public route calls. Complete world snapshots add refusal-footprint preservation; they are not a new executed rollback result.",
       "targets": [
         {
           "anchor": {
-            "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
-            "content": "sha256:4c8d0c57570d602487f5ceec657cc6dd2a28a08c55e24a3b1f7cd550d891369b",
+            "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+            "content": "sha256:abb69afe3b5656b39cb53c183f50f2c55bde6e002e493cd9c28065702d5b0585",
             "locator": {
               "kind": "file"
             }

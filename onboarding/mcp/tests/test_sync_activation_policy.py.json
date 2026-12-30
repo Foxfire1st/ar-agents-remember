@@ -1,0 +1,108 @@
+{
+  "path": "mcp/tests/test_sync_activation_policy.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+        "content": "sha256:135210e8ed4caf048a04874aac0b1213c143a7f4d009f8a29ccf4ca21a4dda45",
+        "locator": {
+          "kind": "symbol",
+          "name": "SyncActivationPolicyAdoptedMergeTests.test_adopted_merge_admission_exhaustive"
+        }
+      },
+      "facet": "Exhaustively proves evaluate_adopted_merge_admission refusal precedence and that can_clear_validation_refusal holds iff side is memory and admission is ADMIT_COMPLETED.",
+      "id": "PRF-52QM0M",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+        "content": "sha256:6bd91722f734bc4187cfd3290e090fa4664c4ab7da0b4a6ca76a3076f413e4ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "SyncActivationPolicyIncompleteSummaryTests.test_incomplete_series_summary_exhaustive"
+        }
+      },
+      "facet": "Exhaustively proves classify_incomplete_series_lag and format_incomplete_series_summary across all lag and repository-default combinations.",
+      "id": "PRF-H25H6Y",
+      "invariant": "INV-3KMSVR",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+        "leaf": "261230-GIT-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+        "content": "sha256:ed180f47d06c13c70c4828c28e4c77b3edd395eeeccc91a50f0b32ceb43176a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "SyncActivationPolicyCancelReleaseTests.test_series_cancel_release_exhaustive"
+        }
+      },
+      "facet": "Exhaustively verifies evaluate_series_cancel_release releases reconciling -> vacant iff exact owner, admitted result state, and all four safety guards hold.",
+      "id": "PRF-JZ3S1F",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`SyncActivationPolicyCancelReleaseTests` exhaustively sweeps `evaluate_series_cancel_release` over the full finite observation space.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+            "content": "sha256:108a1ec159fe38a6f0a70f52186e3ea874c68da3432ceb6652e65f8338d93f1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "SyncActivationPolicyCancelReleaseTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`SyncActivationPolicyAdoptedMergeTests` exhaustively sweeps `evaluate_adopted_merge_admission` and `can_clear_validation_refusal` across all sides, plans, and guard flags.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+            "content": "sha256:15e1471f3f64afd17c883409bc9f970cbb06eabe6350b2def05bcd72f11d36e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "SyncActivationPolicyAdoptedMergeTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`SyncActivationPolicyIncompleteSummaryTests` exhaustively verifies lag classification, summary rendering, and string coercion helpers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29808fff92fb2c51cbe73a25aa933a44f1c7e930",
+            "content": "sha256:62419a39565290324cd476c87dbaa0fd39dad33705537528c3f4e4993136a3db",
+            "locator": {
+              "kind": "symbol",
+              "name": "SyncActivationPolicyIncompleteSummaryTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

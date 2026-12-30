@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-        "content": "sha256:6c6aec573c4ff9721f7e01774ce1209e1d193bc8d4937fa129b571abdd959a1b",
+        "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+        "content": "sha256:19735057ee3ff383c07fcde7d7253a0f0119517ebc7d1b3ce6265594f8bc7231",
         "locator": {
           "kind": "symbol",
           "name": "_readiness"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+        "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
         "content": "sha256:5da92fb48d671caaa4fe5c767a4069b245373302dc1ba7710c5ce6e55df46734",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-        "content": "sha256:8fd67c397445441c28b3ce4a4fc39c661594807fb95f040d3ac3fb14f141eadd",
+        "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+        "content": "sha256:adeaf5111fc383b6daa1a86baef475c349ea104b3cac8532eb1eae1288c4483f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_landed_code_target"
+        }
+      },
+      "id": "RLZ-7WM7XR",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R03-C4cd-unrecorded-carryover",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Aligns finalize readiness and reported targetBranch with matched_landing_target_branch for bypass-to-main sprint PR landings.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+        "content": "sha256:1ae11880ebfa0a16083fd01066845758aff5f5aa913145977dc2c000ad3f73c5",
         "locator": {
           "kind": "file"
         }
@@ -57,12 +75,12 @@
   ],
   "references": {
     "1": {
-      "note": "Final result releases exact terminal selection before root task archival, reports retryable release failure, and carries the review-artifact archive hook's report on an archived (or would-archive) root task (MIK-R25).",
+      "note": "Final result releases exact terminal selection before root task archival, reports retryable release failure, reports the truthful matched landing `targetBranch`, and carries the review-artifact archive hook's report on an archived (or would-archive) root task (MIK-R25).",
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:c7fa554ad00bd52e24cd21defb7531dc7805736f0f38e054b0fa9eb2f36e1da0",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:de65700cc1dd60925e89f9210420cd3f705a26a3540a7ab578cbe34e7fae7de5",
             "locator": {
               "kind": "symbol",
               "name": "_finalized_result"
@@ -219,12 +237,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:52b5c0761eb8d202bf1a85e9e7aee1041bb145fcefaa0de93e0be6ea0a9c9664",
             "locator": {
-              "end": 140,
+              "end": 143,
               "kind": "line_range",
-              "start": 47
+              "start": 50
             }
           },
           "kind": "code"
@@ -236,8 +254,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:c7fa554ad00bd52e24cd21defb7531dc7805736f0f38e054b0fa9eb2f36e1da0",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:de65700cc1dd60925e89f9210420cd3f705a26a3540a7ab578cbe34e7fae7de5",
             "locator": {
               "kind": "symbol",
               "name": "_finalized_result"
@@ -268,7 +286,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:a49a9c54c5362e6d72020b6b913bbb89e032b6b1b422a3b457811dfe1887d4dc",
             "locator": {
               "kind": "symbol",
@@ -297,12 +315,12 @@
       ]
     },
     "21": {
-      "note": "`_readiness` routes PR-landed standalone masters (`is_pr_landed_standalone_candidate` and non-`None` `standalone_master_status`) through `pr_landed_standalone_blockers` while keeping closeout readiness checks for all other contracts.",
+      "note": "`_readiness` routes PR-landed standalone masters (`is_pr_landed_standalone_candidate` and non-`None` `standalone_master_status`) through `pr_landed_standalone_blockers` while keeping closeout readiness checks (using qualified `_landed_code_target` with PR repository-default fallback) for all other contracts.",
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:6c6aec573c4ff9721f7e01774ce1209e1d193bc8d4937fa129b571abdd959a1b",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:19735057ee3ff383c07fcde7d7253a0f0119517ebc7d1b3ce6265594f8bc7231",
             "locator": {
               "kind": "symbol",
               "name": "_readiness"
@@ -352,7 +370,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:5da92fb48d671caaa4fe5c767a4069b245373302dc1ba7710c5ce6e55df46734",
             "locator": {
               "kind": "symbol",
@@ -399,12 +417,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:c773772c477e0a2152a0edb5e62dff7715402b045b5c6b15b82d3f173b053fdd",
             "locator": {
-              "end": 194,
+              "end": 294,
               "kind": "line_range",
-              "start": 194
+              "start": 294
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -417,12 +435,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:7ae935e29050f5f7f886d27b0ffe1b833167f4d5286c20a8d8683cc7a2725f63",
             "locator": {
-              "end": 242,
+              "end": 362,
               "kind": "line_range",
-              "start": 242
+              "start": 362
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "af125894f1a5f6b2ecdd383a0de832c2df7e2f12",
-    "commit": "8ac60481b905326c618512a82dd8c5055fee8c0c",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "docs/reference/repository-certification-profile.md schema, canonical form, and digest documentation remains accurate after refreshing mcp/certification-profile-v1.json v3.8.2 lockDigest and profileDigest values and mcp/pyproject.toml version.",
-    "task": "261112-BUG-L114",
+    "statement": "docs/reference/repository-certification-profile.md remains accurate after refreshing mcp/certification-profile-v1.json lockDigest, configurationDigest, and profileDigest values alongside the v3.8.3 bump in mcp/pyproject.toml.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+      "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-29T20:20:06+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L114",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122919-0002-4000-8000-261112000114",
-    "task": "261112-BUG"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

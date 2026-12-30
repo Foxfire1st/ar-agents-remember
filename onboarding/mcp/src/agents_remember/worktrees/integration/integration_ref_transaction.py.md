@@ -20,7 +20,7 @@ Prepare and publish exact code/memory ref moves with expected-old compare-and-sw
 
 `require_integrated_memory_ancestry` checks the accepted code object exists and the accepted memory output descends from the exact memory source. It does not parse a ledger, inspect rows, compare headers, or require a trailer mapping for the selected code commit.
 
-Publication CASes code first and memory second. If memory loses a race, code may already be landed; the error retains expected before/intended pair facts and preserves the competing memory ref. There is no hard-reset rollback that can clobber it. Owned checkout refresh requires the named ref at the accepted new tip and permits only old or already-new substantive trees/indexes. On the memory side it excludes root `memory.md`, discarding only that derived path's local state when native checkout needs it.
+Publication CASes code first (`_execute_cas` over `_compare_and_swap_ref`, preserving Git refusal stderr via internal `_RefUpdateFailure`), immediately refreshes any owned code checkout via `_try_refresh_code_checkout` (deferring only unrelated-change or untracked-file errors and re-raising any other failure before memory moves), and then CASes memory second. If memory loses a race or is refused by Git, code stays landed with no reverse-CAS or hard-reset rollback; `IntegrationRefRace` attaches `IntegrationCasRecoveryFacts` from `classify_integration_cas_failure` and builds its structured operator payload via `command_payload` (`integration-ref-race` on `ref-moved`, `integration-ref-update-refused` with verbatim stderr on `git-refusal`, carrying `codeRefLanded`, `codeCheckoutRefreshed`, `failureKind`, and `gitError`). Ancestry checks in `prepare_integration_ref_move` and `require_integrated_memory_ancestry` use fail-closed `require_ancestor`. Owned checkout refresh (`refresh_owned_checkout`) requires the named ref at the accepted new tip, fails closed on `ls-files` errors and on `diff --quiet` errors via `_diff_quiet_matches`, and permits only old or already-new substantive trees/indexes; on the memory side it excludes root `memory.md`, discarding only that derived path's local state when native checkout needs it.
 
 ### Conventions
 
@@ -56,12 +56,13 @@ These current source spans identify the implementation owners and the specific a
 
 
 
-- Preparation validates accepted output and source/checkout state. Anchor: `prepare_integration_ref_move` [2]
+- Preparation validates accepted output and source/checkout state with fail-closed `require_ancestor`. [2]
 
 
 
-- Ordered expected-old CAS retains a torn pair on a memory race. [3]
-- Owned checkout refresh excludes only memory cache state. [4]
+- Ordered expected-old CAS refreshes owned code checkout right after code CAS before attempting memory CAS, retains the published code ref on memory failure with no reverse-CAS, and attaches structured `IntegrationCasRecoveryFacts` to `IntegrationRefRace`. [3]
+
+- Owned checkout refresh excludes only memory cache state and fails closed on `ls-files` and `diff --quiet` errors via `_diff_quiet_matches`. [4]
 
 - Real Git regression for cache independence and competing memory CAS. [5]
 

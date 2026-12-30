@@ -1,0 +1,272 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:2d42675f77a428a145b926c72f5443e234ef15a1c28f5694e08e863dbcd36fb6",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_checkpoint_guidance"
+        }
+      },
+      "id": "RLZ-2DA2Z1",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure guidance router sending advancing post-checkpoint closeouts to integration-pending while keeping checkpointed status (A2).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:c749d1cdc89e9680e01f9aec335fc238d1a18b9a718e8a470eab1b00ea4c0115",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_partial_landing_tip"
+        }
+      },
+      "id": "RLZ-631485",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure write-side tip containment policy stamping live work-branch tips only when contained in landed_commit (A3c).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:65f72f5288b1e27986fe6713fc12e055a5499ef965ec26956897619c4fecb3c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_stale_entries_action"
+        }
+      },
+      "id": "RLZ-CVPPQ3",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure stale_entries policy ensuring clean repeat checkpoints and clean final landings clear stale_entries to () (A4).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:0646e0476643c5350200195d39a452615834f041c322267cf3d1b5b488919f27",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_judged_master_code"
+        }
+      },
+      "id": "RLZ-KRA4Z9",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure zero-IO policy selecting judged master code (incoming on checkpoint, never prior checkpoint or stale closeout across any status).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:606d2fb92c5058adde4464599b5db28f8f86c145fb37223bc53f4934a3eac628",
+        "locator": {
+          "kind": "symbol",
+          "name": "partial_landing_row_acknowledges_tips"
+        }
+      },
+      "id": "RLZ-QN80F1",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure read-side partial-landing tip containment validator rejecting poisoned uncontained tips (A3c).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:c73287d2305cd6a79fbf09601120b956e595b26f897854055ea2e25ff3a570fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_abandon_guard"
+        }
+      },
+      "id": "RLZ-RH3G4P",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure unconditional abandon guard refusing landed series and completed leaves regardless of force or task status (A5).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:57a305b4b32788f68329efe450a91cc4cbd6c4d8975fa1db67b8d1a6b53fb5ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "sidecar_matches_contract_landing"
+        }
+      },
+      "id": "RLZ-SCE33J",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Returns False whenever integrated_code_commit is empty or integration_status is not completed so reopened/unlanded contracts never match stale debt sidecars (A4).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:893b945b0632dceca44296c30716955b603826082651b092469166e392431ca0",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_checkpoint_record_transition"
+        }
+      },
+      "id": "RLZ-V66GE8",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Pure zero-IO transition guard enforcing A3b per-leg monotonicity, A3d/A3e open-master final refusals, and idempotent empty/same-pair replays.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`select_judged_master_code` enforces incoming-landed judging on checkpoints and unconditional strict-past closeout currency across every integration status.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:0646e0476643c5350200195d39a452615834f041c322267cf3d1b5b488919f27",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_judged_master_code"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:386e7b79b6fa6ac13dea330af958ae78a36e3e2cdd1797aab82a7cf0d7e1bf3d",
+            "locator": {
+              "end": 226,
+              "kind": "line_range",
+              "start": 194
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`evaluate_checkpoint_record_transition` and `master_can_record_final` enforce per-leg monotonicity, open-master final refusals (A3d/A3e), and idempotent empty/same-pair replays.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:893b945b0632dceca44296c30716955b603826082651b092469166e392431ca0",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_checkpoint_record_transition"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:89c2f78468c3cbe0a9b9a3a514a0c41f9c0e901865fce402cc63160a9e3354b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "master_can_record_final"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`select_partial_landing_tip` and `partial_landing_row_acknowledges_tips` enforce write-side and read-side partial-landing tip containment (A3c).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:c749d1cdc89e9680e01f9aec335fc238d1a18b9a718e8a470eab1b00ea4c0115",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_partial_landing_tip"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:606d2fb92c5058adde4464599b5db28f8f86c145fb37223bc53f4934a3eac628",
+            "locator": {
+              "kind": "symbol",
+              "name": "partial_landing_row_acknowledges_tips"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`evaluate_abandon_guard`, `evaluate_checkpoint_guidance`, `select_carryover_commit_source`, `evaluate_stale_entries_action`, `sidecar_matches_contract_landing`, and `retirement_allows_contract_stale_entries_fallback` enforce A2, A4, and A5 policy boundaries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:c73287d2305cd6a79fbf09601120b956e595b26f897854055ea2e25ff3a570fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_abandon_guard"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:2d42675f77a428a145b926c72f5443e234ef15a1c28f5694e08e863dbcd36fb6",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_checkpoint_guidance"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:57a305b4b32788f68329efe450a91cc4cbd6c4d8975fa1db67b8d1a6b53fb5ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_matches_contract_landing"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

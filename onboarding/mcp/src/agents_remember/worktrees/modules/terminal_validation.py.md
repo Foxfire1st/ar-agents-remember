@@ -156,7 +156,7 @@ This module defines the top-level symbols cited below; each row points at the ex
 
 
 
-- Defines the function `_cleanup_branch_preflight`. [16]
+- Defines the function `_cleanup_branch_preflight`, passing `local_branch_ref(target.branch)` into `_kept_line_branch_proof` so colliding tags cannot spoof cleanup merge proof. [16]
 
 
 

@@ -196,7 +196,10 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - Current preflight checks model fields rather than distribution versions [46]
 - Source comparison precedes ordered publication/invalidation/rebuild with reported projection failures [47]
 
+
 - Shared reopen reset owns typed cleanup and frozen-landing removal [48]
+
+
 
 - Exact membership applies scoped unreadability and alias ambiguity refusals [49]
 - Immutable graph admission compares canonical bytes and refuses over-budget population [50]

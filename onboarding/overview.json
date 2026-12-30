@@ -290,12 +290,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
             "locator": {
-              "end": 94,
+              "end": 95,
               "kind": "line_range",
-              "start": 58
+              "start": 59
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },
@@ -1587,7 +1587,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -1899,7 +1899,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -4913,7 +4913,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:5d0b7fe598166a8d516a495891fcb8a52c8f98801fa5d78fd45604a292602a2a",
             "locator": {
               "kind": "symbol",
@@ -5012,7 +5012,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
             "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
             "locator": {
               "end": 11,
@@ -5297,8 +5297,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:ef564c710b907427001e9603a40253491e4142e02a3a221ae967282adf1b550c",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:bd5d1437f0f5cf9090bb538b920161fd4daaa31e974eef9ce887388f72f3b1f3",
             "locator": {
               "kind": "symbol",
               "name": "require_integrated_memory_ancestry"
@@ -5332,7 +5332,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -5889,12 +5889,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:1de87e10c1c92b8b3716abb5bac549dcdac11dc0d46a195e17f3db7e5f94ff0a",
             "locator": {
-              "end": 822,
+              "end": 826,
               "kind": "line_range",
-              "start": 808
+              "start": 812
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

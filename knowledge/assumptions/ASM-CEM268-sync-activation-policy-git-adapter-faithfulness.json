@@ -1,0 +1,127 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:14aa3e7e169671cbf493c114e4da84a59479f0928fe32f40059d0081f311ac41",
+      "reason": "Verified on the candidate: _orphaned_park_stashes returns [] only for side.temporary and raises SyncGitProofError on a missing permanent checkout or failed stash listing; _series_cancel_safety_facts reads active transaction, pinned authority refs, orphaned stashes and active-phase conflicts from live state; exact_created_head enforces plan-strict parents; _observe_committed_memory_merge checks tracked memory.md, conflict/crossing markers and memory_commit_refusal; verify_committed_code_merge_check checks Commit-Check-Pass tree provenance or replays run_landing_commit_check in a detached scratch worktree reset to preSyncHead.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123002-f7b0-4000-8002-261230000002/role-launch/261230-GIT-L2-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:14aa3e7e169671cbf493c114e4da84a59479f0928fe32f40059d0081f311ac41",
+      "candidateRef": "code-tree:94baaf6944d0f64e2909b809081dd9ae331bf08b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      },
+      "role": "worker",
+      "summary": "Git and store adapters populate SeriesCancelReleaseObservation, AdoptedMergeObservation, and IncompleteSeriesObservation truthfully from live repository, contract, and journal state, failing closed on missing permanent leaf checkouts, unreadable park stashes, mismatched merge parents, tracked memory.md, conflict or crossing markers, and unverified runnable-hook code commits.",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "basis": "_orphaned_park_stashes returns an empty list only when side.temporary is true and raises SyncGitProofError on missing permanent checkouts or failed git stash list; _series_cancel_safety_facts reads active transactions, pinned authority refs, orphaned stashes, and active-phase conflicts directly from the contract and repositories; exact_created_head enforces plan-strict parent shape (commit == sourceCommit for fast-forward, [preSyncHead, sourceCommit] for merge); _observe_committed_memory_merge checks tracked memory.md, conflict/crossing markers, and memory_commit_refusal; verify_committed_code_merge_check verifies exact Commit-Check-Pass tree provenance or replays run_landing_commit_check in a detached scratch worktree reset to preSyncHead; verified by real-Git tests in test_sync_series_cancel_and_adopted_validation.py.",
+  "id": "ASM-CEM268",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "FAM-1SEJYW"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-T46B5W"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0YBX5E"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-RMEPCX"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+        "content": "sha256:f34e8295692fae46798b5abb21d206f00c443491f97f3120e1c004929149d50a",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+        "content": "sha256:46095cf646fd90d10ddcdbe048b6c98714a245057ef1c4db0d90d913779ea3f3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
+        "content": "sha256:b3f3ab183f85f9097770e1ffc448f5ee943073fb441f8a73054e91ab1ba54b35",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_code_merge_commit.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+        "content": "sha256:e3a38505e6d1c21334b1271443558a36cc75dc829dea8010f30896d4a50c9a08",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "asm-b2-git-adapter-observation-faithfulness",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "proposition": "Git and store adapters populate SeriesCancelReleaseObservation, AdoptedMergeObservation, and IncompleteSeriesObservation truthfully from live repository, contract, and journal state, failing closed on missing permanent leaf checkouts, unreadable park stashes, mismatched merge parents, tracked memory.md, conflict or crossing markers, and unverified runnable-hook code commits.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

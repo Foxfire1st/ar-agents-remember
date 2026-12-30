@@ -578,12 +578,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:7e625df731f57d98f2f21af26ce84c82a1622f1e46e28db0c90f326010b525db",
             "locator": {
-              "end": 322,
+              "end": 437,
               "kind": "line_range",
-              "start": 271
+              "start": 386
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -591,12 +591,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 401,
+              "end": 524,
               "kind": "line_range",
-              "start": 359
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -609,12 +609,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
             "content": "sha256:59e0e1653d5a589fe09a0646e0ece6d41f34bb59394ec582e7af93d79916c9f6",
             "locator": {
-              "end": 765,
+              "end": 769,
               "kind": "line_range",
-              "start": 765
+              "start": 769
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -791,12 +791,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:c8d5b3f1af5cfecddc5f379e3b0a88962b9e5b4cc585010519455d97b599c56b",
             "locator": {
-              "end": 417,
+              "end": 540,
               "kind": "line_range",
-              "start": 359
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -809,11 +809,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -826,12 +825,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 401,
+              "end": 524,
               "kind": "line_range",
-              "start": 359
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -856,11 +855,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

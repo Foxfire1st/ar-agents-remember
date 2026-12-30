@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
+        "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+        "content": "sha256:4f98a72c5f571f19c38a499a675c5e183691967917fd85a0e42b1484cc8f1eba",
+        "locator": {
+          "kind": "symbol",
+          "name": "terminal_state_refusal"
+        }
+      },
+      "id": "RLZ-33TM8Y",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Maps landed-leaf abandon refusals to structured blocked code abandon-landed-leaf matching abandon-landed-master (A5).",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
         "content": "sha256:fe24acdcbc3d7b6f961e61e838b9d326e7f823d43c049d5cb28395e8397a9e38",
         "locator": {
           "kind": "symbol",
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
             "content": "sha256:fe24acdcbc3d7b6f961e61e838b9d326e7f823d43c049d5cb28395e8397a9e38",
             "locator": {
               "kind": "symbol",
@@ -38,12 +56,12 @@
       ]
     },
     "2": {
-      "note": "Terminal conversion is a recognized-message mapping with an unrecognized fallback.\n\nAnchor: file",
+      "note": "Terminal conversion is a recognized-message mapping (including `abandon-landed-master` and `abandon-landed-leaf`) with an unrecognized fallback.",
       "targets": [
         {
           "anchor": {
-            "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
-            "content": "sha256:a49a4237cdeb6eff57c31f82e24039262877db702383a8a2142ddd20c1b02cf3",
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+            "content": "sha256:9dd7c6c04e8bf88574414b6cf3a19f2c3714cb9bd45d096f64d198daa24f1c1b",
             "locator": {
               "kind": "file"
             }
@@ -53,12 +71,12 @@
       ]
     },
     "3": {
-      "note": "Shared blocker sentences preserve producer fields and add the dirty/unmerged force wording without changing a caller.\n\nAnchor: file",
+      "note": "Shared blocker sentences preserve producer fields and add the dirty/unmerged force wording without changing a caller.",
       "targets": [
         {
           "anchor": {
-            "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
-            "content": "sha256:a49a4237cdeb6eff57c31f82e24039262877db702383a8a2142ddd20c1b02cf3",
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+            "content": "sha256:9dd7c6c04e8bf88574414b6cf3a19f2c3714cb9bd45d096f64d198daa24f1c1b",
             "locator": {
               "kind": "file"
             }
@@ -102,7 +120,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
             "content": "sha256:ed3f2cfef354c09e5aee7cb887f1761d3c183a1cfb1a65edf1c18e8da7aa7e85",
             "locator": {
               "kind": "symbol",
@@ -118,12 +136,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32f9063f2f5f2ad956abbf23675ccb16e4e89590",
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
             "content": "sha256:eb1aa9739995533c5dce23d7d617fdafa517dfff63a7c97339d1b35d7391394c",
             "locator": {
-              "end": 319,
+              "end": 324,
               "kind": "line_range",
-              "start": 311
+              "start": 316
             }
           },
           "kind": "code"

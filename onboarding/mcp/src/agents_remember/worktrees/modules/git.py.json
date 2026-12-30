@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:103e227873dd44c7a39e41d3501ffd4894d3bf88901ee6f9c4003e40c0290f60",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-        "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+        "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:8dd6441d3b115c68f9b1289f703a029d9723e42576feaea6304deca280f2fb59",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,43 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+        "content": "sha256:a33024159e5a421ee9fa210ba0a5dae36fbc7b5dd798708162e83b7e05ff22ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "_status_args"
+        }
+      },
+      "id": "RLZ-GRZPNV",
+      "invariant": "INV-B10MZH",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4b",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Always appends --untracked-files=all to porcelain status queries while keeping exclude_paths pathspecs intact.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+        "content": "sha256:926f65d77f2f864109c05f63a2c698086f27587c600f707b6b6a4472bafd8bf2",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_branch_exists"
+        }
+      },
+      "id": "RLZ-HA4WQ6",
+      "invariant": "INV-TEBBRT",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4a",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Distinguishes clean absent-ref exit code 1 with empty stderr from rc-128 or stderr-bearing repository failures, raising RuntimeError on unreadable repos.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
         "locator": {
           "kind": "symbol",
@@ -165,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:103e227873dd44c7a39e41d3501ffd4894d3bf88901ee6f9c4003e40c0290f60",
         "locator": {
           "kind": "symbol",
@@ -183,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
         "locator": {
           "kind": "symbol",
@@ -201,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:4db92bb6277ae2bbf7288903a7351835ee366648856b722649ca901233ad400f",
         "locator": {
           "kind": "symbol",
@@ -219,7 +255,25 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+        "content": "sha256:59f5899a186e5efe6e85e444165637c580ca276eaf1529104e089345610b0e08",
+        "locator": {
+          "kind": "symbol",
+          "name": "delete_local_branch_at_oid"
+        }
+      },
+      "id": "RLZ-SS0SWT",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Distinguishes already-absent, concurrently moved, and Git refusal outcomes on OID-bound local branch deletion without mislabeling refusals as movement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b97684cc2ac76c4fccebf4b9798b3174f988a5b6ff37fa0aa659ddeafa089b67",
         "locator": {
           "kind": "symbol",
@@ -237,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
         "locator": {
           "kind": "symbol",
@@ -255,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
         "locator": {
           "kind": "symbol",
@@ -273,7 +327,7 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
         "locator": {
           "kind": "symbol",
@@ -291,7 +345,25 @@
     },
     {
       "anchor": {
-        "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+        "content": "sha256:fc7ba7db6add8ca3bd8492a7307cc86704ddc3b1966569bbacf0cd52ed4b1460",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_worktree"
+        }
+      },
+      "id": "RLZ-Y8345C",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Checks branch existence fail-closed with require_branch_exists and qualifies source_branch via local_branch_ref in git worktree add -b while preserving bare branch names for existing-branch worktree checkout.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
         "content": "sha256:b97684cc2ac76c4fccebf4b9798b3174f988a5b6ff37fa0aa659ddeafa089b67",
         "locator": {
           "kind": "symbol",
@@ -310,25 +382,25 @@
   ],
   "references": {
     "10": {
-      "note": "`worktree_candidate_tree` implements the retained boundary described above.\n\nAnchor: `worktree_candidate_tree`",
+      "note": "`worktree_candidate_tree` implements the retained boundary described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "worktree_candidate_tree"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
-              "kind": "symbol",
-              "name": "worktree_candidate_tree"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -340,7 +412,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:b97684cc2ac76c4fccebf4b9798b3174f988a5b6ff37fa0aa659ddeafa089b67",
             "locator": {
               "kind": "symbol",
@@ -352,25 +424,25 @@
       ]
     },
     "12": {
-      "note": "`publish_tree_commit` implements the retained boundary described above.\n\nAnchor: `publish_tree_commit`",
+      "note": "`publish_tree_commit` implements the retained boundary described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "publish_tree_commit"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:a5c1ee4adf4c1c93f7e11dc1cf2c29ffdc506405cc4c3272db2c584f0f8c04a6",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
-              "kind": "symbol",
-              "name": "publish_tree_commit"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -382,7 +454,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:b1bff66ce31f00a3e25ff2e50d3c6a4f3d2ace0229322eb2bf102aca69cfe16f",
             "locator": {
               "kind": "symbol",
@@ -398,7 +470,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:103e227873dd44c7a39e41d3501ffd4894d3bf88901ee6f9c4003e40c0290f60",
             "locator": {
               "kind": "symbol",
@@ -410,25 +482,25 @@
       ]
     },
     "15": {
-      "note": "Staging writes a private index file when asked; otherwise the worktree's own index.\n\nAnchor: `stage_worktree_content`",
+      "note": "Staging writes a private index file when asked; otherwise the worktree's own index.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:f3289bb535ddc8dac5e1c007bfbee06aeb8a0fda33591b76a15080ad8550e442",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "stage_worktree_content"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:f3289bb535ddc8dac5e1c007bfbee06aeb8a0fda33591b76a15080ad8550e442",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
-              "kind": "symbol",
-              "name": "stage_worktree_content"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -440,7 +512,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:5777bc0b0c3621a8045a8da3a987b5244a609c00b57b01cd3ceffa06cc74901a",
             "locator": {
               "kind": "symbol",
@@ -452,25 +524,25 @@
       ]
     },
     "20": {
-      "note": "Candidate trees use private indices and exact derived-path exclusions.\n\nAnchor: `worktree_candidate_tree`",
+      "note": "Candidate trees use private indices and exact derived-path exclusions.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "worktree_candidate_tree"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
-              "kind": "symbol",
-              "name": "worktree_candidate_tree"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -499,7 +571,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:b97684cc2ac76c4fccebf4b9798b3174f988a5b6ff37fa0aa659ddeafa089b67",
             "locator": {
               "kind": "symbol",
@@ -515,20 +587,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:bd0cfb45af719e50c0af82bc21deb1cf32751ffe7543dffd0e6d693878866898",
             "locator": {
-              "end": 200,
+              "end": 320,
               "kind": "line_range",
-              "start": 160
+              "start": 280
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
             "locator": {
               "kind": "file"
             }
@@ -538,32 +610,11 @@
       ]
     },
     "25": {
-      "note": "Capture orchestration delegates private-copy materialization and exclusion pathspecs to their actual owner.\n\nAnchor: `worktree_candidate_tree` `_tree_from_index_copy` `_add_all_args`",
+      "note": "Capture orchestration delegates private-copy materialization and exclusion pathspecs to their actual owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f53c952d51eb1b83c2d97993768dbc0809cc6ea",
-            "content": "sha256:0a06f9c025ff6aa48b239ca0893bc992df4b397782bb8e5930acf3f69bed7c7b",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/capture_index.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
             "locator": {
               "kind": "symbol",
@@ -591,6 +642,40 @@
             "locator": {
               "kind": "symbol",
               "name": "_add_all_args"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/capture_index.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f53c952d51eb1b83c2d97993768dbc0809cc6ea",
+            "content": "sha256:177e2a0820336d53cc8b5d28907289b7e0a66a6e7f4fc0563f5c42ec8d843f81",
+            "locator": {
+              "end": 120,
+              "kind": "line_range",
+              "start": 45
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/capture_index.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f53c952d51eb1b83c2d97993768dbc0809cc6ea",
+            "content": "sha256:0a06f9c025ff6aa48b239ca0893bc992df4b397782bb8e5930acf3f69bed7c7b",
+            "locator": {
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/capture_index.py"
           },
@@ -684,7 +769,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:1195728b19af21f629571abbfeb4fded7ff821b5d4e5eaa5b03576e2bdf0cb6d",
             "locator": {
               "kind": "symbol",
@@ -695,7 +780,7 @@
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:09041fbb1dc62ffbb3e5d7e1edc8feb428539e8c960cd11661e8c32767ef56b7",
             "locator": {
               "kind": "symbol",
@@ -771,26 +856,75 @@
         }
       ]
     },
-    "7": {
-      "note": "One shared entry owns copied-index and existing full capture.\n\nAnchor: `worktree_candidate_tree`",
+    "29": {
+      "note": "`require_branch_exists`, `delete_local_branch_at_oid`, `_status_args`, and `ensure_worktree` enforce fail-closed branch checks, checked-out-guarded OID-bound branch deletion, `--untracked-files=all` status queries, and `local_branch_ref` source qualification.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
-            "content": "sha256:4a019192b889ba5cf0845cd636dced6093f739b662c16ac927926c9bf4d0472f",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:926f65d77f2f864109c05f63a2c698086f27587c600f707b6b6a4472bafd8bf2",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "require_branch_exists"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:59f5899a186e5efe6e85e444165637c580ca276eaf1529104e089345610b0e08",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_local_branch_at_oid"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:a33024159e5a421ee9fa210ba0a5dae36fbc7b5dd798708162e83b7e05ff22ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_status_args"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:fc7ba7db6add8ca3bd8492a7307cc86704ddc3b1966569bbacf0cd52ed4b1460",
+            "locator": {
+              "kind": "symbol",
+              "name": "ensure_worktree"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "One shared entry owns copied-index and existing full capture.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:464218c7cff86018061e344e5d5a53fd14ad3754b647e995dd80144b4559fdcb",
             "locator": {
               "kind": "symbol",
               "name": "worktree_candidate_tree"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
+            "content": "sha256:14db9ce7d47ce4a0e578c49cf2a5ed0d6555cf2662f5f159ede6e8024422bec4",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

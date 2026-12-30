@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "049ba22ee42762f40b121e45e21f8d67eccc21c7",
-        "content": "sha256:61f23ecf8b6df3709541f9f1b81ebd1a9f93b58f804f56a55ba8742d225d8159",
+        "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+        "content": "sha256:2a9dbdb22e5258a4997230dbdced2bb95b7638e6c36b39076609763022c231ad",
         "locator": {
           "kind": "symbol",
           "name": "delete_branch_if_merged_into"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "049ba22ee42762f40b121e45e21f8d67eccc21c7",
-        "content": "sha256:61f23ecf8b6df3709541f9f1b81ebd1a9f93b58f804f56a55ba8742d225d8159",
+        "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+        "content": "sha256:2a9dbdb22e5258a4997230dbdced2bb95b7638e6c36b39076609763022c231ad",
         "locator": {
           "kind": "symbol",
           "name": "delete_branch_if_merged_into"
@@ -36,16 +36,52 @@
       },
       "rationale": "Current single owner of this sealed acceptance obligation.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+        "content": "sha256:2a9dbdb22e5258a4997230dbdced2bb95b7638e6c36b39076609763022c231ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "delete_branch_if_merged_into"
+        }
+      },
+      "id": "RLZ-C2KDV2",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Resolves proven_oid through branch_commit before proving ancestry into local_branch_ref(target_ref) and deletes via delete_local_branch_at_oid(repo, branch, proven_oid) so neither colliding tags nor concurrent tip advances can delete unmerged commits.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+        "content": "sha256:d471b5fb0078d7dd816161fa6b331ca7ccff91e300c6f63c421377d210f9208f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_kept_line_branch_proof"
+        }
+      },
+      "id": "RLZ-R78WT9",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Resolves the kept local branch tip via branch_commit while keeping the second target argument OID-safe for callers passing commit hashes.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "Branch retirement primitives with kept-line proof and read-only guards; refusals precede any deletion.\n\nAnchor: `delete_branch_if_merged`, `delete_branch_if_merged_into`",
+      "note": "Branch retirement primitives prove merge ancestry from the resolved `proven_oid` into qualified `refs/heads/` targets (`local_branch_ref` / `branch_commit`) and delete bound to `proven_oid` via `delete_local_branch_at_oid`; refusals precede any deletion.\n\nAnchor: `delete_branch_if_merged_into`; `_kept_line_branch_proof`",
       "targets": [
         {
           "anchor": {
-            "blob": "049ba22ee42762f40b121e45e21f8d67eccc21c7",
-            "content": "sha256:4562f40bb02107137beac295128b191c2187f3e2a86d6dd37dc1c8a85343894b",
+            "blob": "88cd36455b99f688fd3a3b5c8361f8c56689451e",
+            "content": "sha256:65e73e1790211b7469f94b80b5c6c023f5d12adadf21d29281af342ab8354b8c",
             "locator": {
               "kind": "file"
             }

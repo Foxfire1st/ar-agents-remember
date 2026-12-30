@@ -1026,23 +1026,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:55136d781a27137066a1de3d27c777c1e6e6b814a2f3530c1f6833c4262f1e34",
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+            "content": "sha256:a7afdc101718da01227689d8b01ef941256aa8350ee408a4db7f3d251a373d8e",
             "locator": {
-              "kind": "symbol",
-              "name": "_reopened_contract"
-            },
-            "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:18849a22f6422d15585b60237d37d467380867bb90ee039271f48892ebeafadf",
-            "locator": {
-              "kind": "symbol",
-              "name": "_clear_frozen_landing"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
           },
