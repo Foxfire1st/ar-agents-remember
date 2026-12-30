@@ -259,7 +259,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
             "content": "sha256:1fb83d46e72586f1b54476a1d68c3866972fc7ece9171f599f0e71cd85424edc",
             "locator": {
               "kind": "symbol",
@@ -276,8 +276,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -674,8 +674,20 @@
       ]
     },
     "26": {
-      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result`",
+      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects.\n\nAnchor: `_integrated_result`",
       "targets": [
+        {
+          "anchor": {
+            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "content": "sha256:0afd302bcef7414ad5aad30607ccc626405b2bcf3f9caf16f217482702c319f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "finalize_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
@@ -691,21 +703,8 @@
         },
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:7972b4c3a85720af04c1adbcc0d7821ffdc3785b6c25d8fc7f510e6bd3f92317",
-            "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 47
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -880,15 +879,14 @@
       ]
     },
     "35": {
-      "note": "`standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, and the `contract-abandoned` refusal, and `integration_branch_authority.py` admits that class on `worktree_cleanup` before `Completed` while preserving `worktree_abandon`.",
+      "note": "`standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, strict hex OID canonicalization (`canonicalize_commit_oid`), and `contract-abandoned` refusal; `landing_debt/landing_policy.py` owns the pure zero-IO A1–A5 decision core, and `integration_branch_authority.py` admits PR-landed standalone masters on `worktree_cleanup` before `Completed` while unconditionally refusing `worktree_abandon` on landed series and completed leaves.\n\nAnchor: `is_pr_landed_standalone_candidate`; `pr_landed_standalone_blockers`; `_require_series_task_terminal`; `select_judged_master_code`",
       "targets": [
         {
           "anchor": {
-            "blob": "75c5226c60f160a59221424c4a1d0167c8707cc0",
-            "content": "sha256:da5e8204c929403132b05ce03e55522f1b01fbdbb3aa1b4c683117aba43b5e44",
+            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "content": "sha256:dfbba464f7b8de02846219e5d856375125966d7ad3af56c0911309ea6cd5d00c",
             "locator": {
-              "kind": "symbol",
-              "name": "is_pr_landed_standalone_candidate"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
           },
@@ -896,25 +894,23 @@
         },
         {
           "anchor": {
-            "blob": "75c5226c60f160a59221424c4a1d0167c8707cc0",
-            "content": "sha256:51aec3ccf5d578ba6cb61eb96fd62f5813fa316de031840716994448e17ae694",
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:52addf2028246411b8a76d9135c8a95ce50058e29a3c094d6a6d432d4e3b83f6",
             "locator": {
-              "kind": "symbol",
-              "name": "pr_landed_standalone_blockers"
-            },
-            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
-            "content": "sha256:d7b9e66f6a600ab02723ce52819df9b3de74fab29893827e117b1a3e4bf39fac",
-            "locator": {
-              "kind": "symbol",
-              "name": "_require_series_task_terminal"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:70b21a3f00ca7e379111a3d156c1727a01e8308d06f0462619534fdb5ee4c954",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
           },
           "kind": "code"
         }

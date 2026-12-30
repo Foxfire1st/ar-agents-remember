@@ -169,15 +169,14 @@
       ]
     },
     "104": {
-      "note": "`integration_gate_block` and `record_landing._landing_request` supply `master_document_base(...)` as `document_base` on master-end series requests and `None` on checkpoints or leaves.",
+      "note": "`integration_gate_block` and `record_landing._landing_request` supply `master_document_base(...)` as `document_base` on master-end series requests and `None` on checkpoints or leaves.\n\nAnchor: `integration_gate_block`; `_landing_request`",
       "targets": [
         {
           "anchor": {
             "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
-            "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
+            "content": "sha256:e718e46b42b12eae9f76bd0e06f20a3640f8a97335501db43dac97d61cb4b2ef",
             "locator": {
-              "kind": "symbol",
-              "name": "integration_gate_block"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integration_gate.py"
           },
@@ -185,11 +184,10 @@
         },
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:fc2a8f895560871240a47a395ae1b3b72b8fbc16ba4217f02ea3191f113c4de4",
             "locator": {
-              "kind": "symbol",
-              "name": "_landing_request"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -198,15 +196,14 @@
       ]
     },
     "106": {
-      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.\n\nAnchor: `_readiness`",
+      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before OID canonicalization and `already-recorded` checks.\n\nAnchor: `_early_record_state`; `_resolve_landed_commits`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:08e76557fb4ca3feab53bfdd51a8e60b349caa2db39ac500f6c97f636a96af27",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:fc2a8f895560871240a47a395ae1b3b72b8fbc16ba4217f02ea3191f113c4de4",
             "locator": {
-              "kind": "symbol",
-              "name": "_early_record_state"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -471,7 +468,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -582,12 +579,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:c37e22cd9045bf316672d3f14d7db587ddb38016375cc167cbb8505504c2f669",
             "locator": {
-              "end": 652,
+              "end": 655,
               "kind": "line_range",
-              "start": 652
+              "start": 655
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -595,12 +592,12 @@
         },
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
             "content": "sha256:6b07e133e66d9ec197e2e3653376660ad025d9a1d1bfeaf57ce417de960562d5",
             "locator": {
-              "end": 41,
+              "end": 45,
               "kind": "line_range",
-              "start": 41
+              "start": 45
             },
             "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
           },
@@ -735,8 +732,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -763,15 +760,14 @@
       ]
     },
     "31": {
-      "note": "Carryover completion is actual memory ancestry.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Carryover completion is actual memory ancestry.\n\nAnchor: `carryover_done`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
-              "kind": "symbol",
-              "name": "carryover_done"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -1319,7 +1315,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -1660,8 +1656,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -1693,8 +1689,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -1705,12 +1701,12 @@
       ]
     },
     "71": {
-      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh.",
+      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, clears staged post-landing debt on clean final integration, and runs advisory `briefs/` refresh.",
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -1721,27 +1717,14 @@
       ]
     },
     "72": {
-      "note": "Record landing probes conversion first and freezes parents only for recorded closed-out output.",
+      "note": "Record landing probes conversion first and freezes parents only for recorded closed-out output.\n\nAnchor: `_knowledge_gate_refusal`; `_landing_request`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:fc2a8f895560871240a47a395ae1b3b72b8fbc16ba4217f02ea3191f113c4de4",
             "locator": {
-              "kind": "symbol",
-              "name": "_knowledge_gate_refusal"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
-            "locator": {
-              "kind": "symbol",
-              "name": "_landing_request"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
@@ -1750,27 +1733,14 @@
       ]
     },
     "73": {
-      "note": "Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan.\n\nAnchor: `carryover_done`, `_post_integration_phase`",
+      "note": "Carryover proves both named code and memory ancestries (using current post-checkpoint closeout commits when advancing past a checkpoint); missing carryover routes to a recovery-leaf plan.\n\nAnchor: `carryover_done`; `_post_integration_phase`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
-              "kind": "symbol",
-              "name": "carryover_done"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
-            "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

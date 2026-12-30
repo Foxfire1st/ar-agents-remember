@@ -18,13 +18,15 @@ Master reopen plans from the master's own refs against the sprint that commands 
 
 `cleanup: pending` on a finished closeout is housekeeping left undone, not a lifecycle state: the enclosure root is still on disk and the successor generation a reopen publishes cannot be reserved until it is collected. `_collect_completed_uncleaned` therefore runs the same terminal collection `worktree_cleanup` runs — through `cleanup_result`, so the archive stays the one authority over the contract — and then reopens exactly as for a cleaned master (`_admitted_series_reopen`). It acts only on `kind: series` with `cleanup: pending` plus a completed closeout and a completed integration; a master that is still in flight keeps its refusal, and the collection rewrites the contract, so the plan is built from `load_contract`'s reload rather than the copy read before it ran. Sending the operator away to clean up by hand was the refusal this behaviour removed (ruling 7dc3b6d2, defect (b)). The removed-memory-mode refusal still comes first, and `dry_run` collects nothing.
 
+During real series reopen publication, `_SeriesReopenPublication` validates existing landing sidecars (`inspect_reopen_sidecars`), snapshots and archives prior-generation `post-landing-debt.json` and `partial-landings.json` sidecars before legacy-first removal (`archive_and_clear_reopen_sidecars`), and restores exact pre-reopen sidecar bytes alongside branch cleanup on failure (`restore_reopen_sidecars` inside `_restore`).
+
 ## Evidence
 
 > Retained earlier citation wording: - The file realizes its current contract at the corrected candidate. [1]
 
 ## Current source evidence
 
-- Series reopen passes source-path/document pairs to the existing scope owner. [2]
+- Series reopen passes source-path/document pairs to the existing scope owner and archives, clears, and rolls back prior-generation landing sidecars inside `_SeriesReopenPublication`. [2]
 
 ## 260928-MIK-L198 — A successor generation records its own root
 

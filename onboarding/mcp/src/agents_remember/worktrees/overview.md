@@ -363,9 +363,12 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - The commit itself runs through the shared bounded owner. [122]
 
 - Completed closeout alone freezes history; the latest owner attempt is closed with reversible exact-byte restoration. [90]
+
 - `master_document_base` resolves a master's standing document base from `sync_log` ancestry (with `repository-default` and `original_base_pair` fallback), and `landing_document_answer` passes it with `series_contract` on `master_end=True`. [123]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The child-admission seal is deleted: the parent-series helper is now resolution only and no lifecycle cell refuses a leaf. [11]
+
 
 
 - `worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`. [124]

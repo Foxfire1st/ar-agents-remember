@@ -9,7 +9,7 @@
   },
   "applicability": "Applies to every series master-end document-staleness read and refusal gate (landing_document_answer, integration_gate_block on final master landing, and record_landing_result via _landing_request) computing document_staleness(full=True) over a series contract's judged (code, memory) pair.",
   "conditions": [
-    "The standing base pair is the newest contract.sync_log entry (reading (codeSourceCommit, memorySourceCommit or memoryBaseTo) for repository-default syncs and (codeBaseTo, memoryBaseTo) otherwise) whose two commits are both ancestors of the judged pair, falling back to original_base_pair(contract) when none qualifies.",
+    "The standing base pair is the newest contract.sync_log entry (reading (codeSourceCommit, memorySourceCommit or memoryBaseTo) for repository-default syncs and (codeBaseTo, memoryBaseTo) otherwise) whose two commits are both verified ancestors of the judged pair via strict require_ancestor (surfacing unreadable synced commits as uncomputable errors in landing_document_answer and _landing_request rather than returning false), falling back to original_base_pair(contract) when none qualifies.",
     "A stale tip document refuses when it was not stale at that standing base (Rule 2.1), or when any of this master's integrated leaves (both landed commits ancestors of the judged pair) made it stale between the leaf's base pair and landed pair and the tip record's confirmed.commit does not non-strictly descend from that leaf's landed code commit (Rule 2.2).",
     "A missing confirmed.commit clears no own-leaf debt; a confirmed.commit unreadable in Git, an integrated leaf with unreadable pairs, or an integrated leaf with only one side an ancestor of the judged pair makes the master's end uncomputable and refused.",
     "Rule 2.3 (repaired on the parent line) applies only after landing, when both judged commits are already ancestors of the parent refs read from contract.code_source_branch and contract.memory_source_branch; an unresolvable parent ref fails closed and leaves Rule 2.3 off.",
@@ -35,20 +35,20 @@
     "leaf": "261112-BUG-L56",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "At a master's end a document stale at the judged tip is judged against this master only when it was not stale at the newest synced base the judged pair contains, or when one of this master's own integrated leaves made it stale and the tip record's confirmation does not descend from that leaf's landed code commit, and not when it is already current on the parent line's present tip after landing; pre-merge worktree_integrate hard-refuses that debt whereas post-merge final worktree_record_landing stages verifiable master-end stale documents as post-landing debt once validator, dual reachability, and chain proof pass, every other stale document is named only, and an uncomputable or tip-only-unverifiable read always refuses.",
+  "statement": "At a master's end a document stale at the judged tip (selected via select_judged_master_code) is judged against this master only when it was not stale at the newest synced base the judged pair contains (probed via strict require_ancestor), or when one of this master's own integrated leaves made it stale and the tip record's confirmation does not descend from that leaf's landed code commit, and not when it is already current on the parent line's present tip after landing; pre-merge worktree_integrate hard-refuses that debt whereas post-merge final worktree_record_landing stages verifiable master-end stale documents as post-landing debt once validator, dual reachability, and chain proof pass, every other stale document is named only, and an uncomputable or tip-only-unverifiable read (including unreadable synced commits in master_document_base) always refuses.",
   "supersedes": [],
   "title": "Master-end document staleness refuses only this master's own debt",
   "writer": {
-    "at": "2026-12-14T02:20:19+01:00",
+    "at": "2026-12-30T07:06:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L93",
+    "leaf": "261230-GIT-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0004-4000-8000-261112000093",
-    "task": "261112-BUG"
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
   }
 }

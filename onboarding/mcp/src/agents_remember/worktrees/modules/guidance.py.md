@@ -22,7 +22,7 @@ Status guidance may include task_document_copies from stale_copy_line, with refr
 
 ### Logic
 
-`lifecycle_guidance` preserves three ordered groups: reclaimed/abandoned contracts first, attempted integration next, then pre-integration work. Dirty worktree diagnostics do not manufacture a commit-approval gate. A completed integration whose accepted outputs are carried home routes to `lifecycle_finalize_task`; a checkpointed series remains `worktree-started` with `continue_work`, because its master is still open.
+`lifecycle_guidance` preserves three ordered groups: reclaimed/abandoned contracts first, attempted integration next, then pre-integration work. Dirty worktree diagnostics do not manufacture a commit-approval gate. A completed integration whose accepted outputs are carried home routes to `lifecycle_finalize_task`. A `checkpointed` series retains `integration_status="checkpointed"` through final closeout: `_post_integration_phase` delegates to `landing_policy.evaluate_checkpoint_guidance` (using `_checkpoint_closeout_advances_past_integrated`) to route a completed post-checkpoint closeout whose `(code_commit, memory_content_commit)` advances past `(integrated_code_commit, integrated_memory_content_commit)` to `phase="integration-pending"` (`worktree_integrate`), while keeping `worktree-started` with `continue_work` when closeout is not completed or matches the already-checkpointed pair. `carryover_done` delegates commit-pair selection to `landing_policy.select_carryover_commit_source`, checking the current completed closeout pair when it advances past the checkpoint pair instead of stale `integrated_*` cells.
 
 > **Retained historical source account — superseded by the current contract:**
 > `carryover_done` proves that the recorded code and memory outputs are ancestors of their named source tips. It uses integrated output cells when populated and otherwise the recorded closeout outputs. Missing repositories, output identities, source refs, or ancestry return false. Internal/disabled memory passes without an external-memory milestone. The timestamp is read from the accepted memory commit, not a cache row. Missing or malformed `memory.md` cannot change this completion proof.
@@ -92,12 +92,12 @@ No domain-documentation source is configured for this slice. The behavior descri
 These current source spans identify the implementation owners and the specific assertions supporting the file's behavior. A test definition is evidence of its assertions, not an execution or certification receipt.
 
 - Typed payloads and separate lifecycle/recovery builders. [1]
-- Carryover completion is a real two-repository ancestry proof. [2]
+
+- Carryover completion is a real two-repository ancestry proof that delegates post-checkpoint commit-pair selection to `select_carryover_commit_source`. [2]
+
 - Phase precedence, finalization guidance, and the still-working checkpoint branch. [3]
 
-
 - Freshness, consumer paths, identity fields, and interactive/projected observation. [4]
-
 
 - The canonical lifecycle wire vocabularies. [5]
 

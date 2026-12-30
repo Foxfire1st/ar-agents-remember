@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 914,
+              "end": 916,
               "kind": "line_range",
-              "start": 914
+              "start": 916
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 914,
+              "end": 916,
               "kind": "line_range",
-              "start": 914
+              "start": 916
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -481,8 +481,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
-            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
             "locator": {
               "kind": "file"
             },
@@ -492,8 +492,8 @@
         },
         {
           "anchor": {
-            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
-            "content": "sha256:a440e36269a1a416c99cac38332f51a4abcc40f4d0c2a0ddd43f1cf6b82a4438",
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:ba6b18a1f8a07fa1c4828e982983322beb82ddb46c705269a04850d37f439166",
             "locator": {
               "kind": "file"
             },

@@ -105,15 +105,14 @@
       ]
     },
     "23": {
-      "note": "Contract reset preserves identity while clearing two-output provenance.",
+      "note": "Contract reset preserves identity while clearing two-output provenance.\n\nAnchor: `_reopened_contract`",
       "targets": [
         {
           "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:55136d781a27137066a1de3d27c777c1e6e6b814a2f3530c1f6833c4262f1e34",
+            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+            "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
             "locator": {
-              "kind": "symbol",
-              "name": "_reopened_contract"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
           },
@@ -126,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
+            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
             "content": "sha256:18849a22f6422d15585b60237d37d467380867bb90ee039271f48892ebeafadf",
             "locator": {
               "kind": "symbol",
@@ -226,7 +225,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a178a8072436cc1e1b99d241e37feb01994187f",
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
             "content": "sha256:45dab99e820c6a87591861c5360d7ecfe244bb50f60b23a1618c05b93df0fb1a",
             "locator": {
               "kind": "symbol",

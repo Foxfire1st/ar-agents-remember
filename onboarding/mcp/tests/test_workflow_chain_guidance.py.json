@@ -578,12 +578,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:7e625df731f57d98f2f21af26ce84c82a1622f1e46e28db0c90f326010b525db",
             "locator": {
-              "end": 322,
+              "end": 382,
               "kind": "line_range",
-              "start": 271
+              "start": 331
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -591,12 +591,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 401,
+              "end": 469,
               "kind": "line_range",
-              "start": 359
+              "start": 427
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -609,12 +609,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
             "content": "sha256:59e0e1653d5a589fe09a0646e0ece6d41f34bb59394ec582e7af93d79916c9f6",
             "locator": {
-              "end": 765,
+              "end": 766,
               "kind": "line_range",
-              "start": 765
+              "start": 766
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -791,12 +791,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:c8d5b3f1af5cfecddc5f379e3b0a88962b9e5b4cc585010519455d97b599c56b",
             "locator": {
-              "end": 417,
+              "end": 485,
               "kind": "line_range",
-              "start": 359
+              "start": 427
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -805,15 +805,14 @@
       ]
     },
     "45": {
-      "note": "The checkpoint worktree_status recommendation also carries repo_id; this arm is not reached by the workflow module.",
+      "note": "The checkpoint worktree_status recommendation also carries repo_id; this arm is not reached by the workflow module.\n\nAnchor: `_post_integration_phase`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -826,12 +825,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 401,
+              "end": 469,
               "kind": "line_range",
-              "start": 359
+              "start": 427
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -852,15 +851,14 @@
       ]
     },
     "47": {
-      "note": "The declaration `A5c` shows is not asserted (`carryover-pending`).  Anchor: `required_args`",
+      "note": "The declaration `A5c` shows is not asserted (`carryover-pending`).  Anchor: `required_args`\n\nAnchor: `_post_integration_phase`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
-              "kind": "symbol",
-              "name": "_post_integration_phase"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

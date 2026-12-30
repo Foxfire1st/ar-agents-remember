@@ -1,0 +1,159 @@
+{
+  "path": "mcp/tests/test_landing_policy.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:1f50d4d7d33c94cad617994eff3e2fc0a471866f6946295a880a9d6eaa29f679",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyTransitionAndTipClaimTests.test_tip_containment_and_master_final_predicate"
+        }
+      },
+      "facet": "Proves A3c write-side and read-side partial-landing tip containment and master_can_record_final.",
+      "id": "PRF-1KGBKJ",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:11534c3e10af31717abbacb381a78515fbb05f5d63902b4d3ce8031a6cafbd72",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyAbandonGuidanceDebtClaimTests.test_abandon_guard_unconditional_on_landed_work"
+        }
+      },
+      "facet": "Proves A5 unconditional abandon refusal on completed/checkpointed series and completed leaves across force and task status.",
+      "id": "PRF-9W08M1",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:837f5ff7a84a120b5f929ecf2d4a86131be825b059c11524b6603f6546fafe32",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyJudgedCodeClaimTests.test_judged_master_code_exhaustive_non_regression"
+        }
+      },
+      "facet": "Exhaustively proves select_judged_master_code never regresses on checkpoints or stale closeouts across all IntegrationState values.",
+      "id": "PRF-DHTD7W",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:cc73373c9f39f098caa040ce9541f1e31ea6c1ddc3fd9e8cf2bb156f226d3cf2",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyJudgedCodeClaimTests.test_blocked_contract_with_stale_closeout_selects_incoming_landed"
+        }
+      },
+      "facet": "Proves a blocked contract retaining a prior integrated checkpoint selects incoming landed code over a stale closeout.",
+      "id": "PRF-QYWBFQ",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:7f03581127706feaac41a857a47bc655780d50fcf467d967360357bef62dcf7e",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyAbandonGuidanceDebtClaimTests.test_guidance_carryover_and_debt_clearing"
+        }
+      },
+      "facet": "Proves A2 post-checkpoint guidance/carryover alignment and A4 stale_entries clearing and sidecar identity guards.",
+      "id": "PRF-R7XFKG",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+        "content": "sha256:37a0fb790da1c9774ada50aa74f92f62efdf78cda2c6d26a3646b9718128c56f",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingPolicyTransitionAndTipClaimTests.test_checkpoint_record_transition_exhaustive"
+        }
+      },
+      "facet": "Exhaustively proves A3b monotonicity, A3d/A3e open-master final refusals, leaf checkpoint refusal, and idempotent replays.",
+      "id": "PRF-Y8E0Y1",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`LandingPolicyJudgedCodeClaimTests` exhaustively verifies A1 judged-code non-regression across every `IntegrationState`, including `BLOCKED` contracts with stale closeouts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:0ccf39f21d3956565c235be9fd8d796b0cbfe7a54de5bdded4b4dc852acacd0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyJudgedCodeClaimTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`LandingPolicyTransitionAndTipClaimTests` exhaustively verifies A3b monotonicity, A3c tip containment, and A3d/A3e open-master final refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:0fe13cef45555c40575e8edb16d1a42e4a2fb89570a286d3f075fd2b6cea47b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyTransitionAndTipClaimTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`LandingPolicyAbandonGuidanceDebtClaimTests` verifies A2 guidance/carryover alignment, A4 stale-entry and sidecar-identity guards, and A5 unconditional abandon refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:f241c4c4553d26ebe1b5973e78d01b0e79d32d9d337b53259cf9a596789807c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyAbandonGuidanceDebtClaimTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

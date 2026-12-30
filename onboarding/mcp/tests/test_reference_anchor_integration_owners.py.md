@@ -16,4 +16,6 @@ The native checkpoint fixture supplies real enclosure and branch authority, and 
 
 - Leaf integration rejudges the pair despite an old full-quality receipt, and lands after the anchor repair [1]
 - Early closeout recovery judges the immutable output through the exact gate, never the preflight [2]
+
 - Checkpoint, final and recorded series publications refuse synced anchor debt and publish a real leaf repair; for the `recorded-series` owner, the fixture also advances the memory repository's `refs/heads/main` to the landed memory commit before publishing so both sides are synced. [3]
+

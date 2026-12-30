@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-        "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
+        "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+        "content": "sha256:6a7a881f897aad1647e2130288752a5e86261a2857d89043efdb38ef6e38065d",
         "locator": {
           "kind": "symbol",
           "name": "record_landed_integration"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-        "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
+        "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+        "content": "sha256:6a7a881f897aad1647e2130288752a5e86261a2857d89043efdb38ef6e38065d",
         "locator": {
           "kind": "symbol",
           "name": "record_landed_integration"
@@ -45,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
             "content": "sha256:f46a3881ddbfcf3bcca5dc6fc2e6126e4965b6d8371fe02cd53c5c4e658f3f81",
             "locator": {
               "kind": "symbol",
@@ -57,23 +57,12 @@
       ]
     },
     "2": {
-      "note": "`record_landed_integration` writes the same actual outputs for final and checkpoint landing states. Anchor: `record_landed_integration`",
+      "note": "`record_landed_integration` writes the same actual outputs for final and checkpoint landing states and passes exact `effective_stale` (`()` when clean) via `evaluate_stale_entries_action`.\n\nAnchor: `record_landed_integration`",
       "targets": [
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
-            "locator": {
-              "kind": "symbol",
-              "name": "record_landed_integration"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
-            "content": "sha256:257e118e96448a59223151c2e99fb055cbceb4b967244c6e2cec442c8a631f67",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+            "content": "sha256:b2aaaf2605ca2cfeb8ea9258906e99fe90f3f1882cf1beaf3d3d33dc28217b33",
             "locator": {
               "kind": "file"
             }
@@ -104,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
             "content": "sha256:f46a3881ddbfcf3bcca5dc6fc2e6126e4965b6d8371fe02cd53c5c4e658f3f81",
             "locator": {
               "kind": "symbol",
@@ -116,12 +105,12 @@
       ]
     },
     "5": {
-      "note": "The local final route calls this writer instead of amending the contract inline. (`_integrated_result`)",
+      "note": "The local final route calls this writer instead of amending the contract inline.\n\nAnchor: `_integrated_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -132,12 +121,12 @@
       ]
     },
     "6": {
-      "note": "The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`)",
+      "note": "The local checkpoint route calls the same writer with `checkpoint=True`.\n\nAnchor: `_checkpoint_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },
@@ -148,12 +137,12 @@
       ]
     },
     "7": {
-      "note": "The pull-request route calls the same writer. (`record_landed_integration(`)",
+      "note": "The pull-request route calls the same writer.\n\nAnchor: `record_landed_integration`",
       "targets": [
         {
           "anchor": {
-            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
-            "content": "sha256:5d84dffc09f245b5c01f7923204a785bf4110d4befec1f266209a814b223030b",
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:fc2a8f895560871240a47a395ae1b3b72b8fbc16ba4217f02ea3191f113c4de4",
             "locator": {
               "kind": "file"
             },
@@ -194,15 +183,14 @@
       ]
     },
     "9": {
-      "note": "The series abandon guard reads the same cell before retiring a master's branch and refuses on `checkpointed` as well as `completed`. (`_require_series_task_terminal`)",
+      "note": "The series abandon guard reads the same cell before retiring a master's branch and unconditionally refuses on `checkpointed` as well as `completed`.\n\nAnchor: `_require_series_task_terminal`",
       "targets": [
         {
           "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
-            "content": "sha256:d7b9e66f6a600ab02723ce52819df9b3de74fab29893827e117b1a3e4bf39fac",
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:52addf2028246411b8a76d9135c8a95ce50058e29a3c094d6a6d432d4e3b83f6",
             "locator": {
-              "kind": "symbol",
-              "name": "_require_series_task_terminal"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
           },

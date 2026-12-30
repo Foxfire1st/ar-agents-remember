@@ -1,0 +1,137 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:b26df0e454c097270b4e45f05092f057c0074af91e9e0098a11024ccfcc02639",
+      "reason": "Repaired proposition matches the R2 code: _judged_master_code computes closeout strict-past unconditionally whenever integrated_code_commit is non-empty across every status, select_judged_master_code enforces closeout_current unconditionally, direct probe returns incoming-landed for blocked/checkpointed/completed with has_integrated=True and strict_past=False while preserving closeout-recorded when no integrated commit exists, and both new policy and real-Git blocked tests pass.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123001-f7b0-4000-8002-261230000001/role-launch/261230-GIT-L1-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:b26df0e454c097270b4e45f05092f057c0074af91e9e0098a11024ccfcc02639",
+      "candidateRef": "code-tree:dc0459773e7e1528158bb16a7ff3116aa376145b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123001-f7b0-4000-8001-261230000001/role-launch/261230-GIT-L1-worker-26123001-f7b0-4000-8001-261230000001.md"
+      },
+      "role": "worker",
+      "summary": "Every production landing, checkpoint-transition, guidance/carryover, debt-clearing, and abandon-guard caller faithfully delegates its decision to landing_policy.py without shadow branches or mismatched enum translations, populating closeout-current observations unconditionally whenever a prior integrated code commit exists.",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "basis": "All A1-A5 callers (record_landing.py, unrecorded.py, sidecar.py, guidance.py, landing_record.py, integration_branch_authority.py) import and dispatch directly on landing_policy.py enum/action results with no duplicated shadow decision branches; _judged_master_code computes closeout_code_strictly_past_integrated unconditionally whenever integrated_code_commit is non-empty across every integration_status (including blocked and checkpointed), and select_judged_master_code enforces closeout_current unconditionally for every status; verified by exhaustive unit proofs in test_landing_policy.py and end-to-end real-Git tests in test_repeat_checkpoint_landing_integration.py.",
+  "id": "ASM-FNM327",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-XTCNNG"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+        "content": "sha256:70b21a3f00ca7e379111a3d156c1727a01e8308d06f0462619534fdb5ee4c954",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+        "content": "sha256:fc2a8f895560871240a47a395ae1b3b72b8fbc16ba4217f02ea3191f113c4de4",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+        "content": "sha256:d4c4dbe43821621365e1df35a8f1daadce8117edabdbfad21458242fd1f53c8d",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:6d5482938e2f4ba320b3df4bfa59582fd6c8cce7b9d1aaba757e1b97c2a12f11",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+        "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+        "content": "sha256:b2aaaf2605ca2cfeb8ea9258906e99fe90f3f1882cf1beaf3d3d33dc28217b33",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+        "content": "sha256:52addf2028246411b8a76d9135c8a95ce50058e29a3c094d6a6d432d4e3b83f6",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "asm-a1-pure-policy-correspondence",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "proposition": "Every production landing, checkpoint-transition, guidance/carryover, debt-clearing, and abandon-guard caller faithfully delegates its decision to landing_policy.py without shadow branches or mismatched enum translations, populating closeout-current observations unconditionally whenever a prior integrated code commit exists.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:8f275de247efcdae7f000b07f8e427aa884d864a4f2704d6dbd00b9b08857dfe",
+      "reason": "Unchanged from Round 1 accepted assessment; the R2 delta does not alter Git/filesystem adapters and preserves strict require_ancestor reads in the repaired _judged_master_code path.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123001-f7b0-4000-8002-261230000001/role-launch/261230-GIT-L1-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:8f275de247efcdae7f000b07f8e427aa884d864a4f2704d6dbd00b9b08857dfe",
+      "candidateRef": "code-tree:dc0459773e7e1528158bb16a7ff3116aa376145b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123001-f7b0-4000-8001-261230000001/role-launch/261230-GIT-L1-worker-26123001-f7b0-4000-8001-261230000001.md"
+      },
+      "role": "worker",
+      "summary": "Git and filesystem adapters populate landing_policy.py boolean and enum observations truthfully from the real repository and task-document state, failing closed on unreadable commits, non-commit objects, hex-named ref collisions, and non-ENOENT sidecar errors.",
+      "task": "261230-GIT-L1"
+    }
+  ],
+  "basis": "canonicalize_commit_oid enforces strict 7-64 hex regex, ref-collision check, disambiguation, and commit-object verification; require_ancestor raises on unreadable commits; contract_sidecars.py probes use os.lstat ENOENT-only fallback (INV-39NKRX) without coercing missing/symlinked/unreadable objects into valid inputs.",
+  "id": "ASM-NR4MKM",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-XTCNNG"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-PVTE0M"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-BZXP67"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+        "content": "sha256:dfbba464f7b8de02846219e5d856375125966d7ad3af56c0911309ea6cd5d00c",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
+        "content": "sha256:52dfd3e9c7b3fc9cefc8a76211402eeaa38cebbb01f554cb120ca55cf05f35ee",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+        "content": "sha256:d4c4dbe43821621365e1df35a8f1daadce8117edabdbfad21458242fd1f53c8d",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+        "content": "sha256:6d5482938e2f4ba320b3df4bfa59582fd6c8cce7b9d1aaba757e1b97c2a12f11",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "asm-a2-git-io-adapter-faithfulness",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "proposition": "Git and filesystem adapters populate landing_policy.py boolean and enum observations truthfully from the real repository and task-document state, failing closed on unreadable commits, non-commit objects, hex-named ref collisions, and non-ENOENT sidecar errors.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

@@ -5889,12 +5889,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:1de87e10c1c92b8b3716abb5bac549dcdac11dc0d46a195e17f3db7e5f94ff0a",
             "locator": {
-              "end": 822,
+              "end": 826,
               "kind": "line_range",
-              "start": 808
+              "start": 812
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

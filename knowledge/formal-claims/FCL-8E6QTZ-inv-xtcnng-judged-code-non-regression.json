@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-FNM327",
+    "ASM-NR4MKM"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py",
+    "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness of JudgedCodeSource and total non-regression of select_judged_master_code: checkpoint=True always selects IncomingLanded; checkpoint=False on Checkpointed never substitutes IntegratedRecorded; whenever hasIntegratedCode=True and closeoutCodeStrictlyPastIntegrated=False, CloseoutRecorded is never selected across any IntegrationState (NotStarted, Checkpointed, Completed, Blocked); and external-memory mismatch never selects CloseoutRecorded.",
+    "targetId": "INV-XTCNNG",
+    "targetRevision": 3,
+    "uncoveredClauses": [
+      "Git ancestry subprocess calls (require_ancestor, rev-parse) in record_landing.py::_judged_master_code and _closeout_memory_matches_incoming and master_document_base in knowledge_gate.py.",
+      "Strict 7-64 hex OID regex, hex-named ref collision, prefix disambiguation, and commit-object validation in standalone_pr_landing.py::canonicalize_commit_oid.",
+      "Downstream landing_gate_verdict, document_staleness, and briefs refresh execution after judged-code selection."
+    ]
+  },
+  "declarationDigest": "sha256:0e25243af185d4a2902d838bc86326b0142da8a130c3c9a19e6f8c2c33ad8830",
+  "declarationName": "inv_xtcnng_judged_code_non_regression",
+  "dependsOnClaims": [],
+  "id": "FCL-8E6QTZ",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-xtcnng-judged-code",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-AYBCNV",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-XTCNNG Judged-code non-regression across checkpoints and statuses (A1)",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

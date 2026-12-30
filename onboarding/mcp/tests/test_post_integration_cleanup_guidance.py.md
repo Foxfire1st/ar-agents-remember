@@ -63,6 +63,7 @@ These current source spans identify the implementation owners and the specific a
 
 - Production completion and post-integration guidance owner. [4]
 
+
 ### Cross-Repo References
 
 The operation and fixture boundaries described here are defined by same-repository contracts and Git helpers. No separate cross-repository document is used as evidence for this card.

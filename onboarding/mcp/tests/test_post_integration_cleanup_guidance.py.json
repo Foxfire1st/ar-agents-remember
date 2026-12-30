@@ -120,16 +120,15 @@
       ]
     },
     "4": {
-      "note": "Production completion and post-integration guidance owner.\n\nAnchor: `` `carryover_done` `_post_integration_phase` ``",
+      "note": "Production completion and post-integration guidance owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
             "locator": {
-              "end": 217,
-              "kind": "line_range",
-              "start": 194
+              "kind": "symbol",
+              "name": "carryover_done"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -137,12 +136,11 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ee4961644f5f75ee7af81745e3554bbfbc0eeb8e1029eadaf6de37787a13299f",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:8834d8190f8387e3a93d102a792e423b5d54f766c7bfcde0a010f60cd0a829db",
             "locator": {
-              "end": 356,
-              "kind": "line_range",
-              "start": 271
+              "kind": "symbol",
+              "name": "_post_integration_phase"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

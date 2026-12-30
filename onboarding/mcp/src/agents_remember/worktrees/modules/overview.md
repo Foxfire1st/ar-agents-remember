@@ -253,7 +253,6 @@ These superseded descriptions retain their historical wording; the current accou
 - `_leaf_landing_lock` rejudges a converted landed or landing-line memory pair and falls back to `leaf_cutover_refusal` only when neither side is converted. [52]
 
 - Record landing probes conversion first and freezes parents only for recorded closed-out output. [72]
-
 - `integration_gate_block` and `record_landing._landing_request` supply `master_document_base(...)` as `document_base` on master-end series requests and `None` on checkpoints or leaves. [104]
 
 - Historical unconverted-memory lock account. Current record landing probes the source line and recorded base, but admits a converted supplied memory output to its own leaf/master judgment even when those prior inputs are unconverted; otherwise the central legacy-format refusal applies. [53]
@@ -272,17 +271,9 @@ These superseded descriptions retain their historical wording; the current accou
 
 
 - Integration/checkpoint apply shares handover and knowledge admission before ancestry proof and preview/apply split. [69]
-
-
-
 - Series landing uses the landing gate; leaf landing uses the precise conversion/cutover predicate. [70]
-
-
-
-- Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh. [71]
-
-
-- Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan. [73]
+- Protected publication rereads contract/source identity, delegates exact pair ref movement, clears staged post-landing debt on clean final integration, and runs advisory `briefs/` refresh. [71]
+- Carryover proves both named code and memory ancestries (using current post-checkpoint closeout commits when advancing past a checkpoint); missing carryover routes to a recovery-leaf plan. [73]
 
 - Converted trace comparison excludes mechanical anchor fields and joins every leaf history attempt. [76]
 
@@ -306,7 +297,7 @@ These superseded descriptions retain their historical wording; the current accou
 
 - **Retained historical source account — superseded by the current route account:** Fresh approval claim precedes code output, then external-memory output; journal-authorized resume uses its recorded claim. [65]
 
-- **Retained historical source account — superseded by the current route account:** Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan. [73]
+> Retained historical source account — superseded by the current route account: Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan. [73]
 
 - Private candidate capture preserves index-time evidence and explicitly limits conversion-rule rereads. Existing historical descriptions retain their own source extent; the moved helper and shared entry are the current owners. [75]
 
@@ -374,7 +365,7 @@ These superseded descriptions retain their historical wording; the current accou
 - The landing check prepares and cleans up lockfile-matched `dashboard/node_modules` borrowing pre-spawn and delegates its hook run to `commit_check_process`. [102]
 - Pre-spawn `dashboard/node_modules` borrowing requires primary directory presence, byte-identical `dashboard/package-lock.json`, and gitignored candidate target, refusing as `unrunnable` otherwise. [103]
 
-- `finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit. [106]
+- `finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before OID canonicalization and `already-recorded` checks. [106]
 
 - Retained reference account (no fresh execution or acceptance inferred): The registered proof preserves startup/Git state and checks the call records. [63]
 

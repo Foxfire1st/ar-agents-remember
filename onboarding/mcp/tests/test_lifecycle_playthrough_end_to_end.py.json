@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 857,
+              "end": 858,
               "kind": "line_range",
-              "start": 857
+              "start": 858
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 857,
+              "end": 858,
               "kind": "line_range",
-              "start": 857
+              "start": 858
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -134,7 +134,7 @@
       ]
     },
     "19": {
-      "note": "The deleted child-admission seal this module is the regression proof for: its module and call sites are gone, and masters are no longer locked by their own landing. The stop the module plays is `pause_result`, whose already-stopped branch answers an unselected master. [5]",
+      "note": "The deleted child-admission seal this module is the regression proof for: its module and call sites are gone, and masters are no longer locked by their own landing. The stop the module plays is `pause_result`, whose already-stopped branch answers an unselected master. \\[5]",
       "targets": [
         {
           "anchor": {
@@ -149,8 +149,8 @@
         },
         {
           "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
-            "content": "sha256:f578bf5fe977ba95cdebea8596debb5c11a43a8c6b9012f537b38de7a92c0e13",
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:52addf2028246411b8a76d9135c8a95ce50058e29a3c094d6a6d432d4e3b83f6",
             "locator": {
               "kind": "file"
             },
@@ -181,12 +181,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 547,
+              "end": 548,
               "kind": "line_range",
-              "start": 547
+              "start": 548
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -194,12 +194,12 @@
         },
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 1253,
+              "end": 1255,
               "kind": "line_range",
-              "start": 1253
+              "start": 1255
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -207,12 +207,12 @@
         },
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 1497,
+              "end": 1499,
               "kind": "line_range",
-              "start": 1497
+              "start": 1499
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -220,12 +220,12 @@
         },
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 3357,
+              "end": 3361,
               "kind": "line_range",
-              "start": 3357
+              "start": 3361
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -233,12 +233,12 @@
         },
         {
           "anchor": {
-            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 5926,
+              "end": 5932,
               "kind": "line_range",
-              "start": 5926
+              "start": 5932
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -395,12 +395,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
-            "content": "sha256:2c69b6bf4581ce6c8ec6582f505f09bf2096ad16dba0a9edb9002bb063828879",
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:1e6ea6c15f0a675925000f7e1dc1cf1800f6e45ae87fae02ae8919dc768acf39",
             "locator": {
-              "end": 304,
-              "kind": "line_range",
-              "start": 304
+              "kind": "symbol",
+              "name": "_require_series_task_terminal"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
           },
@@ -408,8 +407,8 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
-            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
             "locator": {
               "kind": "file"
             },

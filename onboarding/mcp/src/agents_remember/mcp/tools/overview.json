@@ -224,12 +224,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:56c28a24b4574bbd167a6c2db330fac203f0c5b8bbec11f82510db2ca04cb251",
             "locator": {
-              "end": 220,
+              "end": 280,
               "kind": "line_range",
-              "start": 220
+              "start": 280
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },

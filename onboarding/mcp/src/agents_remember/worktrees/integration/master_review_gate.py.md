@@ -53,6 +53,7 @@ No external documentation source was configured for this source-owned gate.
 
 
 
+
 ### Cross-Repo References
 
 No meaningful cross-repo implementation reference is required for this gate card. The coordination

@@ -1,0 +1,215 @@
+{
+  "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:4dccfa7abfb9d8fb9d0eb520b8f41a86e1c85b529ec4e233ff67124d1f8c7da9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a5_abandon_guard_unconditional_on_landed_series_and_leaf"
+        }
+      },
+      "facet": "End-to-end real-Git A5 unconditional abandon refusal before branch or task-doc mutation on landed series and completed leaves.",
+      "id": "PRF-3RE6H5",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:7b3af0260c352f4df483bde8ebd5bb3d64af0756183436a15b2d02b19699ed8a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repeat_checkpoint_judges_new_tree_clears_debt_and_promotes_final"
+        }
+      },
+      "facet": "End-to-end real-Git repeat checkpoint judging C2 tree, surfacing staleEntries, clearing stale_entries on C3, guidance/carryover, and final promotion.",
+      "id": "PRF-9CWH7Y",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:d975afea5a5bb1bbd586492453e7148e3ce8649af51cceace771f125e4d20444",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a3d_a3e_open_master_refusals_and_preserved_admissions"
+        }
+      },
+      "facet": "End-to-end real-Git A3d/A3e open and contradictory master refusals while admitting empty, all-abandoned, and standalone PR-landed masters.",
+      "id": "PRF-DP6NJ9",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:f454162d460ddabaff147bca34be56bd2f3dc7ac811d9cd8469e29aea18b06c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a4_debt_clearing_sidecar_identity_and_reopen_archival_rollback"
+        }
+      },
+      "facet": "End-to-end real-Git proof of clean local integrate debt clearing, empty-commit sidecar non-match, and task_reopen sidecar archival and rollback.",
+      "id": "PRF-HP6B62",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:9c90f43c764a74099264bd3969f3f989eff5b0971b600ff017b55da43e0aece8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_checkpoint_monotonicity_and_partial_landing_tip_containment"
+        }
+      },
+      "facet": "End-to-end real-Git A3b rewind/divergence refusals preserving partial-landings.json and A3c write/read tip containment.",
+      "id": "PRF-KWC8H3",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:19b6bb43a49c0cba9d08a034cf268d284e818d12cf43169c9b5060383845cf42",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_oid_canonicalization_and_refusal_matrix"
+        }
+      },
+      "facet": "End-to-end real-Git A3a short-hex canonicalization and mutable-ref, hex-ref-collision, ambiguous-prefix, and non-commit refusals.",
+      "id": "PRF-RFSSHX",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+        "content": "sha256:6948a6d3701eec866c46cc1f000fa85ba36bf0140195a19ecc2baa2d867dfbee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_blocked_contract_retaining_checkpoint_judges_incoming_not_stale_closeout"
+        }
+      },
+      "facet": "End-to-end real-Git proof that a blocked contract retaining a prior checkpoint judges incoming C2 rather than a stale completed closeout.",
+      "id": "PRF-VWGZRV",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "End-to-end real-Git repeat-checkpoint, OID canonicalization, monotonicity, tip containment, and A3d/A3e refusal integration tests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:7b3af0260c352f4df483bde8ebd5bb3d64af0756183436a15b2d02b19699ed8a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_repeat_checkpoint_judges_new_tree_clears_debt_and_promotes_final"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:19b6bb43a49c0cba9d08a034cf268d284e818d12cf43169c9b5060383845cf42",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_oid_canonicalization_and_refusal_matrix"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:9c90f43c764a74099264bd3969f3f989eff5b0971b600ff017b55da43e0aece8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_checkpoint_monotonicity_and_partial_landing_tip_containment"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:d975afea5a5bb1bbd586492453e7148e3ce8649af51cceace771f125e4d20444",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a3d_a3e_open_master_refusals_and_preserved_admissions"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "End-to-end real-Git A4 debt clearing and reopen sidecar archival/rollback, A5 unconditional abandon guard, and blocked-contract stale-closeout tests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:f454162d460ddabaff147bca34be56bd2f3dc7ac811d9cd8469e29aea18b06c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a4_debt_clearing_sidecar_identity_and_reopen_archival_rollback"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:4dccfa7abfb9d8fb9d0eb520b8f41a86e1c85b529ec4e233ff67124d1f8c7da9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a5_abandon_guard_unconditional_on_landed_series_and_leaf"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:6948a6d3701eec866c46cc1f000fa85ba36bf0140195a19ecc2baa2d867dfbee",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_blocked_contract_retaining_checkpoint_judges_incoming_not_stale_closeout"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

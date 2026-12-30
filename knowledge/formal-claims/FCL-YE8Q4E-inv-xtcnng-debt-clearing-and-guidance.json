@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    "ASM-FNM327",
+    "ASM-BNP828"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py",
+    "mcp/src/agents_remember/worktrees/modules/landing_record.py",
+    "mcp/src/agents_remember/worktrees/modules/guidance.py",
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness, clean-landing stale_entries clearing (evaluate_stale_entries_action), that sidecar_matches_contract_landing and retirement_allows_contract_stale_entries_fallback always return False when integrated_code_commit is empty or integration_status != Completed, and exact bi-implication alignment between evaluate_checkpoint_guidance == IntegrationPending and select_carryover_commit_source == CloseoutPair.",
+    "targetId": "INV-XTCNNG",
+    "targetRevision": 3,
+    "uncoveredClauses": [
+      "POSIX filesystem archival, legacy-first unlinking, fsync, and rollback restoration in sidecar.py (archive_and_clear_reopen_sidecars, restore_reopen_sidecars), reopen_series.py, reopen_reset.py, and integrate.py.",
+      "Git ancestry measurement in guidance.py::_checkpoint_closeout_advances_past_integrated and carryover_done.",
+      "Contract serialization in landing_record.py::record_landed_integration and checkpoint staleEntries payload formatting in record_landing.py and format.py."
+    ]
+  },
+  "declarationDigest": "sha256:114fc6e0649d49bba46f86295b65924317b7af1a1d7e76bdef9348742d310d65",
+  "declarationName": "inv_xtcnng_debt_clearing_and_guidance",
+  "dependsOnClaims": [],
+  "id": "FCL-YE8Q4E",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-xtcnng-debt-guidance",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-AYBCNV",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-XTCNNG Clean-landing debt clearing, sidecar identity, and guidance alignment (A2, A4)",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

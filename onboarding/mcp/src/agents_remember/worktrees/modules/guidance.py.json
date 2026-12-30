@@ -1,13 +1,50 @@
 {
   "path": "mcp/src/agents_remember/worktrees/modules/guidance.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+        "content": "sha256:8834d8190f8387e3a93d102a792e423b5d54f766c7bfcde0a010f60cd0a829db",
+        "locator": {
+          "kind": "symbol",
+          "name": "_post_integration_phase"
+        }
+      },
+      "id": "RLZ-FN1QHM",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Keeps integration_status='checkpointed' through final closeout while routing advancing completed closeouts to integration-pending (A2).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+        "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
+        "locator": {
+          "kind": "symbol",
+          "name": "carryover_done"
+        }
+      },
+      "id": "RLZ-J8BKXG",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Delegates commit-pair selection to select_carryover_commit_source so advancing post-checkpoint closeouts check current closeout commits (A2).",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "Typed payloads and separate lifecycle/recovery builders.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:b1b396e2b5e0ef1177161a72ae252734249af9fa9137689b9c5e01d926ac7625",
             "locator": {
               "kind": "symbol",
@@ -18,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:f2d81d7f90dd19a4123e31afd6ac3ee1329a8a29a705df77de5161fef7f8d8cd",
             "locator": {
               "kind": "symbol",
@@ -29,24 +66,24 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:2125bd6ce2fd347d0cc23e126d0385544b99126bbd4385eb50fe5687d3e65e14",
             "locator": {
-              "end": 66,
+              "end": 75,
               "kind": "line_range",
-              "start": 55
+              "start": 64
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:38e61e36785dda5b4244f8b464d08cd556bdd4bd3af198f19dcd5d2119fef86d",
             "locator": {
-              "end": 169,
+              "end": 178,
               "kind": "line_range",
-              "start": 146
+              "start": 155
             }
           },
           "kind": "code"
@@ -54,27 +91,15 @@
       ]
     },
     "2": {
-      "note": "Carryover completion is a real two-repository ancestry proof.",
+      "note": "Carryover completion is a real two-repository ancestry proof that delegates post-checkpoint commit-pair selection to `select_carryover_commit_source`.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
             "locator": {
               "kind": "symbol",
               "name": "carryover_done"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:e45a80c7f53e3e839218cff767a620a64651eb6ebeb96bd3c07bfbf78860cbd1",
-            "locator": {
-              "end": 213,
-              "kind": "line_range",
-              "start": 190
             }
           },
           "kind": "code"
@@ -86,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:656888b6f80fc1973338abb55a25f4b33bd3eba3d5b4a221a5bfafaf5ce12860",
             "locator": {
               "kind": "symbol",
@@ -97,12 +122,12 @@
         },
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:1a47259c93d114ae5f9f094ac5cd3537012434d42944e406beb755899538e76f",
             "locator": {
-              "end": 226,
+              "end": 286,
               "kind": "line_range",
-              "start": 216
+              "start": 276
             }
           },
           "kind": "code"
@@ -110,34 +135,12 @@
       ]
     },
     "4": {
-      "note": "Freshness, consumer paths, identity fields, and interactive/projected observation.\n\nAnchor: `base_freshness`, `WorktreeStatusFacts`",
+      "note": "Freshness, consumer paths, identity fields, and interactive/projected observation.\n\nAnchor: `base_freshness`; `WorktreeStatusFacts`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:d7a93b664879df758f23a7b5bcbcbdee62cb95943f577f7db0cb610bd8cc11fe",
-            "locator": {
-              "kind": "symbol",
-              "name": "base_freshness"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:26b96df8f9f75ec31b39b0763644a1564c7cd2d2d3e426ab90724378901e062d",
-            "locator": {
-              "kind": "symbol",
-              "name": "WorktreeStatusFacts"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:07dbf9fe3025cfe3de299720916cfff605bb040afe8011bb1d9063668d226157",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
               "kind": "file"
             }
@@ -229,12 +232,12 @@
       ]
     },
     "7": {
-      "note": "Status guidance may include task_document_copies from stale_copy_line, with refresh occurring on later canonical publication. No notice is not a universal hash equality proof. Copy drift is informational and separate from carryover ancestry. The readable-disabled/non-external branch is a retained boundary, not a restored internal-mode feature or permission to bypass landing controls.\n\nAnchor: `_status_payload_with_landing`",
+      "note": "Status guidance may include task_document_copies from stale_copy_line, with refresh occurring on later canonical publication. No notice is not a universal hash equality proof. Copy drift is informational and separate from carryover ancestry. The readable-disabled/non-external branch is a retained boundary, not a restored internal-mode feature or permission to bypass landing controls.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:07dbf9fe3025cfe3de299720916cfff605bb040afe8011bb1d9063668d226157",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
               "kind": "file"
             }

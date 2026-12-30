@@ -118,7 +118,9 @@ No external domain claim is required.
 - The landing route whose no-reclamation the cases assert, including the payload's untouched `cleanup` cell. [4]
 
 
+
 - The projection that names the finalization move. [5]
+
 
 - The terminal operation the first case calls. [6]
 

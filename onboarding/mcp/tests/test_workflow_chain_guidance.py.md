@@ -401,9 +401,11 @@ No repository or external-system boundary is proved by this module.
 
 - The checkpoint worktree_status recommendation also carries repo_id; this arm is not reached by the workflow module. [45]
 
+
 - The closeout intent_note declaration is asserted on a fixture contract whose closeout status was changed to not-started after apply. [46]
 
 - The declaration `A5c` shows is not asserted (`carryover-pending`).  Anchor: `required_args` [47]
+
 
 - The `recommendedAction` residual (T127) is outside the tested `nextTool` and `nextArgs` channel. At `lifecycle_operation_projection.py:343–364`, the retained branch constructs `LifecycleRecommendedAction` at line 359, sets `worktree_status` at line 361 and supplies contract-only arguments at line 362. [48]
 

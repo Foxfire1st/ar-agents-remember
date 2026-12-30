@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+        "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
         "content": "sha256:272b5d80922e1e610c069ff5f204b324950020f166cd9135b5b362dc838dce34",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+        "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
         "content": "sha256:120428098e9db38ca3bd847ce508a1c0455fd4ad4ea09d57ca83f5a3c3a4926b",
         "locator": {
           "kind": "symbol",
@@ -36,6 +36,24 @@
       },
       "rationale": "Bounds raw validator and leaf-pair refusals (including single-line >760-char inputs) non-silently for inline delivery while fullDetail preserves the complete refusal in the durable tool log.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
+        "content": "sha256:3d45b0b8fdf5b78167beb69bff51ce5f2a30e9fa9c73f246283347564b53be7d",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_entries_answer_from_keys"
+        }
+      },
+      "id": "RLZ-YGBQ9S",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-XTCNNG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Formats recorded contract stale_entries keys for same-pair checkpoint retries without reading final post-landing-debt sidecars (A4).",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
             "content": "sha256:272b5d80922e1e610c069ff5f204b324950020f166cd9135b5b362dc838dce34",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
             "content": "sha256:120428098e9db38ca3bd847ce508a1c0455fd4ad4ea09d57ca83f5a3c3a4926b",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
             "content": "sha256:cc89d3d4043184f73e47f2fefbbd99d813e35420f516e79850de3779ca0454c0",
             "locator": {
               "kind": "symbol",
@@ -87,7 +105,7 @@
         },
         {
           "anchor": {
-            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
             "content": "sha256:9f09ffaf5b862b912f4a46dc4f086029f149fb239657b4ee68ea8b644408d049",
             "locator": {
               "kind": "symbol",

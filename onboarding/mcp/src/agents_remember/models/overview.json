@@ -3477,12 +3477,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:aa63ccba3ea2b5e7409a67bc1c6ccaf0c5f79798662529f30f726c821c9d3d2b",
             "locator": {
-              "end": 618,
+              "end": 621,
               "kind": "line_range",
-              "start": 562
+              "start": 565
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -6538,7 +6538,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
             "content": "sha256:243974cc7452f180152758ccfad8fa0818c2f6a3b9cede132a151225b7e86f00",
             "locator": {
               "end": 10,

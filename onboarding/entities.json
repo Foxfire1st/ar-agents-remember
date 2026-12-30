@@ -139,21 +139,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:3a9ed852bded5a0be69300f9238acb27569c8e4621028fc2de9200cdf5ef2c08",
-            "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 198
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:ecf13dc8ed059a3e33a54b93596d18e2ef1b67905eac792832e52a61c0cb41d9",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
             "locator": {
               "kind": "symbol",
               "name": "carryover_done"
@@ -273,12 +260,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:71ee01a215fe8e64333a9a45e032d20811a4c94da97c8138cbf2ed2f46d80bac",
             "locator": {
-              "end": 317,
+              "end": 320,
               "kind": "line_range",
-              "start": 243
+              "start": 246
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -286,12 +273,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
             "locator": {
-              "end": 745,
+              "end": 749,
               "kind": "line_range",
-              "start": 705
+              "start": 709
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

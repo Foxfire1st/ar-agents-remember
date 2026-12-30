@@ -38,10 +38,13 @@ Abandon now has explicit stage-transaction witnesses: terminal-contract write fa
 
 
 
+
 - Folder-only abandon and conditional cleanup branches preserve distinct no-remains discriminators. [2]
 
 
 
 
 
+
 - Returned refusal checks retain the original sentence/regex and complete no-write snapshot, adding exact nextStep and returncode identity. The original readiness and absence controls are not weakened by changing the refusal carrier. [3]
+

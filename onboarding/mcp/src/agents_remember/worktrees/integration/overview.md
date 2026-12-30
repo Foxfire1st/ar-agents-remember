@@ -153,7 +153,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Direct memory writes exclude the consumer cache. [11]
 
 
-- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result` [26]
+- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. [26]
 
 
 - Locator-manifest-journal authority and all publication I/O/state transitions. [3]
@@ -164,4 +164,4 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 - The direct route records its normal publication result and then refreshes file briefs only for a newly made memory commit. [34]
 
-- `standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, and the `contract-abandoned` refusal, and `integration_branch_authority.py` admits that class on `worktree_cleanup` before `Completed` while preserving `worktree_abandon`. [35]
+- `standalone_pr_landing.py` centralizes PR-landed standalone master eligibility, readiness blockers, strict hex OID canonicalization (`canonicalize_commit_oid`), and `contract-abandoned` refusal; `landing_debt/landing_policy.py` owns the pure zero-IO A1–A5 decision core, and `integration_branch_authority.py` admits PR-landed standalone masters on `worktree_cleanup` before `Completed` while unconditionally refusing `worktree_abandon` on landed series and completed leaves. [35]

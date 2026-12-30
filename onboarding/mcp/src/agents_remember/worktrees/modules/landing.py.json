@@ -77,36 +77,12 @@
   ],
   "references": {
     "1": {
-      "note": "`status_payload` calls `landing_refs` and emits its result as the `landing` block.\n\nAnchor: `status_payload`, `_status_payload_with_landing`",
+      "note": "`status_payload` calls `landing_refs` and emits its result as the `landing` block.\n\nAnchor: `status_payload`; `_status_payload_with_landing`",
       "targets": [
         {
           "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:45b26a8b0a279bdd72416d85b11c3e768d1ee61c66a78bbbbde9b7b784427f6c",
-            "locator": {
-              "kind": "symbol",
-              "name": "status_payload"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:528f7d17ba5edcb1bc411dc22ad0bd38d7ea732c55c5a636132346a110e11ffa",
-            "locator": {
-              "kind": "symbol",
-              "name": "_status_payload_with_landing"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ba4fb6e617261f7916c779588d183a65a04c202d",
-            "content": "sha256:07dbf9fe3025cfe3de299720916cfff605bb040afe8011bb1d9063668d226157",
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
             "locator": {
               "kind": "file"
             },

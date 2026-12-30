@@ -1,0 +1,2485 @@
+{
+  "closed": true,
+  "leaf": "261230-GIT-L1",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:ccae141c7bf0d84b84b80ba2feeae984d0776a54b1516121fcaec0f83a1dd92e",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-AYBCNV",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:3f2671a626205bafd04010f29d486124cf22f5d53ffc761cc039d9b873bd11f1"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:019e6cd7fe8b8b45f7d672a0955c25b73229d71e7caa0267a1ed477c939267ae",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-3Q6AC4",
+          "packageRevision": 2,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:fbb8eaacd8bf93a00bd8a6dfb8f6d8620152a99cd07924503bba6552305e613e"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:1171b1609c8d365ec304145dd84f941b00ca218c327b48ed744ccba344246fe0",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-6CSPMT",
+          "packageRevision": 2,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:3e0f11064f96eb0ba5cc92aa8bda1a8559e64ea1b7cb545d3751d3b1ebd926cb"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-30T07:54:36+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261230-GIT-L1",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26123001-f7b0-4000-8003-261230000001",
+      "task": "261230-GIT"
+    },
+    "reviewer": {
+      "at": "2026-12-30T07:54:36+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261230-GIT-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26123001-f7b0-4000-8002-261230000001",
+      "task": "261230-GIT"
+    },
+    "round": 2,
+    "tree": "a7c356b2ef09e5bbab193491d7e7ccc270ddcf5e",
+    "verdictRef": "notes/reports/reviewer/26123001-f7b0-4000-8002-261230000001/role-launch/261230-GIT-L1-M2-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-007XDQ",
+      "items": [
+        "sha256:c06056724af600d2648de1d3db24f1cdcaf879245771bde0b2a222517076ef25"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+          "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0CXZPX",
+      "items": [
+        "sha256:a7039be8afe6c29cdb253c3043c0f55bd20e5bc03aef007fb9641ac8ea9a5617"
+      ],
+      "reason": "Catalog files evidence-lifecycle.toml and test-evidence-lanes.toml gained registrations for test_landing_policy.py and test_repeat_checkpoint_landing_integration.py; silent turn-end wake policy meaning unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0F1RZD",
+      "items": [
+        "sha256:afe4777f244f2a72ffc2f12e332e5a06ad20d2b1a45c10bf29e89e962dd175f4"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:afe4777f244f2a72ffc2f12e332e5a06ad20d2b1a45c10bf29e89e962dd175f4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0RANAR",
+      "items": [
+        "sha256:27a1399f8ad4580a73b87ec7d92cadf348b3ee0520bd54617a49c41b6a20b13b",
+        "sha256:2e1308ebe0155b2d6a34016e7f301582207a80fb9d6a2e4b13bbe2dc266e9e4e",
+        "sha256:5eeef9dab812f21003263e81029796e8429eb0ef6b16bcb0dde17013adcbd004",
+        "sha256:6fdb399de8ff766bd02e06f2c5e1cf6ebbe05c2c0918dc8fcd4fee35d2ac496e",
+        "sha256:8045cdded025d5d12cced660f49535f5b0281761cfe8728e5a36a980e8bae3f0",
+        "sha256:8f71c01b566c27f93ba03ad8e367dd688865eb45ec5deae7c3874d6de4058ead",
+        "sha256:912432482e5fc3397483b50a2bbda2de3b771f80c7bc58d6d39922b42b4bceba",
+        "sha256:bb481e171eaac0f6d55e53d3167f7f4a0ec64c0ddddad9e494a869696197529e",
+        "sha256:d0da9ff12fbd0b4d4f5446ede5977dcec29e7f0b9ffda790438cfc50e39cb8f1",
+        "sha256:f9eaa3e9196ab3aa393394a9f599c88f57e38753e0b32ba3ae834e90cd3755da"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_record_landing.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
+          "path": "mcp/tests/test_record_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_record_landing.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0RTNYS",
+      "items": [
+        "sha256:e25e9b4dbec7983fae2740e3ff94eb77a02dda14153d1ebeeccc17478d36c05e"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/overview.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+          "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+        },
+        {
+          "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+          "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+        },
+        {
+          "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+          "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+        },
+        {
+          "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+          "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+        },
+        {
+          "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+          "path": "mcp/src/agents_remember/worktrees/modules/state_refusals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0XR238",
+      "items": [
+        "sha256:489b0cb71aaa661b30d3f1a335c4d7d64b80591dfaece1af818a818b7ea3ef73"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:489b0cb71aaa661b30d3f1a335c4d7d64b80591dfaece1af818a818b7ea3ef73"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-18SP5C",
+      "items": [
+        "sha256:6a68bc5d59e8a8af4f99e449a58fae6357e496324dfd17dbb3c7a707ccccaaa9"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/reopen_series.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+          "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/reopen_series.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-3BGCAT",
+          "revision": 5
+        },
+        {
+          "id": "INV-3FA4VG",
+          "revision": 2
+        },
+        {
+          "id": "INV-42JKF9",
+          "revision": 1
+        },
+        {
+          "id": "INV-5JEN5D",
+          "revision": 1
+        },
+        {
+          "id": "INV-6DFQ9P",
+          "revision": 3
+        },
+        {
+          "id": "INV-78GNBA",
+          "revision": 2
+        },
+        {
+          "id": "INV-9CSYZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-HAQRFD",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSJZS0",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0J963",
+          "revision": 1
+        },
+        {
+          "id": "INV-WJWSZ9",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-1G0PRT",
+      "items": [
+        "sha256:28181aee0ebd3c430714794c4f5d603b38324a10a841174e1f4011e8c4cd0997"
+      ],
+      "reason": "Examined all 12 members after re-anchoring INV-3BGCAT and INV-HAQRFD; actual-pair landing admission family guarantee and routes remain unchanged.",
+      "revision": 5,
+      "subject": "FAM-NQQP2T"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-41VN92",
+      "items": [
+        "sha256:ee90f1b62e4bb52feec6312b192d31a938b2255b78206dac402ebe855062c028"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:ee90f1b62e4bb52feec6312b192d31a938b2255b78206dac402ebe855062c028"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-42VFGV",
+      "items": [
+        "sha256:7295d76bd3dc0b88e659a30ba920db4db6d8a6254e7ca029a66b635c6f82ccc9",
+        "sha256:a937470653f042dac0b841239b0ee2538f6b0cd806b8e13b06b20a2dc56eb7ea"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_master_chain_public_routes.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+          "path": "mcp/tests/test_master_chain_public_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_chain_public_routes.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5XP8M1",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Verified onboarding/mcp/tests/evidence-lifecycle.toml.md prose remains accurate after mechanical citation-anchor refresh for GIT-R01@v1.",
+      "sources": [
+        {
+          "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-78Y8RT",
+      "items": [
+        "sha256:18e42cca59ebf468dc6acc9caf7dd2a1189eec5f37bccd9c7ad424f2d2b724c4",
+        "sha256:8e6313d42b4a4970964c5e9a700b0e806510b97e4df6a3e30b96d1231de17310"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_reference_anchor_integration_owners.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "ac08e88291f89634b5bc95876d43449433365969",
+          "path": "mcp/tests/test_reference_anchor_integration_owners.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reference_anchor_integration_owners.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7PKT1E",
+      "items": [
+        "sha256:87d92bc770fbd642d95ccba240782baea7769e6217e301beccd0b823824589a9"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:87d92bc770fbd642d95ccba240782baea7769e6217e301beccd0b823824589a9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        },
+        {
+          "after": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:3683a46bce5572f9c93bdf5648e5a190e625f89096f9fece018ff4916539eba0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": {
+            "blob": "8a178a8072436cc1e1b99d241e37feb01994187f",
+            "content": "sha256:892e4e6946e83669e9715cbe36009b45f20a81537a8a05640b1662513f6cfcd2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "id": "RLZ-P4NXAA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7PY0EF",
+      "items": [
+        "sha256:040070ae26b85b562fa21a3fbfbaa8ab8ed81d25f9e00dc44cb8940a6b865500"
+      ],
+      "reason": "reopen_series.py added sidecar archival/rollback alongside existing outside-scratch generation derivation, and test catalogs registered the two new test files; private scratch root meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7VK78H",
+      "items": [
+        "sha256:8446c542bf0563aeeac406efb0b1a415289f5ad11ad73fb3a6060f5f832e2650"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:8446c542bf0563aeeac406efb0b1a415289f5ad11ad73fb3a6060f5f832e2650"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8B69N1",
+      "items": [
+        "sha256:1a6814dd12e8c6018606ad62481e4cab79781e05da4564a8499a7e782c8b3f09"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/integrate.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:1a6814dd12e8c6018606ad62481e4cab79781e05da4564a8499a7e782c8b3f09"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8SAZDZ",
+      "items": [
+        "sha256:23ceb13aed7b97c450e77b4bfa5fae7634500d61e0c2718c8efce443cb7fc8e4"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/record_landing.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+          "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/record_landing.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8YE6S7",
+      "items": [
+        "sha256:087662f43c3b2c32066219c760ebb04b035af88825a96323278b642f6c2bf9a0",
+        "sha256:3eb7a180290bd281c50cf7b3b2d0be398d4e36d73e37a537f6bf670537fdec6c",
+        "sha256:4ac2fe012a03e4b1139fcedb6119821eb42d888a98cb9dd9bb0fda49e77a7a63"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_checkpoint_base_cutoff_integration.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "528cada9882bb9239a56a942d5c0329cb09a632a",
+          "path": "mcp/tests/test_checkpoint_base_cutoff_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_checkpoint_base_cutoff_integration.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-915XWS",
+      "items": [
+        "sha256:ba4e01a4508a3841deac05986a16a22e9bfa6666d95d19ff23feef3af16d019b"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:ba4e01a4508a3841deac05986a16a22e9bfa6666d95d19ff23feef3af16d019b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JEMM0K"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-964PK8",
+      "items": [
+        "sha256:4b2c189f3474d68225e403d8ea4243bd9a9075fcc3a1e288a2fe7cbd27351460"
+      ],
+      "reason": "Freeze R3 touched REPOSITORY_TEST_INPUT_CONSUMERS only in the CERTIFICATION_PROFILE_PATH entry; the layers.toml four-consumer declaration and INV-YYFPVG meaning are unchanged.",
+      "revision": 1,
+      "subject": "INV-YYFPVG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AMBTA9",
+      "items": [
+        "sha256:a2a9ba1447445824dfdcb657ad471c6066b77ea567734e2583162cd6944060cd"
+      ],
+      "reason": "Verified onboarding/mcp/test_support/agents_remember_test_support/code_quality/overview.md prose remains accurate after refreshing moved citation anchors [17] and [20] for the 1-line Freeze R3 registration in dependency_ownership.py.",
+      "sources": [
+        {
+          "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AS5A5H",
+      "items": [
+        "sha256:9523db28de7756dc983e96b1cd11a6c525d4f092ddbd650acc5b5b989f10ba64"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/integrate.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+          "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/integrate.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ASQK3E",
+      "items": [
+        "sha256:fa674188f8db1930f13201c3397727514ea350ec97c715c09f189039cd72c2bf"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/overview.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+        },
+        {
+          "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+        },
+        {
+          "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+        },
+        {
+          "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+        },
+        {
+          "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+        },
+        {
+          "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+          "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AW11R3",
+      "items": [
+        "sha256:151d637702c9d8cd8afe591a5f4bf0c8e100cd751ee1a18d8de7f899bee94fd3"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/overview.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
+          "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+        },
+        {
+          "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+          "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+        },
+        {
+          "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+          "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B4C5M0",
+      "items": [
+        "sha256:971e253faa103e3169566f2307568786ea83a457fefd1b3eb795bee2d1458d86"
+      ],
+      "reason": "Verified onboarding/mcp/tests/overview.md prose remains accurate after mechanical citation-anchor refresh for GIT-R01@v1.",
+      "sources": [
+        {
+          "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "528cada9882bb9239a56a942d5c0329cb09a632a",
+          "path": "mcp/tests/test_checkpoint_base_cutoff_integration.py"
+        },
+        {
+          "blob": "979e8ec1e51bc7db115768fd166e6c503d97b047",
+          "path": "mcp/tests/test_enclosure_without_remains.py"
+        },
+        {
+          "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+          "path": "mcp/tests/test_landing_policy.py"
+        },
+        {
+          "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+          "path": "mcp/tests/test_master_chain_public_routes.py"
+        },
+        {
+          "blob": "5af0f14e7456ce022be4ca1427d211e964250942",
+          "path": "mcp/tests/test_record_landing.py"
+        },
+        {
+          "blob": "ac08e88291f89634b5bc95876d43449433365969",
+          "path": "mcp/tests/test_reference_anchor_integration_owners.py"
+        },
+        {
+          "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+          "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+        },
+        {
+          "blob": "b42e11cbbf731728f13e4c71648df88953722a55",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B4HH4R",
+      "items": [
+        "sha256:4165474fdd2a0ad06ab452326cef150df9c74ba6af35b0f24b62c1c5d3c6cd48"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/knowledge_gate.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:4165474fdd2a0ad06ab452326cef150df9c74ba6af35b0f24b62c1c5d3c6cd48"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B7X6JP",
+      "items": [
+        "sha256:02f5f7a0dd8b049eef471527ab6ce0188bcac9bbda770c9d5f2829723e178f53"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:1f50d4d7d33c94cad617994eff3e2fc0a471866f6946295a880a9d6eaa29f679",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyTransitionAndTipClaimTests.test_tip_containment_and_master_final_predicate"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-1KGBKJ"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:4dccfa7abfb9d8fb9d0eb520b8f41a86e1c85b529ec4e233ff67124d1f8c7da9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a5_abandon_guard_unconditional_on_landed_series_and_leaf"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-3RE6H5"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:7b3af0260c352f4df483bde8ebd5bb3d64af0756183436a15b2d02b19699ed8a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_repeat_checkpoint_judges_new_tree_clears_debt_and_promotes_final"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-9CWH7Y"
+        },
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:11534c3e10af31717abbacb381a78515fbb05f5d63902b4d3ce8031a6cafbd72",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyAbandonGuidanceDebtClaimTests.test_abandon_guard_unconditional_on_landed_work"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-9W08M1"
+        },
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:837f5ff7a84a120b5f929ecf2d4a86131be825b059c11524b6603f6546fafe32",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyJudgedCodeClaimTests.test_judged_master_code_exhaustive_non_regression"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-DHTD7W"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:d975afea5a5bb1bbd586492453e7148e3ce8649af51cceace771f125e4d20444",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a3d_a3e_open_master_refusals_and_preserved_admissions"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-DP6NJ9"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:9c90f43c764a74099264bd3969f3f989eff5b0971b600ff017b55da43e0aece8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_checkpoint_monotonicity_and_partial_landing_tip_containment"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-KWC8H3"
+        },
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:cc73373c9f39f098caa040ce9541f1e31ea6c1ddc3fd9e8cf2bb156f226d3cf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyJudgedCodeClaimTests.test_blocked_contract_with_stale_closeout_selects_incoming_landed"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-QYWBFQ"
+        },
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:7f03581127706feaac41a857a47bc655780d50fcf467d967360357bef62dcf7e",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyAbandonGuidanceDebtClaimTests.test_guidance_carryover_and_debt_clearing"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-R7XFKG"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:19b6bb43a49c0cba9d08a034cf268d284e818d12cf43169c9b5060383845cf42",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_oid_canonicalization_and_refusal_matrix"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-RFSSHX"
+        },
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:6948a6d3701eec866c46cc1f000fa85ba36bf0140195a19ecc2baa2d867dfbee",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_blocked_contract_retaining_checkpoint_judges_incoming_not_stale_closeout"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-VWGZRV"
+        },
+        {
+          "after": {
+            "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+            "content": "sha256:37a0fb790da1c9774ada50aa74f92f62efdf78cda2c6d26a3646b9718128c56f",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingPolicyTransitionAndTipClaimTests.test_checkpoint_record_transition_exhaustive"
+            },
+            "path": "mcp/tests/test_landing_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-Y8E0Y1"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:bd4ae6aeddc6a62f377d215db6970d88fd91921b965c9724b37f726b694bb34c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_early_record_state"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-02RPAY"
+        },
+        {
+          "after": {
+            "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+            "content": "sha256:d5caacab076e6458dae1e8373467670d826f416b6ea1cca7aa0e697b59271ea2",
+            "locator": {
+              "kind": "symbol",
+              "name": "can_record_final_master"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1MY9EY"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:2d42675f77a428a145b926c72f5443e234ef15a1c28f5694e08e863dbcd36fb6",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_checkpoint_guidance"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2DA2Z1"
+        },
+        {
+          "after": {
+            "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+            "content": "sha256:4f98a72c5f571f19c38a499a675c5e183691967917fd85a0e42b1484cc8f1eba",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminal_state_refusal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/state_refusals.py"
+          },
+          "before": "absent",
+          "id": "RLZ-33TM8Y"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:c749d1cdc89e9680e01f9aec335fc238d1a18b9a718e8a470eab1b00ea4c0115",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_partial_landing_tip"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-631485"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:30f086435f8d827fbb1c0abdac04c98989d65c8f0d061f31a44649ba618157cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_landed_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6YRFT3"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:55adf4c2ee8dfff3be5957dcab026e750803042c26762386d861cc44d56423e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recorded_success_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-942Y22"
+        },
+        {
+          "after": {
+            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "content": "sha256:5798a9d4ca4a59fd1ba6abae953766e25e330f27ccabd0221695c827d16bc819",
+            "locator": {
+              "kind": "symbol",
+              "name": "canonicalize_commit_oid"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-9NGVN5"
+        },
+        {
+          "after": {
+            "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+            "content": "sha256:57753b7c7e809ed8072b290d75eff355386642f67b56e2dd6ba71311db3f6231",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_record_landing_transition"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-9T97EJ"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:65f72f5288b1e27986fe6713fc12e055a5499ef965ec26956897619c4fecb3c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_stale_entries_action"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CVPPQ3"
+        },
+        {
+          "after": {
+            "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+            "content": "sha256:cc1516c27d0320814a7ccc6e64d4f9f785e3cecec8b4ad291b8565b8955aee54",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_master_final_completed"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CWZ0KH"
+        },
+        {
+          "after": {
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:8834d8190f8387e3a93d102a792e423b5d54f766c7bfcde0a010f60cd0a829db",
+            "locator": {
+              "kind": "symbol",
+              "name": "_post_integration_phase"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+          },
+          "before": "absent",
+          "id": "RLZ-FN1QHM"
+        },
+        {
+          "after": {
+            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
+            "locator": {
+              "kind": "symbol",
+              "name": "carryover_done"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+          },
+          "before": "absent",
+          "id": "RLZ-J8BKXG"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:0646e0476643c5350200195d39a452615834f041c322267cf3d1b5b488919f27",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_judged_master_code"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KRA4Z9"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:17e8bf9ad6f664957606bd64ddeafa790faaaf650acd66c46b888e6153fa1763",
+            "locator": {
+              "kind": "symbol",
+              "name": "_debt_payload_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-N4ZB2D"
+        },
+        {
+          "after": {
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:19092106aee2cc2ca6939166c24bc00fc5f899304b9e7a6bfab477a1ace82ddb",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_terminal_worktree"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Q33DX0"
+        },
+        {
+          "after": {
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:b2f153204d99a273ddff0ee1294ff9aa1959c25dff5c320f7ac76ddfefb4df0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_partial_landing_acknowledged"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": "absent",
+          "id": "RLZ-QAGKP2"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:606d2fb92c5058adde4464599b5db28f8f86c145fb37223bc53f4934a3eac628",
+            "locator": {
+              "kind": "symbol",
+              "name": "partial_landing_row_acknowledges_tips"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-QN80F1"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:b28be067c50ad8ee25052c7afa471b44b9f72ca042ac3f18b3816da22431b73b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judged_master_code"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-QQFJ5G"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:c73287d2305cd6a79fbf09601120b956e595b26f897854055ea2e25ff3a570fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_abandon_guard"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-RH3G4P"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:893b945b0632dceca44296c30716955b603826082651b092469166e392431ca0",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_checkpoint_record_transition"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-V66GE8"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:7e8cc79a3c4a299deee8caa0ab27bc6f954015737a00c9920c3435ba8c7ade83",
+            "locator": {
+              "kind": "symbol",
+              "name": "_already_recorded_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-VWQHRJ"
+        },
+        {
+          "after": {
+            "blob": "03ae8b0aa5288eab35532bbcdaa782e8fcd30342",
+            "content": "sha256:5a6384211b621f709d291acfa117ac3285d1a5fa8558fdcfc42f9a37314e2b0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "contained_series_work_tips"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+          },
+          "before": "absent",
+          "id": "RLZ-W8N1B1"
+        },
+        {
+          "after": {
+            "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
+            "content": "sha256:3d45b0b8fdf5b78167beb69bff51ce5f2a30e9fa9c73f246283347564b53be7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_entries_answer_from_keys"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+          },
+          "before": "absent",
+          "id": "RLZ-YGBQ9S"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-BGW777",
+      "items": [],
+      "reason": "Strengthened INV-XTCNNG per GIT-R01@v1 to govern A1 judged-code non-regression, A2 post-checkpoint guidance/carryover, A3a strict hex OID canonicalization, A3b per-leg monotonicity, A3c partial-landing tip containment, A3d/A3e open-master final refusals, A4 clean-checkpoint stale_entries clearing, and A5 unconditional landed-work abandon refusal, backed by pure landing_policy.py and Bend2 proof package. Evidence (GIT-R01-INV-XTCNNG): GIT-R01@v1 approved requirement packet; Worker Freeze R2 report (261230-GIT-L1-worker-26123001-f7b0-4000-8001-261230000001.md) and Reviewer R2 Code PASS verdict (261230-GIT-L1-R2-code-verdict.md).",
+      "revision": 3,
+      "subject": "INV-XTCNNG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BSE3HZ",
+      "items": [
+        "sha256:4a6f066317aa48c296b0a5c29efb39f57e1650b785e478aff1978fd054c15185"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:4a6f066317aa48c296b0a5c29efb39f57e1650b785e478aff1978fd054c15185"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C86V3P",
+      "items": [
+        "sha256:a546fb5f6cc27f2e5454f0c1505c58c084ba9760fc56dc1bec1e9aeedb2945d4"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:a546fb5f6cc27f2e5454f0c1505c58c084ba9760fc56dc1bec1e9aeedb2945d4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-0D0535"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C925J3",
+      "items": [
+        "sha256:385cf4df95a02cff34c081989f4026e4cdb82af62d1737847818a3e457bd52c2"
+      ],
+      "reason": "Freeze R3 registered new mcp/tests/test_repeat_checkpoint_landing_integration.py in REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] so declared certification-profile consumers again match the source-observed set; INV-FRMTDQ meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-5D6YBS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CAW37G",
+      "items": [
+        "sha256:ec8fa7b77cc64c334a64b1d2fbc2027b7eda4bfb187aaa259bf14d6ba43bd241"
+      ],
+      "reason": "record_landing_result now resolves canonical hex commit OIDs before transition checks; recorded PR briefs refresh meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-8F4C0F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+            "content": "sha256:f454162d460ddabaff147bca34be56bd2f3dc7ac811d9cd8469e29aea18b06c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a4_debt_clearing_sidecar_identity_and_reopen_archival_rollback"
+            },
+            "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-HP6B62"
+        },
+        {
+          "after": {
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:e2e71c6a5583f46cd16818c6ec93ee83d3c5ab5d846375c7cccc5f5a266cba39",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_reopen_sidecars"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": "absent",
+          "id": "RLZ-4BTD45"
+        },
+        {
+          "after": {
+            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+            "content": "sha256:6bc625cbf97af30edbd0fefabed9db458b48f4faeee79d016d5b646bc25f5fe9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reopened_contract"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6JVQXH"
+        },
+        {
+          "after": {
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+            "content": "sha256:6a7a881f897aad1647e2130288752a5e86261a2857d89043efdb38ef6e38065d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landed_integration"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+          },
+          "before": {
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landed_integration"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+          },
+          "id": "RLZ-CTZSSV"
+        },
+        {
+          "after": {
+            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "content": "sha256:6229dc732f87b01ca9d98e0d3c93f304df42ae3aeefe1376f03cb5a7c5d03447",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SeriesReopenPublication"
+            },
+            "path": "mcp/src/agents_remember/worktrees/reopen_series.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HN8YCA"
+        },
+        {
+          "after": {
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:d041b3e67bda1cd71db1fff928cff92ef4d16d28f7caed26cdc1cba92a9a5b0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "archive_and_clear_reopen_sidecars"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": "absent",
+          "id": "RLZ-M3YQAR"
+        },
+        {
+          "after": {
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:7617fcfeb188b1f19703f8820e5670588e86dafa9a0d574fc4472d4daf5728b2",
+            "locator": {
+              "kind": "symbol",
+              "name": "post_landing_debt_for_retirement"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "post_landing_debt_for_retirement"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-P3T4TS"
+        },
+        {
+          "after": {
+            "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+            "content": "sha256:98649ac6bf477781a70076111d62ea22e55ecbb8b5884244b671093153021931",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sidecar_matches_contract_landing"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": "absent",
+          "id": "RLZ-P9SWCZ"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-PCZ0N8"
+        },
+        {
+          "after": {
+            "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+            "content": "sha256:57a305b4b32788f68329efe450a91cc4cbd6c4d8975fa1db67b8d1a6b53fb5ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_matches_contract_landing"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-SCE33J"
+        },
+        {
+          "after": {
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "content": "sha256:034c233ba9c58c6110920fe4aecc2eaf5eaae45417daeef3cf260c285f47ad36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_integrated_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Z34FDW"
+        },
+        {
+          "after": {
+            "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+            "content": "sha256:6a7a881f897aad1647e2130288752a5e86261a2857d89043efdb38ef6e38065d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landed_integration"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+          },
+          "before": {
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landed_integration"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+          },
+          "id": "RLZ-Z8A0XQ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CS2BCF",
+      "items": [
+        "sha256:b9d1163d4f8569929a5375e3478d2fefe86d9ee2b433bc5b81f4c2ec668c0187"
+      ],
+      "reason": "Clarified INV-6H0QQG per GIT-R01@v1 A4 (repaired GIT-R01-M1-F01): sidecar_matches_contract_landing and retirement_allows_contract_stale_entries_fallback require completed status and non-empty integrated_code_commit; clean final local worktree_integrate and clean final record landings clear staged post-landing debt, whereas clean repeat checkpoints clear contract.stale_entries only (not post-landing-debt.json); and task_reopen resets stale_entries while archiving, legacy-first removing, and atomically rolling back prior-generation post-landing-debt.json and partial-landings.json sidecars.",
+      "revision": 6,
+      "subject": "INV-6H0QQG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-AVXN66"
+        },
+        {
+          "after": {
+            "blob": "b42e11cbbf731728f13e4c71648df88953722a55",
+            "content": "sha256:17c6fd1e03801a070b81066422e8423a1e87e07bc9a12622819ea189744f8b25",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_LANDING_REFUSAL_CODES"
+            },
+            "path": "mcp/tests/tool_answer_l111_test_support.py"
+          },
+          "before": {
+            "blob": "1da4578aabcc09308ac4866fa4ddf07ab361bc3d",
+            "content": "sha256:6ec0ebd5bae74b4b548446f3fba1090be3a23ba47d418de10724a5d74c140e8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_LANDING_REFUSAL_CODES"
+            },
+            "path": "mcp/tests/tool_answer_l111_test_support.py"
+          },
+          "id": "RLZ-NWYH29"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EFYD5J",
+      "items": [
+        "sha256:2ec5943188befb17ac8448d26ce835fde50c2143966477c6edca801dfba59aa7"
+      ],
+      "reason": "Clarified INV-BZXP67 per GIT-R01@v1 A3a: contract-abandoned remains evaluated immediately after is_disabled_contract inside _resolve_landed_commits before strict hex OID canonicalization and transition checks, and RECORD_LANDING_REFUSAL_CODES registers all ten worktree_record_landing refusal codes.",
+      "revision": 2,
+      "subject": "INV-BZXP67"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-F5D7QQ",
+      "items": [
+        "sha256:b9ffd08ede925c008c7078ad7a76c7c35b071101dc120669d7bfbb9e577b91dc"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:b9ffd08ede925c008c7078ad7a76c7c35b071101dc120669d7bfbb9e577b91dc"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FQ46DT",
+      "items": [
+        "sha256:65192c0b13476111442fb10c565d8da369b3c75132d88cbeffc58806125fdb6a",
+        "sha256:b6cd774745c437609b14715025fd470dd6f676b72b5ed6fc90a19674fb02fcf7"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_repeat_checkpoint_landing_integration.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "9828a98ab62654041d2e9f8e09401c37151e68dd",
+          "path": "mcp/tests/test_repeat_checkpoint_landing_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_repeat_checkpoint_landing_integration.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FXASMV",
+      "items": [
+        "sha256:08c247fdf2eb91cbd3d4b77d2e88728e733fb98d85c24e75fe9eda02114aaca2",
+        "sha256:507e095ca133d1231c99e578f08bf601511f4ff159cbe6f65c85fa76ec4eb94c"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/reopen_reset.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+          "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/reopen_reset.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GYMN0H",
+      "items": [
+        "sha256:840e1d87d683bdc9589fb0976c75b2c0484e8fbb274927aae2e6229e10877f32"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/standalone_pr_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:840e1d87d683bdc9589fb0976c75b2c0484e8fbb274927aae2e6229e10877f32"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JC7RY4",
+      "items": [
+        "sha256:5f815fe7c8202a97eb31b1d6b91bf43fe0d1aea2e073588f49e5f47ee8e33ab7"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:5f815fe7c8202a97eb31b1d6b91bf43fe0d1aea2e073588f49e5f47ee8e33ab7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BZXP67",
+          "revision": 2
+        },
+        {
+          "id": "INV-CWFT4B",
+          "revision": 1
+        },
+        {
+          "id": "INV-H93WMT",
+          "revision": 1
+        },
+        {
+          "id": "INV-SK1G68",
+          "revision": 1
+        },
+        {
+          "id": "INV-V6R1JB",
+          "revision": 1
+        },
+        {
+          "id": "INV-XTCNNG",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-KFDN2V",
+      "items": [
+        "sha256:8cb775e117423aa68a4db6e2f44545e7ddc4a1d29c1dabd8dd5ae4090e7a2b39"
+      ],
+      "reason": "Examined all 6 members after strengthening INV-XTCNNG (r3), clarifying INV-BZXP67 (r2), and re-anchoring INV-V6R1JB; family-level guarantee and existing routes cover all member realizations including landing_policy.py.",
+      "revision": 2,
+      "subject": "FAM-GE1MEV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KHA4QX",
+      "items": [
+        "sha256:532e22d6be81e8af90ac85e8dd53abfa8cd6eced94c82a5a3e0c7a4086d8b5b5"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:532e22d6be81e8af90ac85e8dd53abfa8cd6eced94c82a5a3e0c7a4086d8b5b5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MP1K81",
+      "items": [
+        "sha256:d5a8e3cdcfcd73c67163c836cc40dba17f92e69a20be248e55528ee1131d5065"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/landing_debt/format.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "4a5d34ff384b5977b86f6fbbadba3ed4a062cf4f",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MVSRWR",
+      "items": [
+        "sha256:0ff2edcf3bf72aa93b0424e0de95da4fb61e36151d9322e100efa71d48dfa828"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:0ff2edcf3bf72aa93b0424e0de95da4fb61e36151d9322e100efa71d48dfa828"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MX92RA",
+      "items": [
+        "sha256:85617584cd9e510db3ea85bd2378194f999963ace2a540575c90b28f5d4f1c31",
+        "sha256:88024272735df1bade752664dd4444cd0898db1ac6b038f78e3546cd9ca2b8f6"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_landing_policy.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "92b57d246b70f3b2c932c4e40132740e5a571cae",
+          "path": "mcp/tests/test_landing_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_landing_policy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N68W0Y",
+      "items": [
+        "sha256:001e6ae3bcabd8e7dc609dda4c2ce2ae7ddfd61924acb8a81566d1aff375b2a0",
+        "sha256:06fc1a9ba19805499cd0df8afefaf4389e5017468edc335d6a071a56acbd8f6a",
+        "sha256:b4fde81e1c237fe05e4e779d993ecf83c71a26dd0355a4ccd2b21937d73f5024",
+        "sha256:faf9572435144b7f279d3aa793ceacdd20ab5733ae4611dda99bb9603f1e70e7"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/test_enclosure_without_remains.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "979e8ec1e51bc7db115768fd166e6c503d97b047",
+          "path": "mcp/tests/test_enclosure_without_remains.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_enclosure_without_remains.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-AQ9CB7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N98WHN",
+      "items": [
+        "sha256:ce3bbfacdb2d6d1d27810191bd51e6c273a8438bbf238fab26f71249e5b2a615"
+      ],
+      "reason": "record_landing_result still re-judges converted leaf pairs before recording; leaf-pair rule 1 meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-HAQRFD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NG0XWK",
+      "items": [
+        "sha256:4c542a23ee46c1176792ed090c4b4ed06c3940ff22f6f485971b5f3bfcbe2260"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:4c542a23ee46c1176792ed090c4b4ed06c3940ff22f6f485971b5f3bfcbe2260"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NJTW89",
+      "items": [
+        "sha256:065da6e690fb16ae55b63256931ab53b826bd3805033a478a42640ab416833d3"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:065da6e690fb16ae55b63256931ab53b826bd3805033a478a42640ab416833d3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NQ1WQQ",
+      "items": [
+        "sha256:2bab0660aad42083b88e8d4a0c2981c7991d16ffd54cfaf560c458e2a491d6a4",
+        "sha256:a012ef436f79db4e00a6c39e468fe02225a24c0acf5df808f95cfc09abf3d093"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "2a10e7d74e42a6ba4af5f0c7f1d37e1c5030b72f",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PGS6Y1",
+      "items": [
+        "sha256:1180f9097ef3d0d14a43bd52bf060fdf1de8ff996f48f2ae53f4f46ee6ec79e9"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "6bcbeb239dc503c4a618315dd093df75f4a52437",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PKA8NX",
+      "items": [
+        "sha256:5a77fe0bae97d7bb6ff3903bf58b56cf87545cee26ab85519e469757eda13454"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/knowledge_gate.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
+          "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/knowledge_gate.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Q07QH8",
+      "items": [
+        "sha256:0c15658973d31916920fe13bcab84927a0f9bfdf56f9ebc870ddc90bd97e37fb"
+      ],
+      "reason": "test-evidence-lanes.toml registered test_landing_policy.py and test_repeat_checkpoint_landing_integration.py; lane catalog alignment meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QHKY8W",
+      "items": [
+        "sha256:3acc9dc7e3778cf291ae3356be84116fc3c4fe069dd67ed020816293c8411ebb"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:3acc9dc7e3778cf291ae3356be84116fc3c4fe069dd67ed020816293c8411ebb"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-39FYQE",
+          "revision": 1
+        },
+        {
+          "id": "INV-6GBJC6",
+          "revision": 1
+        },
+        {
+          "id": "INV-8R2CRC",
+          "revision": 1
+        },
+        {
+          "id": "INV-95NQR7",
+          "revision": 1
+        },
+        {
+          "id": "INV-V3N6NW",
+          "revision": 1
+        },
+        {
+          "id": "INV-WKM7SS",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-QM45D1",
+      "items": [
+        "sha256:18323e2657c6aa1fbce7f4a9da93b3a9f7c72b9fd4ae1494cfc2a1e88d06fba0"
+      ],
+      "reason": "Examined all 6 members after re-anchoring INV-95NQR7; disabled-mode named-refusal family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-Q5J2ZC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JBJ4SQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-R0BX63",
+      "items": [
+        "sha256:3eba082daf56313529ff2ad953591d4469c604a6fe55774605358aef7d8b4bf5"
+      ],
+      "reason": "Freeze R3 added mcp/tests/test_repeat_checkpoint_landing_integration.py to REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] to clear GIT-R01-R2-F02; curator-handoff-ingestion.md, test_l2_it2_coherence.py registration, and mcp/certification-profile-v1.json (including all 28 lockDigests) are untouched, so INV-CNQYHW meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RK560G",
+      "items": [
+        "sha256:a61cf642b308c288ae9c4a59dd9be0b0f7c2e7f4aa0ac2ed726b569a14da0a95"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/landing_record.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:a61cf642b308c288ae9c4a59dd9be0b0f7c2e7f4aa0ac2ed726b569a14da0a95"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RM3Z9H",
+      "items": [
+        "sha256:d6da66599619430602564cdc83dd4a9e686c0ff909824f3e5a8c248541cda9b5"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/landing_record.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "cf174e38fe15fc05a1263a95e805a2e720e8f857",
+          "path": "mcp/src/agents_remember/worktrees/modules/landing_record.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/landing_record.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 2
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-SF7K9D",
+      "items": [
+        "sha256:2c3afa4e32bac0def49ed451232a6442824b604e7198040d17bc17e942f83cd4"
+      ],
+      "reason": "Examined all 7 members after re-anchoring INV-8F4C0F; brief-refresh and start-notice family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TD4H7E",
+      "items": [
+        "sha256:7a3d78ef2fa2b127d8c683a777d21267a36284d88ba8ec3a242e544661106eaa"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/state_refusals.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "a88f3418c9607a70123ab06d33fba178efba501e",
+          "path": "mcp/src/agents_remember/worktrees/modules/state_refusals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/state_refusals.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TZ2X4K",
+      "items": [
+        "sha256:a50d5261992f3eb69ce41e0bd807260dfc7ca70337bb658e55ce753bf07bc780"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/modules/record_landing.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:a50d5261992f3eb69ce41e0bd807260dfc7ca70337bb658e55ce753bf07bc780"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V3WPFX",
+      "items": [
+        "sha256:b267172a6ea282df19d29a98acd9056895778f38a08f80e71c094038b35af67a"
+      ],
+      "reason": "Updated or authored onboarding/mcp/tests/tool_answer_l111_test_support.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "b42e11cbbf731728f13e4c71648df88953722a55",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/tool_answer_l111_test_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb2dac2ec0faf1c6c61dedc2f0565c41b4ad36c1",
+            "content": "sha256:882e35fb9a534764d7197f913d1b4c31b0b4cc875cf7384b78daae5febdb5514",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_hand_merge_refuses_through_the_public_recorded_route"
+            },
+            "path": "mcp/tests/test_master_chain_public_routes.py"
+          },
+          "before": {
+            "blob": "7b06da557743bfe682c6e8f37e75194660f0e957",
+            "content": "sha256:bbf5b49ae71ddc0ecf90b185b442cde47c15141c8da3cb8cd37a528f876b281d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_hand_merge_refuses_through_the_public_recorded_route"
+            },
+            "path": "mcp/tests/test_master_chain_public_routes.py"
+          },
+          "id": "PRF-9SZG6G"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V6T9C9",
+      "items": [
+        "sha256:d6fb0e840e0b8866e5cf2912d5e2a750aec527478c2ccb596e0dd2f13133bcf2"
+      ],
+      "reason": "Updated test_master_chain_public_routes.py fixture to mark master Completed for A3d final-recording admission; master chain proof and rule 5 meaning unchanged.",
+      "revision": 5,
+      "subject": "INV-3BGCAT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VPJAKV",
+      "items": [
+        "sha256:3bda314c82165d871a031fca0e696ce26947828cc3bd27e2ec0949f8d80a8e1b"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+          "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VWC8PT",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Verified onboarding/mcp/tests/test-evidence-lanes.toml.md prose remains accurate after mechanical citation-anchor refresh for GIT-R01@v1.",
+      "sources": [
+        {
+          "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WJTN6J",
+      "items": [
+        "sha256:ce6347536ef6991b007e72a34c398a9562b2c3d85065973def18605cca1c34d8"
+      ],
+      "reason": "Import, helper, or delete-only refactor hunk in mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py supporting GIT-R01@v1 wiring whose behavioral invariants are realized on the owning policy and enforcement symbols of INV-XTCNNG, INV-6H0QQG, INV-BZXP67, and INV-PVTE0M.",
+      "subject": "hunk:sha256:ce6347536ef6991b007e72a34c398a9562b2c3d85065973def18605cca1c34d8"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WQEDRB",
+      "items": [
+        "sha256:9a5d4163d186dc5f44312c8c34f03eec6e91890f4cec60a34fb56977ac2644ca"
+      ],
+      "reason": "Verified onboarding/mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py.md prose remains accurate (it states exact source-observed certification-profile consumer matching without enumerating individual certification-profile tests) after refreshing citation anchors [2], [3], [5], [6], and [7] for Freeze R3.",
+      "sources": [
+        {
+          "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
+            "content": "sha256:2ee3ea8cb93308de033fc42ac84c503122ad4f0e04f512e9f4c66933dc9ef34a",
+            "locator": {
+              "kind": "symbol",
+              "name": "master_document_base"
+            },
+            "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+          },
+          "before": {
+            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "content": "sha256:38dbd20072dcad40d19bd830a9e0aec031ccd25198b0bd473931e7be4e741b0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "master_document_base"
+            },
+            "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+          },
+          "id": "RLZ-0FZHF0"
+        },
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:0f5551b99de2e85d8765361e23f54f3b02e3d7b079e8932688777152538da6c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landing_request"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landing_request"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-B8VFD1"
+        },
+        {
+          "after": {
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
+            "content": "sha256:94b6ba8412114d18640a006a67f63f508c8e49467f63363844d1829e984727a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "landing_document_answer"
+            },
+            "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+          },
+          "before": {
+            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "content": "sha256:1dc6f2f24e5bab62fc6c0e7867ad5b32ddcf8beab9f504b32c1e843967994deb",
+            "locator": {
+              "kind": "symbol",
+              "name": "landing_document_answer"
+            },
+            "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+          },
+          "id": "RLZ-R148C5"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y4CV2N",
+      "items": [
+        "sha256:fb6589c3f60aa14a184d82cef14c3972047fbed457d14797ccc938d1439c8ae6"
+      ],
+      "reason": "Clarified INV-PVTE0M per GIT-R01@v1 A1: master_document_base uses strict require_ancestor so unreadable synced commits surface as explicit uncomputable errors in landing_document_answer and _landing_request, and judged code selection delegates to select_judged_master_code.",
+      "revision": 3,
+      "subject": "INV-PVTE0M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "00f9fbc453c537f213bb8b7e402d86ae7c57d11d",
+            "content": "sha256:6597f5c0696f2398e5efe2e7e677e70573e28731f7519a36bf4583af9aca4d43",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "dc22807dc8e7af25c5b16a2b97bdfb6c93eaadd7",
+            "content": "sha256:6e1e37234c868ec1f340390a847e29e19760e03f54d4f393b3dc7aab88c2e917",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YFP4WC",
+      "items": [
+        "sha256:db9a6d6761309afe05646261ccd22cba2bfe8141d0f509f481fb0de7613de87b"
+      ],
+      "reason": "evidence-lifecycle.toml and test-evidence-lanes.toml registered the two new test modules without duplicates; catalog integrity meaning unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fc82eee9c10f8720bc0dc185f1addb3f8982ed9a",
+            "content": "sha256:1e6ea6c15f0a675925000f7e1dc1cf1800f6e45ae87fae02ae8919dc768acf39",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_series_task_terminal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+          },
+          "before": {
+            "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
+            "content": "sha256:d7b9e66f6a600ab02723ce52819df9b3de74fab29893827e117b1a3e4bf39fac",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_series_task_terminal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
+          },
+          "id": "RLZ-VXXNQX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YHRYZB",
+      "items": [
+        "sha256:19ccefe55f2061aba25acc5b40ce9eef0125379d25098725aa1065605eabcace"
+      ],
+      "reason": "_require_series_task_terminal strengthened its worktree_abandon arm via landing_policy.abandon_guard_action_for while leaving the worktree_cleanup standalone-PR admission and finalize ordering unchanged.",
+      "revision": 1,
+      "subject": "INV-V6R1JB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1931485df93b2709321f3f6e0b71156d5a72b4dc",
+            "content": "sha256:2272a608e0b72648be90d35ae959751c8aa3b73da71652f9ed2758dc188fb5ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "before": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_landing_result"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "id": "RLZ-4NWKSS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YM6W2M",
+      "items": [
+        "sha256:ec589317bb0fdd260754e28b50386dc737a514cb38a6870a0d175ecd153c4804"
+      ],
+      "reason": "record_landing_result still refuses disabled contracts first inside _resolve_landed_commits; non-external mode refusal meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-95NQR7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZD8N1A",
+      "items": [
+        "sha256:07f879f0503345610503da9be6c804703704510d30f0bffe9584d4f10fd34916",
+        "sha256:3b6e0b4b49b111dfde18236a239a65d4114def759f6c459674784cfe054a2a6b",
+        "sha256:538eaf8191e6d8042cfc4227559a42f824f541cfe9025311e98d12540a4bf63b",
+        "sha256:7359596b33a915a2ca3ae7a75e5e06ed9664857d2a6460c7a63bc0335262773c",
+        "sha256:edba894eba12b65352111bf151710f87d686f609203038c1c639652ba97fe49f"
+      ],
+      "reason": "Updated or authored onboarding/mcp/src/agents_remember/worktrees/modules/guidance.py.md and refreshed citation anchors to reflect GIT-R01@v1 candidate code.",
+      "sources": [
+        {
+          "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+          "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/guidance.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:4eec1d535812b30eab1bf941b5f184afa26ef5412d43dd1d0314a956c43042ee",
+      "record": "ASM-BNP828",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:0fe252f09e0a72531be4dd3ead5d09f958f3fb97720922c9afee2f8b57eef45e",
+      "record": "ASM-FNM327",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:eb7b6683b3ae1e2083ab423ae4df97d930f7d227a87ffaeb07281e13ec22bd1b",
+      "record": "ASM-NR4MKM",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:7c897eff18ca825fda167e53d8b46bf5457834e932718f10b6e4c749a31fccf4",
+      "record": "FCL-0PMHBN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:68b0261dee2f708401e4b5ad24fe17b142c8686f6a5beecca503b0df00bc19a0",
+      "record": "FCL-4YAJVW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:7c28953e92258954726bc34227a62bad81f95dfcdb4f6da5d12c7f10c59c0e3e",
+      "record": "FCL-8E6QTZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:770e35c8111031a1a092b6cb68390ed2c032811866d7a09b4ee751bd5ff6cd58",
+      "record": "FCL-YE8Q4E",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:2b93607cfc7a29824a59550a72223900705f0feccac8bc4e16e118d80785a3cd",
+      "record": "INV-6H0QQG",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-30T07:46:48+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:2e1a109c40b6741a316e85c06413622b2b2b9c62508c0b9ea6afffe772968ca1",
+      "record": "INV-BZXP67",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:890613b83b4522fcc0ed7ad47fad68d31e573b2b393e941d8b6203a0bf1f4848",
+      "record": "INV-PVTE0M",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:3064e8fd86626137bd584e68be875955588d3595dcca7a0d08feb100a04d7277",
+      "record": "INV-XTCNNG",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:b3de209bf59ed13487452525f3843c241fad458164e34d594a9764fe0cf5603a",
+      "record": "PPK-3Q6AC4",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:32c1776b2f43de1395e0544ddd0062f5b14b48bbca9058a631f1d93e5e5f74a4",
+      "record": "PPK-6CSPMT",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T07:06:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    },
+    {
+      "contentDigest": "sha256:5278a13bd4f2416df1b8d553d8141bbb136fbc1b6cc392b1468351831487fe2d",
+      "record": "PPK-AYBCNV",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T07:09:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261230-GIT-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26123001-f7b0-4000-8003-261230000001",
+        "task": "261230-GIT"
+      }
+    }
+  ]
+}

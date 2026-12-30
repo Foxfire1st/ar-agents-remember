@@ -1022,27 +1022,14 @@
       ]
     },
     "48": {
-      "note": "Shared reopen reset owns typed cleanup and frozen-landing removal",
+      "note": "Shared reopen reset owns typed cleanup and frozen-landing removal\n\nAnchor: `_reopened_contract`; `_clear_frozen_landing`",
       "targets": [
         {
           "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:55136d781a27137066a1de3d27c777c1e6e6b814a2f3530c1f6833c4262f1e34",
+            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+            "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
             "locator": {
-              "kind": "symbol",
-              "name": "_reopened_contract"
-            },
-            "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:18849a22f6422d15585b60237d37d467380867bb90ee039271f48892ebeafadf",
-            "locator": {
-              "kind": "symbol",
-              "name": "_clear_frozen_landing"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/reopen_reset.py"
           },

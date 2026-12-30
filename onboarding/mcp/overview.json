@@ -1668,12 +1668,12 @@
         },
         {
           "anchor": {
-            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
             "content": "sha256:4d23558dccd39152e945531e315bb154882f71685be107b07f3991ca2747a94b",
             "locator": {
-              "end": 881,
+              "end": 885,
               "kind": "line_range",
-              "start": 871
+              "start": 875
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -5066,12 +5066,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
             "content": "sha256:9fab263729d6a821fd2a2abc36eb155b36b1c3a1dd2be7b047d9f901b65f8ae6",
             "locator": {
-              "end": 118,
+              "end": 122,
               "kind": "line_range",
-              "start": 115
+              "start": 119
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -5079,12 +5079,12 @@
         },
         {
           "anchor": {
-            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
             "content": "sha256:eef13987a34229cd649ed3696f96e29fac806a2224f5b4e826951aa8a4314f2b",
             "locator": {
-              "end": 249,
+              "end": 253,
               "kind": "line_range",
-              "start": 199
+              "start": 203
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -5092,12 +5092,12 @@
         },
         {
           "anchor": {
-            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+            "blob": "12a6c1e0a5abcb9d458f24962235f828c2a09fb1",
             "content": "sha256:0e914c4a4201a736995ead4f69844f263ebd65ab903cd81574d71f63a6a2364b",
             "locator": {
-              "end": 604,
+              "end": 620,
               "kind": "line_range",
-              "start": 565
+              "start": 581
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },

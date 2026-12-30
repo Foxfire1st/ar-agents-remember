@@ -198,6 +198,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 - Shared reopen reset owns typed cleanup and frozen-landing removal [48]
 
+
 - Exact membership applies scoped unreadability and alias ambiguity refusals [49]
 - Immutable graph admission compares canonical bytes and refuses over-budget population [50]
 - Retirement census explicitly preserves different caller refusal policies [51]

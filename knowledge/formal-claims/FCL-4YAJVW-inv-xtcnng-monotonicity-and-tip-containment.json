@@ -1,0 +1,48 @@
+{
+  "assumptions": [
+    "ASM-FNM327",
+    "ASM-NR4MKM"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/landing_policy.py",
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py",
+    "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness (RefuseNonMonotonic != Proceed, WorkBranchTip != LandedCommit), per-leg code and external-memory monotonicity refusals on both checkpoint repeats and final promotions whenever a prior integrated leg is not an ancestor of the incoming commit, monotonic advance admission, write-side tip selection (WorkBranchTip iff workTipIsAncOfLanded), and read-side partial_landing_row_acknowledges_tips rejection of uncontained code or external-memory tips.",
+    "targetId": "INV-XTCNNG",
+    "targetRevision": 3,
+    "uncoveredClauses": [
+      "Git ancestry checks (is_ancestor, branch_commit) in unrecorded.py::evaluate_record_landing_transition, contained_work_tip, and sidecar.py::_row_tip_contained.",
+      "Atomic fsynced partial-landings.json persistence, ancestor pruning, MAX_PARTIAL_LANDING_ACKS=32 capping, and os.lstat ENOENT-only legacy seeding in sidecar.py::record_partial_landing.",
+      "Strict 7-64 hex OID canonicalization and ref-collision checks in standalone_pr_landing.py::canonicalize_commit_oid."
+    ]
+  },
+  "declarationDigest": "sha256:e7663199d674f4fb6f3aecdbd647336081ce06872e44954d5751c871421c2b83",
+  "declarationName": "inv_xtcnng_monotonicity_and_tip_containment",
+  "dependsOnClaims": [],
+  "id": "FCL-4YAJVW",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-xtcnng-monotonicity-tip",
+    "leaf": "261230-GIT-L1",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-AYBCNV",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-XTCNNG Per-leg checkpoint monotonicity and partial-landing tip containment (A3b, A3c)",
+  "writer": {
+    "at": "2026-12-30T07:06:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "task": "261230-GIT"
+  }
+}

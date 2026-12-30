@@ -11,6 +11,7 @@ Defines the shared contract eligibility predicate, finalize/cleanup readiness bl
 ## Code Commentary
 
 - `PR_STRATEGY` (`"pr"`) names the `integration.strategy` value recorded for pull-request landings; `CONTRACT_ABANDONED_CODE` (`"contract-abandoned"`) names the refusal code returned when recording a landing on an abandoned contract or task document.
+- `CanonicalCommit` and `canonicalize_commit_oid(repo, raw, *, field_name)` validate non-empty commit arguments against a strict 7–64 hexadecimal OID regex (`_STRICT_HEX_OID_RE`) before Git resolution, reject mutable refs, revision syntax, hex-named ref collisions (`_hex_ref_collision`), ambiguous prefixes, and non-commit objects, and return canonical lowercase 40-hex commit OIDs (recording `exists_locally=False` only when a full 40-or-64 hex commit is absent so downstream reachability refusals preserve `commit-not-on-landing-target`).
 - `is_pr_landed_standalone_candidate(contract)` matches only series contracts (`kind == "series"`) with `integration_strategy == "pr"`, `integration_status == "completed"`, and `closeout_status != "completed"`. Callers still verify `sprint_ref is None` through `integration_branch_authority` so sprint-commanded masters, leaves, checkpoints, and already closed-out series stay on their existing routes.
 - `pr_landed_standalone_blockers(contract, *, master_status)` computes readiness blockers without requiring `closeout_status == "completed"` or `code_commit`:
   - `master-abandoned` when `master_status == "abandoned"` or `contract.cleanup == "abandoned"`;

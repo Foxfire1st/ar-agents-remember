@@ -104,7 +104,9 @@ The following source-backed definitions and producer seams retain the broader re
 
 - **Retained historical source account — superseded by the current contract:** record_landed_integration publishes that a contract’s code landed and returns the updated contract. Anchor: `record_landed_integration` [151]
 
+
 - **Retained historical source account — superseded by the current contract:** The post-integration phase routes the outcome after integration was attempted (blocked, or landed with carryover/cleanup). [152]
+
 
 - WorktreePhase declares the eight closed lifecycle-phase values; the checkpoint does not add a ninth phase. [153]
 

@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/worktrees/reopen_reset.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+        "content": "sha256:6bc625cbf97af30edbd0fefabed9db458b48f4faeee79d016d5b646bc25f5fe9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reopened_contract"
+        }
+      },
+      "id": "RLZ-6JVQXH",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "GIT-R01-INV-6H0QQG",
+        "leaf": "261230-GIT-L1"
+      },
+      "rationale": "Resets stale_entries=() when building a reopened contract so prior-generation debt cannot leak forward (A4).",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
-      "note": "The file realizes its current contract at the corrected candidate.",
+      "note": "The file realizes its current contract at the corrected candidate, resetting `stale_entries=()` in `_reopened_contract`.",
       "targets": [
         {
           "anchor": {
-            "blob": "75d1f8d719c6f7a02f2a8a74a57a3928c6ec9a96",
-            "content": "sha256:c3f6f24539a87f4265348c1270a870a6ab40cb77ab3a963dd2da9289b152b5b0",
+            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+            "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
             "locator": {
               "kind": "file"
             }
