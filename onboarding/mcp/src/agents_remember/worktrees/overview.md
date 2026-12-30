@@ -351,7 +351,7 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - Only a retained merge commit failure enters hook diagnosis. [111]
 
 
-- Retained reference account (no fresh execution or acceptance inferred): The sync driver retains content conflicts for continuation, permits only continue or cancel as resolution actions, and validates a staged retained merge before completing it; knowledge content is resolved in the memory worktree, not through an authored-reconcile action. [16]
+- Retained reference account (no fresh execution or acceptance inferred): The sync driver retains content conflicts for continuation, permits only continue or cancel as resolution actions, and validates a staged or already-committed retained merge before completing it; knowledge content is resolved in the memory worktree, not through an authored-reconcile action. [16]
 
 
 

@@ -1,0 +1,110 @@
+{
+  "path": "mcp/tests/test_sync_git_hygiene_and_recovery.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "B4a and B4b tests verify `--no-renames` dual-path preservation and raw-byte CRLF/bare-CR save-first patch capture.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:d798b4ed1f5c2a65de89bdc1f1ea497b2169e1950666f355d5444d41e8210129",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4a_dirty_rename_preserves_both_paths_across_park_restore_and_cancel"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:0709828f382dfe147c7eb8633dc903282df40de628bcabe93a77d7a922426f8e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4b_crlf_and_bare_cr_files_survive_save_first_cancel_byte_for_byte"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "B4c and B4e tests verify user merge-config immunity, plan-strict `exact_created_head`, and executable mode-bit preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:9580a19c036bd7b33ef420b93d784c64ade4f72f71f51f5e4d3a2f202cdfa433",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4c_user_merge_configs_do_not_break_ff_or_merge_sync_and_exact_head_enforces_plan"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:10b245ec803c0a1f67b1b1ee3766e281d53b831b72fce232b5e73774f7082bfe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4e_chmod_mode_only_parked_edit_survives_cancel_and_forward_sync"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "B4d tests verify ref-based plan/generation/skip/owned-undo recovery, indeterminate-ownership refusal, and single-call partial-pin cancel with orphan adoption, save-first, and owned-untracked discard.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:9ff310422d5e7b318c8b49b8d14574eb3fd1d6141faacd37acc4f4b80b5e1604",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4d_post_write_contract_crash_recovers_ff_skip_generation_and_undoes_contract"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:c7d3066ea5be4df75f866625236433bf15329e8c44b047973aef192bf73e3f73",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4d_indeterminate_contract_finalization_refuses_destructive_recovery"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:b210203b0ac546385c1b7f6c1b440a735811b6ddff896a24ba743899adf0824f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4d_partial_pin_recovery_preserves_orphaned_wip_and_saves_later_work_before_abort"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5f5d025f7fc4b120ab630631b2f6d33d61e9f9aa",
+            "content": "sha256:e5462a9763f4a51fc5e304d2bbf9d7c03b823f535f3af0794f89a73a7b08d572",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_b4d_partial_pin_cancel_discards_owned_untracked_reapply_after_save_first"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

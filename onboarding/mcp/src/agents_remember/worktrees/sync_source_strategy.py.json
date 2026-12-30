@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+        "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
         "content": "sha256:a6854442965f24663798016d5a8950f95029fc1a4c695eb6b1591f9bff111a3f",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+        "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
         "content": "sha256:a1607953e56df41b7730514dd664c0d216f9517534667b769420688938e95ad7",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+        "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
         "content": "sha256:cecbd74b13957927cda31b535614f5f636ad02acb862cc33c4475cf090596781",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
-        "content": "sha256:dbafdeeb4773d95bc2f9b608bf1c3c51890a1b5f112de7af0ab4eb778fcbb219",
+        "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+        "content": "sha256:4a3900ed912e641f72476ea3572c6034cecf687b1104e56db897f9e4c8fa9a10",
         "locator": {
           "kind": "symbol",
           "name": "RepositoryDefaultSource"
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
             "content": "sha256:a6854442965f24663798016d5a8950f95029fc1a4c695eb6b1591f9bff111a3f",
             "locator": {
               "kind": "symbol",
@@ -96,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
             "content": "sha256:a1607953e56df41b7730514dd664c0d216f9517534667b769420688938e95ad7",
             "locator": {
               "kind": "symbol",
@@ -108,15 +108,14 @@
       ]
     },
     "3": {
-      "note": "The own line moves the base pair to the sources and undoes only a proven finalization.",
+      "note": "The own line moves the base pair to the sources and undoes only a proven finalization with proven result heads.\n\nAnchor: `ContractLineSource`",
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
-            "content": "sha256:c08a13cb41f59ebe695cdd2ee465339f801eed60eca5230fe9ff74d99e20d34b",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+            "content": "sha256:b30a636db2077393e23d4c9d9761bed23c43c07946a3672ab31d3277a3ab4809",
             "locator": {
-              "kind": "symbol",
-              "name": "ContractLineSource"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -124,15 +123,14 @@
       ]
     },
     "4": {
-      "note": "The default strategy keeps the pair, pins its branch and adds source keys to the log.",
+      "note": "The default strategy keeps the pair, pins its branch, adds source keys to the log, and refuses indeterminate finalization undo.\n\nAnchor: `RepositoryDefaultSource`",
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
-            "content": "sha256:dbafdeeb4773d95bc2f9b608bf1c3c51890a1b5f112de7af0ab4eb778fcbb219",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+            "content": "sha256:b30a636db2077393e23d4c9d9761bed23c43c07946a3672ab31d3277a3ab4809",
             "locator": {
-              "kind": "symbol",
-              "name": "RepositoryDefaultSource"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -144,12 +142,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
             "content": "sha256:cc77b1f284c123756f938e79db51015e44ddc321b03a7c2c56e27aacb2b0926b",
             "locator": {
-              "end": 305,
+              "end": 321,
               "kind": "line_range",
-              "start": 281
+              "start": 297
             }
           },
           "kind": "code"
@@ -161,12 +159,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
             "content": "sha256:2661d11b8015cf2929ce483f98c5a86c9c6102ba457108b6554a6a1a01c60068",
             "locator": {
-              "end": 326,
+              "end": 342,
               "kind": "line_range",
-              "start": 308
+              "start": 324
             }
           },
           "kind": "code"
@@ -178,7 +176,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78c1f25812bddb3c31d88aedd8bc198f9827d50a",
+            "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
             "content": "sha256:cecbd74b13957927cda31b535614f5f636ad02acb862cc33c4475cf090596781",
             "locator": {
               "kind": "symbol",

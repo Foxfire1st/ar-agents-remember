@@ -1,0 +1,149 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:e25ed41be5514e13afd708f47b9391c5d95e0da219d3cd866f441719ffe71754",
+      "reason": "Accurate trust boundary: the finite policy proofs cover abstract transition soundness only (scopeState partial) and do not claim physical Git object manipulation, atomic persistence, rename/CRLF/mode fidelity or physical WIP/stash restoration; those are established empirically by the real-Git regression suites, including the R2 partial-pin owned-untracked regression.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123002-f7b0-4000-8002-261230000002/role-launch/261230-GIT-L2-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:e25ed41be5514e13afd708f47b9391c5d95e0da219d3cd866f441719ffe71754",
+      "candidateRef": "code-tree:94baaf6944d0f64e2909b809081dd9ae331bf08b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      },
+      "role": "worker",
+      "summary": "The finite Bend2 decision proofs over sync_activation_policy.py establish only the abstract state-transition soundness of series cancel release and adopted-merge admission (scopeState partial), and do not formally prove physical Git object manipulation, atomic filesystem persistence, rename or CRLF or mode-bit fidelity, or physical WIP and stash restoration during cancel and partial-authority recovery.",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "basis": "Physical Git execution (_side_merge_command explicit --ff-only/-c merge.ff=true --no-ff, --no-renames inventories in _read.py and sync_transaction_parking.py, raw binary run_git_bytes patch capture in _cancel.py, executable mode comparison in _proof.py, and save-first plus owned-reapply discard before rollback and proven contract-undo in sync_transaction_recovery.py, sync_transaction_authority.py, and sync_source_strategy.py) sits outside the pure finite policy core and is established empirically by real-Git regression tests in test_sync_git_hygiene_and_recovery.py and existing sync suites rather than by the Bend2 truth table.",
+  "id": "ASM-S2WKC5",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "FAM-1SEJYW"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-T46B5W"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-JZRBBJ"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-RNX24H"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:7f2535d239a459b5ee3fa84453d261b9c00daeedb267ba5f17f07c58592beec3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "0495988c0cfdbfc4e0e15a376d350e29f352657a",
+        "content": "sha256:5a793e488ee4de2764c756c3af2ad8322f9f7ace14f117790a94a816b492d673",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+        "content": "sha256:c21f45452e6c8f503b5b793bea4b51a9d194e18a73d0b7910ce7ff2f81099821",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "30314b7912e1866bf610b901c1eece5344c1f21c",
+        "content": "sha256:b30a636db2077393e23d4c9d9761bed23c43c07946a3672ab31d3277a3ab4809",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_source_strategy.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6a8a9963d79ff72d76edf04c1926188afda3c7c8",
+        "content": "sha256:33c189934808c1f8454d96f664509bc0548e78418eabb29b2bb9647f03a83bc3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_cancel.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "2776399ba83909560d248c6fd78a60a9b9956c73",
+        "content": "sha256:fff777d5ce6fa752c144accfe949c77aa5116ca4bd0448750b7f62974d729437",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_proof.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+        "content": "sha256:e3a38505e6d1c21334b1271443558a36cc75dc829dea8010f30896d4a50c9a08",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_read.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "asm-b3-physical-git-wip-restore-boundary",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "proposition": "The finite Bend2 decision proofs over sync_activation_policy.py establish only the abstract state-transition soundness of series cancel release and adopted-merge admission (scopeState partial), and do not formally prove physical Git object manipulation, atomic filesystem persistence, rename or CRLF or mode-bit fidelity, or physical WIP and stash restoration during cancel and partial-authority recovery.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

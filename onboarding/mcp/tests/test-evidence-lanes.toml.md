@@ -313,7 +313,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
 
 
 
@@ -347,7 +349,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
 
 
 
@@ -381,7 +385,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py`, the fifteen `test_curation_pipeline_*.py` modules, and the FV3-R03 verification suites `test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py` in `unit-regression`). [938]
+
 
 
 

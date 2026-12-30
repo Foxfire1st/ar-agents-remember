@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-XXFQDR",
+    "ASM-CEM268"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py",
+    "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves pairwise disjointness and exact classification of classify_incomplete_series_lag across all (codeBaseLags, externalMemory, memoryBaseLags) combinations: both lagging produces LagBoth (never LagMemoryOnly), code-only produces LagCodeOnly, external-memory-only produces LagMemoryOnly, and no lag produces LagNone.",
+    "targetId": "FAM-1SEJYW",
+    "targetRevision": 4,
+    "uncoveredClauses": [
+      "Natural-language prose rendering in format_incomplete_series_summary and source_pair(current) base comparison in atomic_series_activation_transaction.py::_incomplete_series_result (covered by ASM b1/b2 and unit/real-Git tests).",
+      "INV-STH8F0 RepositoryDefaultSource.target_bases/bases_current immutability (unchanged and verified by existing and B1 real-Git tests)."
+    ]
+  },
+  "declarationDigest": "sha256:d359141c49c09bed81b85d629968f48d749adf2a779560810498b2dfa78fee53",
+  "declarationName": "fam_1sejyw_incomplete_series_lag_classification",
+  "dependsOnClaims": [],
+  "id": "FCL-YZB9W9",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-fam-1sejyw-incomplete-lag",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-GF0BK4",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "FAM-1SEJYW Incomplete-series lagging-leg classification completeness (B1)",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

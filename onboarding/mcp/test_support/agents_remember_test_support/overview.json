@@ -62,15 +62,14 @@
       ]
     },
     "12": {
-      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.",
+      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.\n\nAnchor: `REPOSITORY_TEST_INPUT_CONSUMERS`",
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
-            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:6a15b9a0808858d91ad84dd3154a226e2ce767d00d0a1b1b9feed51ee630d1d9",
             "locator": {
-              "kind": "symbol",
-              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+              "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },

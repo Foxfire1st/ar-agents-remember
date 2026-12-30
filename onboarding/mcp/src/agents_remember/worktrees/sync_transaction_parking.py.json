@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
-        "content": "sha256:b324cefbad32ee6d8cdd8418b18b586210afdb9004b4b4bb31f91408613ab2ec",
+        "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+        "content": "sha256:ed54c92b525d3af015524fad95f4c77f72d40948538b3523e714ca6e29e9f84f",
         "locator": {
           "kind": "symbol",
           "name": "_adopt_orphaned_park"
@@ -18,6 +18,24 @@
       },
       "rationale": "An adopted orphan is read and journaled by the commit it was listed with, never again by its stash@{n} position, which another worktree can move.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+        "content": "sha256:228e57ffc6dca9339f4ac0dfe3a50177c84d002e7b27e60bd1a306dd1e450fe8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_orphaned_park_stashes"
+        }
+      },
+      "id": "RLZ-ESC53H",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Returns an empty stash list only when side.temporary is true so absent temporary .sync checkouts do not raise FileNotFoundError during cancel or ref recovery, while failing closed with SyncGitProofError for missing permanent leaf checkouts or unreadable stash lists.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+            "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
             "content": "sha256:76ab4a8886807e42d995572da97cdc50ba79e3ca74c7a86c98888ea9d8b10aa8",
             "locator": {
               "kind": "symbol",
@@ -38,15 +56,14 @@
       ]
     },
     "2": {
-      "note": "_orphaned_park_stashes: qualified source contract.",
+      "note": "`_orphaned_park_stashes` returns an empty list only when `side.temporary` is true and fails closed with `SyncGitProofError` on missing permanent leaf checkouts or unreadable stash lists.\n\nAnchor: `_orphaned_park_stashes`",
       "targets": [
         {
           "anchor": {
-            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
-            "content": "sha256:c2710a614801f9ffc0d2bd438e294a24b5e7d57ac01ebc0d0821308c414f44f9",
+            "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+            "content": "sha256:46095cf646fd90d10ddcdbe048b6c98714a245057ef1c4db0d90d913779ea3f3",
             "locator": {
-              "kind": "symbol",
-              "name": "_orphaned_park_stashes"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -54,15 +71,14 @@
       ]
     },
     "3": {
-      "note": "_adopt_orphaned_park reads the orphan's parent, paths and identity from its listed commit.",
+      "note": "`_adopt_orphaned_park` reads the orphan's parent, `--no-renames` paths, and identity from its listed commit.\n\nAnchor: `_adopt_orphaned_park`",
       "targets": [
         {
           "anchor": {
-            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
-            "content": "sha256:b324cefbad32ee6d8cdd8418b18b586210afdb9004b4b4bb31f91408613ab2ec",
+            "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
+            "content": "sha256:46095cf646fd90d10ddcdbe048b6c98714a245057ef1c4db0d90d913779ea3f3",
             "locator": {
-              "kind": "symbol",
-              "name": "_adopt_orphaned_park"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -74,7 +90,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+            "blob": "54c1d8c0a6b0a0834a204720f00d54db94a56f05",
             "content": "sha256:319c4bd3cb6a3681ceac19f292e1538ff5bd5fde5e96459914add45bbca58cae",
             "locator": {
               "kind": "symbol",

@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans sync_activation_policy.py, sync_transaction_git/_merge.py, _code_merge_commit.py, and sync_transaction.py, is guarded by exhaustive policy and real-Git tests, and closes the P0 manual git commit --no-verify bypass."
+  },
+  "applicability": "Adoption of any already-committed code or memory sync head on automatic resume (_existing_side_merge), resolution continue (continue_side_merge), or reconciliation (_reconcile_completed_sides).",
+  "conditions": [
+    "Committed head must satisfy exact plan-strict parent shape (exact_created_head).",
+    "Memory merges must carry no tracked memory.md, no conflict or crossing-conflict markers, and must pass MIK-R22 validation against parents and paired code.",
+    "Code merges in repositories with runnable pre-commit hooks must carry verified Commit-Check-Pass tree provenance or pass a scratch-worktree commit-check replay.",
+    "validationRefusal clears only when evaluate_adopted_merge_admission returns ADMIT_COMPLETED on memory; recorded memory repairDebt is preserved."
+  ],
+  "exclusions": [
+    "Hookless repositories for code merges, which remain admitted once parents match.",
+    "Valid crash-recovery commits whose parents, MIK-R22 tree, or commit-check provenance verify cleanly."
+  ],
+  "id": "INV-60465Y",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_activation_policy.py::SyncActivationPolicyAdoptedMergeTests::test_adopted_merge_admission_exhaustive; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b3_manual_commit_with_crossing_conflict_marker_is_refused_and_preserves_refusal; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b3_manual_commit_tracking_memory_md_is_refused_preserving_validation_refusal; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b3_genuine_crash_after_valid_memory_commit_still_adopts_cleanly; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b3_unverified_manual_code_commit_with_runnable_hook_is_refused; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b3_valid_stamped_and_hookless_code_commits_adopt_cleanly; mcp/tests/test_worktree_sync_knowledge_merge.py::test_adoption_recomputes_the_debt_for_a_fast_forward_as_well_as_a_merge; report: /home/firefox/projects/ar-coordination/tasks/agents-remember/261230_git-machinery-checkpoint-hardening/notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      ],
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Before adopting any already-committed sync merge or clearing validationRefusal, managed sync validates exact admitted parent shape, memory MIK-R22 integrity, absence of tracked memory.md and conflict markers on memory merges, and Commit-Check-Pass or runnable commit-check provenance on code merges while preserving valid hookless repos, genuine crash adoption, and recorded repairDebt.",
+  "supersedes": [],
+  "title": "Adopted sync merges validate parents, MIK-R22, and code commit-check first",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

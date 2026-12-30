@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
-        "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+        "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+        "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
-        "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+        "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+        "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
-        "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+        "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+        "content": "sha256:ef309b1f32ca2549d51fefdeb97211ae29bd56bbefa6ae0fcc25ba54e6dbb9d0",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
             "content": "sha256:09c4ee4362647b98e1faa647e0adb1f25f18f7cc5edde728b02cc856a3607716",
             "locator": {
               "kind": "symbol",
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
             "content": "sha256:4980187d983779be294e87db53a9dd3d4f2ce6459a32b2d9b541b7b52912740e",
             "locator": {
               "kind": "symbol",
@@ -94,12 +94,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
             "content": "sha256:8e4896bb264f5ef916243664350414fcfbb7b1c1d6071458a78e49b7e45fc4d4",
             "locator": {
-              "end": 449,
+              "end": 450,
               "kind": "line_range",
-              "start": 446
+              "start": 447
             }
           },
           "kind": "code"
@@ -111,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
             "content": "sha256:20fad3c44b7d355b4ca354acac3801d7580599e9c82c345e9678a0fa1431ab94",
             "locator": {
               "kind": "symbol",
@@ -123,15 +123,14 @@
       ]
     },
     "7": {
-      "note": "The layering declaration names all four consumers",
+      "note": "The layering declaration names all four consumers and the certification-profile declaration matches the observed test consumers.\n\nAnchor: `REPOSITORY_TEST_INPUT_CONSUMERS`",
       "targets": [
         {
           "anchor": {
-            "blob": "ecfe9c3f5c4167b9e90b580d7cccb7850e64a8c2",
-            "content": "sha256:f382161ccea09833b76aa3b3a69d3ce4d0ec8ce613259c93236c517836baa686",
+            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+            "content": "sha256:6a15b9a0808858d91ad84dd3154a226e2ce767d00d0a1b1b9feed51ee630d1d9",
             "locator": {
-              "kind": "symbol",
-              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+              "kind": "file"
             }
           },
           "kind": "code"

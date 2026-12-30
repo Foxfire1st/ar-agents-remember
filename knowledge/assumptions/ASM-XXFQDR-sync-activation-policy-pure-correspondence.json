@@ -1,0 +1,120 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:8cc74ed1eecfd84c7c691c9c224eedd9cb0454ad2097b352059ce0a43b53bab9",
+      "reason": "Verified on the candidate: _cancelled_series_release delegates to evaluate_series_cancel_release; _incomplete_series_result delegates to format_incomplete_series_summary with RepositoryDefaultSource.target_bases/bases_current untouched (INV-STH8F0); validate_adopted_side_merge delegates to evaluate_adopted_merge_admission before adoption in _existing_side_merge, continue_side_merge and _reconcile_completed_sides while preserving recorded repairDebt; validationRefusal clears only when the memory side completes after admitted validation; exhaustive policy sweeps and real-Git suites pass (213 passed, 17 subtests on clean-copy R2 tree 94baaf6944d0f64e2909b809081dd9ae331bf08b).",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Assessment",
+        "path": "role-reports/reviewer/26123002-f7b0-4000-8002-261230000002/role-launch/261230-GIT-L2-R2-code-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:8cc74ed1eecfd84c7c691c9c224eedd9cb0454ad2097b352059ce0a43b53bab9",
+      "candidateRef": "code-tree:94baaf6944d0f64e2909b809081dd9ae331bf08b",
+      "ref": {
+        "kind": "report",
+        "path": "notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      },
+      "role": "worker",
+      "summary": "Every production atomic-series cancel-release, adopted-merge admission, and incomplete-series lag caller faithfully delegates its decision to worktrees/activation/sync_activation_policy.py without shadow branches or mismatched enum translations, and clears validationRefusal only when evaluate_adopted_merge_admission returns ADMIT_COMPLETED.",
+      "task": "261230-GIT-L2"
+    }
+  ],
+  "basis": "_cancelled_series_release in atomic_series_activation_transaction.py delegates exclusively to evaluate_series_cancel_release; _incomplete_series_result delegates lag classification and summary rendering to format_incomplete_series_summary while leaving RepositoryDefaultSource.target_bases and bases_current (INV-STH8F0) untouched; validate_adopted_side_merge in sync_transaction_git/_merge.py delegates exclusively to evaluate_adopted_merge_admission and runs before adoption across _existing_side_merge, continue_side_merge, and sync_transaction._reconcile_completed_sides while preserving recorded repairDebt; verified by exhaustive Cartesian unit proofs in test_sync_activation_policy.py and real-Git regressions in test_sync_series_cancel_and_adopted_validation.py.",
+  "id": "ASM-XXFQDR",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "FAM-1SEJYW"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-T46B5W"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-STH8F0"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0YBX5E"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-RMEPCX"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:7f2535d239a459b5ee3fa84453d261b9c00daeedb267ba5f17f07c58592beec3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "af416b001bafa9e74a64422504929d53ec5f5db4",
+        "content": "sha256:f34e8295692fae46798b5abb21d206f00c443491f97f3120e1c004929149d50a",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "828e23c571526023bd26e657171aa08202163370",
+        "content": "sha256:cb1c90e0a5453a91b91c9fedd9166ab8739b05dd7d78f4b65735bc00229970e3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "90996daa5c3166e5c64fe247c0bce231ebb2ffc4",
+        "content": "sha256:0c1b811e77125dffb642561a0a1145195f85259e0aec1a98d766b638c349e43a",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_merge.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "asm-b1-pure-policy-correspondence",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "proposition": "Every production atomic-series cancel-release, adopted-merge admission, and incomplete-series lag caller faithfully delegates its decision to worktrees/activation/sync_activation_policy.py without shadow branches or mismatched enum translations, and clears validationRefusal only when evaluate_adopted_merge_admission returns ADMIT_COMPLETED.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

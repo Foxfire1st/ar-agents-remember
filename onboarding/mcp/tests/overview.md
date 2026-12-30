@@ -1230,6 +1230,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The live-host world: pinned host and packaged plugin through the product's provision and stop, allowlisted environment and a guarded stop. [1923]
 - The host-free checks of the world's confinement and opt-in. [1925]
 
@@ -1264,7 +1265,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
+
 
 
 
@@ -1294,7 +1297,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
+
 
 
 
@@ -1324,7 +1329,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
+
 
 
 
@@ -1354,7 +1361,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
+
 
 
 
@@ -1384,7 +1393,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
+
 
 
 
@@ -1413,7 +1424,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
+
 
 
 
@@ -1442,4 +1455,6 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression`, `test_curation_pipeline_rails.py` is registered in `architecture-fitness`, and all sixteen are declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]
+

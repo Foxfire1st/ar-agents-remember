@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+        "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
         "content": "sha256:8a16afcaa8f94522e925cf449c1df2879294f2f5afa800bb82ec74248dcd1b35",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+        "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
+        "content": "sha256:0d840e6e862a724745cab3bbff756e122fb913bae3f71d49f9be9566958f1a9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_committed_code_merge_check"
+        }
+      },
+      "id": "RLZ-4BGZ9W",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Verifies exact Commit-Check-Pass tree provenance on an adopted code merge commit or replays the repository commit check in a scratch worktree when hooks are runnable while allowing hookless repositories.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
         "content": "sha256:5d0b7fe598166a8d516a495891fcb8a52c8f98801fa5d78fd45604a292602a2a",
         "locator": {
           "kind": "symbol",
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:5d0b7fe598166a8d516a495891fcb8a52c8f98801fa5d78fd45604a292602a2a",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:e5f2d1d799a2462ff74e6846984329772decbeabb1513517c0b3526097562ced",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:e9517d8fde941712c672975a18fdfecea903418479e33aff534849a2a5eabfa8",
             "locator": {
               "kind": "symbol",
@@ -92,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:cd242ac9695a2c7b9cbcc4ff39739754395eb0b045c9dcebebf13650d044f120",
             "locator": {
               "kind": "symbol",
@@ -108,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:8a16afcaa8f94522e925cf449c1df2879294f2f5afa800bb82ec74248dcd1b35",
             "locator": {
               "kind": "symbol",
@@ -119,7 +137,7 @@
         },
         {
           "anchor": {
-            "blob": "96473133db2ebee0b485a09f5bd00ac85de76448",
+            "blob": "3fb8cf03c67df7c1426ce5f8ae7955e7266a1d51",
             "content": "sha256:e7bd6a83dfed2a06744375e2ebe07da519fefc36b18bdc2565e123c9072d7785",
             "locator": {
               "kind": "symbol",

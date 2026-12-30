@@ -61,7 +61,9 @@ report path and count on the side and answers `sync-resolution-incomplete` with 
 keeping the stash; it settles the side only when nothing remains.
 
 Completed paths, resume, and cancellation restore parked work through the focused authority/recovery
-owners. `_reconcile_completed_sides` can recognize an already committed operation-owned merge;
+owners. `_reconcile_completed_sides` validates any already-committed code merge or memory
+merge/fast-forward through `validate_adopted_side_merge` before adopting it as `completed` or
+clearing `validationRefusal` (preserving any recorded `repairDebt` on memory adoption);
 finalization waits for the participating sides and parked work to be settled. Exact checkout,
 source, parent/ref, journal, and admitted-choice checks remain in force.
 
@@ -198,23 +200,11 @@ No additional configured cross-repository contract is asserted.
 
 
 - Dirty moving candidates are parked and restored under their own recorded stash. [2]
-
-
 - The validator's refusal is mapped to its own state with a recovery line, on the automatic path and the retained-conflict continuation. [35]
-
-
 - The side run names the crossing owner (leaf or master, and the task ID) and journals the crossing report path. [36]
-
-
 - Validator refusal retains the repair state. [4]
-
-
 - The driver uses one paired-code/owner context for merge and resumed capture. [47]
-
-
 - Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored. [5]
-
-
 - `_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes. [9]
 
 

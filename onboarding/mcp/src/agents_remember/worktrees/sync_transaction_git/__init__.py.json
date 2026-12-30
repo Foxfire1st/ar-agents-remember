@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
-        "content": "sha256:86cbb8a8a61e16ed437a24129dcb3b085836fbed93c9f6549f4cc5ca62772e6d",
+        "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+        "content": "sha256:f4cf614d9a97e32e525563d2872e34f2c5af626bba638a32a37f21b091799817",
         "locator": {
           "kind": "file"
         }
@@ -22,12 +22,12 @@
   ],
   "references": {
     "1": {
-      "note": "Compatibility exports have qualified implementation owners.",
+      "note": "Compatibility exports have qualified implementation owners, including `validate_adopted_side_merge` from `_merge.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
-            "content": "sha256:86cbb8a8a61e16ed437a24129dcb3b085836fbed93c9f6549f4cc5ca62772e6d",
+            "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
+            "content": "sha256:f4cf614d9a97e32e525563d2872e34f2c5af626bba638a32a37f21b091799817",
             "locator": {
               "kind": "file"
             }
@@ -41,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
+            "blob": "1523654e1a2dcc09f8729aefa91d61efb092e62b",
             "content": "sha256:294aec8daa6969eba0f97449cd63606ce32ae917be3cd83f9154a4382598e29b",
             "locator": {
               "end": 22,

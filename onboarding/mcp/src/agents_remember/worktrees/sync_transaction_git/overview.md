@@ -21,7 +21,7 @@ The driver journals authority and orders code before memory. These helpers prove
 
 The merge helper checks staged content against both verified parents for retained resolutions and automatic memory merges. It matches path, staged line and diagnosis so existing incoming whitespace survives. Failed Git comparisons retain their proof error.
 
-The continued code-side commit runs through `commit_bounded_code_merge` in `_code_merge_commit.py`: `sync_merge_commit_args` stamps `Commit-Check-Pass` onto the comment-stripped `MERGE_MSG` via `git commit -m` only when a runnable pre-commit hook will run (falling back to unstamped `git commit --no-edit` when none is runnable), the commit executes under the shared commit-check bound, and a timed-out or mutating hook restores the pinned index tree and merge sequencer before the typed refusal. The same module proves a published head and clears a stale `index.lock` after a timeout kill. `_commit_staged_merge` in `_merge.py` uses `sync_merge_commit_args` for staged memory merges (stamping only when the memory repository has a runnable pre-commit hook and rewinding `HEAD`, index and sequencer files if a hook mutates the staged tree), while non-conflicting code merges in `start_side_merge` run plain `git merge --no-edit` with no stamp.
+The continued code-side commit runs through `commit_bounded_code_merge` in `_code_merge_commit.py`: `sync_merge_commit_args` stamps `Commit-Check-Pass` onto the comment-stripped `MERGE_MSG` via `git commit -m` only when a runnable pre-commit hook will run (falling back to unstamped `git commit --no-edit` when none is runnable), the commit executes under the shared commit-check bound, and a timed-out or mutating hook restores the pinned index tree and merge sequencer before the typed refusal. The same module proves a published head, clears a stale `index.lock` after a timeout kill, and provides `verify_committed_code_merge_check` to validate already-committed code merges on adoption (accepting hookless repos and valid `Commit-Check-Pass` stamps, or replaying `run_landing_commit_check` in a detached scratch worktree). `_commit_staged_merge` in `_merge.py` uses `sync_merge_commit_args` for staged memory merges, `validate_adopted_side_merge` enforces `sync_activation_policy.evaluate_adopted_merge_admission` before adopting any already-committed merge, and `start_side_merge` uses `_side_merge_command` (`--ff-only` vs `-c merge.ff=true --no-ff` with explicit commit or `--no-commit`) immune to user Git merge config.
 
 Restoration and cancellation ownership are distinct. Full parked inventory and native reapply equality establish restoration; exact index/stash or retained fingerprints establish attribution. Failed attribution never blesses owner work. Cancellation first saves later/unproved bytes with verified manifests and binary patches, then discards and rolls back. The original stash remains authority until terminal recovery. Both rest on a recorded stash that `_stash` proved to be this sync's own park when it parked, and checks again before restore and cancel; the stack is shared by every worktree of the repository, so no step reads its top or trusts a `stash@{n}` position. Only the memory root memory.md is disposable cache; a code file with that name remains ordinary content.
 
@@ -39,21 +39,20 @@ A structural content-conflict park on a master opens crossing history before rec
 
 ## Evidence
 
-- Successful absence from both Git holders selects mirroring; native binary patches preserve staged and unstaged state before rollback. [6]
+- Successful absence from both Git holders selects mirroring; native `run_git_bytes` binary patches preserve staged and unstaged state byte-for-byte before rollback. [6]
 
 
 
 
-- Complete stash inventory is distinct from its display sample. [2]
+- Complete `--no-renames` stash inventory is distinct from its display sample. [2]
 - Native expected reapply has one configured merge owner. [3]
 - Saved unproved state is written before destructive cancellation. [4]
 
 
 
-- The shared staged comparison intersects path and diagnostic across the two pinned parents. [8]
-- Compatibility exports preserve qualified implementation boundaries. [1]
-
-- The continuation delegates the code-side commit to that owner. [10]
+- `_merge_diff_findings` intersects path and diagnostic across the two pinned parents for staged or committed merges. [8]
+- Compatibility exports preserve qualified implementation boundaries, including `validate_adopted_side_merge`. [1]
+- The continuation validates already-committed merges via `validate_adopted_side_merge` and delegates staged code commits to `commit_bounded_code_merge`. [10]
 
 - Incoming memory fast-forwards validate before moving refs. [5]
 - The continued code-side commit is bounded, stamps `Commit-Check-Pass` only for a runnable hook, and restores the pinned state on a hook mutation. [9]

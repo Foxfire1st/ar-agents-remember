@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans sync_activation_policy.py and atomic_series_activation_transaction.py, is guarded by exhaustive policy and real-Git tests, and prevents misreporting a lagging code base as external-memory-only."
+  },
+  "applicability": "Atomic-series sync passes that complete while one or both recorded contract bases still lag source_pair(current).",
+  "conditions": [
+    "Lag classification distinguishes none, code-only, memory-only, and both legs.",
+    "Follow-up nextArgs omit sync_source and include memory_sync_choice='merge-memory' when external memory lags.",
+    "sync_source='repository-default' leaves the contract's recorded base pair unchanged by design (INV-STH8F0)."
+  ],
+  "exclusions": [
+    "Sync passes whose reloaded contract bases already match source_pair(current).",
+    "Leaf contracts outside atomic-series activation."
+  ],
+  "id": "INV-3KMSVR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_activation_policy.py::SyncActivationPolicyIncompleteSummaryTests::test_incomplete_series_summary_exhaustive; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b1_incomplete_series_result_names_exact_lagging_legs; report: /home/firefox/projects/ar-coordination/tasks/agents-remember/261230_git-machinery-checkpoint-hardening/notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      ],
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "When atomic-series reconciliation completes a sync pass while contract bases still lag the current official source pair, the incomplete-series formatter names the exact lagging leg or legs (code, memory, or both) while preserving repository-default base immutability and omitting sync_source from follow-up nextArgs.",
+  "supersedes": [],
+  "title": "Incomplete atomic-series summary names exact lagging base legs",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

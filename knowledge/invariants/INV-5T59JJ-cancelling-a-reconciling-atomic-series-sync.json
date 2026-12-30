@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans sync_activation_policy.py, atomic_series_activation_transaction.py, and sync_transaction_parking.py, is guarded by exhaustive policy and real-Git tests, and prevents both stuck-reconciling deadlocks and unsafe release while pins or conflicts remain."
+  },
+  "applicability": "Explicit worktree_sync(resolution_action='cancel') on a series contract currently in activation state reconciling, plus orphan park stash discovery on temporary series vs permanent leaf checkouts.",
+  "conditions": [
+    "Release reconciling -> vacant requires exact selected owner match.",
+    "Release requires a settled/absent/prior-completed cancel sync outcome and zero active transaction, pinned authority refs, orphaned work, or unresolved conflicts.",
+    "_orphaned_park_stashes returns [] only when side.temporary is true."
+  ],
+  "exclusions": [
+    "Permanent leaf checkouts whose worktree is missing or stash stack is unreadable, which remain fail-closed SyncGitProofError.",
+    "Non-reconciling activation states (vacant, active, unreadable) or wrong owners."
+  ],
+  "id": "INV-5T59JJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_activation_policy.py::SyncActivationPolicyCancelReleaseTests::test_series_cancel_release_exhaustive; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b2_series_cancel_releases_reconciling_after_preflight_refusal_with_absent_sync_dir; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b2_series_cancel_releases_reconciling_after_prior_completed_generation; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b2_series_cancel_refuses_release_on_active_pins_or_wrong_owner; mcp/tests/test_sync_series_cancel_and_adopted_validation.py::test_b2_permanent_leaf_missing_checkout_or_unreadable_stash_fails_closed; report: /home/firefox/projects/ar-coordination/tasks/agents-remember/261230_git-machinery-checkpoint-hardening/notes/reports/worker/26123002-f7b0-4000-8001-261230000002/role-launch/261230-GIT-L2-worker-26123002-f7b0-4000-8001-261230000002.md"
+      ],
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Cancelling a reconciling atomic-series sync transitions activation from reconciling to vacant only for the exact selected owner when no active transaction, pins, orphaned work, or unresolved conflicts remain (including after a prior sync-already-completed generation or when temporary .sync checkouts are absent), while permanent leaf missing checkouts or unreadable park stashes remain fail-closed.",
+  "supersedes": [],
+  "title": "Atomic-series cancel releases reconciling only when owner and guards clear",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

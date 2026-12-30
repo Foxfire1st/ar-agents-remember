@@ -1,0 +1,48 @@
+{
+  "assumptions": [
+    "ASM-XXFQDR",
+    "ASM-CEM268",
+    "ASM-S2WKC5"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py",
+    "mcp/src/agents_remember/worktrees/activation/atomic_series_activation_transaction.py",
+    "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves constructor disjointness and exact if-and-only-if soundness of evaluate_series_cancel_release: ReleaseToVacant is returned iff activationState == Reconciling, exactSelectedOwner == True, syncResultState is one of the four admitted settled/absent/prior-completed cancel states (SyncCancelled, SyncCancelledNoAuthority, SyncResolutionNotActive, SyncAlreadyCompleted), and all four safety guards (hasActiveTransaction, hasActivePins, hasOrphanedWork, hasUnresolvedConflict) are False; any non-reconciling state, wrong owner, Other result, or active safety guard unconditionally returns KeepState.",
+    "targetId": "FAM-1SEJYW",
+    "targetRevision": 4,
+    "uncoveredClauses": [
+      "Live Git/store safety-fact observation in atomic_series_activation_transaction.py::_series_cancel_safety_facts and fail-closed permanent-leaf checkout checks in sync_transaction_parking.py::_orphaned_park_stashes (covered by ASM b2 and real-Git tests).",
+      "Physical Git rollback, stash restoration, executable mode bits, raw binary CRLF/bare-CR save-first patch I/O, and ref/partial-pin recovery outside the finite policy core (covered by ASM b3 and real-Git tests)."
+    ]
+  },
+  "declarationDigest": "sha256:e6edf10abf10773d1414d56b5524cd007637367b1f288d8bab3866022ab59028",
+  "declarationName": "fam_1sejyw_series_cancel_release_soundness",
+  "dependsOnClaims": [],
+  "id": "FCL-SNWJJB",
+  "origin": {
+    "handoff": {
+      "path": "261230-GIT-L2-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-fam-1sejyw-cancel-release",
+    "leaf": "261230-GIT-L2",
+    "task": "261230-GIT"
+  },
+  "packageId": "PPK-GF0BK4",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "FAM-1SEJYW Atomic-series reconciling -> vacant cancel release soundness (B2)",
+  "writer": {
+    "at": "2026-12-30T09:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "task": "261230-GIT"
+  }
+}

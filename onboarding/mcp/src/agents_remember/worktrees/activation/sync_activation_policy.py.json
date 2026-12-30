@@ -1,0 +1,180 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/activation/sync_activation_policy.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:94badd45763c486fe1de124bdf0b10519492896f7f2ecb6901c0d3b20f37a3bb",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_series_cancel_release"
+        }
+      },
+      "id": "RLZ-14AHNH",
+      "invariant": "INV-5T59JJ",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B2",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Pure total policy core deciding reconciling-to-vacant release from activation state, exact owner match, admitted cancel sync result state, and all four safety guards (active transaction, pins, orphaned work, unresolved conflicts).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:ec01fcb1df9f318079cf5bcf9335ffc54b8f117efc9417b4a051999556c80078",
+        "locator": {
+          "kind": "symbol",
+          "name": "classify_incomplete_series_lag"
+        }
+      },
+      "id": "RLZ-ADDSCY",
+      "invariant": "INV-3KMSVR",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Pure zero-IO classifier mapping lagging code and memory base booleans onto the closed IncompleteSeriesLag vocabulary without inspecting Git or filesystems.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:f2987fac90fcd78e90ec62ee96f6b6465db4bc25e621b49d8fed5df49d7ab6c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "can_clear_validation_refusal"
+        }
+      },
+      "id": "RLZ-SKGMQE",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Pure predicate tying clearing of validationRefusal strictly to AdoptedMergeAdmission.ADMIT_COMPLETED.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:2e1a6f45c7c2b49e1e90a0c43b981fbb1fb9b24e21735b9356d6c0649f7b4132",
+        "locator": {
+          "kind": "symbol",
+          "name": "format_incomplete_series_summary"
+        }
+      },
+      "id": "RLZ-TQBC48",
+      "invariant": "INV-3KMSVR",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B1",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Pure summary formatter rendering the exact lagging leg(s) and follow-up reconciliation guidance for incomplete series sync results.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+        "content": "sha256:69d01fe75c3846e980c0e3fac5b0f09eae525e628fe990a97d2806789308ba81",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_adopted_merge_admission"
+        }
+      },
+      "id": "RLZ-X2FQYH",
+      "invariant": "INV-60465Y",
+      "origin": {
+        "handoffEntry": "GIT-R02@v1 §1–§2 / B3",
+        "leaf": "261230-GIT-L2"
+      },
+      "rationale": "Pure total policy core deciding whether an already-committed code or memory merge may transition to completed from parent match, memory validator, tracked ledger, conflict marker, and code commit-check observations.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`evaluate_series_cancel_release` releases `reconciling -> vacant` only for the exact selected reconciling owner on one of the four settled cancel/absent/prior-completed outcomes with zero active transaction, pins, orphaned work, or unresolved conflicts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:94badd45763c486fe1de124bdf0b10519492896f7f2ecb6901c0d3b20f37a3bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_series_cancel_release"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:572341cec0d0a52e5b1858993baf4af7e0cfb80675f071c64defbcf24c4dc3d2",
+            "locator": {
+              "end": 192,
+              "kind": "line_range",
+              "start": 163
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`evaluate_adopted_merge_admission` and `can_clear_validation_refusal` refuse parent mismatches, tracked `memory.md`, conflict markers, failed memory validation, and unverified runnable-hook code merges, clearing `validationRefusal` only on admitted memory completion.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:69d01fe75c3846e980c0e3fac5b0f09eae525e628fe990a97d2806789308ba81",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_adopted_merge_admission"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:f2987fac90fcd78e90ec62ee96f6b6465db4bc25e621b49d8fed5df49d7ab6c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "can_clear_validation_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`classify_incomplete_series_lag` and `format_incomplete_series_summary` classify and report exact lagging `code`, `memory`, or both contract base legs while preserving `sync_source='repository-default'` base immutability.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:ec01fcb1df9f318079cf5bcf9335ffc54b8f117efc9417b4a051999556c80078",
+            "locator": {
+              "kind": "symbol",
+              "name": "classify_incomplete_series_lag"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "aef2d55970c47090e21b34e74e8061e493f7621e",
+            "content": "sha256:2e1a6f45c7c2b49e1e90a0c43b981fbb1fb9b24e21735b9356d6c0649f7b4132",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_incomplete_series_summary"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -38,10 +38,18 @@ contract-addressed retry rather than using stale arguments.
 
 For a new operation, `_sync_selected_atomic_series_under_authority` publishes `reconciling`; a
 continue or cancel requires this contract's exact selected/last-released record. It delegates the
-journaled sync while preserving response evidence. Successful cancellation durably releases this
-contract's selection. Any incomplete, failed, moved-again, or memory-skipped pass remains reconciling
-with executable `worktree_sync` guidance. Only when reloaded contract bases equal current admitted
-source tips does the selector advance this contract to `active`.
+journaled sync while preserving response evidence. `_cancelled_series_release` gathers live safety
+facts (`_series_cancel_safety_facts`: active transaction, pinned authority refs, orphaned park
+stashes, and active-phase conflicts) and delegates to `sync_activation_policy.evaluate_series_cancel_release`:
+it releases `reconciling -> vacant` ONLY for the exact selected owner when the cancel result is one
+of the four settled/absent/prior-completed states (including after a prior `sync-already-completed`
+generation, preserving completed history without rollback) and all four safety guards are clear.
+`_incomplete_series_result` computes exact code and external-memory base lag against
+`source_pair(current)` and delegates summary rendering to
+`sync_activation_policy.format_incomplete_series_summary` (naming `code`, `memory`, or both lagging
+legs while keeping `INV-STH8F0` `sync_source="repository-default"` base immutability intact and
+omitting `sync_source` from follow-up `nextArgs`). Only when reloaded contract bases equal current
+admitted source tips does the selector advance this contract to `active`.
 
 `_reconciling_result` reports that state as this operation's own outcome. It attaches the activation
 observation, and when the pass itself returned `synced` or `already-current` it rewrites the state to
@@ -108,7 +116,7 @@ No Domain Documentation source is configured for this memory root.
 
 - The selecting entry point refuses invalid inputs first, then re-reads the exact contract before reconciliation. [3]
 
-- The internal sync driver publishes reconciling, proves continue/cancel ownership, and advances only this contract to active. [4]
+- The internal sync driver publishes reconciling, proves continue/cancel ownership, delegates cancel release and incomplete-series summary formatting to `sync_activation_policy`, and advances only this contract to active. [4]
 
 - A mid-flight selection reports the stuck contract and both exits, and a succeeding pass beside it never reports its own success state. [5]
 - The sync driver admits, resumes, continues, cancels, or recovers one exact journal generation. [6]
