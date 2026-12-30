@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    "ASM-HBMPE1",
+    "ASM-F66RM8"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/series_chain/policy.py",
+    "mcp/src/agents_remember/worktrees/series_closeout.py",
+    "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over arbitrary finite item lists that every sync head, position, leaf range, or PR authority range emitted by admitted_generation_items originates exclusively from the current series or an admitted generation, that excluded generations contribute identically zero items, and that worktree_abandon, unlanded, and both-false off-tip hops are never admitted.",
+    "targetId": "INV-M3N2Y5",
+    "targetRevision": 2,
+    "uncoveredClauses": [
+      "Predecessor archive chains under coordination controlplane/ are SHA-256 hash-chained and tamper-evident under tool-written authority rather than cryptographically authenticated with asymmetric signatures against an adversary holding write access to controlplane/.",
+      "Filesystem I/O, symlink-refusing path confinement, SHA-256 digest computation, Pydantic TerminalEnclosureArchive/TerminalEnclosureReceipt/LifecycleEnclosureManifest parsing, and Git subprocess invocations (require_readable_commit, require_ancestor) in archive_verification.py, leaf_generations.py, and lifecycle_operation_binding.py.",
+      "Git pair-ancestry chain ordering (_ordered_atomic_landing_chain) and spine commit/merge traversal in series_closeout.py and series_merge_admission.py.",
+      "Sibling I/O callers and error translation in application/knowledge_gate/landing.py (resolve_history_owners) and application/knowledge_gate/document_staleness.py (_master_integrated_leaves)."
+    ]
+  },
+  "declarationDigest": "sha256:9d96c15b9a545f33f9db524c88a59b926fbe9ee7507fcd0331689e0aebef9e32",
+  "declarationName": "inv_m3n2y5_authority_non_widening",
+  "dependsOnClaims": [],
+  "id": "FCL-VHHQGP",
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-m3n2y5-authority-non-widening",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "packageId": "PPK-3Q6AC4",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-M3N2Y5 Authority non-widening across excluded and abandoned hops",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "path": "mcp/tests/test_series_leaf_generations_tamper.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+        "content": "sha256:d04ff3b2a81b5bd6706ac94b1c47da674076696a38857d9dbb59f359210ab900",
+        "locator": {
+          "kind": "symbol",
+          "name": "ArchiveChainTamperTests.test_archive_digest_missing_unreadable_and_symlink_escape_refuse"
+        }
+      },
+      "facet": "Corrupt archive digests, missing/unreadable files, and symlink escapes fail closed.",
+      "id": "PRF-9J3AWK",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+        "content": "sha256:44c7da8920b60f65b3da3b8f542b9b38c1f433ffaba0366f43c911342b917b60",
+        "locator": {
+          "kind": "symbol",
+          "name": "ArchiveChainTamperTests.test_receipt_confinement_cycle_and_live_locator_tamper_refuse"
+        }
+      },
+      "facet": "Receipt confinement escapes, duplicate publicationRequestId cycles, and tampered live locators fail closed.",
+      "id": "PRF-HHA3S2",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Archive tamper tests verify fail-closed refusal on digest, missing/unreadable, symlink, identity, manifest-binding, cycle, and live-locator faults.\n\nAnchor: `ArchiveChainTamperTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+            "content": "sha256:ca1ad8431568f2cb981a3ff08cb222080cda4ea7e5232d7d32d9eab307379ac1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

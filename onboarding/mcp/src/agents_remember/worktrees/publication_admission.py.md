@@ -30,24 +30,11 @@ refused as an input - it is never admitted, and never condemned either. [2]
 
 ### Where `B` and `H` come from
 
-`leaf_authority_range` reads one leaf's own pair from its immutable integration authority: the live
-journal through the canonical locator, which cross-checks contract, locator and manifest before
-reading. A leaf whose enclosure is already archived has no live journal, so `_archived_authority_range`
-takes the same authority from the terminal archive - locator inspection, the cleanup-contract
-authority, and the archived `integrate-operation.json`, whose bytes the archive has already digest- and
-size-validated, parsed by the operation model. [1]
-
-A store refusal is swallowed here, not propagated: the live read is attempted, its refusal falls
-through to the archive, and an archive that cannot answer leaves `None`. The function therefore
-reports absence of admission, never the store's typed reason - that reason belongs to whoever can act
-on it, and the caller still lands on its own refusal for a merge no admission explains.
+`leaf_authority_range` accepts either a `LandedLeafGeneration` (dispatched via `_generation_authority_range` using `worktrees/series_chain/policy.py::select_authority_source(is_live=...)`) or a live `WorktreeContract`. For a non-live archived generation (`not generation.is_live`), `AuthoritySource.ARCHIVE_ONLY` enforces strict archive-only isolation: authority is read exclusively from that generation's own verified archive (`generation.authority_range(side)`) and never consults the live operation store or live locator; missing `integrate-operation.json` yields `None` (preserving the independent exact-shape pull-request merge rule), while an archived generation lacking verified archive authority raises `CorruptArchiveAuthorityError`. For a live leaf, authority is read from the live journal through the canonical locator, falling through to `_archived_authority_range` when the live enclosure has already been archived; `_archived_authority_range` raises `CorruptArchiveAuthorityError` on unreadable terminal locators or corrupt terminal archives instead of silently returning `None`. [1]
 
 ### What a missing authority means
 
-`publication_ranges` collects the pairs of the leaves the proof already admits. A leaf whose authority
-cannot be read contributes nothing, which is the difference between "no authority" and "a merge no
-admission explains": the first grants no new admission, the second is the caller's refusal to make.
-No pair is invented to fill the gap and no second route re-reads the record.
+`publication_ranges` collects the pairs of the generations or leaves the proof already admits. `CloseoutQueueError` and `CorruptArchiveAuthorityError` are re-raised before the catch-all loop so corrupt archive linkage always fails closed. For non-corrupt missing authority, a leaf contributes nothing, which is the difference between "no authority" and "a merge no admission explains": the first grants no new admission, the second is the caller's refusal to make. No pair is invented to fill the gap and no second route re-reads the record.
 
 ### The workflow gate
 
@@ -66,3 +53,7 @@ The gate above belongs to the rule in this file only. The chain proof separately
 pull-request merge by its exact shape (`_published_landing` in `series_merge_admission.py`), with no
 workflow and no authority record, so under `local` this rule admits nothing while that shape check
 still recognises a merge that published one recorded landing.
+
+## Evidence
+
+- The two-parent, tree-equal-`H` admission rule and the pair it is judged against. [1]

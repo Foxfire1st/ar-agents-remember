@@ -12,7 +12,7 @@ Prove completed atomic-master candidates and capture exact series refs for final
 
 ### Logic
 
-The final route resolves canonical master/leaf task membership through `series_leaf_contracts.exact_atomic_leaf_contracts` and requires one exact enclosure per leaf that is not `abandoned`. An `abandoned` row is outside the landing chain: it needs no enclosure, and an enclosure it has whose integration is not completed is ignored. An `abandoned` row whose enclosure records a completed integration refuses by name, because a label never removes a landed leaf from the chain. A master whose rows are all `abandoned` has an empty chain, and the proof then checks that the master's line holds no commit of its own beyond its recorded base. The route verifies each non-abandoned leaf's repository, source branch, base-to-integrated edges, and recorded code/memory output identity, then orders the chain by the landings' own ancestry. It does not order from bases that a later sync legitimately advanced. Every refusal of the chain, the checkpoint capture and the master completion check names the master, the leaf or the contract cell it is about, and the action that clears it (for example `_unordered_leaves_detail` names the leaf pairs whose landings cannot be ordered and the `integrated_code_commit` and `integrated_memory_content_commit` cells to repair).
+The final route resolves canonical master/leaf task membership through `series_leaf_contracts.exact_atomic_leaf_contracts` and requires one exact enclosure per leaf that is not `abandoned`. An `abandoned` row is outside the landing chain: it needs no enclosure, and an enclosure it has whose integration is not completed is ignored. An `abandoned` row whose enclosure records a completed integration refuses by name, because a label never removes a landed leaf from the chain. A master whose rows are all `abandoned` has an empty chain, and the proof then checks that the master's line holds no commit of its own beyond its recorded base. Both `_require_exact_atomic_landing_chain` and `landed_chain_refusal` enforce the strict live `require_all` gate (`leaf_landed_strict`, failing closed on missing or GC'd commit OIDs) before calling `worktrees/series_chain/leaf_generations.py::expand_landed_leaf_generations` to reconstruct verified prior completed archived leaf generations from the SHA-256-chained `LifecycleEnclosureLocator -> TerminalEnclosureArchive` predecessor graph without a hop limit. Ordering (`_ordered_atomic_landing_chain`), empty-landing partitioning (`_partition_empty_landings`), joint positions (`_chain_joint_positions`), merge admission, and cutoff prefix partitioning operate over `LandedLeafGeneration` items keyed by full `GenerationKey(leaf_id, generation_id)` while `empty_landing_leaf_ids` remains live-only. Shared landed predicates (`atomic_leaf_code_matches`, `atomic_leaf_memory_matches`, `leaf_landed`, `memory_repository`) live in `worktrees/series_chain/leaf_generations.py` and are re-exported here under their historical private names. Every refusal of the chain, the checkpoint capture and the master completion check names the master, the leaf or generation, or the contract cell it is about, and the action that clears it (for example `_unordered_leaves_detail` names the leaf pairs whose landings cannot be ordered and the `integrated_code_commit` and `integrated_memory_content_commit` cells to repair).
 
 Without a recorded sync, the oldest leaf's position and the master's recorded base have to lie on one line, either direction (`_require_chain_origin_on_line`), and every other leaf must start at or after that origin. The origin is therefore the master's line rather than one exact commit: a leaf that landed, was reopened and landed again restarts its arc at the position its reopen handed it, which is a later commit on the same line, and requiring equality there would force a hand-edit of the leaf's recorded base to repair a state the product itself created. A position off that line still refuses `atomic-series-leaf-chain-invalid`, naming `worktree_integrate` on the leaf or `worktree_sync` on the master — never an edit of a contract cell. With sync history, the origin is proved against the first sync's old bases and each leaf must remain on that line. The series spine must contain every landing and only admitted inter-leaf/source transitions. Memory-side history inspection excludes root memory.md content; no ledger-recording commit is excepted from it.
 
@@ -63,7 +63,8 @@ These current source spans identify the implementation owners and the specific a
 
 
 
-- Leaf membership, output identity, and ordering remain exact. [3]
+- Leaf membership, output identity, multi-generation expansion, and ordering remain exact. [3]
+
 
 
 
@@ -73,11 +74,14 @@ These current source spans identify the implementation owners and the specific a
 
 
 
+
 - Series cleanliness and actual memory-ref capture exclude cache authority. [5]
 
 
 
+
 - Recorded origins and admitted substantive history preserve reconciled series proof. [6]
+
 
 
 
@@ -86,7 +90,10 @@ These current source spans identify the implementation owners and the specific a
 The operation and fixture boundaries described here are defined by same-repository contracts and Git helpers. No separate cross-repository document is used as evidence for this card.
 
 - The landing chain is built from the exact enclosures of the non-abandoned rows and then proved. [7]
+
 - An unordered chain names the leaf pairs and the contract cells to repair. [8]
+
+
 
 
 - An empty leaf chain skips leaf-origin validation; spine validation still proves the series ref from its recorded or pre-sync base and admitted source positions. [9]
@@ -94,8 +101,12 @@ The operation and fixture boundaries described here are defined by same-reposito
 
 
 
+
+
 - With no landed leaf, a spine side proves the series ref from the chain origin and still refuses commits that belong to no landed leaf and to no recorded position. [10]
 
+
 - An incomplete master names itself, its status and the action that clears it. [11]
+
 
 - Explicit `checkpoint: bool = False` gates the paired upstream-verified base cutoff `B` and per-side incoming spine proof (explicit step `0` and straddling boundary) while leaving `checkpoint=False` unchanged. [12]

@@ -1,0 +1,160 @@
+{
+  "path": "mcp/tests/test_series_leaf_generations.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:d7440585b490c1dbcde2ba404eeb6d53e4f1bad6d23bedaca9d9dec154dced96",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_landed_abandoned_landed_traversal_and_non_widening_vs_abandoned_row"
+        }
+      },
+      "facet": "Verified worktree_abandon hops are excluded without widening authority while traversal continues to earlier landed generations.",
+      "id": "PRF-0VV3ZD",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:c5dfdf7ee289f89b593be4905ffd3223093ac0418e47db4c39f241949277d490",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_off_tip_rewound_split_brain_missing_oid_and_deleted_branch_tips"
+        }
+      },
+      "facet": "Both-false off-tip hops are excluded while split-brain ancestry and missing OIDs fail closed.",
+      "id": "PRF-2AQTHK",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:d385d6bc4ae1dc36a48d0118d7128783a101826fe943750a371acd197cd9f51a",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_two_leaf_reopen_checkpoint_false_and_foreign_negative_control"
+        }
+      },
+      "facet": "Two-leaf checkpoint=False reopen passes landed_chain_refusal across verified archived generations while genuine foreign commits still refuse by name.",
+      "id": "PRF-7QMK00",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:b64b082fd85e1452365a80d36b733378e275afac63a9296737d3a016a51159d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_pull_request_archive_only_isolation_and_corrupt_archive_refusal"
+        }
+      },
+      "facet": "Archived Gen 1 pull-request authority reads exclusively from Gen 1's archive even while Gen 2 is live and refuses corrupt archive authority.",
+      "id": "PRF-H1QZ9Z",
+      "invariant": "INV-QDVJK4",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:ee0eedc7de52b1045c39d52f449cb0cabd8b33473ab0729ffdcb00af69ac4452",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_interleaved_same_code_memory_only_paired_empties_and_over_64_hops"
+        }
+      },
+      "facet": "Iterative predecessor walk handles interleaved leaves, same-code memory-only generations, paired empties, and chains exceeding 64 hops without limit.",
+      "id": "PRF-JM0WBR",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:b12e43348e51887924c9e010984258eab00a781bf58827f2ac8660309149dffe",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_single_leaf_reopen_checkpoint_true_and_straddling_memory_cutoff"
+        }
+      },
+      "facet": "Checkpoint=True multi-generation reopen partitions covered Gen 1 <= B and pending Gen 2 > B cleanly across a straddling memory cutoff.",
+      "id": "PRF-R56026",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-cutoff",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:4fcae9a193dc32e8555280ee5706d303b01c59221197b1e1fc8a45b868fa2b6f",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_pull_request_corrupt_archive_journal_refuses"
+        }
+      },
+      "facet": "Corrupt archived integrate-operation.json refuses fail-closed before publication_ranges' catch-all.",
+      "id": "PRF-W0WQ0W",
+      "invariant": "INV-QDVJK4",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+        "content": "sha256:9be92956b2443a3a58ce93dc2830167ba1014b11df701677f1128f0342e0b2df",
+        "locator": {
+          "kind": "symbol",
+          "name": "MultiGenerationLeafChainTests.test_pull_request_missing_archive_journal_yields_none"
+        }
+      },
+      "facet": "Missing archived integrate-operation.json yields None, preserving the independent exact-shape pull-request merge rule.",
+      "id": "PRF-XCDD79",
+      "invariant": "INV-QDVJK4",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.2",
+        "leaf": "261229-RPN-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Multi-generation leaf chain tests verify real-Git reconstruction, checkpoint cutoffs, over-64-hop chains, off-tip/split-brain/missing-OID rules, and pull-request ArchiveOnly isolation.\n\nAnchor: `MultiGenerationLeafChainTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:6cd4423c7df2af1ad9cfb23da12bce365d9bc33593cfd66024dfcee02b96b181",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

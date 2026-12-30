@@ -1,0 +1,72 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:329a78bd6aa96e806772e66ba18c431152ea04b9d2eb864a07bf430f58d979c8",
+      "reason": "Confirmed: controlplane archive/receipt/manifest are SHA-256 hash-chained, Pydantic-validated and binding-recomputed, but unsigned; guarantee is tamper-evidence under tool-written authority and the requirement's uncoveredClauses must state that boundary.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/1cf16ab7-baec-4cd5-b98e-9d6f2c9746c5/261229-RPN-L1-code-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:329a78bd6aa96e806772e66ba18c431152ea04b9d2eb864a07bf430f58d979c8",
+      "candidateRef": "code-tree:6d90f7f8f44d972badacbf1281108aaab0ffb00c",
+      "ref": {
+        "kind": "code",
+        "locator": "load_and_verify_predecessor_hop",
+        "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+      },
+      "role": "worker",
+      "summary": "Predecessor archive chains under controlplane/ are tamper-evident under tool-written authority rather than authenticated against an adversary holding write access to controlplane/.",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "basis": "The existing LifecycleEnclosureLocator, TerminalEnclosureArchive, and TerminalEnclosureReceipt files under coordination controlplane/ are SHA-256 hash-chained and validated by archive_verification.py and lifecycle_operation_binding.py, not cryptographically signed with asymmetric keys.",
+  "id": "ASM-90KMNM",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-M3N2Y5"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+        "content": "sha256:f40dde0afad20e9bd0a990b31466fd201de4232ba828b6f2e3a0703accb2638d",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:controlplane-tamper-evident-trust-boundary",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "proposition": "Predecessor archive chains under controlplane/ are tamper-evident under tool-written authority rather than authenticated against an adversary holding write access to controlplane/.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

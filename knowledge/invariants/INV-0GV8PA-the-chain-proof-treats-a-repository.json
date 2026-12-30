@@ -5,12 +5,12 @@
     ],
     "justification": "Position collection and step admission sit in the spine walk and the merge-admission module, so one statement keeps a default-line crossing from failing the chain proof."
   },
-  "applicability": "The chain proof over master lines synchronized from the repository default branch and explicit checkpoint=True cutoff verification in series_merge_admission.py.",
+  "applicability": "The chain proof over master lines synchronized from the repository default branch and explicit checkpoint=True cutoff verification over ordered landed leaf generations in series_merge_admission.py and series_chain/policy.py.",
   "conditions": [
-    "A sync-log entry contributes its from, to, and source position pairs (including codeSourceCommit and memorySourceCommit); a step admits non-merge history and position-based merges only for official positions inside the current step (earlier..later), never via later descendant leaf sync positions.",
+    "A sync-log entry contributes its from, to, and source position pairs (including codeSourceCommit and memorySourceCommit) across the series and every ordered verified landed leaf generation; a step admits non-merge history and position-based merges only for official positions inside the current step (earlier..later), never via later descendant generation sync positions.",
     "Paired cutoff B = (series.code_base_commit, series.memory_base_commit) is admitted only when both sides are readable, descend into the landing tips, and lie on the verified official line with zero git fetch.",
     "Official-ref resolution normalizes source_branch before stripping refs/heads/, falls back to local refs/heads/<source> only when branch.<source>.remote and branch.<source>.merge are both proven absent (exit 1, empty stdout and stderr), rejects remote='.' and non-refs/remotes/ symbolic upstreams, returns None on off-upstream B or broken/missing tracking config to retain full proof, and raises Git read errors directly.",
-    "Covered leaves at or below B on both sides must form a contiguous prefix of the totally ordered nonempty chain (uncertain prefix order returns None to retain full proof), leaf-range merge admission requires merge != base, and legacy sync entries without produced heads never excuse merges above cutoff_base."
+    "Covered landed leaf generations at or below B on both sides must form a contiguous prefix of the totally ordered nonempty generation chain via policy.partition_cutoff_prefix_indices (any covered generation following a pending generation returns None to retain full proof, while concatenation preserves exact order and membership across arbitrary k-generation chains), leaf-range merge admission requires merge != base, and legacy sync entries without produced heads never excuse merges above cutoff_base."
   ],
   "exclusions": [
     "Master lines that never synchronized from the default branch and never enter checkpoint=True cutoff verification.",
@@ -28,20 +28,20 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The chain proof treats a repository-default sync's recorded source pair as an official position (contributing from, to, and source pairs, with steps and position-based merge admission restricted to official positions inside the current step), and on explicit checkpoint=True verifies paired contract base cutoff B against the official line without git fetch, partitions covered leaves into a contiguous joint ordered prefix, and prevents legacy sync records or descendant positions from excusing forged merges above B.",
+  "statement": "The chain proof treats a repository-default sync's recorded source pair as an official position (contributing from, to, and source pairs, with steps and position-based merge admission restricted to official positions inside the current step across ordered verified landed leaf generations), and on explicit checkpoint=True verifies paired contract base cutoff B against the official line without git fetch, partitions covered landed leaf generations into a contiguous joint ordered prefix via the shared pure monotone predicate (failing closed to the full historical proof whenever any covered generation follows a pending generation across arbitrary k-generation chains), and prevents legacy sync records or descendant positions from excusing forged merges above B.",
   "supersedes": [],
   "title": "Official sync positions and verified checkpoint base cutoff B",
   "writer": {
-    "at": "2026-12-16T22:18:13+01:00",
+    "at": "2026-12-30T00:01:12+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261229-RPN-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
-    "task": "261112-BUG"
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

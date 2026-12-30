@@ -1,0 +1,92 @@
+{
+  "path": "mcp/tests/test_series_leaf_generations_siblings.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+        "content": "sha256:362338609a739970b7cd0fd957df22603d870e0330bc7393e941f7aaae924bde",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingHistoryOwnershipMultiGenTests.test_multi_gen_and_state_a_history_owners_plus_gen1_crossing_head"
+        }
+      },
+      "facet": "Master history ownership resolves archived Generation 1 and State A memory publications and crossing sync heads.",
+      "id": "PRF-3X6WBE",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-3-4",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+        "content": "sha256:dce0e216bf3d51f64a42bb66376a2cac715a8410d4dc3f51b7957429964dbd2f",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingHistoryOwnershipMultiGenTests.test_off_tip_excluded_gen1_contributes_no_history_owner_or_crossing_head"
+        }
+      },
+      "facet": "Off-tip excluded archived generations contribute zero history owners or crossing sync heads.",
+      "id": "PRF-994YEH",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-3-4",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+        "content": "sha256:b7c637ca51e1fbe60b55f61ab8b7119c9918d3ae36be1847182934f94074f8b7",
+        "locator": {
+          "kind": "symbol",
+          "name": "DocumentStalenessMultiGenTests.test_gen1_attribution_dedup_pre_stale_named_only_and_confirmation_clearing"
+        }
+      },
+      "facet": "Master-end staleness attributes Generation 1 own-leaf debt, deduplicates canonical leaf IDs, preserves pre-stale named-only debt, and clears on later confirmation.",
+      "id": "PRF-NXYJM2",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-3-4",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+        "content": "sha256:6d53885dfab5ef2f5751e29aaec21bc630be5a1a30e2ea713d4532c67ec95772",
+        "locator": {
+          "kind": "symbol",
+          "name": "DocumentStalenessMultiGenTests.test_split_brain_archived_gen1_fails_closed_as_uncomputable"
+        }
+      },
+      "facet": "Split-brain archived Generation 1 fails closed as uncomputable in master-end staleness.",
+      "id": "PRF-X1A061",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-3-4",
+        "leaf": "261229-RPN-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Sibling consumer tests verify multi-generation history ownership, crossing heads, and master-end dependent-document staleness attribution.\n\nAnchor: `LandingHistoryOwnershipMultiGenTests`; `DocumentStalenessMultiGenTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+            "content": "sha256:dd497269e539eb3c879eee697f1a17e18b9fbef22945497f1230b19880550ef5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

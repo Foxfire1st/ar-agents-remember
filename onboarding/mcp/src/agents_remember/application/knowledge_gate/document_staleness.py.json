@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+        "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
+        "content": "sha256:73799e438a95289c4be371b1389a203bef0430edbc75f5dc2908a24387dabba1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_master_integrated_leaves"
+        }
+      },
+      "id": "RLZ-G2CJ35",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-3-4",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Expands verified on-tip archived leaf generations alongside live enclosures for master-end dependent-document staleness attribution and fails closed on archive errors or split-brain ancestry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
         "content": "sha256:eab9d8e679192a1d6b06e599be911e5d3cda7b8c2fefe7dcf5cbc2d4570b50a1",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+        "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
         "content": "sha256:0d928acef9bdcdef079abfaea65bfbddc3220ac9061b1e6fadd33f34f2902ba8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+        "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
         "content": "sha256:eab9d8e679192a1d6b06e599be911e5d3cda7b8c2fefe7dcf5cbc2d4570b50a1",
         "locator": {
           "kind": "symbol",
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
             "content": "sha256:954b9f303932bd1d866ed9c2c28ceafdb371666ca2da727c9d429f988d993751",
             "locator": {
               "kind": "symbol",
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
             "content": "sha256:eab9d8e679192a1d6b06e599be911e5d3cda7b8c2fefe7dcf5cbc2d4570b50a1",
             "locator": {
               "kind": "symbol",
@@ -94,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
             "content": "sha256:0d928acef9bdcdef079abfaea65bfbddc3220ac9061b1e6fadd33f34f2902ba8",
             "locator": {
               "kind": "symbol",
@@ -106,48 +124,14 @@
       ]
     },
     "4": {
-      "note": "`_master_integrated_leaves`, `_validated_leaf_pairs`, `_documents_made_stale_by_leaves`, and `_confirmed_after_leaf` attribute own-leaf staleness with fail-closed commit/ancestry validation and non-strict confirmation clearing.",
+      "note": "`_master_integrated_leaves`, `_validated_leaf_pairs`, `_documents_made_stale_by_leaves`, and `_confirmed_after_leaf` attribute own-leaf staleness with fail-closed commit/ancestry validation and non-strict confirmation clearing.\n\nAnchor: `_master_integrated_leaves`; `_validated_leaf_pairs`; `_documents_made_stale_by_leaves`; `_confirmed_after_leaf`",
       "targets": [
         {
           "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
-            "content": "sha256:c1d42b9e5a898b13b8bff1932ade8b232c46b6df1ef7c88508d2235517a1b90c",
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
+            "content": "sha256:aedbc6c0cf123f6c3e0f7572aafe9875d3f937e763e46d5b1840db47f16b5390",
             "locator": {
-              "kind": "symbol",
-              "name": "_master_integrated_leaves"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
-            "content": "sha256:2ed0df6f226fe88ecd33e28e730f4cbecaf770cfc37f37de1d59a0b992fc8522",
-            "locator": {
-              "kind": "symbol",
-              "name": "_validated_leaf_pairs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
-            "content": "sha256:9aa5f628067967bbc55a33d70402d56937a49571e64d801231103e83ac7aefd6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_documents_made_stale_by_leaves"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
-            "content": "sha256:b2067be7a6ee0bb9cc7ed4542e96bab3f6b1f531301dd104b56c0685ae4c0eb9",
-            "locator": {
-              "kind": "symbol",
-              "name": "_confirmed_after_leaf"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -159,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
             "content": "sha256:b840000335da5ce26ebac72ecb68e97177ef3b06bbcf7b90539556baf23d8ea7",
             "locator": {
               "kind": "symbol",

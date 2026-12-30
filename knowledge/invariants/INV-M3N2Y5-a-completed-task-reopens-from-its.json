@@ -7,7 +7,7 @@
     ],
     "justification": "Without the collection a finished master with housekeeping left over is refused and the operator is sent to run `worktree_cleanup` by hand before a reopen that can do it through the same transaction; without the line rule a leaf that legitimately landed twice forces a hand-edit of a contract cell, which is the repair the product itself created. The two tests pin both paths end to end."
   },
-  "applicability": "Reopening a completed atomic master, and the closeout chain proof that follows a leaf which landed, was reopened and landed again.",
+  "applicability": "Reopening completed atomic leaves and masters, and reconstructing verified prior completed leaf landing generations in the atomic-series chain proof and its sibling consumers.",
   "conditions": [
     "The leaf's master and its branches exist, or the master's sprint records status inProgress.",
     "The current leaf contract equals the reopened contract of an archive whose cleanup completed, and the archive and its receipt stay readable.",
@@ -16,11 +16,15 @@
     "The reopen-reset state is accepted only while the surviving contract is exactly the reopen's reset of the archived contract; any other contract still meets the archive refusal.",
     "A missing master or a closed sprint is answered by naming it, not by a new refusal, and the landing-ancestry checks and fast-forward-only integration stay as they are.",
     "A completed master with `cleanup: pending` reopens only when its closeout and its integration both record `completed`; the collection runs through the product's own cleanup transaction, the plan is built from the contract that collection left behind, and a dry run collects nothing.",
-    "The chain origin is the master's line, not one exact commit: the oldest landed leaf's base and the master's recorded base have to lie on one line in either direction, and an off-line position refuses `atomic-series-leaf-chain-invalid` naming `worktree_integrate` on the leaf or `worktree_sync` on the master, never an edit of a contract cell."
+    "The chain origin is the master's line, not one exact commit: the oldest landed generation's base and the master's recorded base have to lie on one line in either direction, and an off-line position refuses `atomic-series-leaf-chain-invalid` naming `worktree_integrate` on the leaf or `worktree_sync` on the master, never an edit of a contract cell.",
+    "Both `_require_exact_atomic_landing_chain` and `landed_chain_refusal` enforce the strict live `require_all` gate (`leaf_landed_strict`) before expanding predecessors: an archived Attempt 1 never satisfies `require_all=True` while the live contract is unlanded or reopened.",
+    "Predecessor reconstruction walks `predecessorTerminal` iteratively with full 64-hex `publicationRequestId` cycle detection and zero hop cap, verifying external confinement, regular-file reads, SHA-256 archive digest, receipt/source-locator/embedded-manifest binding, and archived leaf contract identity on every hop (including `worktree_abandon`), releasing raw archive text immediately.",
+    "Strict Git readability and tip-ancestry checks include both-true on-tip completed cleanup generations, exclude both-false off-tip and verified `worktree_abandon`/unlanded hops (contributing zero sync heads, positions, leaf ranges, or PR authority ranges) while continuing traversal, and fail closed on missing/GC'd commit OIDs, split-brain ancestry (`code_on_tip != mem_on_tip`), unreadable/incomplete (`reserved`/`manifest-proven`)/wrong-identity locators, missing locators on `reopened`, or cycles."
   ],
   "exclusions": [
     "The sprint census (MIK-R209/L200).",
-    "Writing, moving or deleting archive bytes, receipts or landed commits: the reopen collects through the existing transaction."
+    "Writing, moving or deleting archive bytes, receipts or landed commits: the reopen collects through the existing transaction.",
+    "Predecessor archive chains under `controlplane/` are SHA-256 hash-chained and tamper-evident under tool-written authority rather than asymmetrically signed against an adversary holding write access to `controlplane/`."
   ],
   "id": "INV-M3N2Y5",
   "origin": {
@@ -35,27 +39,20 @@
     "leaf": "260928-MIK-L190",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A completed task reopens from its master's state and completes again without limit: a leaf whose master and branches exist reopens from the master's current tip and a master reopens while its sprint is active, restored from the sprint's integration branch; a task already carrying the reopen tombstone answers `reopened` again with the same next step and writes nothing, while a live generation still meets the unchanged preflight refusal; the start after a reopen accepts the archived generation's reset contract, recreating the enclosure and naming `worktree_start` as the next step instead of refusing `terminal-archive-contract-mismatch`; a master's parent is its sprint, so `parent_task_name` is no longer an admission edge and the folder resolution uses the recorded value only when it names a folder other than the master's own; a master whose closeout and integration both completed but whose cleanup never ran reopens too, the reopen collecting the enclosure through the same cleanup transaction `worktree_cleanup` runs before it plans, while a master still in flight keeps its refusal; and the chain a master's closeout proves starts on the master's own line rather than at one exact commit, so a leaf that landed, was reopened and landed again is accepted at that later position in either direction, and only a position off the line refuses, naming `worktree_integrate` or `worktree_sync` rather than a contract-cell edit.",
+  "statement": "A completed task reopens from its master's state and completes again without limit: a leaf whose master and branches exist reopens from the master's current tip and a master reopens while its sprint is active, restored from the sprint's integration branch; a task already carrying the reopen tombstone answers `reopened` again with the same next step and writes nothing, while a live generation still meets the unchanged preflight refusal; the start after a reopen accepts the archived generation's reset contract, recreating the enclosure and naming `worktree_start` as the next step instead of refusing `terminal-archive-contract-mismatch`; a master's parent is its sprint, so `parent_task_name` is no longer an admission edge and the folder resolution uses the recorded value only when it names a folder other than the master's own; a master whose closeout and integration both completed but whose cleanup never ran reopens too, the reopen collecting the enclosure through the same cleanup transaction `worktree_cleanup` runs before it plans, while a master still in flight keeps its refusal; and the master's closeout chain proof reconstructs verified prior completed leaf landing generations iteratively without a hop limit from the existing SHA-256-chained `LifecycleEnclosureLocator -> TerminalEnclosureArchive` predecessor graph (with zero new mutable contract fields), enforces the strict live `require_all` gate first, classifies State A/B/C and missing locators fail-closed, excludes verified `worktree_abandon`, unlanded, and both-false off-tip hops without widening authority while failing closed on tamper, cycles, unreadable commit OIDs, or split-brain ancestry, and proves the chain origin on the master's own line.",
   "supersedes": [],
+  "title": "Unlimited task reopen and verified multi-generation leaf chain proof",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L190",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

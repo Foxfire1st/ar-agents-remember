@@ -1,11 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "75d89a14e608e316de17bd5c6f17eda375c19523",
-    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
-    "role": "curator",
-    "statement": "Confirmed docs/reference/knowledge-system.md lines 389-397 and 483-496 remain accurate after landing_report.py switched Git worktrees to Git-visible .gitignore-respecting candidate inventory; landing-added-file still describes files a task adds outside onboarding/, knowledge/, and system/ and briefs/ remains documented as Git-ignored.",
-    "task": "261112-BUG-L114",
-    "uncommitted": true
+    "codeTree": "5f430c8e63247a9d65f1813f839cc3a772068259",
+    "commit": "1c81352377beacde951e250d6041406b3e32ca5b",
+    "role": "architect",
+    "statement": "Confirmed docs/reference/knowledge-system.md remains accurate after merging 261229-RPN-L1 (multi-generation archived leaf chain in landing.py and document_staleness.py) and 261112-BUG-L114 (Git-visible .gitignore-respecting inventory in landing_report.py).",
+    "task": "261112-BUG-L114"
   },
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
@@ -112,7 +111,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+      "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -385,7 +384,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+      "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
@@ -490,16 +489,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-29T08:26:38+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L114",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26122907-0001-4000-8000-261112000114",
-    "task": "261112-BUG"
-  }
+  ]
 }

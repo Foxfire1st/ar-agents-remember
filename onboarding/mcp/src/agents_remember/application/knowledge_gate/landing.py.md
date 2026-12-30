@@ -41,7 +41,7 @@ the worktree layer through `memory_commit_refusal`, the one route entry point ev
 
 ### Conventions
 
-- A master's recorded landing uses the recorded series code base for net staleness. All master landing routes authenticate each newly closed owner history file against a landed leaf enclosure, recorded direct publication, or admitted crossing sync via `_master_history_ownership_check` (wrapped by `_master_history_ownership`). The converted review-facts companion is outside that check because no owner closes it. Valid `ar-history/v1` files that are still `closed: false` (`is_open_history`) and byte-identical to `bases[0]` are excluded from newly-closed ownership refusal and surfaced only in non-refusing `inherited_open_history`, while corrupt JSON, modified files, or newly closed foreign files remain strictly refused. A base-held closed file stays frozen, and no new history means no owner-contract/journal read. Unreadable enclosures, journals and Git inputs refuse.
+- A master's recorded landing uses the recorded series code base for net staleness. All master landing routes authenticate each newly closed owner history file against a landed leaf generation (live or verified on-tip archived predecessor via `resolve_history_owners` -> `expand_landed_leaf_generations`, collecting per-leaf `leaf_commits: dict[str, list[str]]` and crossing sync heads across all verified on-tip generations in `_collect_leaf_history_sources` and `_recorded_crossing_heads`, while translating archive walker errors into `GateFinding(RUN_INCOMPLETE)`), recorded direct publication, or admitted crossing sync via `_master_history_ownership_check` (wrapped by `_master_history_ownership`). The converted review-facts companion is outside that check because no owner closes it. Valid `ar-history/v1` files that are still `closed: false` (`is_open_history`) and byte-identical to `bases[0]` are excluded from newly-closed ownership refusal and surfaced only in non-refusing `inherited_open_history`, while corrupt JSON, modified files, or newly closed foreign files remain strictly refused. A base-held closed file stays frozen, and no new history means no owner-contract/journal read. Unreadable enclosures, journals and Git inputs refuse.
 - The request type, `LandingGateRequest`, lives in `worktrees/services.py`; the unconverted exemption is decided by the
   worktree layer's marker probe before it asks.
 
@@ -132,7 +132,9 @@ No configured live documentation source was available for this pass.
 - The finding codes. [2]
 
 
+
 - The refusal and the named remedy. [3]
+
 
 
 - The closed history file in the landed commit. [4]
