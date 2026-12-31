@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "1cda3ce0cf1f5b8807a564d252a4018ca8b485e1",
+    "commit": "d3eb931928fc2b9792e1ed9d544d8084a07131e3",
     "role": "curator",
-    "statement": "The Python evidence system design still governs how test files are admitted into evidence lanes and lifecycle manifests, and this change exercises that admission path: the four new settings suites (mcp/tests/test_settings_catalog_and_repo_edges.py, mcp/tests/test_settings_dirfd_writer.py, mcp/tests/test_settings_http_api.py, mcp/tests/test_settings_kernel_policy.py) are registered as consumers in mcp/tests/evidence-lifecycle.toml and as unit-regression/integration members in mcp/tests/test-evidence-lanes.toml, so the documented lane and lifecycle admission rules are confirmed unchanged while their consumer lists grow.",
-    "task": "260715-CFGUI-L1",
-    "uncommitted": true
+    "statement": "docs/design/python-evidence-system.md remains accurate after merging 261112-BUG-L115 (which registered the two DPD removal test modules in mcp/tests/test-evidence-lanes.toml, mcp/tests/evidence-lifecycle.toml, and dependency_ownership.py) and 260715-CFGUI-L1 (which registered the four settings test modules in mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml), leaving the documented evidence-lane and lifecycle admission rules unchanged.",
+    "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
+    "uncommitted": false
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/cadence_runner.py"
     },
     {
-      "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
+      "blob": "8d6b7b5c4626957ba447b0b73352fd082262c20f",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
     },
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+      "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,17 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T14:58:20+01:00",
+    "at": "2026-12-31T23:37:51+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "curator-pipeline",
-    "leaf": "260715-CFGUI-L1",
-    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+    "crossing": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
-    "task": "260715-CFGUI",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

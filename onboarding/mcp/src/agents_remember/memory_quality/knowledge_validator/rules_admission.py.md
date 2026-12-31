@@ -42,7 +42,7 @@ sync, `knowledge-validate`) runs them.
   `derived_record_id("decision", legacyId)` equals the decision's ID. A new decision marked `legacy-unassessed`
   is therefore refused by `R27.2-new-record` like any other new record.
 - **Retired records are exempt** from both admission rules (`_retired`; decisions cannot be retired).
-- **One record may leave the tree: a dependent whose document was deleted** (MIK-R124 rule 5). `check_record_kept` still refuses every comparison-base ID the candidate lacks, but a missing `DPD-…` is passed when the tree's histories hold a `record` row about that ID whose disposition is `retired` (`_retired_row_answers`): the document is gone, the record has no subject left, and its removal is not silent. Every other missing ID refuses as before.
+- **One record may leave the tree: a dependent whose document was deleted** (MIK-R124 rule 5). `check_record_kept` still refuses every comparison-base ID the candidate lacks, but a missing exact `DPD-` dependent (`is_dependent_id`) is passed when the tree's histories hold a valid retiring `RecordRow(disposition="retired", effect="retire")` about that ID (`_retired_row_answers`, sharing `is_dependent_retirement_row` / `retired_dependent_ids` with `context_builder._retired_record_ids`): the document is gone, the record has no subject left, and its removal is not silent. Retired non-dependent rows never leak into dependent-removal recognition, and every other missing ID refuses as before.
 - **Refused on a new record** (`check_new_record_admission`):
   - `legacy-unassessed`, which only the export writes (field `admission`);
   - a justification that `_only_references` finds to be only references (field
@@ -148,7 +148,7 @@ sync, `knowledge-validate`) runs them.
 
 ## Evidence
 
-- Records present in a comparison base are retained and retirement never deletes the file, with one exception: a dependent whose document the task deleted may leave the tree, and `check_record_kept` lets that missing dependent ID go when the leaf's retired `record` row about it answers. [21]
+- Records present in a comparison base are retained and retirement never deletes the file, with one exception: a dependent whose document the task deleted may leave the tree, and `check_record_kept` lets that missing exact `DPD-` ID go only when a valid retired `RecordRow(disposition="retired", effect="retire")` about it answers. [21]
 
 
 ### Docs References

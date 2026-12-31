@@ -3,7 +3,97 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "06776f05e17a5d6d3f0ebbdce326b3db09152074",
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:b3a04b64c22dd2028a90456641a9a0e63eeb464e046a47ff95a7ae1e5d3f7164",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_dependent_retirement_row"
+        }
+      },
+      "id": "RLZ-BPPCEE",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Requires an exact RecordRow with DPD- subject, disposition 'retired', and effect 'retire' before a row can ground or claim dependent retirement.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:b8b6e90877641ee07485b3323b07b215b27b2369114ec11f6a1fd4b0dcced857",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_dependent_id"
+        }
+      },
+      "id": "RLZ-FGNAQA",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Enforces exact 'DPD-' prefix matching derived from RECORD_PREFIXES['dependent'] so non-dependent prefixes cannot leak into dependent-removal admission.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:5697b77c27226ef954577eb2a2ad10a83e51c560a45f3a1ccbc0199b7a9c2f96",
+        "locator": {
+          "kind": "symbol",
+          "name": "validator_absent_subject_admitted"
+        }
+      },
+      "id": "RLZ-FVRFYA",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Defines the pure finite Case 1a / Case 1b validator admission truth table over ValidatorAbsentSubjectObs.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:36ce48d4d23b0308ff3cfeccd5dc55ccd8817517320451f4d4d67b2b24d13c84",
+        "locator": {
+          "kind": "symbol",
+          "name": "writer_owner_history_admitted"
+        }
+      },
+      "id": "RLZ-JTE831",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Defines the pure finite writer pre-check admission truth table over WriterRetiredSubjectObs.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:dac0d7a4b6c40387611dfa0cd73d8ac6960960c3114639d51ce3e25595bbd7c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "writer_reauthor_absent_subject_admitted"
+        }
+      },
+      "id": "RLZ-MCK8HY",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Defines the pure finite re-authoring admission truth table requiring pre-write open retired row, valid revision, and removal grounding.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
         "content": "sha256:fa31f779dcb201d142f2a43f63cbaa8d79eeb4b35609c7d55ebb0a659f9799c5",
         "locator": {
           "kind": "symbol",
@@ -26,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "06776f05e17a5d6d3f0ebbdce326b3db09152074",
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
             "content": "sha256:b2e2a06519fda78775f3d3c8e5bc78520ceffced8dbf30b7fda7bba09c2a8101",
             "locator": {
               "kind": "symbol",
@@ -42,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "06776f05e17a5d6d3f0ebbdce326b3db09152074",
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
             "content": "sha256:767f112759851150df371639440fb0d9a4917da3dfa909331b8c6f880e5dc208",
             "locator": {
               "kind": "symbol",
@@ -58,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "06776f05e17a5d6d3f0ebbdce326b3db09152074",
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
             "content": "sha256:fa31f779dcb201d142f2a43f63cbaa8d79eeb4b35609c7d55ebb0a659f9799c5",
             "locator": {
               "kind": "symbol",
@@ -74,11 +164,104 @@
       "targets": [
         {
           "anchor": {
-            "blob": "06776f05e17a5d6d3f0ebbdce326b3db09152074",
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
             "content": "sha256:dffd0e4a0f3434b2b1b4172bc2216cbf3250eee0a2c4086ec8e9a5ac8d80b72f",
             "locator": {
               "kind": "symbol",
               "name": "stale_examined_members"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Exact `DPD-` prefix, retiring dependent-row predicate, and pure finite validator and writer absent-subject admission policies live in `history_writer_checks.py` without altering `unknown_subjects`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:b8b6e90877641ee07485b3323b07b215b27b2369114ec11f6a1fd4b0dcced857",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_dependent_id"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:b3a04b64c22dd2028a90456641a9a0e63eeb464e046a47ff95a7ae1e5d3f7164",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_dependent_retirement_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:a8e846d643f23ff4bc65b234f722bfe80cbd43333e4afc427644bfc7c1dd6fe0",
+            "locator": {
+              "kind": "symbol",
+              "name": "retired_dependent_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:bfbace23402528b6433e4d5b778bd9f679b0bd68723241eb4a3a89df81830bb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "validator_retiring_row_grounds_removal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:5697b77c27226ef954577eb2a2ad10a83e51c560a45f3a1ccbc0199b7a9c2f96",
+            "locator": {
+              "kind": "symbol",
+              "name": "validator_absent_subject_admitted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:b9ce37505f6aa4125e1d52708dc3d4ed49e85750894ddb94cd5d8ceed705ff3a",
+            "locator": {
+              "kind": "symbol",
+              "name": "writer_removal_grounded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:36ce48d4d23b0308ff3cfeccd5dc55ccd8817517320451f4d4d67b2b24d13c84",
+            "locator": {
+              "kind": "symbol",
+              "name": "writer_owner_history_admitted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+            "content": "sha256:dac0d7a4b6c40387611dfa0cd73d8ac6960960c3114639d51ce3e25595bbd7c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "writer_reauthor_absent_subject_admitted"
             }
           },
           "kind": "code"

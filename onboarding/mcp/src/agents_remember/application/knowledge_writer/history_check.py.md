@@ -14,9 +14,20 @@ architect ruling F1).** After all edits, `owner_history_problems` checks every r
 
 ### Logic
 
-- `unknown_subjects`: the subject names a record of the candidate, or a record this same write removed. A
-  removal is answered by a row about the record, so that row's subject is consistent with a tree the record
-  has already left.
+- `unknown_subjects`: runs against live `set(state.records)` only (dropping any blanket `removed_ids` bypass)
+  and filters absent subjects through `_owner_absent_subject_admitted` -> `writer_owner_history_admitted`.
+  An absent subject is exempted only when its row is a valid `RecordRow(disposition="retired", effect="retire")`
+  on an exact `DPD-` ID grounded by same-write removal (`state.removed_ids`), a verified base dependent record
+  under `knowledge/dependents/` with `schema == "ar-dependent/v1"` and matching `id`
+  (`_base_holds_dependent_record`), or an earlier frozen attempt / same-owner base history holding that valid
+  retired `DPD-` row (`_base_own_retired_dependent`). When `state.base is None`, grounding fails closed to
+  `state.removed_ids` only.
+- **Re-authoring already-absent `DPD-*` rows.** `prewrite_retired_dependent_row(state, owner, subject)` reads
+  strictly from immutable pre-write `state.files` at `state.history_target(owner)` (refusing closed history or
+  mismatched owner), and `retired_dpd_revision(state, owner, subject, request)` evaluates
+  `writer_reauthor_absent_subject_admitted` over that pre-write row, its positive integer revision, and
+  `_base_grounding` so `authoring_rows.py` admits re-authoring absent `DPD-*` only for `disposition="retired"`
+  while recovering its required `revision >= 1`.
 - On the writable history target, when the base does not hold that file closed,
   `invalid_history_items` also checks every row's `items` for `sha256:<64 hex>` spelling. Each
   malformed token gets a row-specific problem carrying the applicable re-authoring remedy.
@@ -110,14 +121,7 @@ The check and its per-row messages.
 
 - Every row of the owner's file, as problems. [2]
 
-
-
-
 - Invariant and family row checks. [3]
-
-
-
-
 
 - A contradicted row refuses until it is named again; a base-closed file is frozen, while a hand-closed file gains the reopen step with the re-authoring remedy. [4]
 
@@ -134,6 +138,8 @@ The check and its per-row messages.
 
 
 - Every non-base-frozen history row reports invalid item tokens with the row identity and current re-authoring remedy; base-frozen rows skip this added token check. [10]
+
+- `_base_holds_dependent_record`, `_base_own_retired_dependent`, `_owner_absent_subject_admitted`, `prewrite_retired_dependent_row`, and `retired_dpd_revision` ground absent `DPD-*` retirement rows and immutable pre-write re-authoring via the shared finite writer policy. [11]
 
 
 ### Cross-Repo References

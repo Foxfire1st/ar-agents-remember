@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all boolean inputs that validator_retiring_row_grounds_removal and validator_absent_subject_admitted always return False whenever isDependent=False or isRecordRow=False.",
+    "targetId": "INV-E69002",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Projection of parsed memory-tree bytes and RecordRow subjects into ValidatorAbsentSubjectObs booleans (covered by ASM a1 and Python unit/integration tests).",
+      "String prefix matching in is_dependent_id and RECORD_PREFIXES lookup in Python."
+    ]
+  },
+  "declarationDigest": "sha256:3f7dd6d8efd9b1f19ebe8b4e7c255bbc1361793d7905a27f2559787dbabb3445",
+  "declarationName": "claim_1_non_widening_validator",
+  "dependsOnClaims": [],
+  "id": "FCL-0NS85G",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-1-non-widening-validator",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 1: validator never widens to non-DPD or non-RecordRow",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

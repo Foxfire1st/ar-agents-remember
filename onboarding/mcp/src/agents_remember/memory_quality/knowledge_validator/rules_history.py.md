@@ -35,14 +35,17 @@ that entry's anchor in the candidate (`reanchor_mismatches` over `sidecar_entry_
     records and are not checked here. A retired record still resolves (MIK-R22 rule 3: records are
     never deleted), so a closed file committed outside AR routes cannot carry a ghost subject past
     master or checkpoint landing. This subject check does not judge revision currentness.
-  - **One intended absence (MIK-R124 rule 5).** `_answers_a_document_removal` exempts the retired row
-    of a dependent whose document was deleted from the code: the row is a `record` row, it retires,
-    and its subject's prefix is the dependent prefix (`RECORD_PREFIXES["dependent"]`). A deleted
-    document takes its dependent record with it, so that row's subject has no record left in the
-    tree, and the row is skipped instead of refused. The shape is deliberately the narrowest the tree
-    can show: a retired decision, weakness or facet row, and a membership or invariant row, still name
-    a record the tree must hold, so their absence is refused. A retired row is not a general licence
-    to name a record that is not there.
+  - **Absent dependent subjects (MIK-R124 rule 5 and pure finite policy).** `_grounded_retired_dpd_ids` and
+    `_absent_subject_findings` delegate absent-subject admission in `check_history_rows` to
+    `validator_retiring_row_grounds_removal` and `validator_absent_subject_admitted` from
+    `models/knowledge_files/history_writer_checks.py`, using `active_paths = {p for p, _ in checked_history_files(context)}`,
+    `has_bases = bool(context.bases)`, and `base_ids = _base_record_ids_for(context)`. Only exact `DPD-`
+    `RecordRow` subjects can ever be exempted; non-`DPD-*` subjects and non-`RecordRow` rows always refuse.
+    Case 1a admits a valid retiring `RecordRow(disposition="retired", effect="retire")` on an absent `DPD-*`
+    iff `(not has_bases) or (path not in active_paths) or (subject in base_ids)`, blocking fabricated
+    `DPD-*` IDs in open base-backed leaves while preserving standalone no-base integrity checks. Case 1b
+    admits historical non-retired `RecordRow` entries about an absent `DPD-*` iff `path not in active_paths`
+    and `subject in grounded_retired_dpd_ids`; open/active history files never receive Case 1b.
   - `checked_history_files(context)` picks the files the re-anchor check reads: every **open** file; and, when
     `context.leaf_publication` is set (closeout, direct landing, a leaf's recorded landing), every file closed in K_C
     but **not closed in any comparison base or frozen commit** (`context.closed_before`). The leaf's own file stays editable until its closeout commit writes
@@ -101,14 +104,15 @@ that entry's anchor in the candidate (`reanchor_mismatches` over `sidecar_entry_
   proved by `test_short_items_are_judged_only_in_the_files_the_reanchor_check_reads`, whose five file/base/route
   shapes show an open file always judged, the leaf's own closed file judged at its publication, and a closed file
   at a master route or closed by an earlier frozen closeout not judged.
-- **Every subject a history row names resolves in the tree, at every route — but the retired row of a
-  dependent whose document was deleted.** Candidate invariant (not ingested).
-  Realized by the first loop of `check_history_rows`; proved by
-  `test_a_hand_committed_closed_history_file_with_a_ghost_subject_is_refused_at_master_landing` (the reviewer's R2
-  probe, N21). The L22 validator fixtures now keep the retired record `INV-RET1R3` in the tree (`status: retired`),
-  per MIK-R22 rule 3, so their assertions are unchanged. The single exception is the one
-  `_answers_a_document_removal` names: a retired `record` row about a dependent ID, which the deletion of the
-  document left without a subject (MIK-R124 rule 5). Every other retired row about an absent subject still refuses.
+- **Every subject a history row names resolves in the tree, at every route — except grounded absent `DPD-*`
+  dependent rows admitted by the pure finite policy.** Realized by `_grounded_retired_dpd_ids`,
+  `_absent_subject_findings`, and `check_history_rows` via `validator_absent_subject_admitted`; proved by
+  `test_a_hand_committed_closed_history_file_with_a_ghost_subject_is_refused_at_master_landing` (N21),
+  `test_validator_r09_routes_and_negative_controls`, and `test_master_multi_leaf_confirm_then_remove_integrate_dry_run_and_full_check`.
+  Non-`DPD-*` subjects and non-`RecordRow` rows still refuse at every route; Case 1a admits a valid retiring
+  `DPD-*` `RecordRow` iff `(not has_bases) or (path not in active_paths) or (subject in base_ids)`, and
+  Case 1b admits non-retired `RecordRow` entries on absent `DPD-*` only in non-active/closed history files
+  backed by a Case-1a-grounded retirer.
 - **A sync merge refuses a row only when the leaf's own side had it wrong.** Proved by
   `test_a_sync_merge_refuses_a_history_row_only_when_the_leaf_s_own_side_had_it_wrong` in
   `test_knowledge_validator_routes.py` ("consistent" syncs; "already wrong" is refused by `R09-history-rows`).
@@ -193,3 +197,5 @@ No cross-repo boundary is crossed by this file.
 - Item tokens are judged only in the files the re-anchor check reads; a closed file outside that population is not item-judged here. [21]
 
 - The refusing check rejects all mismatches at a leaf publication and only unmoved mismatches at a non-publication merge. [5]
+
+- `_grounded_retired_dpd_ids` and `_absent_subject_findings` enforce exact `DPD-` Case 1a / Case 1b absent-subject admission via `validator_retiring_row_grounds_removal` and `validator_absent_subject_admitted`. [22]

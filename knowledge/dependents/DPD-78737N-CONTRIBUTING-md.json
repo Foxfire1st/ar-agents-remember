@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "9756513043546d30bd92959daeadbf3e37499513",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "1cda3ce0cf1f5b8807a564d252a4018ca8b485e1",
+    "commit": "d3eb931928fc2b9792e1ed9d544d8084a07131e3",
     "role": "curator",
-    "statement": "CONTRIBUTING.md (lines 242-245) states that mcp/tests/test-evidence-lanes.toml assigns every test file to exactly one of seven lanes (unit-regression, public-contract, integration, architecture-fitness, provider-conformance, stress-durability, and migration) and that a test file without a manifest line stops collection. At final code tree 9756513043546d30bd92959daeadbf3e37499513, this leaf only appended four new settings test modules (test_settings_catalog_and_repo_edges.py, test_settings_dirfd_writer.py, and test_settings_kernel_policy.py to unit-regression; test_settings_http_api.py to integration), leaving the seven-lane registry structure and contributor placement rules accurate.",
-    "task": "260715-CFGUI-L1",
-    "uncommitted": true
+    "statement": "CONTRIBUTING.md remains accurate after merging 261112-BUG-L115 (which registered mcp/tests/test_dpd_removal_policy.py and mcp/tests/test_dpd_removal_end_to_end_integration.py in mcp/tests/test-evidence-lanes.toml and refreshed mcp/certification-profile-v1.json digests) and 260715-CFGUI-L1 (which appended test_settings_catalog_and_repo_edges.py, test_settings_dirfd_writer.py, and test_settings_kernel_policy.py to unit-regression and test_settings_http_api.py to integration in mcp/tests/test-evidence-lanes.toml), leaving the seven-lane registry structure, commit-check, and certification rules unchanged.",
+    "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 83,
+  "revision": 84,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T15:58:46+01:00",
+    "at": "2026-12-31T23:37:51+01:00",
     "by": "agent",
+    "crossing": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071501-cf01-4000-8000-260715000103",
+    "seat": "26071502-cf02-4000-8000-260715000202",
     "task": "260715-CFGUI"
   }
 }

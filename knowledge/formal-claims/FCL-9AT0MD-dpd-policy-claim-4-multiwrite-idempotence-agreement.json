@@ -1,0 +1,48 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX",
+    "ASM-C69F9E",
+    "ASM-EZHT23"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py",
+    "mcp/src/agents_remember/application/knowledge_writer/history_check.py",
+    "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves 3-boundary agreement and multi-write idempotence: for a valid retired DPD- RecordRow backed by a base dependent with an open pre-write retired row and positive revision, writer_owner_history_admitted, writer_reauthor_absent_subject_admitted, and validator_absent_subject_admitted all agree on True across both same-write (removedNow=True) and follow-up (removedNow=False) calls.",
+    "targetId": "FAM-G9WEBN",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Extractor projection faithfulness (ASM a1), explicit no-base KIC residual (ASM a2), and R22.7 frozen-history / atomic publication / immutable pre-write state.files enforcement outside the finite policy model (ASM a3)."
+    ]
+  },
+  "declarationDigest": "sha256:26d4f82dc6cd3a5f713653352e98764183ad88e848872fe67ec0dd572050aac3",
+  "declarationName": "claim_4_multiwrite_idempotence_and_agreement",
+  "dependsOnClaims": [],
+  "id": "FCL-9AT0MD",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-4-multiwrite-idempotence-agreement",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 4: multi-write idempotence and 3-boundary agreement",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

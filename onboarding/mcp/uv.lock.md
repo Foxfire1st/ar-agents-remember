@@ -13,4 +13,4 @@ The lock records the editable Agents Remember distribution, its Python requireme
 
 
 
-- The lock records the editable Agents Remember distribution (`3.8.3`), its Python requirement and its resolved dependencies. [2]
+- The lock records the editable Agents Remember distribution (`3.8.4`), its Python requirement and its resolved dependencies. [2]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "docs/reference/repository-certification-profile.md remains accurate after refreshing mcp/certification-profile-v1.json lockDigest, configurationDigest, and profileDigest values alongside the v3.8.3 bump in mcp/pyproject.toml.",
-    "task": "261230-GIT-L3",
+    "statement": "docs/reference/repository-certification-profile.md remains accurate after L115 refreshed the 28 lockDigest values, selector configurationDigest, and canonical profileDigest in mcp/certification-profile-v1.json for v3.8.4.",
+    "task": "261112-BUG-L115",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "5d96cb6dec5e357e588a66e51d94337993b679dc",
+      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+      "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T17:25:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
+    "leaf": "261112-BUG-L115",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
   }
 }

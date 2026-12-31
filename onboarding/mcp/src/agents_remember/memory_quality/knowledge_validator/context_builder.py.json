@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+        "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
         "content": "sha256:7206e52b799558954b73681b21af02d12922511c895be064ac52a2c110346e67",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+        "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
+        "content": "sha256:b05ad9788560e051c7fbf458fe664b67c54326c36a602f74899b1c2db82d1317",
+        "locator": {
+          "kind": "symbol",
+          "name": "_retired_record_ids"
+        }
+      },
+      "id": "RLZ-7CH50Q",
+      "invariant": "INV-HW5ZB2",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.1",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Delegates cached retired-dependent lookup to retired_dependent_ids so retired non-dependent records cannot leak into dependent-removal sets.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
         "content": "sha256:a68d7b25daaa811ed9f47b0e47bf57b874b7fedac26b9499f4fa590e417dc28e",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+        "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
         "content": "sha256:a68d7b25daaa811ed9f47b0e47bf57b874b7fedac26b9499f4fa590e417dc28e",
         "locator": {
           "kind": "symbol",
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+            "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
             "content": "sha256:a68d7b25daaa811ed9f47b0e47bf57b874b7fedac26b9499f4fa590e417dc28e",
             "locator": {
               "kind": "symbol",
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+            "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
             "content": "sha256:e2a064796217586b4f9b92f2f63a087d2537e022428b5bbc63effd6127b74d49",
             "locator": {
               "kind": "symbol",
@@ -94,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+            "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
             "content": "sha256:28b39fa111b25d0babe382230de79b90536afa1d30bbc8780491f997d429ab22",
             "locator": {
               "kind": "symbol",
@@ -110,11 +128,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4999ac511087f2696a3464015d30d53524baa5d7",
+            "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
             "content": "sha256:7c5be45394f8d0ce3e8fd08ac39e3b4fc5867a31c6a0ac290fdc0281c8a9ded0",
             "locator": {
               "kind": "symbol",
               "name": "_build_absent_sidecar_anchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_retired_record_ids` delegates to `retired_dependent_ids` so only exact `DPD-` retiring `RecordRow` subjects enter `ValidationArtifacts.retired_record_ids`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b372c8d57029dbc09fbce541a00b494f5054f591",
+            "content": "sha256:b05ad9788560e051c7fbf458fe664b67c54326c36a602f74899b1c2db82d1317",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retired_record_ids"
             }
           },
           "kind": "code"

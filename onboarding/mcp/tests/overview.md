@@ -1237,6 +1237,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The live-host world: pinned host and packaged plugin through the product's provision and stop, allowlisted environment and a guarded stop. [1923]
 - The host-free checks of the world's confinement and opt-in. [1925]
 
@@ -1259,24 +1260,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - `mcp/tests/test_family_row_writer_gate_alignment.py` exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in the `unit-regression` lane and on the lifecycle catalog's consumer rows; these are source declarations, not execution or acceptance. [1901]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 - The lifecycle catalog declares `mcp/tests/test_knowledge_leaf_read.py` as an exact consumer of `_user_settings_guard.py`, `anchor_fixture_models.py`, `fixtures/repository_profiles/node/package-lock.json`, `knowledge_index_test_support.py` and `knowledge_rows_test_support.py`; these are catalog declarations, not invocation or acceptance. [1902]
-
 
 
 
@@ -1310,9 +1294,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - The lane catalog selects each test module in exactly one of its lane identities; this selection statement establishes no earlier insertion, displacement or consumer-addition event and no execution. [1904]
-
 
 
 
@@ -1346,9 +1328,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - The evidence registry declares twelve exact-consumer rows naming `mcp/tests/test_terminal_blocker_reasons.py`; these are catalog declarations, not fixture-consumption or execution evidence. [1906]
-
 
 
 
@@ -1382,9 +1362,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - The current lifecycle catalog declares `test_landing_report.py` as an exact consumer of `_user_settings_guard.py`, `curator_coherence_test_support.py`, `fixtures/repository_profiles/node/package-lock.json` and `landing_report_test_support.py`; these are source declarations, not invocation or acceptance. [1909]
-
 
 
 
@@ -1418,9 +1396,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog; membership and consumer declarations establish no invocation. [1911]
-
 
 
 
@@ -1453,9 +1429,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - The current `unit-regression` lane selects `test_knowledge_leaf_read.py` and the lifecycle catalog declares it as an exact consumer of `_user_settings_guard.py`, `anchor_fixture_models.py`, `fixtures/repository_profiles/node/package-lock.json`, `knowledge_index_test_support.py` and `knowledge_rows_test_support.py`; these declarations establish no execution or acceptance. [1921]
-
 
 
 
@@ -1488,9 +1462,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
-
 - `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression`, `test_curation_pipeline_rails.py` is registered in `architecture-fitness`, and all sixteen are declared as exact consumers in `evidence-lifecycle.toml`, with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts; these are declarations, not execution. [1931]
-
 
 
 - `mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py` covers real-Git regressions for series reopen re-cut spine closure and OID-bound rollback, `local_branch_ref` ref qualification and OID-bound branch deletion, retained-code checkout refresh and CAS refusal classification, fail-closed Git probes, `--untracked-files=all` status checks, dual `origin/<source>`/`origin/<default>` unrecorded landing detection, bypass-to-`main` PR finalize/carryover parity and uncleaned standalone PR master reopen; it is registered in `integration` and on the lifecycle catalog's settings-guard and Node-lockfile rows, which establish no execution. [1932]

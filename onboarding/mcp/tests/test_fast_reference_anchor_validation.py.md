@@ -31,5 +31,7 @@ Registered in the `unit-regression` lane of `mcp/tests/test-evidence-lanes.toml`
 - Repeated `check_references` and `fix_references` calls stay independent across file mutations while reusing definitions within one call and preserving default vs explicit `lines`/`bound` parity in `located` and `refreshed_anchor`. [5]
 
 
+
 - Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog. [6]
+
 

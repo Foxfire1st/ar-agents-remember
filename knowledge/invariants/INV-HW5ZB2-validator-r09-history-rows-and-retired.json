@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans context_builder.py, rules_admission.py, and rules_history.py to prevent R09-history-rows from blocking closed historical leaves on removed dependents while still blocking fabricated or non-retired active-file subjects."
+  },
+  "applicability": "Every R09-history-rows absent-subject check and retired-dependent lookup in the knowledge validator across leaf, master, sync, and standalone no-base routes.",
+  "conditions": [
+    "Retired-dependent lookup collects only exact DPD- RecordRow(disposition='retired', effect='retire') subjects.",
+    "Case 1a admits a retiring DPD- RecordRow iff (not has_bases) or (path not in active_paths) or (subject in base_ids), blocking fabricated DPD- IDs in base-backed active leaves while preserving standalone no-base integrity checks.",
+    "Case 1b admits a historical non-retired RecordRow about an absent DPD- iff path not in active_paths and subject is backed by a Case-1a-grounded retirer."
+  ],
+  "exclusions": [
+    "Active/open history files, which never receive Case 1b exemption for non-retired rows on absent DPD-* subjects.",
+    "Non-DPD-* subjects and non-RecordRow rows, which are never exempted."
+  ],
+  "id": "INV-HW5ZB2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Clean-copy tree e59b1f45802f62d53ea9809f3478964751a9ee11: pytest test_dpd_removal_policy.py::test_validator_r09_routes_and_negative_controls, test_mik_r118_r124_marks.py (F05 preserved), and test_dpd_removal_end_to_end_integration.py all passed."
+      ],
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R115@v1 §2.1",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Validator R09-history-rows and retired-dependent lookups restrict dependent retirement recognition strictly to exact DPD- retiring RecordRows, admitting Case 1a retiring rows iff (not has_bases) or (path not in active_paths) or (subject in base_ids) and Case 1b historical non-retired RecordRows only on non-active history files backed by a grounded DPD- retirer.",
+  "supersedes": [],
+  "title": "Validator R09-history-rows grounded absent DPD-* admission",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

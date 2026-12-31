@@ -1,0 +1,87 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:35e70438cbd42986db40512ffffde6edd2c133ec4c471cf18a596fb79e7af9fd",
+      "reason": "validator_absent_subject_admitted admits a valid retiring RecordRow(DPD-*, disposition='retired', effect='retire') when has_bases is false, preserving the existing no-base F05 coverage; BUG-R115@v1 section 2.1 Case 1a prescribes (not has_bases) admission and base-backed active leaves remain strictly blocked. Explicit, required residual.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Adjudication",
+        "path": "role-reports/reviewer/26123115-0002-4000-8000-261112000115/261112-BUG-L115-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:35e70438cbd42986db40512ffffde6edd2c133ec4c471cf18a596fb79e7af9fd",
+      "candidateRef": "code-tree:e59b1f45802f62d53ea9809f3478964751a9ee11",
+      "ref": {
+        "kind": "code",
+        "locator": "validator_retiring_row_grounds_removal",
+        "path": "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py"
+      },
+      "role": "worker",
+      "summary": "When knowledge validation runs without comparison bases (context.bases empty, such as standalone or base-free knowledge_integrity_check), a syntactically valid retiring RecordRow(DPD-*, disposition='retired', effect='retire') is accepted as grounding the dependent removal without cryptographic proof that the DPD-* record existed in an earlier commit.",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "basis": "Required to preserve standalone no-base integrity checks and existing F05 test coverage while base-backed active leaves remain strictly blocked against fabricated DPD-* IDs; modeled explicitly as validator_retiring_row_grounds_removal(has_bases=False) == True.",
+  "id": "ASM-C69F9E",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-E69002"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-HW5ZB2"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:223e81940e01315f01070e05186bcdfd7289e0b7ca90a574d9af156151c155a0",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "0be6f0e16bf6a884eaf8dbe8637943f03b82fb23",
+        "content": "sha256:c65ee1b305d8bf58f76aec67bff0fb44dd12fc7dade9ede47f1c43ebd5c1b543",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:a2-no-base-kic-residual",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "proposition": "When knowledge validation runs without comparison bases (context.bases empty, such as standalone or base-free knowledge_integrity_check), a syntactically valid retiring RecordRow(DPD-*, disposition='retired', effect='retire') is accepted as grounding the dependent removal without cryptographic proof that the DPD-* record existed in an earlier commit.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}
