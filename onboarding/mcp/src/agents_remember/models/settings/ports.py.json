@@ -1,0 +1,53 @@
+{
+  "path": "mcp/src/agents_remember/models/settings/ports.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`SettingsHostPort` declares four read-only operations: liveness, catalog, selected-model options, and role profiles.\n\nAnchor: `SettingsHostPort`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e160a81357e29a51778538feaa8739d6240e17c",
+            "content": "sha256:ed400f218be54c341657dfdbc9baab6aa0612013fdfd814fd05fb360b7c48c6c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`CatalogSnapshot` is a frozen slotted record carrying agents, discovery, origin, role profiles, `host_online`, and an optional error.\n\nAnchor: `CatalogSnapshot`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e160a81357e29a51778538feaa8739d6240e17c",
+            "content": "sha256:ed400f218be54c341657dfdbc9baab6aa0612013fdfd814fd05fb360b7c48c6c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The CLI implements this port with a scope-free Paseo adapter that never bootstraps the host.\n\nAnchor: `PaseoSettingsHostAdapter`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "278ee67462a74a6898764039c4a8456f4caa094e",
+            "content": "sha256:57251c61481945f7ae5a54fa82efb120ca2b18d92ce836cd28a966f900c819c7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/settings/catalog.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

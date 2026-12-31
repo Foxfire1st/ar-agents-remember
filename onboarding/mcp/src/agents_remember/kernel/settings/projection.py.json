@@ -1,0 +1,98 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/projection.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A deterministic unified diff is rendered between formatted current and candidate documents.\n\nAnchor: `render_settings_diff`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+            "content": "sha256:adc5decdd914b5a2c1794a525b44cd46c084a7223f1372c45c6aaf063c46e926",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Only allowlisted editable fields are projected, with per-level rows filtered by the role's effective level.\n\nAnchor: `project_editable_settings`, `_project_roles_map`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+            "content": "sha256:adc5decdd914b5a2c1794a525b44cd46c084a7223f1372c45c6aaf063c46e926",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Preserved extraArgs are exposed as flag-name presence maps rather than values.\n\nAnchor: `extract_preserved_extra_args`, `_role_extra_arg_map`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+            "content": "sha256:adc5decdd914b5a2c1794a525b44cd46c084a7223f1372c45c6aaf063c46e926",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Top-level keys outside orchestration are listed as preserved names.\n\nAnchor: `extract_preserved_top_level_keys`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+            "content": "sha256:adc5decdd914b5a2c1794a525b44cd46c084a7223f1372c45c6aaf063c46e926",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The investigator alias is canonicalized in projections only, leaving stored documents untouched.\n\nAnchor: `_project_roles_map`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+            "content": "sha256:adc5decdd914b5a2c1794a525b44cd46c084a7223f1372c45c6aaf063c46e926",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "A save round trip asserts preserved top-level keys and editable-field-driven launch resolution.\n\nAnchor: `test_save_to_next_role_launch_resolution_round_trip`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

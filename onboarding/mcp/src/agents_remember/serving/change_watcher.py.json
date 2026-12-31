@@ -1006,37 +1006,12 @@
       ]
     },
     "9": {
-      "note": "Dashboard reload entry carries the pacing configuration.",
+      "note": "Dashboard reload entry carries the pacing configuration.\n\nAnchor: `_run_reload_server`",
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_reload_server"
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:b75cc646f53bc1b2b24ca8a4f0ac2e42fb2a9c2dae2b3ca4de3906703f4fe627",
-            "locator": {
-              "end": 733,
-              "kind": "line_range",
-              "start": 699
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
             "locator": {
               "kind": "file"
             },

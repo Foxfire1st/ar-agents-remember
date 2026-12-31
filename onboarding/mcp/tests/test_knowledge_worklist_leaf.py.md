@@ -163,4 +163,4 @@ and in `test_the_memory_quality_controller_persists_the_worklist_and_renders_it_
 
 
 
-- The lifecycle catalog lists mcp/tests/test_knowledge_worklist_leaf.py as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json. [43]
+- The lifecycle catalog lists mcp/tests/test_knowledge_worklist_leaf.py as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json. The same consumer row text now occurs more than once in the catalog (the leaf added the four settings test modules to other consumer lists), so the membership is cited against the whole catalog file rather than one ambiguous line. [43]

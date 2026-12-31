@@ -315,12 +315,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
             "content": "sha256:ec0dd1c1505d15aa1f5a2934d145bf3a19e9bcb63677bac088f2d5dd07452164",
             "locator": {
-              "end": 757,
+              "end": 760,
               "kind": "line_range",
-              "start": 757
+              "start": 760
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -329,16 +329,14 @@
       ]
     },
     "14": {
-      "note": "The lifecycle catalog lists this module as an exact consumer of `mcp/tests/reconsideration_test_support.py`.",
+      "note": "The lifecycle catalog lists this module as an exact consumer of `mcp/tests/reconsideration_test_support.py`; the identical consumer lists recur in the file, so the whole-file identity is cited rather than one shifted line.",
       "targets": [
         {
           "anchor": {
-            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
-            "content": "sha256:ec0dd1c1505d15aa1f5a2934d145bf3a19e9bcb63677bac088f2d5dd07452164",
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
             "locator": {
-              "end": 5256,
-              "kind": "line_range",
-              "start": 5256
+              "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

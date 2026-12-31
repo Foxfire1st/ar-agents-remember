@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/app_projection.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "project_app_settings reads raw installation JSON defensively and emits only allowlisted dashboard, tool-log, and Paseo runtime keys with provider env names only and redacted flags set.\n\nAnchor: `project_app_settings`; `_project_paseo_runtime`; `_read_raw_app_json`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "51d4652be75c737f468f71a58a255b758ff221f3",
+            "content": "sha256:bc377879f234c978bae966a207e076ddf69a0e5666cc288c3c2cb0f1f8e411b7",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

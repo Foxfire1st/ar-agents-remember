@@ -1,0 +1,82 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Existing settings files are never chmod'd; only the directory descriptor is transiently opened for writing.\n\nAnchor: `_publish_in_dirfd`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Absent-file publication uses os.link so a concurrent appearance is refused as modified-externally.\n\nAnchor: `_publish_in_dirfd`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Leftover temp files are unlinked before the directory mode is restored.\n\nAnchor: `_publish_in_dirfd`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A failed directory re-lock is reported as a protection restore error without hiding the completed save.\n\nAnchor: `_restore_dir_mode`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Ancestors are never chmod'd; an unwritable ancestor is refused outright.\n\nAnchor: `_verify_writable_owned_ancestor`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

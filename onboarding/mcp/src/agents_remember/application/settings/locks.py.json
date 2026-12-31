@@ -1,0 +1,83 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/locks.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Lock path is derived from the AR state home and never lives inside the settings folder\n\nAnchor: `settings_lock_path`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Writes are serialized by an in-process mutex followed by an exclusive POSIX flock\n\nAnchor: `settings_write_lock`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Relative XDG_STATE_HOME is refused instead of silently falling back\n\nAnchor: `ar_state_home`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Lock file must be a regular file owned by the current user\n\nAnchor: `_open_lock_fd`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Thread serialization and lock placement are regression-tested\n\nAnchor: `test_external_settings_lock_lives_in_state_home_and_serializes_threads`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_dirfd_writer.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

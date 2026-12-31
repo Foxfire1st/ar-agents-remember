@@ -1,0 +1,253 @@
+{
+  "path": "mcp/tests/test_settings_http_api.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The integration lane selects mcp/tests/test_settings_http_api.py; membership selects evidence and establishes no invocation.\n\nAnchor: `integration`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "Saved choices are observed by the next role-launch resolution without a restart, and a stale etag returns 409 with the fresh state.\n\nAnchor: `test_save_to_next_role_launch_resolution_round_trip`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The real Paseo adapter filters unoffered providers, appends curator-pipeline, degrades on HostCallFailure, and refuses a host_seat candidate profile.\n\nAnchor: `test_real_paseo_adapter_saved_only_filtering_offline_and_host_seat_exclusion`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "A chunked stream body over 256 KiB is refused with 413 without a Content-Length header.\n\nAnchor: `test_chunked_stream_body_over_256kib_is_refused_with_413`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The route registration and the four live-only endpoints the cases drive.\n\nAnchor: `register_settings_routes`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/settings/routes.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The same-origin proof, runtime UI token, Content-Type and bounded-body guards behind the 403, 415 and 413 refusals.\n\nAnchor: `require_settings_write_guards`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/settings/guards.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "The service that locks, verifies live host reachability, validates strictly, and atomically writes.\n\nAnchor: `save_settings_patch`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/service.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "The replay-mode flag that keeps settings routes off replay and simulation apps.\n\nAnchor: `app.state.ar_replay_mode`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:e99dc6821eaf4c95a957cc1b30cf049d6e96d4f49c748be06c21d16b534abe70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The installation JSON whose paseoRuntime command, headers, env values, internalSecret and undocumented top-level secret must never surface in a settings response.\n\nAnchor: `_runtime_config`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The in-memory SettingsHostPort double that records catalog calls and liveness and can be forced offline.\n\nAnchor: `_FakeHostAdapter`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Foreign Host refusal, headerless state with a null write token and no-store, the six-secret redaction assertions, and the save guard matrix.\n\nAnchor: `test_http_security_guards_token_issuance_redaction_and_repo_provenance`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The offline host gate refuses a save with 503 settings-host-offline before any chmod or fchmod call and leaves the bytes unchanged.\n\nAnchor: `test_host_offline_server_gate_refuses_save_before_any_chmod`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Replay and --sim dashboard builds never mount the four settings routes; the live build mounts all of them.\n\nAnchor: `test_simulation_and_replay_modes_never_mount_settings_routes`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "Catalog validation policy: an untouched unlisted model warns, a newly set unlisted model errors, and a harness switch emits dependent clears.\n\nAnchor: `test_catalog_validation_policy_and_dependent_clears`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "A client disconnect cancels the catalog request and reaps the bridge process without touching the saved catalog.\n\nAnchor: `test_catalog_endpoint_disconnect_cancels_and_reaps_bridge`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

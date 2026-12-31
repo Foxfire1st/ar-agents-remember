@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 920,
+              "end": 924,
               "kind": "line_range",
-              "start": 920
+              "start": 924
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 920,
+              "end": 924,
               "kind": "line_range",
-              "start": 920
+              "start": 924
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -481,25 +481,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
-            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
           "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "72c8e4c7d344c83ccf4694abb1ece874e64a64ea",
-            "content": "sha256:6a15b9a0808858d91ad84dd3154a226e2ce767d00d0a1b1b9feed51ee630d1d9",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
-          },
-          "kind": "code"
         }
       ]
     },

@@ -77,4 +77,4 @@ No meaningful cross-repo references found.
 
 
 
-- The `unit-regression` lane selects `mcp/tests/test_review_final_output_receipt.py`. The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`. [24]
+- The `unit-regression` lane selects `mcp/tests/test_review_final_output_receipt.py`. The lifecycle catalog also lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, but those consumer entries now occur in two identical same-length ranges in `mcp/tests/evidence-lifecycle.toml`, so no single line is named and none is assigned to the likelier one. [24]

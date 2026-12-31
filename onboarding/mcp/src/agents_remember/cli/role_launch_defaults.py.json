@@ -89,12 +89,12 @@
       ]
     },
     "3": {
-      "note": "Loader validates authority and effective alternative distinctness.",
+      "note": "The loader validates each present layer's authority and effective alternative distinctness, then merges them; `load_agentic_settings` is the disk-reading wrapper over `validate_agentic_settings_layers`.\n\nAnchor: `validate_agentic_settings_layers`",
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
             "locator": {
               "kind": "file"
             },

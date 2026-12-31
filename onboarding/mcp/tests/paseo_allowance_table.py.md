@@ -10,7 +10,7 @@ Holds the vocabulary and the per-file allowance table the Paseo single-path scan
 
 ## Code Commentary
 
-The nine rule names carry their reason strings (`PACKAGE`, `PROGRAM`, `LITERAL`, `COMMAND_LINE`, `RUNNER`, `SCRIPT`, `ADDRESS`, `SHELL`, `MANIFEST`), and three path prefixes group the callers: the CLI, the serving runtime and the PNT sandbox tooling. `ALLOWED` maps six of those names to entries of the form file to a count and a reason: package names, bare string literals, command-line beginnings, the runtime runner and repository addresses. `PROGRAM` is present with no file granted, and `SCRIPT`, `SHELL` and `MANIFEST` have no entry at all. The scan itself, its regexes and its planted cases live in the sibling single-path module.
+The nine rule names carry their reason strings (`PACKAGE`, `PROGRAM`, `LITERAL`, `COMMAND_LINE`, `RUNNER`, `SCRIPT`, `ADDRESS`, `SHELL`, `MANIFEST`), and three path prefixes group the callers: the CLI, the serving runtime and the PNT sandbox tooling. `ALLOWED` maps six of those names to entries of the form file to a count and a reason: package names, bare string literals, command-line beginnings, the runtime runner and repository addresses (including counted read-only `ADDRESS` entries for `application/settings/app_projection.py` at 2 calls and `models/settings/responses.py` at 1 call for allowlist-projected `GET /api/settings/state` without host commands or Paseo connections). `PROGRAM` is present with no file granted, and `SCRIPT`, `SHELL` and `MANIFEST` have no entry at all. The scan itself, its regexes and its planted cases live in the sibling single-path module.
 
 ## Invariants And Boundaries
 

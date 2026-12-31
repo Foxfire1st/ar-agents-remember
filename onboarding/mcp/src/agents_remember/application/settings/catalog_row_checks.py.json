@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/catalog_row_checks.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "RowCatalogChecker validates harness, mode, model, effort, and feature selections per row, emitting errors only for active changes plus dependent clears for values that depended on the previous harness or model.\n\nAnchor: `RowCatalogChecker.check_row`; `ModelOptionsMemo.resolve`; `CatalogSink.record`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ed6fc2a19cddbe81e786a9beff7febb4780f5cb",
+            "content": "sha256:0033e915cfe5c010d5fc3f2bd9a2b887900c2e05a0989296acd8d5dbc332531f",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

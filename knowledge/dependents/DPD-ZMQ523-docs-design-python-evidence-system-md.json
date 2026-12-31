@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate after adding mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py to the integration lane in test-evidence-lanes.toml and its derived consumers in evidence-lifecycle.toml.",
-    "task": "261230-GIT-L3",
+    "statement": "The Python evidence system design still governs how test files are admitted into evidence lanes and lifecycle manifests, and this change exercises that admission path: the four new settings suites (mcp/tests/test_settings_catalog_and_repo_edges.py, mcp/tests/test_settings_dirfd_writer.py, mcp/tests/test_settings_http_api.py, mcp/tests/test_settings_kernel_policy.py) are registered as consumers in mcp/tests/evidence-lifecycle.toml and as unit-regression/integration members in mcp/tests/test-evidence-lanes.toml, so the documented lane and lifecycle admission rules are confirmed unchanged while their consumer lists grow.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 73,
+  "revision": 74,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+      "blob": "29133345baa522567f86ef935f619c9339e5c25a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+      "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

@@ -1,0 +1,98 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/validation.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`validate_candidate_document` runs diff rendering, deferred extraArgs detection, Curator profile reference checks, capability stepUp checks, the strict layer merge, and launch-time invariants, returning a `KernelValidationResult`.\n\nAnchor: `validate_candidate_document`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`detect_deferred_extra_args_conflicts` walks flat and per-level role rows and reports rows holding `extraArgs` while targeting a harness outside `EXTRA_ARGS_HARNESSES`.\n\nAnchor: `detect_deferred_extra_args_conflicts`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`check_curator_profile_references` refuses deleting or renaming a profile still referenced by `defaultProfile` or a Curator role model.\n\nAnchor: `check_curator_profile_references`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_check_launch_invariants` refuses empty `<overwrite>` notes and `serviceTier` disagreeing with `featureValues.service_tier`.\n\nAnchor: `_check_launch_invariants`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_check_curator_slot_profile_exists` requires an exact case-sensitive profile match for Curator slots selecting `curator-pipeline`.\n\nAnchor: `_check_curator_slot_profile_exists`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Unit tests cover the deferred extraArgs escape hatch, profile referential integrity, service-tier sync and conflict, prompt budget, and stepUp distinctness.\n\nAnchor: `mcp/tests/test_settings_kernel_policy.py`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
+            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_kernel_policy.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

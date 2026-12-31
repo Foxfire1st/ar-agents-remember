@@ -182,7 +182,7 @@ No cross-repo boundary is crossed by this file.
 
 
 
-- The lifecycle catalog lists this module as an exact consumer of `mcp/tests/reconsideration_test_support.py`. [14]
+- The lifecycle catalog lists this module as an exact consumer of `mcp/tests/reconsideration_test_support.py`; the identical consumer lists recur in the file, so the whole-file identity is cited rather than one shifted line. [14]
 
 
 

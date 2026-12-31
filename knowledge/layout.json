@@ -1050,6 +1050,9 @@
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/settings/routes.py": [
+      "knowledge/dependents/DPD-Q4APMS-mcp-readme-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/shared_held_store_reconciliation.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
@@ -1307,6 +1310,9 @@
     ],
     "file:mcp/src/agents_remember/kernel/route_index_census.py": [
       "knowledge/dependents/DPD-T3PEFV-docs-reference-path-rules-md.json"
+    ],
+    "file:mcp/src/agents_remember/kernel/settings/allowlist.py": [
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
     ],
     "file:mcp/src/agents_remember/mcp/build_staleness.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",

@@ -1,0 +1,130 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/service.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "State is built strictly read-only with provenance and app projection\n\nAnchor: `get_settings_state`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Dry-run validation returns field, catalog, clear, and diff results\n\nAnchor: `validate_settings_patch`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Save holds the write lock and refuses an offline host before any chmod\n\nAnchor: `save_settings_patch`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Candidate is re-evaluated inside the writer callback and refused with 422\n\nAnchor: `_evaluate_patch_with_doc`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Only typed host failures are caught when reading role profiles\n\nAnchor: `_safe_host_profiles`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Offline host refuses save before any permission change\n\nAnchor: `test_host_offline_server_gate_refuses_save_before_any_chmod`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Invalid inherited combinations are refused with 422 and no write\n\nAnchor: test_inherited_effective_model_change_blocks_stale_level_and_step_up_fields",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_catalog_and_repo_edges.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "Unexpected adapter exceptions are not swallowed by a broad except\n\nAnchor: test_safe_host_profiles_catches_typed_errors_and_surfaces_unexpected_exceptions",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_catalog_and_repo_edges.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

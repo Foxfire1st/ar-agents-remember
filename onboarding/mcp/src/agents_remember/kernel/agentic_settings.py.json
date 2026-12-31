@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-        "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+        "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-        "content": "sha256:0d103e02ed985c3879d828d8cba6b80a800b5ab7b0f1de2956169db41fb0e785",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+        "content": "sha256:51d832ea751d30f186f88375764305c716b43d0c96945fd458a9f29714d3845e",
         "locator": {
           "kind": "symbol",
           "name": "load_agentic_settings"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:8dbe8ba4ab28a972176139717a0b77521f93b88789045b370579375ecb9eb6e9",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:aa04686b8ec6eae9b81fd097111828d8c34d926975a2ea86afa18916ba71c2de",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -168,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
             "content": "sha256:833dac15b9c2e137a8263beb2a2a62193b51da4cceec9705db33bb7e1ff2c2ce",
             "locator": {
               "kind": "symbol",
@@ -184,7 +184,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
             "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
             "locator": {
               "kind": "symbol",
@@ -196,12 +196,12 @@
       ]
     },
     "13": {
-      "note": "The repository-authority refusal skips removed role rows",
+      "note": "The repository-authority refusal skips removed role rows.\n\nAnchor: `_collect_validated_layers`",
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
             "locator": {
               "kind": "file"
             }
@@ -211,12 +211,12 @@
       ]
     },
     "2": {
-      "note": "Per-use layering validates role features and effective alternative distinctness.",
+      "note": "Per-use layering validates role features and effective alternative distinctness.\n\nAnchor: `validate_agentic_settings_layers`",
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
             "locator": {
               "kind": "file"
             }
@@ -230,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
             "content": "sha256:11c25713eedfff4a37e06ce5cce7318f395e7d40b6cca3a796b8c0bc55e019ef",
             "locator": {
               "kind": "symbol",
@@ -242,12 +242,12 @@
       ]
     },
     "4": {
-      "note": "Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline.\n\nAnchor: `_step_up_row_origins`",
+      "note": "Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline.\n\nAnchor: `_step_up_row_origins`\n\nAnchor: `_step_up_row_origins`",
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
             "locator": {
               "kind": "file"
             }
@@ -257,12 +257,12 @@
       ]
     },
     "5": {
-      "note": "Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped.",
+      "note": "Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped.\n\nAnchor: `_refuse_repository_role_authority`",
       "targets": [
         {
           "anchor": {
-            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
-            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
             "locator": {
               "kind": "file"
             }

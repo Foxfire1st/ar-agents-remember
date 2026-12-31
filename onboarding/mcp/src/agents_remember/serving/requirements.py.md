@@ -76,7 +76,7 @@ No relevant domain documentation was found.
 - The stricter no-symlink confinement reused by read. [3]
 - The declared models + shared scoped-read refusal table. [4]
 
-- Composition: the app registers this surface. [5]
+- Composition: the app registers this surface. `create_app` now also stamps `app.state.ar_replay_mode` from the replay hooks, which is the flag the settings routes consult before mounting; the requirements registration path is unchanged. [5]
 
 ### Cross-Repo References
 

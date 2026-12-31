@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/errors.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "SettingsServiceError carries an explicit status code, stable code, detail, and an always-present payload mapping.\n\nAnchor: `SettingsServiceError`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e35c8877a682f6b7a58ee3199454213448eb6833",
+            "content": "sha256:2a018d01fd6ace5113d74acb4464de721e7d4a7e603c3f8384284994f5474e5a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

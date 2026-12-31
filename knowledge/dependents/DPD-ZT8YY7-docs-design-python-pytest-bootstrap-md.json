@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md remains accurate after registering mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py in the integration lane of mcp/tests/test-evidence-lanes.toml (with DPD-ZT8YY7's line-range anchor updated from lines 951-953 to 952-954).",
-    "task": "261230-GIT-L3",
+    "statement": "The pytest bootstrap design still holds: lane membership in mcp/tests/test-evidence-lanes.toml is the single owner of which test files run in unit-regression versus integration, and the bootstrap/coverage support modules keep consuming those lanes unchanged. This task only appended new settings test files (test_settings_catalog_and_repo_edges.py, test_settings_dirfd_writer.py, test_settings_kernel_policy.py to unit-regression; test_settings_http_api.py to integration) to existing lane lists, so the documented bootstrap and coverage flow is unaffected in substance.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 84,
+  "revision": 85,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+      "blob": "29133345baa522567f86ef935f619c9339e5c25a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
-        "content": "sha256:9be722d0b75b636403a3b7196e81361dec82a3510aa4ebdb3ff6b14913bed64c",
+        "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+        "content": "sha256:cce7818586e17a77844dc48667d55378dad50ae51a19f2562fc17aa52f51ab15",
         "locator": {
           "end": 954,
           "kind": "line_range",
@@ -129,14 +129,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

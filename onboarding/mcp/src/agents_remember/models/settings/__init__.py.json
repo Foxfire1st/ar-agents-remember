@@ -1,0 +1,37 @@
+{
+  "path": "mcp/src/agents_remember/models/settings/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The barrel re-exports the settings host port, catalog snapshot, and liveness types from `ports`.\n\nAnchor: `ports`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c5dbc4e2959e4ac63418da2155f13629ecedd356",
+            "content": "sha256:71650ca9fa5eb9c0190150eb070ea9dbccdc34774bf074fd210d254ebea82ced",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The barrel re-exports the four strict request DTOs and the full response DTO set, including the allowlist-redacted app-settings projection.\n\nAnchor: `__all__`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c5dbc4e2959e4ac63418da2155f13629ecedd356",
+            "content": "sha256:71650ca9fa5eb9c0190150eb070ea9dbccdc34774bf074fd210d254ebea82ced",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

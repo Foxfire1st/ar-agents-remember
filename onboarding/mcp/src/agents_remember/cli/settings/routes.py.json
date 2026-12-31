@@ -1,0 +1,114 @@
+{
+  "path": "mcp/src/agents_remember/cli/settings/routes.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Four live-only settings endpoints are registered and the runtime UI token is pre-minted.\n\nAnchor: `register_settings_routes`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The write token is issued only when the state request proves positive same-origin.\n\nAnchor: `_bind_state_endpoint`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The catalog endpoint returns the launch-busy answer with no-store headers while the dispatch lock is held.\n\nAnchor: `_bind_catalog_endpoint`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The save endpoint enforces guards and runs the atomic save in a threadpool.\n\nAnchor: `_bind_save_endpoint`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Guard, service, and schema refusals are shaped into typed no-store JSON error bodies.\n\nAnchor: `_service_error_response`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+            "content": "sha256:6de1c64c546f6735d62aa694a3019c387920ea6a05677745f588e9bbafd26198",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Simulation and replay apps never mount the settings routes while the live app mounts all four.\n\nAnchor: `test_simulation_and_replay_modes_never_mount_settings_routes`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A client disconnect cancels the in-flight catalog bridge call and reaps the bridge process.\n\nAnchor: `test_catalog_endpoint_disconnect_cancels_and_reaps_bridge`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

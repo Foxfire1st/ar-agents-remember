@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/allowlist.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Editable role set, effective role levels, and the role/stepUp/Curator field allowlists are declared as module constants.\n\nAnchor: `EDITABLE_ROLES`, `EFFECTIVE_ROLE_LEVELS`, `ROLE_EDITABLE_FIELDS`, `STEP_UP_EDITABLE_FIELDS`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Batch admission refuses duplicate and prefix-overlapping operation paths before any mutation.\n\nAnchor: `validate_operation_batch`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Single-operation admission refuses null sets, remove-with-value, non-allowlisted families, and per-level mismatches.\n\nAnchor: `validate_operation`, `_dispatch_path_validation`, `_validate_roles_per_level_path`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "extraArgs editing is limited to whole-key removal on non-capability roles, and stepUp forbids extraArgs and capability roles.\n\nAnchor: `_validate_extra_args_escape_hatch`, `_validate_step_up_path`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The curator-pipeline harness is admitted only on the curator role harness and never inside stepUp or harnesses registration.\n\nAnchor: `_validate_role_harness_value`, `_validate_harness_path`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Refusals carry a code, dotted path, and detail so callers can surface field-level issues.\n\nAnchor: `PatchRefusalError`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Policy refusals are asserted directly, including duplicate, overlap, null, level, and stepUp constraints.\n\nAnchor: `test_allowlist_refuses_duplicates_overlaps_unknowns_and_nulls`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
+            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_kernel_policy.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

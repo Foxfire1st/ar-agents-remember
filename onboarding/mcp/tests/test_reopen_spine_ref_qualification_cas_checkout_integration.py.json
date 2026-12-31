@@ -207,42 +207,14 @@
       ]
     },
     "2": {
-      "note": "The module is registered in the `integration` evidence lane and in the settings-guard and Node-lockfile exact consumer lists of `evidence-lifecycle.toml`.",
+      "note": "The module is registered in the integration evidence lane and in the settings-guard and Node-lockfile exact consumer lists of the lifecycle catalog. The consumer row text now occurs more than once in that catalog, so the membership is cited against the whole catalog file rather than one ambiguous line.",
       "targets": [
         {
           "anchor": {
-            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
-            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
             "locator": {
-              "end": 885,
-              "kind": "line_range",
-              "start": 885
-            },
-            "path": "mcp/tests/test-evidence-lanes.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
-            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
-            "locator": {
-              "end": 731,
-              "kind": "line_range",
-              "start": 731
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
-            "content": "sha256:b7c0fa5355d0aa57305c07b59c1820d9629c371da80da559b066c539964cc353",
-            "locator": {
-              "end": 3549,
-              "kind": "line_range",
-              "start": 3549
+              "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

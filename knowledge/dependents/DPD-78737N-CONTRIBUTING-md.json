@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "9756513043546d30bd92959daeadbf3e37499513",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate after registering the L3 integration test in mcp/tests/test-evidence-lanes.toml, refreshing mcp/certification-profile-v1.json digests for v3.8.3, and adding C3/C4a checkout-refresh and fail-closed CAS hardening in integration_ref_transaction.py without altering commit-check or certification rules.",
-    "task": "261230-GIT-L3",
+    "statement": "CONTRIBUTING.md (lines 242-245) states that mcp/tests/test-evidence-lanes.toml assigns every test file to exactly one of seven lanes (unit-regression, public-contract, integration, architecture-fitness, provider-conformance, stress-durability, and migration) and that a test file without a manifest line stops collection. At final code tree 9756513043546d30bd92959daeadbf3e37499513, this leaf only appended four new settings test modules (test_settings_catalog_and_repo_edges.py, test_settings_dirfd_writer.py, and test_settings_kernel_policy.py to unit-regression; test_settings_http_api.py to integration), leaving the seven-lane registry structure and contributor placement rules accurate.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 82,
+  "revision": 83,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+      "blob": "29133345baa522567f86ef935f619c9339e5c25a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T15:58:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
+    "leaf": "260715-CFGUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "26071501-cf01-4000-8000-260715000103",
+    "task": "260715-CFGUI"
   }
 }

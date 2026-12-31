@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "docs/reference/harnesses.md remains accurate after L112 reworded two internal inspection comments in cli/paseo_launch.py without changing launch behavior.",
-    "task": "261112-BUG-L112",
+    "statement": "docs/reference/harnesses.md still stands on the harness-id surfaces it cites: kernel harness registry, agentic settings layer loading, user-settings location, role-launch defaults/catalog/step-up resolution, and the dashboard role-launcher views. The changed blob of mcp/src/agents_remember/kernel/agentic_settings.py only refactors layer loading into the new exported validate_agentic_settings_layers(user_data, user_source, repo_data=..., repo_source=..., emit_alias_warnings=...) seam while load_agentic_settings keeps its documented read-and-merge behaviour, so every cited harness-id claim remains accurate; the new pure settings policy module additionally constrains which harness ids may be edited through the settings page (curator-pipeline admitted only on the curator role harness and never inside stepUp or orchestration.harnesses), which strengthens rather than contradicts the reference.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+      "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -149,17 +149,25 @@
       "heading": "The harness ids of the role settings",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py"
+    },
+    {
+      "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T13:34:41+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

@@ -1,0 +1,67 @@
+{
+  "path": "mcp/src/agents_remember/models/settings/responses.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Every response DTO forbids extra fields and aliases its attributes to camelCase wire keys.\n\nAnchor: `SettingsStateResponseDTO`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The app-settings projection redaction flags are typed `Literal[True]`, so the allowlisted projection cannot report itself unredacted.\n\nAnchor: `AppSettingsProjectionDTO`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Save responses carry `durabilityWarning` and `protectionRestoreError` beside the fresh state and new etag.\n\nAnchor: `SettingsSaveResponseDTO`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Validation responses separate field errors from catalog errors, catalog warnings, dependent clears and deferred extra-args conflicts.\n\nAnchor: `SettingsValidateResponseDTO`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
