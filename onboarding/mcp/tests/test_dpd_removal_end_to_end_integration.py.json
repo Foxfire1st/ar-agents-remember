@@ -1,0 +1,123 @@
+{
+  "path": "mcp/tests/test_dpd_removal_end_to_end_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "b1e6e17fad588ac26a16589e982c4bb6d2eef572",
+        "content": "sha256:5bfd4730452783386ae6066598dddf743b77db2792eece3578acbbc6b4de65c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dpd_removal_multiwrite_mqc_coherence_closeout_kic_and_subsequent_leaf"
+        }
+      },
+      "facet": "Proves unrelated follow-up knowledge_write calls preserve the retiring owner's valid retired DPD-* row end-to-end.",
+      "id": "PRF-EYF5BF",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b1e6e17fad588ac26a16589e982c4bb6d2eef572",
+        "content": "sha256:98f5364e72fa3bd49e35c573219152aac4eff3c940d07200c378d7d41c8792ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_master_multi_leaf_confirm_then_remove_integrate_dry_run_and_full_check"
+        }
+      },
+      "facet": "Proves master multi-leaf confirm-then-remove passes worktree_integrate(dry_run=True) and master_full_check landing gates.",
+      "id": "PRF-JZJ1M1",
+      "invariant": "INV-HW5ZB2",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.1",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b1e6e17fad588ac26a16589e982c4bb6d2eef572",
+        "content": "sha256:5bfd4730452783386ae6066598dddf743b77db2792eece3578acbbc6b4de65c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dpd_removal_multiwrite_mqc_coherence_closeout_kic_and_subsequent_leaf"
+        }
+      },
+      "facet": "Proves end-to-end revision of an open retired DPD-* row preserves ROW-* ID and revision while live negative controls refuse.",
+      "id": "PRF-PHYMK2",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "End-to-end multi-write DPD-* removal, row re-authoring, live negative controls, MQC, coherence, closeout, integrate, base-free KIC, SQLite read, and subsequent-leaf lifecycle proof.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b1e6e17fad588ac26a16589e982c4bb6d2eef572",
+            "content": "sha256:5bfd4730452783386ae6066598dddf743b77db2792eece3578acbbc6b4de65c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dpd_removal_multiwrite_mqc_coherence_closeout_kic_and_subsequent_leaf"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Master multi-leaf confirm-then-remove proof through worktree_integrate(dry_run=True) and the master_full_check landing gate.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b1e6e17fad588ac26a16589e982c4bb6d2eef572",
+            "content": "sha256:98f5364e72fa3bd49e35c573219152aac4eff3c940d07200c378d7d41c8792ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_master_multi_leaf_confirm_then_remove_integrate_dry_run_and_full_check"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Registered in the integration lane of test-evidence-lanes.toml and declared as a certification-profile consumer in dependency_ownership.py.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:a3dbf0b4365ecaba31aebbcea76e07f49f4fa26e194a5d225d7973b0838ac6b7",
+            "locator": {
+              "end": 845,
+              "kind": "line_range",
+              "start": 845
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8d6b7b5c4626957ba447b0b73352fd082262c20f",
+            "content": "sha256:0a090fb0b12183a8306690c549e87f74b6407512dab0c2a3011258ed20a5445a",
+            "locator": {
+              "end": 132,
+              "kind": "line_range",
+              "start": 132
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

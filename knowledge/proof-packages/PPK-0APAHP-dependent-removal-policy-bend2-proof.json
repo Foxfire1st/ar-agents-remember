@@ -1,0 +1,226 @@
+{
+  "engine": "bend2",
+  "entrypoint": "knowledge/formal-sources/dependent_removal_policy/PROOF.bend",
+  "id": "PPK-0APAHP",
+  "latestRun": {
+    "checkedDeclarations": [
+      {
+        "declarationDigest": "sha256:c7527d08fab82e8e19dc6aa265639afed81098aa6bc1d2dffa4bf9372528f070",
+        "emittedName": "ValidatorAbsentSubjectObs.arms",
+        "name": "ValidatorAbsentSubjectObs.arms"
+      },
+      {
+        "declarationDigest": "sha256:c1e07d64d9a6f893c2b5b82f20be8b1a35c0d1ac714af946cf997a4cfa8738bc",
+        "emittedName": "ValidatorAbsentSubjectObs",
+        "name": "ValidatorAbsentSubjectObs"
+      },
+      {
+        "declarationDigest": "sha256:da62fc370ed3ddc235357bb134e16935d17dd7fb973805f42bb06f8f262330fb",
+        "emittedName": "WriterRetiredSubjectObs.arms",
+        "name": "WriterRetiredSubjectObs.arms"
+      },
+      {
+        "declarationDigest": "sha256:055bc6c1b7bc48639a970a05cb9308ed3cdb8bd96937f38d522079172cc29a33",
+        "emittedName": "WriterRetiredSubjectObs",
+        "name": "WriterRetiredSubjectObs"
+      },
+      {
+        "declarationDigest": "sha256:b7660a2fc7c2ef3411972d19d60ee64499722fd36bacc26201c9316b692677bc",
+        "emittedName": "validator__retiring__fields",
+        "name": "validator_retiring_fields"
+      },
+      {
+        "declarationDigest": "sha256:b2042f5f1f71f28cc69ba2380bf9d75a6b4a995dc6d6ee8aa8c74dad9f9163e3",
+        "emittedName": "validator__retiring__row__grounds__removal",
+        "name": "validator_retiring_row_grounds_removal"
+      },
+      {
+        "declarationDigest": "sha256:11cb6c0c75e7444b75eda9a3af5ef7d6243492b7ab5ba3560c81c55a3ae80ec3",
+        "emittedName": "validator__absent__fields",
+        "name": "validator_absent_fields"
+      },
+      {
+        "declarationDigest": "sha256:3e46122516f836e52ab14c2602335e02e0c58f3d05060710ba0b8eb1bcac5795",
+        "emittedName": "validator__absent__subject__admitted",
+        "name": "validator_absent_subject_admitted"
+      },
+      {
+        "declarationDigest": "sha256:3a6f59a6841c782e60379155956159d6f5a22bbf3ecdf70c29f010e89bba43a8",
+        "emittedName": "writer__grounded__fields",
+        "name": "writer_grounded_fields"
+      },
+      {
+        "declarationDigest": "sha256:2bb3338c7f74e0d95ebb250becba576461b35131d3e311da870001efbc9c68d6",
+        "emittedName": "writer__removal__grounded",
+        "name": "writer_removal_grounded"
+      },
+      {
+        "declarationDigest": "sha256:6fcc9fadb9a37a247e3965a748f59e5f5cadb5abc35c5bfe196657a3141924ef",
+        "emittedName": "writer__owner__fields",
+        "name": "writer_owner_fields"
+      },
+      {
+        "declarationDigest": "sha256:4a8bce7c7dbf4b61a0eab273a6f03c9dda7142f71e9b9b539cabf4c1e0e79c40",
+        "emittedName": "writer__owner__history__admitted",
+        "name": "writer_owner_history_admitted"
+      },
+      {
+        "declarationDigest": "sha256:6be9560a375ed897149f294d13e65c76f914c58f758a018ab0e2c4e7db4f227b",
+        "emittedName": "writer__reauthor__fields",
+        "name": "writer_reauthor_fields"
+      },
+      {
+        "declarationDigest": "sha256:e6351f73e2c8078cb6fefb9f939d9a021dbbe6babed6b5b26aef826affc16489",
+        "emittedName": "writer__reauthor__absent__subject__admitted",
+        "name": "writer_reauthor_absent_subject_admitted"
+      },
+      {
+        "declarationDigest": "sha256:d614f5a42ae210dfa364ddf40f21a30231b9e5d55071096a553cd1955c95c207",
+        "emittedName": "Unit.arms",
+        "name": "Unit.arms"
+      },
+      {
+        "declarationDigest": "sha256:8ff2b8873d5d2a5c31a9aa0972757b73d7f5d6b7161f8088b76c13095a137641",
+        "emittedName": "Unit",
+        "name": "Unit"
+      },
+      {
+        "declarationDigest": "sha256:6866dc09c681b4601932afba6d9009ff637fb69146586b8cc2270a1173dab5f2",
+        "emittedName": "Empty.arms",
+        "name": "Empty.arms"
+      },
+      {
+        "declarationDigest": "sha256:8a2a779bfc4ce7ed9de84e6cd749c688dd6df0b3783d5b21faf04f8d7b99982a",
+        "emittedName": "Empty",
+        "name": "Empty"
+      },
+      {
+        "declarationDigest": "sha256:4765e3022e661e8a07323272aa20b2c598d89c09126243067322ea44a95af3ab",
+        "emittedName": "Empty.efq",
+        "name": "Empty.efq"
+      },
+      {
+        "declarationDigest": "sha256:1fc2dae16bbd2f34b06cf095d80327eda4b9418db31dde257fe302ddad1e7f13",
+        "emittedName": "is__true__type",
+        "name": "is_true_type"
+      },
+      {
+        "declarationDigest": "sha256:06ebd6d00ba7f5ae70f8c345110598576545ee4b272e335f32b94af81ec111e2",
+        "emittedName": "true__ne__false",
+        "name": "true_ne_false"
+      },
+      {
+        "declarationDigest": "sha256:3f7dd6d8efd9b1f19ebe8b4e7c255bbc1361793d7905a27f2559787dbabb3445",
+        "emittedName": "claim__1__non__widening__validator",
+        "name": "claim_1_non_widening_validator"
+      },
+      {
+        "declarationDigest": "sha256:c36c5b9577d180d57a445015b6d497d9c94c7e0f5c7c13584d2c64f5308fe4d1",
+        "emittedName": "claim__1__non__widening__writer",
+        "name": "claim_1_non_widening_writer"
+      },
+      {
+        "declarationDigest": "sha256:3cc8e2567046ec911a6731218bce5df3d56227b137d51d6aff6e8931ce680c7a",
+        "emittedName": "claim__2__validator__blocks__active__fabrication__with__bases",
+        "name": "claim_2_validator_blocks_active_fabrication_with_bases"
+      },
+      {
+        "declarationDigest": "sha256:a08673e058d78c118eefc9f1e7f9d7c04c258f3de1c418128e6b4e945c80e05f",
+        "emittedName": "claim__2__validator__no__base__residual__explicit",
+        "name": "claim_2_validator_no_base_residual_explicit"
+      },
+      {
+        "declarationDigest": "sha256:a3a2d1f6029a97aa43c37367a726b884f21ab09c05864d7f293b813c600ee66f",
+        "emittedName": "claim__2__writer__fails__closed__without__base__or__grounding",
+        "name": "claim_2_writer_fails_closed_without_base_or_grounding"
+      },
+      {
+        "declarationDigest": "sha256:7e715a902e57c73cedaa4721695f71a64f2c8df40fc058a1f07ee90471f59203",
+        "emittedName": "claim__3__active__never__admits__non__retired__and__closed__preserved",
+        "name": "claim_3_active_never_admits_non_retired_and_closed_preserved"
+      },
+      {
+        "declarationDigest": "sha256:59fc54c5bf158d20ad8a2a0092fe07297f070013bb5aeef9737f933e60612cb0",
+        "emittedName": "claim__3__writer__never__admits__non__retired",
+        "name": "claim_3_writer_never_admits_non_retired"
+      },
+      {
+        "declarationDigest": "sha256:26d4f82dc6cd3a5f713653352e98764183ad88e848872fe67ec0dd572050aac3",
+        "emittedName": "claim__4__multiwrite__idempotence__and__agreement",
+        "name": "claim_4_multiwrite_idempotence_and_agreement"
+      },
+      {
+        "declarationDigest": "sha256:7d9365422bce6f0324639ffd476a5d16b8733629271b11dac441e36a9166fdad",
+        "emittedName": "claim__4__reauthor__requires__prewrite__open__row__and__valid__revision",
+        "name": "claim_4_reauthor_requires_prewrite_open_row_and_valid_revision"
+      },
+      {
+        "declarationDigest": "sha256:6e396ce5079c0a635d1476d7a9eabd7f508f11132c8fc23901e661231675c0b2",
+        "emittedName": "claim__4__same__owner__base__history__grounding",
+        "name": "claim_4_same_owner_base_history_grounding"
+      },
+      {
+        "declarationDigest": "sha256:bf9fe8631246b4efc4d08f9244fb7a2c064e7179ff9aa7667b45d7573af8d4c4",
+        "emittedName": "Sigma.arms",
+        "name": "Sigma.arms"
+      },
+      {
+        "declarationDigest": "sha256:3a68d64b81f5c8a25b71c85795790c1ba5a1026ed9db29f95da1ef8e693ee9cf",
+        "emittedName": "Sigma",
+        "name": "Sigma"
+      },
+      {
+        "declarationDigest": "sha256:5d22439ea3abcafcd1aa7fad7e5fe7b6238b9366df82ae956c2ebbbd4804f724",
+        "emittedName": "Pair",
+        "name": "Pair"
+      },
+      {
+        "declarationDigest": "sha256:6f5901446c458af9b0625a2b8cc7b9fa02464793f1d81a2ff17483619877819a",
+        "emittedName": "Bool.arms",
+        "name": "Bool.arms"
+      },
+      {
+        "declarationDigest": "sha256:fa6aa932e277e7132c6e571cab695a0b29655b55fbae89a734b0965e11d7a164",
+        "emittedName": "Bool",
+        "name": "Bool"
+      }
+    ],
+    "emittedBendttSha256": "sha256:fb01f9c5e724efe6a0c5e157132f56016968889d00fb1b5073fe186f0e927585",
+    "executedAt": "2026-12-31T16:27:48.203627+00:00",
+    "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
+    "negativeControlPassed": true,
+    "outcome": "passed",
+    "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+    "runnerRole": "curator",
+    "sourceClosureSha256": "sha256:4baa101bc79b68bbc75c1da4cabfd910548b0ea2f476a8fecd879ac10b71626c"
+  },
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "ppk-dependent-removal-policy",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-proof-package/v1",
+  "sourceFiles": [
+    {
+      "path": "knowledge/formal-sources/dependent_removal_policy/PROOF.bend",
+      "sha256": "sha256:ea1584a1009da268d58d6fce22d5fa97ae7e4ccba9e6e1f91a515e75add0948d"
+    }
+  ],
+  "title": "Dependent-removal absent-subject admission policy Bend2 proof",
+  "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+  "writer": {
+    "at": "2026-12-31T17:28:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

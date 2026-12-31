@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
         "content": "sha256:0282880c6b8402b258a956ed99aac0cbc55f0168f7f2e3324c0038d3bee17017",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-        "content": "sha256:5418222ea258cb6891c3f705815512fd46db1a7205c17173058065f6b516a111",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-        "content": "sha256:534dbb3282c3c434790a36b88b35a2e8ba92ccd75ef60305263d5063814f73b1",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:e84e212d896d51fb34949fa73e7d64a84fadb4d73fdadbe5fbd6fec512775fd7",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-        "content": "sha256:5418222ea258cb6891c3f705815512fd46db1a7205c17173058065f6b516a111",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -74,8 +74,8 @@
     },
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-        "content": "sha256:5418222ea258cb6891c3f705815512fd46db1a7205c17173058065f6b516a111",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -92,7 +92,97 @@
     },
     {
       "anchor": {
-        "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:41f3be6fc8e9528f91e1b7cdaadf3f5dbc46c84defd0449d944ea15033d51997",
+        "locator": {
+          "kind": "symbol",
+          "name": "_base_own_retired_dependent"
+        }
+      },
+      "id": "RLZ-CHVDZZ",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Checks earlier frozen attempts and same-owner base history for an existing valid retired DPD- RecordRow when state.base is present.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:e5f645ae6691dec3e4d6f0d3e89e1fb71920071b6bf92ecdcc47d9c7f23d2150",
+        "locator": {
+          "kind": "symbol",
+          "name": "retired_dpd_revision"
+        }
+      },
+      "id": "RLZ-G3D9KY",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Combines immutable pre-write row check, positive integer revision validation, and writer removal grounding through writer_reauthor_absent_subject_admitted.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:40be1707438a8d7738149e59c8f36c75ecbfbe11e1cb71c4fd9ba722ff01c2d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_owner_absent_subject_admitted"
+        }
+      },
+      "id": "RLZ-J71W4Q",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Projects MemoryState, Owner, and row facts into WriterRetiredSubjectObs and delegates to writer_owner_history_admitted.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:0beb6ce945491654f3cb35837717b949e0a0148024c58653810d10d100b77c60",
+        "locator": {
+          "kind": "symbol",
+          "name": "_base_holds_dependent_record"
+        }
+      },
+      "id": "RLZ-NBACT8",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Verifies base dependent grounding strictly by knowledge/dependents/ path, schema == 'ar-dependent/v1', and matching record id.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:7d9237ddab421f35805cbf53cff4af0e77ded977f230ee9cac15707d4a608dd2",
+        "locator": {
+          "kind": "symbol",
+          "name": "prewrite_retired_dependent_row"
+        }
+      },
+      "id": "RLZ-PF5Q4Z",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Reads strictly from immutable pre-write state.files at state.history_target(owner) to locate an open, owner-matched retired DPD- RecordRow.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
         "content": "sha256:3cd222aedb40c187c6d3bd4813d007c090ed727bf40f4b65fa695ee893f8d186",
         "locator": {
           "kind": "symbol",
@@ -107,6 +197,24 @@
       },
       "rationale": "Returns the revision of the leaf's latest earlier row about the subject when that row is a changed row: the only revision a changed row at an unchanged revision may restate.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+        "locator": {
+          "kind": "symbol",
+          "name": "owner_history_problems"
+        }
+      },
+      "id": "RLZ-YJEDKJ",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Runs unknown_subjects against live state.records only and filters absent subjects exclusively through _owner_absent_subject_admitted.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -115,7 +223,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:c57a75f0a25aa52a8c8a6e45108c1a1734ba06beaae78a50b30f151b5905424c",
             "locator": {
               "kind": "symbol",
@@ -131,12 +239,71 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-            "content": "sha256:49f750781eb156ac1952010c3c98f57fc72f769e34495b63c8a25806c8768de0",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
             "locator": {
-              "end": 131,
-              "kind": "line_range",
-              "start": 96
+              "kind": "symbol",
+              "name": "owner_history_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "`_base_holds_dependent_record`, `_base_own_retired_dependent`, `_owner_absent_subject_admitted`, `prewrite_retired_dependent_row`, and `retired_dpd_revision` ground absent `DPD-*` retirement rows and immutable pre-write re-authoring via the shared finite writer policy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:0beb6ce945491654f3cb35837717b949e0a0148024c58653810d10d100b77c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "_base_holds_dependent_record"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:41f3be6fc8e9528f91e1b7cdaadf3f5dbc46c84defd0449d944ea15033d51997",
+            "locator": {
+              "kind": "symbol",
+              "name": "_base_own_retired_dependent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:40be1707438a8d7738149e59c8f36c75ecbfbe11e1cb71c4fd9ba722ff01c2d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_owner_absent_subject_admitted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:7d9237ddab421f35805cbf53cff4af0e77ded977f230ee9cac15707d4a608dd2",
+            "locator": {
+              "kind": "symbol",
+              "name": "prewrite_retired_dependent_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:e5f645ae6691dec3e4d6f0d3e89e1fb71920071b6bf92ecdcc47d9c7f23d2150",
+            "locator": {
+              "kind": "symbol",
+              "name": "retired_dpd_revision"
             }
           },
           "kind": "code"
@@ -148,8 +315,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-            "content": "sha256:5418222ea258cb6891c3f705815512fd46db1a7205c17173058065f6b516a111",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
             "locator": {
               "kind": "symbol",
               "name": "owner_history_problems"
@@ -164,7 +331,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:176790b52a5b7eb210d2ecabe6220efb35094650651cf1d86c6499658136e6a4",
             "locator": {
               "kind": "symbol",
@@ -180,8 +347,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
-            "content": "sha256:5418222ea258cb6891c3f705815512fd46db1a7205c17173058065f6b516a111",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
             "locator": {
               "kind": "symbol",
               "name": "owner_history_problems"
@@ -196,7 +363,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:a3d28fc52505d21b8e41965767c5da4a5b3291441398c20b5b0187640ec2595a",
             "locator": {
               "kind": "symbol",
@@ -212,7 +379,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:de44e03ca872897b86a4888c162830f5fb7c3e202f6cfec5883a03a3f5901c1f",
             "locator": {
               "kind": "symbol",
@@ -228,7 +395,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:3cd222aedb40c187c6d3bd4813d007c090ed727bf40f4b65fa695ee893f8d186",
             "locator": {
               "kind": "symbol",
@@ -260,7 +427,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8652c5ff16b76736996c4317073bd2e163861085",
+            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
             "content": "sha256:176790b52a5b7eb210d2ecabe6220efb35094650651cf1d86c6499658136e6a4",
             "locator": {
               "kind": "symbol",

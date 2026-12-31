@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4b13c5bb253e0035fd61fa451c89559be3ce9831",
-    "commit": "5c5dddf907469690348b74d810820a0ca59cf2a1",
+    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "Confirmed docs/reference/knowledge-system.md matches landed L1-L3 validator timing (before committing or adopting sync memory merges/fast-forwards), worktree_record_landing judged-code non-regression and refs/heads/ reachability, post-landing-debt.json and contract.stale_entries clearing/retirement/reopen rules, strict sync_log base ancestry probing, and adopted already-committed memory merge/fast-forward validation.",
-    "task": "261230-GIT-L4",
+    "statement": "docs/reference/knowledge-system.md remains accurate after L115 tightened exact DPD- retired-dependent recognition in rules_admission.py and wired the pure finite absent-subject policy into rules_history.py.",
+    "task": "261112-BUG-L115",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -53,7 +53,7 @@
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_decisions.py"
     },
     {
-      "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
+      "blob": "cc5632e48cd05e5a10bfcfac6841e2e6de5b9635",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
     },
@@ -466,7 +466,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_worklist/consolidation.py"
     },
     {
-      "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
+      "blob": "0be6f0e16bf6a884eaf8dbe8637943f03b82fb23",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T18:15:05+01:00",
+    "at": "2026-12-31T17:25:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L4",
+    "leaf": "261112-BUG-L115",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123004-f7b0-4000-8003-261230000004",
-    "task": "261230-GIT"
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
   }
 }

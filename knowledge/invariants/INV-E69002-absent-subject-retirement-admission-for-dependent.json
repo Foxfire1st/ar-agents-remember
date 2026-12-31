@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Centralizing exact DPD- retirement admission in one pure finite table prevents validator/writer drift, non-dependent leakage, and silent ghost-subject acceptance."
+  },
+  "applicability": "Every absent-subject history admission decision shared across the knowledge validator and knowledge writer.",
+  "conditions": [
+    "Dependent matching requires the exact 'DPD-' prefix from RECORD_PREFIXES['dependent'] and a RecordRow with disposition='retired' and effect='retire'.",
+    "Retired dependent IDs are never unioned into known_record_ids and unknown_subjects() scans every history file unchanged.",
+    "Validator Case 1a/1b, writer owner_history_problems, and writer re-authoring delegate their finite boolean decisions to history_writer_checks.py."
+  ],
+  "exclusions": [
+    "Non-dependent record kinds (INV, FAM, DEC, WKN, facets, membership:), which are never exempted from absent-subject checks.",
+    "Surrounding R22.7 frozen-history immutability and atomic write publication, enforced outside the pure finite policy."
+  ],
+  "id": "INV-E69002",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Clean-copy tree e59b1f45802f62d53ea9809f3478964751a9ee11: pytest mcp/tests/test_dpd_removal_policy.py (6/6 passed, including 128-case validator and 512-case writer exhaustive parity tables) + Bend2 verification check PASS (36 declarations, negative control rejected)."
+      ],
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R115@v1 §1",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Absent-subject retirement admission for dependent records is decided by one pure finite policy restricted to exact DPD- prefixes and RecordRow(disposition='retired', effect='retire'), without unioning retired IDs into known record IDs or altering unknown_subjects().",
+  "supersedes": [],
+  "title": "Pure finite DPD-* absent-subject retirement admission policy",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

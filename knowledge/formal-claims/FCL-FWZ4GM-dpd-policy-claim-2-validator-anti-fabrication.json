@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that whenever isActiveFile=True, hasBases=True, and inBaseRecords=False, both validator_retiring_row_grounds_removal and validator_absent_subject_admitted return False across all remaining inputs.",
+    "targetId": "INV-HW5ZB2",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Computation of active_paths via checked_history_files(context) and base_ids via _base_record_ids_for(context) in rules_history.py.",
+      "R27.4-record-kept candidate/base ID set construction in rules_admission.py."
+    ]
+  },
+  "declarationDigest": "sha256:3cc8e2567046ec911a6731218bce5df3d56227b137d51d6aff6e8931ce680c7a",
+  "declarationName": "claim_2_validator_blocks_active_fabrication_with_bases",
+  "dependsOnClaims": [],
+  "id": "FCL-FWZ4GM",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-2-validator-anti-fabrication",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 2: validator blocks active-file fabrication with bases",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

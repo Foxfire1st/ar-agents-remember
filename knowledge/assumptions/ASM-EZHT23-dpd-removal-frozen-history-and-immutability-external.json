@@ -1,0 +1,95 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:b0090e8717086529650028dbbc9934ab26fb48815a2a216cc1593002d978371d",
+      "reason": "R22.7-history-frozen is checked by the integration negative control on a tampered leaf; publication is atomic via publish_files; retired_dpd_revision and prewrite_retired_dependent_row only read pre-write state.files.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Adjudication",
+        "path": "role-reports/reviewer/26123115-0002-4000-8000-261112000115/261112-BUG-L115-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:b0090e8717086529650028dbbc9934ab26fb48815a2a216cc1593002d978371d",
+      "candidateRef": "code-tree:e59b1f45802f62d53ea9809f3478964751a9ee11",
+      "ref": {
+        "kind": "code",
+        "locator": "prewrite_retired_dependent_row",
+        "path": "mcp/src/agents_remember/application/knowledge_writer/history_check.py"
+      },
+      "role": "worker",
+      "summary": "Immutability of closed historical leaf files (R22.7-history-frozen), atomic knowledge-write publication, and non-mutation of pre-write state.files before authoring completes are enforced by surrounding validator, writer, and Git closeout machinery outside the finite boolean policy model.",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "basis": "The Bend2 package models only the pure finite DPD-* absent-subject policy table; surrounding R22.7 frozen-history checks and immutable pre-write state.files enforcement are verified by unit and end-to-end integration tests.",
+  "id": "ASM-EZHT23",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-78GNBA"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-HW5ZB2"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-PR8226"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-XFKG0F"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:e84e212d896d51fb34949fa73e7d64a84fadb4d73fdadbe5fbd6fec512775fd7",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/history_check.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:db19a9363bec7ed15c69e10dd2bf38fbe5f9915f1cd72748172848410a45ca4c",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:a3-frozen-history-and-immutability-external",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "proposition": "Immutability of closed historical leaf files (R22.7-history-frozen), atomic knowledge-write publication, and non-mutation of pre-write state.files before authoring completes are enforced by surrounding validator, writer, and Git closeout machinery outside the finite boolean policy model.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:4a91494de48bddbc85c362469d76e2d481947decdaed7e964cd9ad4b03aeca46",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:5e031392a26059630e978eb6834a318a16e1d1bfd9b615af9c108736a2ce0c46",
+        "locator": {
+          "kind": "symbol",
+          "name": "HistoryRowAuthoring._record_row_subject"
+        }
+      },
+      "id": "RLZ-0G0Z4F",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Enforces disposition == 'retired' on same-write removed dependents and delegates already-absent DPD- re-authoring to retired_dpd_revision while keeping authoring_rows.py at 1,186 LOC.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:6e1aac86d53102826724fe3d56f62cee5d745e4177fb80b107c8c10f1d8c81e6",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
         "locator": {
           "kind": "symbol",
@@ -93,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
-        "content": "sha256:a84ad65370e734aee1709af470de9dc0fc65f3aae12b588ca1ccaa37dafff15d",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:505f932c01a7689c8e7e1ba3778c4d5872df2572b2ae2f7ab8b955d03d2669c4",
         "locator": {
           "kind": "symbol",
           "name": "HistoryRowAuthoring"
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:b6c92054332c8d5d30e94e97982628fa6cd4e837a2cf9f42c25a321c9d5048eb",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:0d79e9f1705a5493f7a2d4aed535782b7be3918242e1309b5e5210e868764fa7",
         "locator": {
           "kind": "symbol",
@@ -147,12 +165,12 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:3d45368c3edf868cf443821bc5af2b4ec43c60381b67cd34c38e1fed51a36da4",
         "locator": {
-          "end": 115,
+          "end": 116,
           "kind": "line_range",
-          "start": 104
+          "start": 105
         }
       },
       "id": "RLZ-H9XMYF",
@@ -166,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:498b9a91ff6ccef921379c143a02abd7c66a13b0221b345417b90237d5a56376",
         "locator": {
           "kind": "symbol",
@@ -184,7 +202,25 @@
     },
     {
       "anchor": {
-        "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:589208b8d7d6334b682d268e60e77f0e9eb9bad3bcc68fe97fd1aabd375b6aa5",
+        "locator": {
+          "kind": "symbol",
+          "name": "HistoryRowAuthoring._resolve_record_subject"
+        }
+      },
+      "id": "RLZ-QMDYSP",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      },
+      "rationale": "Preserves existing row ID lookup when resolving a same-write removed record subject alias.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
         "content": "sha256:6e1aac86d53102826724fe3d56f62cee5d745e4177fb80b107c8c10f1d8c81e6",
         "locator": {
           "kind": "symbol",
@@ -207,94 +243,82 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:fcdab3d118135e6affc8fc2928e02152ac9ffd84f16c1cb2d278bf368ee2ddd2",
             "locator": {
-              "end": 391,
+              "end": 396,
               "kind": "line_range",
-              "start": 388
+              "start": 393
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:08c3b6643df1144bb23fc60c474d56c09a172e2f9935479157b30815f552eea2",
             "locator": {
-              "end": 431,
+              "end": 436,
               "kind": "line_range",
-              "start": 429
+              "start": 434
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:bc9dc5849f3861433f6106b1b14e7e66af606900ea2be3b9b9799b425f1eeae2",
             "locator": {
-              "end": 442,
+              "end": 447,
               "kind": "line_range",
-              "start": 440
+              "start": 445
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:6e1aac86d53102826724fe3d56f62cee5d745e4177fb80b107c8c10f1d8c81e6",
             "locator": {
-              "end": 495,
+              "end": 500,
               "kind": "line_range",
-              "start": 475
+              "start": 480
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:ea4699421740f7b7dd9df452f712a53186713c501d292be8742556efa699a830",
             "locator": {
-              "end": 503,
+              "end": 508,
               "kind": "line_range",
-              "start": 497
+              "start": 502
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:c1628f8915028166acf7b65416bde403739ba472c7f92854c20fed1f48365e63",
             "locator": {
-              "end": 513,
+              "end": 518,
               "kind": "line_range",
-              "start": 505
+              "start": 510
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:441b6b07b32a28aa824cc33f093eff5c8fcae9c6b011ffa112d633cc6e706002",
             "locator": {
-              "end": 522,
-              "kind": "line_range",
-              "start": 518
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
-            "content": "sha256:6e14f7449adaf94244d59f3e600543026642f4b716e1f290bf641c61e00678e3",
-            "locator": {
-              "end": 523,
+              "end": 527,
               "kind": "line_range",
               "start": 523
             }
@@ -303,36 +327,48 @@
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+            "content": "sha256:6e14f7449adaf94244d59f3e600543026642f4b716e1f290bf641c61e00678e3",
+            "locator": {
+              "end": 528,
+              "kind": "line_range",
+              "start": 528
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:38237f401b85864eca3615a0deb50cfeec5ac2768deb3c4b5cd182a913465f4a",
             "locator": {
-              "end": 635,
+              "end": 640,
               "kind": "line_range",
-              "start": 632
+              "start": 637
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:2ea1bed93db9fbd9299fbc4b697c857e17e2c36c73857b7281d28545584379ab",
             "locator": {
-              "end": 739,
+              "end": 745,
               "kind": "line_range",
-              "start": 735
+              "start": 741
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:4f83a6e29d94c137f17fea095dea91996d4a6fc88ce78faa89b2abdba56bfe55",
             "locator": {
-              "end": 1015,
+              "end": 1021,
               "kind": "line_range",
-              "start": 1012
+              "start": 1018
             }
           },
           "kind": "code"
@@ -344,7 +380,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:27fa9ff996bc95a297c9f07c47ea485b560df3640a40679af139aa8ac7bf33fb",
             "locator": {
               "kind": "symbol",
@@ -372,17 +408,56 @@
         }
       ]
     },
+    "12": {
+      "note": "`_resolve_record_subject` preserves existing row ID lookup for same-write removed subjects, and `_record_row_subject` restricts absent-subject admission to `disposition == \"retired\"` using `retired_dpd_revision` for immutable pre-write `DPD-*` revision recovery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+            "content": "sha256:589208b8d7d6334b682d268e60e77f0e9eb9bad3bcc68fe97fd1aabd375b6aa5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_record_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+            "content": "sha256:5e031392a26059630e978eb6834a318a16e1d1bfd9b615af9c108736a2ce0c46",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_row_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+            "content": "sha256:c33e123ad2e3691a84a1bd9b6858e630d44a95efa1078c2632e5df27e6a821dc",
+            "locator": {
+              "end": 333,
+              "kind": "line_range",
+              "start": 320
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "One constructor delegates family-row population to `family_rows.build_family_row` and validates the resulting `FamilyRow`.",
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
             "locator": {
-              "end": 1069,
+              "end": 1075,
               "kind": "line_range",
-              "start": 1058
+              "start": 1064
             }
           },
           "kind": "code"
@@ -407,94 +482,82 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:fcdab3d118135e6affc8fc2928e02152ac9ffd84f16c1cb2d278bf368ee2ddd2",
             "locator": {
-              "end": 391,
+              "end": 396,
               "kind": "line_range",
-              "start": 388
+              "start": 393
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:08c3b6643df1144bb23fc60c474d56c09a172e2f9935479157b30815f552eea2",
             "locator": {
-              "end": 431,
+              "end": 436,
               "kind": "line_range",
-              "start": 429
+              "start": 434
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:bc9dc5849f3861433f6106b1b14e7e66af606900ea2be3b9b9799b425f1eeae2",
             "locator": {
-              "end": 442,
+              "end": 447,
               "kind": "line_range",
-              "start": 440
+              "start": 445
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:6e1aac86d53102826724fe3d56f62cee5d745e4177fb80b107c8c10f1d8c81e6",
             "locator": {
-              "end": 495,
+              "end": 500,
               "kind": "line_range",
-              "start": 475
+              "start": 480
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:ea4699421740f7b7dd9df452f712a53186713c501d292be8742556efa699a830",
             "locator": {
-              "end": 503,
+              "end": 508,
               "kind": "line_range",
-              "start": 497
+              "start": 502
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:c1628f8915028166acf7b65416bde403739ba472c7f92854c20fed1f48365e63",
             "locator": {
-              "end": 513,
+              "end": 518,
               "kind": "line_range",
-              "start": 505
+              "start": 510
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:441b6b07b32a28aa824cc33f093eff5c8fcae9c6b011ffa112d633cc6e706002",
             "locator": {
-              "end": 522,
-              "kind": "line_range",
-              "start": 518
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
-            "content": "sha256:6e14f7449adaf94244d59f3e600543026642f4b716e1f290bf641c61e00678e3",
-            "locator": {
-              "end": 523,
+              "end": 527,
               "kind": "line_range",
               "start": 523
             }
@@ -503,36 +566,48 @@
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+            "content": "sha256:6e14f7449adaf94244d59f3e600543026642f4b716e1f290bf641c61e00678e3",
+            "locator": {
+              "end": 528,
+              "kind": "line_range",
+              "start": 528
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:38237f401b85864eca3615a0deb50cfeec5ac2768deb3c4b5cd182a913465f4a",
             "locator": {
-              "end": 635,
+              "end": 640,
               "kind": "line_range",
-              "start": 632
+              "start": 637
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:2ea1bed93db9fbd9299fbc4b697c857e17e2c36c73857b7281d28545584379ab",
             "locator": {
-              "end": 739,
+              "end": 745,
               "kind": "line_range",
-              "start": 735
+              "start": 741
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:4f83a6e29d94c137f17fea095dea91996d4a6fc88ce78faa89b2abdba56bfe55",
             "locator": {
-              "end": 1015,
+              "end": 1021,
               "kind": "line_range",
-              "start": 1012
+              "start": 1018
             }
           },
           "kind": "code"
@@ -544,24 +619,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:4b78da77c8533a6a057947d899ad71bd7a63ff274628935af8302babd0505c93",
             "locator": {
-              "end": 1041,
+              "end": 1047,
               "kind": "line_range",
-              "start": 1029
+              "start": 1035
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:0d79e9f1705a5493f7a2d4aed535782b7be3918242e1309b5e5210e868764fa7",
             "locator": {
-              "end": 1084,
+              "end": 1090,
               "kind": "line_range",
-              "start": 1071
+              "start": 1077
             }
           },
           "kind": "code"
@@ -573,12 +648,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:43328b8daa74d8526e253e60d580a961bf7de27ccbd19eb159accc05fe01f6e9",
             "locator": {
-              "end": 831,
+              "end": 837,
               "kind": "line_range",
-              "start": 822
+              "start": 828
             }
           },
           "kind": "code"
@@ -603,12 +678,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:f3b97922570a39ce86dac602f3ed6288811b8c79720cb84beaf952f0cf5442cc",
             "locator": {
-              "end": 984,
+              "end": 990,
               "kind": "line_range",
-              "start": 957
+              "start": 963
             }
           },
           "kind": "code"
@@ -620,7 +695,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:b6c92054332c8d5d30e94e97982628fa6cd4e837a2cf9f42c25a321c9d5048eb",
             "locator": {
               "kind": "symbol",

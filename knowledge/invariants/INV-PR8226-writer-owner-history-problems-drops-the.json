@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents follow-up knowledge_write calls from failing on a leaf's valid retired DPD-* row while blocking ungrounded or non-retired absent subjects."
+  },
+  "applicability": "Every knowledge_write pre-check in application/knowledge_writer/history_check.py::owner_history_problems.",
+  "conditions": [
+    "unknown_subjects runs against live set(state.records) only with no blanket removed_ids union.",
+    "An absent subject is exempted only for a valid exact DPD- RecordRow(disposition='retired', effect='retire') grounded by state.removed_ids, a verified ar-dependent/v1 file under knowledge/dependents/ in state.base, or an earlier frozen/same-owner base history holding that retired DPD- row.",
+    "When state.base is None, grounding fails closed to state.removed_ids only."
+  ],
+  "exclusions": [
+    "Non-retired rows on absent dependents and any absent non-DPD-* subject, which always produce a refusing problem."
+  ],
+  "id": "INV-PR8226",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Clean-copy tree e59b1f45802f62d53ea9809f3478964751a9ee11: test_owner_history_problems_grounding_and_negative_controls and multi-write follow-up knowledge_write integration proof passed."
+      ],
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R115@v1 §2.2",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Writer owner_history_problems drops the blanket removed_ids bypass and exempts an absent subject only when the row is a valid retired DPD- RecordRow grounded by same-write removal, a verified ar-dependent/v1 record under knowledge/dependents/ in state.base, or an earlier frozen/same-owner base history holding that retired DPD- row, failing closed to removed_ids when state.base is None.",
+  "supersedes": [],
+  "title": "Writer owner_history_problems grounded absent DPD-* exemption",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}
