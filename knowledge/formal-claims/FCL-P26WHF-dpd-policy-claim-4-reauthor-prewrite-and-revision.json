@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX",
+    "ASM-EZHT23"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/application/knowledge_writer/history_check.py",
+    "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that writer_reauthor_absent_subject_admitted always returns False whenever prewriteOpenRetiredRow=False or hasValidRevision=False across all remaining inputs.",
+    "targetId": "INV-XFKG0F",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Immutable pre-write state.files lookup in prewrite_retired_dependent_row, positive integer revision validation in retired_dpd_revision, and ROW-* ID preservation in authoring_rows.py (ASM a1, a3)."
+    ]
+  },
+  "declarationDigest": "sha256:7d9365422bce6f0324639ffd476a5d16b8733629271b11dac441e36a9166fdad",
+  "declarationName": "claim_4_reauthor_requires_prewrite_open_row_and_valid_revision",
+  "dependsOnClaims": [],
+  "id": "FCL-P26WHF",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-4-reauthor-prewrite-and-revision",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 4: re-author requires pre-write open row & valid revision",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

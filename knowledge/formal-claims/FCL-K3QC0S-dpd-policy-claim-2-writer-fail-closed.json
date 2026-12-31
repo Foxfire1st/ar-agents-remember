@@ -1,0 +1,44 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/application/knowledge_writer/history_check.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that when removedNow=False and either hasBase=False or (inBaseDependent=False and inBaseOwnRetiredHistory=False), writer_removal_grounded, writer_owner_history_admitted, and writer_reauthor_absent_subject_admitted all return False.",
+    "targetId": "INV-PR8226",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "JSON schema/path inspection in history_check.py::_base_holds_dependent_record and _base_own_retired_dependent (ASM a1)."
+    ]
+  },
+  "declarationDigest": "sha256:a3a2d1f6029a97aa43c37367a726b884f21ab09c05864d7f293b813c600ee66f",
+  "declarationName": "claim_2_writer_fails_closed_without_base_or_grounding",
+  "dependsOnClaims": [],
+  "id": "FCL-K3QC0S",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-2-writer-fail-closed",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 2: writer fails closed without base or grounding",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

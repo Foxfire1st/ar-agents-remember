@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The shared pure finite table, validator R27.4/R09 checks, writer owner-history grounding, and immutable pre-write re-authoring each close a distinct fabrication or multi-write gap; none alone delivers sound end-to-end dependent removal."
+  },
+  "guarantee": "Absent-subject history admission for deleted dependent documents is governed by one pure finite policy restricted to exact DPD- prefixes and RecordRow(disposition='retired', effect='retire'), shared across validator R27.4-record-kept and R09-history-rows, writer owner_history_problems, and writer immutable pre-write row re-authoring: non-DPD-* subjects and non-RecordRow rows are never exempted, base-backed active leaves never fabricate absent DPD-* IDs or author non-retired rows on them, closed historical leaves remain valid once backed by a grounded retirer, and multi-write follow-ups and retired-row revisions preserve valid retired DPD-* rows with recovered positive revision and ROW-* identity.",
+  "id": "FAM-G9WEBN",
+  "members": [
+    "INV-78GNBA",
+    "INV-E69002",
+    "INV-HW5ZB2",
+    "INV-PR8226",
+    "INV-XFKG0F"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fam-dpd-removal",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application/knowledge_writer",
+    "mcp/src/agents_remember/memory_quality/knowledge_validator",
+    "mcp/src/agents_remember/models/knowledge_files"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Dependent-removal absent-subject admission",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

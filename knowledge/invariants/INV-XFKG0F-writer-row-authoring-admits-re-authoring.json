@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans history_check.py and authoring_rows.py so curators can revise reason or items on an open retired DPD-* row without losing ROW-* identity or valid positive revision while refusing brand-new absent rows."
+  },
+  "applicability": "Every record-row subject resolution in application/knowledge_writer/authoring_rows.py and history_check.py for already-absent DPD-* dependents.",
+  "conditions": [
+    "Same-write removed dependents are admitted only for disposition='retired'.",
+    "An already-absent DPD-* subject is admitted only for disposition='retired' (effect='retire') when immutable pre-write state.files at state.history_target(owner) holds an open, owner-matched valid retired DPD- RecordRow and writer removal grounding holds.",
+    "Re-authoring recovers a positive integer RecordRow.revision (>= 1) and preserves the existing ROW-* ID."
+  ],
+  "exclusions": [
+    "Brand-new absent DPD-* rows not present in immutable pre-write open history and all non-retired dispositions on absent dependents, which remain refused."
+  ],
+  "id": "INV-XFKG0F",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Clean-copy tree e59b1f45802f62d53ea9809f3478964751a9ee11: test_writer_reauthor_and_multiwrite_lifecycle_unit and test_dpd_removal_multiwrite_mqc_coherence_closeout_kic_and_subsequent_leaf verified ROW-* ID & positive revision preservation plus live negative refusals."
+      ],
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R115@v1 §2.3",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Writer row authoring admits re-authoring an already-absent DPD- subject only for disposition 'retired' (effect 'retire') when the owner's immutable pre-write open history in state.files already holds a valid retired DPD- RecordRow and removal grounding holds, recovering its positive integer revision and preserving its existing ROW-* ID.",
+  "supersedes": [],
+  "title": "Writer immutable pre-write re-authoring for retired DPD-* rows",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

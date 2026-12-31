@@ -1,0 +1,205 @@
+{
+  "path": "mcp/tests/test_dpd_removal_policy.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:ead8ebdbf5a1b66e03837127defcc5262541639c85f69a2146a485678d9aa07a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_exact_dependent_prefix_and_retired_lookup_do_not_leak_non_dependents"
+        }
+      },
+      "facet": "Verifies exact 'DPD-' prefix matching and retired-dependent lookup reject non-dependent retired records.",
+      "id": "PRF-0XTC8A",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:01e687f1bd4b1d8aa0f3799fac643ae23b44f86fa64e577678907e290703e531",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_validator_absent_subject_policy_exhaustive_table_parity"
+        }
+      },
+      "facet": "Verifies all 128 boolean tuples of ValidatorAbsentSubjectObs match the finite policy truth table and PROOF.bend laws.",
+      "id": "PRF-5VEDGN",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:65909c4dcf10b82f29d5e4356c3eac7c969a9cc6a257cb704e9c7ca0dff75f7d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_owner_history_problems_grounding_and_negative_controls"
+        }
+      },
+      "facet": "Verifies all three writer grounding sources, fail-closed base=None behavior, and rejection of ungrounded or non-retired absent subjects.",
+      "id": "PRF-MJS8PZ",
+      "invariant": "INV-PR8226",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.2",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:9c6cdf80bb8ef53b0520393c3d7bb9c943edcbd6be9045e5cb73a2464c9fd9c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_writer_policy_exhaustive_table_parity_and_idempotence"
+        }
+      },
+      "facet": "Verifies all 512 boolean tuples of WriterRetiredSubjectObs match the writer pre-check and re-authoring truth tables.",
+      "id": "PRF-PMGCEH",
+      "invariant": "INV-E69002",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §1",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:16f21a46beeb92f96b21b3ae31dcb2340cfd51e45ae95e79bdc1926b74a711e8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_writer_reauthor_and_multiwrite_lifecycle_unit"
+        }
+      },
+      "facet": "Verifies immutable pre-write open retired row lookup, positive revision recovery, ROW-* ID preservation, and non-retired/brand-new refusals.",
+      "id": "PRF-TPQ7TM",
+      "invariant": "INV-XFKG0F",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.3",
+        "leaf": "261112-BUG-L115"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+        "content": "sha256:3c2ba9de910283b62f4f05e2f56c8823e54aa8173ecbd403493f84aa2f49190c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_validator_r09_routes_and_negative_controls"
+        }
+      },
+      "facet": "Exercises Case 1a/1b admission and negative controls across active leaves, closed historical leaves, and no-base integrity checks.",
+      "id": "PRF-YWWA33",
+      "invariant": "INV-HW5ZB2",
+      "origin": {
+        "handoffEntry": "BUG-R115@v1 §2.1",
+        "leaf": "261112-BUG-L115"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Exhaustive 128-case validator and 512-case writer finite-table parity tests verify every boolean input tuple of the pure DPD-* admission policy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:01e687f1bd4b1d8aa0f3799fac643ae23b44f86fa64e577678907e290703e531",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_validator_absent_subject_policy_exhaustive_table_parity"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:9c6cdf80bb8ef53b0520393c3d7bb9c943edcbd6be9045e5cb73a2464c9fd9c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_writer_policy_exhaustive_table_parity_and_idempotence"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Unit tests verify exact DPD- prefix filtering without non-dependent leakage, R09/R27.4 validator routes and negative controls, writer owner_history_problems grounding, and immutable pre-write re-authoring with revision and ROW-* ID preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:ead8ebdbf5a1b66e03837127defcc5262541639c85f69a2146a485678d9aa07a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_exact_dependent_prefix_and_retired_lookup_do_not_leak_non_dependents"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:3c2ba9de910283b62f4f05e2f56c8823e54aa8173ecbd403493f84aa2f49190c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_validator_r09_routes_and_negative_controls"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:65909c4dcf10b82f29d5e4356c3eac7c969a9cc6a257cb704e9c7ca0dff75f7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_owner_history_problems_grounding_and_negative_controls"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b2b800df25fbee88806c9118972e7fd90faddf89",
+            "content": "sha256:16f21a46beeb92f96b21b3ae31dcb2340cfd51e45ae95e79bdc1926b74a711e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_writer_reauthor_and_multiwrite_lifecycle_unit"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Registered in the unit-regression lane of test-evidence-lanes.toml.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:5d25699335d240c2b36a2f13571226bb4f829384304a1fddcf8faf9bd3e6350d",
+            "locator": {
+              "end": 177,
+              "kind": "line_range",
+              "start": 177
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

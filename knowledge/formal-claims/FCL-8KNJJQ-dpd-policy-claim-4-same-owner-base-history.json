@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-8FBKJX",
+    "ASM-EZHT23"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py",
+    "mcp/src/agents_remember/application/knowledge_writer/history_check.py",
+    "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that when hasBase=True and inBaseOwnRetiredHistory=True, a valid retired DPD- row with an open pre-write retired row and valid revision is admitted by both writer_owner_history_admitted and writer_reauthor_absent_subject_admitted.",
+    "targetId": "INV-PR8226",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Extraction of earlier frozen attempts and same-owner base history in history_check.py::_base_own_retired_dependent and non-mutation of pre-write state.files (ASM a1, a3)."
+    ]
+  },
+  "declarationDigest": "sha256:6e396ce5079c0a635d1476d7a9eabd7f508f11132c8fc23901e661231675c0b2",
+  "declarationName": "claim_4_same_owner_base_history_grounding",
+  "dependsOnClaims": [],
+  "id": "FCL-8KNJJQ",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-claim-4-same-owner-base-history",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-0APAHP",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "DPD policy Claim 4: same-owner base history grounds follow-up & re-author",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

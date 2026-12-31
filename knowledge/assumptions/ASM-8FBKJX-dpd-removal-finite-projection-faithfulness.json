@@ -1,0 +1,121 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:c25cf637267c734b7ab80d12c52b245989dfbf11932b462d3abf3c8060ef2521",
+      "reason": "Each boolean of ValidatorAbsentSubjectObs and WriterRetiredSubjectObs is computed from parsed history and base files by the named extractors; the 128/512 parity tables and the real-Git E2E suite exercise those extractors rather than stubs. Mapping obligation, not a formally modelled claim.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumption Adjudication",
+        "path": "role-reports/reviewer/26123115-0002-4000-8000-261112000115/261112-BUG-L115-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:c25cf637267c734b7ab80d12c52b245989dfbf11932b462d3abf3c8060ef2521",
+      "candidateRef": "code-tree:e59b1f45802f62d53ea9809f3478964751a9ee11",
+      "ref": {
+        "kind": "code",
+        "locator": "validator_absent_subject_admitted",
+        "path": "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py"
+      },
+      "role": "worker",
+      "summary": "The validator and writer extractors (unknown_subjects, checked_history_files, _base_record_ids_for, _base_holds_dependent_record, _base_own_retired_dependent, prewrite_retired_dependent_row, and parse_history_document) faithfully project memory-tree bytes into the finite boolean fields of ValidatorAbsentSubjectObs and WriterRetiredSubjectObs.",
+      "task": "261112-BUG-L115"
+    }
+  ],
+  "basis": "Verified by unit tests over real parsed KnowledgeTree and MemoryState instances in mcp/tests/test_dpd_removal_policy.py and end-to-end Git/worktree tests in mcp/tests/test_dpd_removal_end_to_end_integration.py; the Bend2 proof covers only the pure finite decision functions over those booleans.",
+  "id": "ASM-8FBKJX",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-78GNBA"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-E69002"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-HW5ZB2"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-PR8226"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-XFKG0F"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "6655584a4bcb4ae095d60216de26a2ddf8dd6189",
+        "content": "sha256:223e81940e01315f01070e05186bcdfd7289e0b7ca90a574d9af156151c155a0",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/models/knowledge_files/history_writer_checks.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "0be6f0e16bf6a884eaf8dbe8637943f03b82fb23",
+        "content": "sha256:c65ee1b305d8bf58f76aec67bff0fb44dd12fc7dade9ede47f1c43ebd5c1b543",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "content": "sha256:e84e212d896d51fb34949fa73e7d64a84fadb4d73fdadbe5fbd6fec512775fd7",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/history_check.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:db19a9363bec7ed15c69e10dd2bf38fbe5f9915f1cd72748172848410a45ca4c",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L115-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:a1-finite-projection-faithfulness",
+    "leaf": "261112-BUG-L115",
+    "task": "261112-BUG"
+  },
+  "proposition": "The validator and writer extractors (unknown_subjects, checked_history_files, _base_record_ids_for, _base_holds_dependent_record, _base_own_retired_dependent, prewrite_retired_dependent_row, and parse_history_document) faithfully project memory-tree bytes into the finite boolean fields of ValidatorAbsentSubjectObs and WriterRetiredSubjectObs.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
+  }
+}

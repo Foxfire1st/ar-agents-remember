@@ -9,7 +9,7 @@
   "applicability": "Every converted knowledge validator comparison against one or more memory bases, at every route that runs it.",
   "conditions": [
     "The comparison base holds the record ID.",
-    "A missing dependent ID is exempt only when the leaf's history holds a retired `record` row whose subject is that dependent."
+    "A missing exact DPD- dependent ID (is_dependent_id) is exempt only when candidate histories hold a valid RecordRow(disposition='retired', effect='retire') about that DPD- subject (is_dependent_retirement_row / retired_dependent_ids)."
   ],
   "exclusions": [
     "Retirement, which changes status, keeps the file and is not a deletion.",
@@ -27,27 +27,20 @@
     "leaf": "260928-MIK-L52",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Validator rule R27.4-record-kept: every record ID a comparison base holds exists in the candidate, except a dependent record whose document this task deleted, whose removal the leaf's retired `record` row about it answers; every other kind leaves use by status retired only.",
+  "statement": "Validator rule R27.4-record-kept: every record ID a comparison base holds exists in the candidate, except an exact DPD- dependent record whose document this task deleted and whose removal is answered by a valid retired RecordRow(disposition='retired', effect='retire') without leaking retired non-dependent records; every other kind leaves use by status retired only.",
   "supersedes": [],
+  "title": "R27.4-record-kept exact DPD- dependent-removal exemption",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L118",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-31T17:25:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L115",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
   }
 }

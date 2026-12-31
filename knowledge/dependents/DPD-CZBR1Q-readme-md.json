@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "README.md line 187 is updated cleanly to 3.8.3 matching mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py, record_landing.py C2 local_branch_ref qualification leaves all README claims intact, and pre-base lines 80-82 remain untouched and re-deferred under owner 261112-BUG onto the L3 candidate blob.",
-    "task": "261230-GIT-L3",
+    "statement": "README.md line 187 is updated cleanly from 3.8.3 to 3.8.4 matching mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py; pre-base lines 80-82 remain untouched and re-deferred under owner 261112-BUG onto the L115 candidate blob.",
+    "task": "261112-BUG-L115",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2026-12-30T11:11:12.623413Z",
-      "createdByLeaf": "261230-GIT-L3",
-      "fileBlob": "935e068a68300e008c797980f499b3d37424793a",
-      "id": "DFR-JACVC8",
+      "createdAt": "2026-12-31T16:25:08.908715Z",
+      "createdByLeaf": "261112-BUG-L115",
+      "fileBlob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+      "id": "DFR-1DKYF1",
       "owner": "261112-BUG",
       "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats.",
-      "reason": "261230-GIT-L3 (GIT-R03@v1) updated README.md only at line 187 (3.8.2 -> 3.8.3), leaving the pre-base lines 80-82 role-host passage untouched; re-deferred onto the L3 candidate blob with owner 261112-BUG unchanged."
+      "reason": "261112-BUG-L115 (BUG-R115@v1 §4) updated README.md only at line 187 (3.8.3 -> 3.8.4), leaving the pre-base lines 80-82 role-host passage untouched; re-deferred onto the L115 candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "README.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+      "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,14 +106,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T17:25:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
+    "leaf": "261112-BUG-L115",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "26123115-0003-4000-8000-261112000115",
+    "task": "261112-BUG"
   }
 }

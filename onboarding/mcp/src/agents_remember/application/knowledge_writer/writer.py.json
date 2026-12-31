@@ -670,12 +670,12 @@
         },
         {
           "anchor": {
-            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
             "content": "sha256:6e1aac86d53102826724fe3d56f62cee5d745e4177fb80b107c8c10f1d8c81e6",
             "locator": {
-              "end": 495,
+              "end": 500,
               "kind": "line_range",
-              "start": 475
+              "start": 480
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
