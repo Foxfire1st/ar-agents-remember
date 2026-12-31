@@ -7,6 +7,21 @@
     "task": "261230-GIT-L3",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/concepts.md",
+        "note": "Update the dashboard tab list in docs/concepts.md to include Settings in Leaf 3 (CFGUI-R03@v1)."
+      },
+      "createdAt": "2026-12-31T22:11:19.254327Z",
+      "createdByLeaf": "260715-CFGUI-L2",
+      "fileBlob": "f7ab013b0b312434a4913883d744702ffbb00cf8",
+      "id": "DFR-VYFX39",
+      "owner": "260715-CFGUI",
+      "passage": "docs/concepts.md lines 126-127 ('It has four tabs: Chats, Operations, Knowledge and File Viewer')",
+      "reason": "CFGUI-R02@v1 adds Settings as the 5th bottom tab; public documentation updates across the 7 docs are explicitly assigned to Leaf 3 (CFGUI-R03@v1), outside Leaf 2 scope."
+    }
+  ],
   "document": "docs/concepts.md",
   "id": "DPD-71WYH4",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 49,
+  "revision": 50,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -650,14 +665,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T12:11:08+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L3",
+    "leaf": "260715-CFGUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123003-f7b0-4000-8003-261230000003",
-    "task": "261230-GIT"
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

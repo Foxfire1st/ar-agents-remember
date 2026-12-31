@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans CatalogFeatureControl.tsx, RoleLaunchFeatures.tsx, LauncherDocumentFields.tsx, and RoleLauncher.tsx with mounted tests proving read-only launcher chips versus badged editable Settings controls."
+  },
+  "applicability": "Dashboard RoleLauncher and Settings surfaces rendering host-offered Paseo model features, plus RoleLauncher document-selector extraction.",
+  "conditions": [
+    "RoleLaunchFeatures passes allowPermissionBearing={false} and variant='launcher' to CatalogFeatureControl so permission-bearing features stay read-only settings-owned chips.",
+    "Settings passes allowPermissionBearing={true} and variant='settings' so permission-bearing features render editable controls with an explicit permission badge.",
+    "RoleLauncher composes extracted LauncherDocumentFields while keeping RoleLauncher.tsx under 1,100 lines with existing launcher DOM and hover contracts intact."
+  ],
+  "exclusions": [
+    "Server-side permission acceptance and launch refusal, which remain enforced by backend role-start and settings routes."
+  ],
+  "id": "INV-R0CWTB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "RoleLauncher.row.test.tsx (22/22 passed) + role-launcher/ (33/33 passed) + RoleChats.launcher.test.tsx (16/16 passed) + SettingsPanel.test.tsx (10/10 passed); wc -l RoleLauncher.tsx = 819"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §1.2",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Shared feature-control rendering enforces read-only permission-bearing chips in RoleLauncher (allowPermissionBearing=false) while allowing badged editable controls in Settings (allowPermissionBearing=true), and extracts document fields so RoleLauncher.tsx remains below 1,100 lines with all launcher tests green.",
+  "supersedes": [],
+  "title": "Shared feature control gates permission-bearing edits by surface",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

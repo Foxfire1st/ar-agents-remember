@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
         "content": "sha256:29b3ecae92e30f23935959857d5fb70e628f09d405a6e887e107df252e145f80",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-        "content": "sha256:63131e7c401e305491c686120e8997cbc39005dd32f73c8fab54837a14886e46",
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+        "content": "sha256:a6f7ae9fe8351d3244b847d5f44f29033208ef0df06b6554efdafcb9e021eff7",
         "locator": {
           "kind": "file"
         }
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
         "content": "sha256:3e95f2199d191216a63e27bcda9874e9c33ec94beb0b0da84399870306b2d4f9",
         "locator": {
           "kind": "symbol",
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
         "content": "sha256:bdbc03a89802c43a88439fe83ac8cd60eb6bc0972637a2d67fadc7af51fd71a3",
         "locator": {
           "kind": "symbol",
@@ -74,8 +74,26 @@
     },
     {
       "anchor": {
-        "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-        "content": "sha256:63131e7c401e305491c686120e8997cbc39005dd32f73c8fab54837a14886e46",
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+        "content": "sha256:d0d3f7f97094a4dbc8b9e4cf489c464fd8b8a60c6b867ff4897fe7d6f88a9024",
+        "locator": {
+          "kind": "symbol",
+          "name": "dashboardStore"
+        }
+      },
+      "id": "RLZ-YGNQNW",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Holds the monotonic settingsRevision counter and bumpSettingsRevision action for cross-tab cache invalidation.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+        "content": "sha256:a6f7ae9fe8351d3244b847d5f44f29033208ef0df06b6554efdafcb9e021eff7",
         "locator": {
           "kind": "file"
         }
@@ -131,7 +149,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:29b3ecae92e30f23935959857d5fb70e628f09d405a6e887e107df252e145f80",
             "locator": {
               "kind": "symbol",
@@ -147,12 +165,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:b9a5070c70b178bfe150885444bb94e4f1adcc2ad7855d0b3fc24343d8241ba6",
             "locator": {
-              "end": 266,
+              "end": 269,
               "kind": "line_range",
-              "start": 265
+              "start": 268
             }
           },
           "kind": "code"
@@ -164,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:bdbc03a89802c43a88439fe83ac8cd60eb6bc0972637a2d67fadc7af51fd71a3",
             "locator": {
               "kind": "symbol",
@@ -227,7 +245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:cced200f36c56e8c93fbe17acab52d082f0cf155115644acc4f21d0020efd118",
             "locator": {
               "kind": "symbol",
@@ -238,12 +256,12 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:53dd32decd9ed22d1b726bfcccda7d714314cb94874c8fd47c3b9e76c730fd16",
             "locator": {
-              "end": 338,
+              "end": 343,
               "kind": "line_range",
-              "start": 338
+              "start": 343
             }
           },
           "kind": "code"
@@ -251,52 +269,72 @@
       ]
     },
     "5": {
-      "note": "`pushEvent` keeps a bounded `EVENT_WINDOW` sliding window (oldest dropped); `reset` clears event/suppression state.",
+      "note": "`pushEvent` keeps a bounded `EVENT_WINDOW` sliding window (oldest dropped); `reset` clears event, suppression, and `settingsRevision` state.",
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:2f18f6e7b4d67baf5a8247a5f1b7ef458b6058c1f0ed8858151d5ad447397bbb",
             "locator": {
-              "end": 71,
-              "kind": "line_range",
-              "start": 71
+              "kind": "symbol",
+              "name": "EVENT_WINDOW"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:258ebfa6947f4585f5918546489553da2d78ae52efdbfd1bffd2adaf1bc209c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "emptyWorkspace"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:cfaa8c197ff248d56341c5e0bf820ac51ae5eb2ae7a67efbc825e67a3cf42274",
+            "locator": {
+              "kind": "symbol",
+              "name": "pushEvent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:cced200f36c56e8c93fbe17acab52d082f0cf155115644acc4f21d0020efd118",
+            "locator": {
+              "kind": "symbol",
+              "name": "reset"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:e23489ad9d339e2baa2d42dacc9ed8f0f188f181db472faab0a1afe4251bfb34",
             "locator": {
-              "end": 364,
+              "end": 369,
               "kind": "line_range",
-              "start": 352
+              "start": 357
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:ae5ff59699df0618b75b26c987e3744acc4f393fec19459e2afe9c42067e0d2b",
             "locator": {
-              "end": 392,
+              "end": 401,
               "kind": "line_range",
-              "start": 388
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:9e75a6091a7a3a3ae07b97946eb4c9096dff054d990f7eb7ee663613c694a3d0",
-            "locator": {
-              "end": 336,
-              "kind": "line_range",
-              "start": 316
+              "start": 397
             }
           },
           "kind": "code"

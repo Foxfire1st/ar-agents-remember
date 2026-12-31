@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "b1955115db1075c9b22fee15a088834006f7e57a",
+    "commit": "5fb71ef844a4c3d38fc24cc7e6d0662352a732e5",
     "role": "curator",
-    "statement": "The review-page and explainer guide's settings-related claims remain accurate: role harness/model selection still resolves through the same global-then-repo-local agentic settings merge, and `kernel/agentic_settings.py` still exposes the same read-and-merge entry point used by launch-time resolution. The change only added an in-memory validation seam (`validate_agentic_settings_layers`) plus a new `kernel.settings` policy package; no review, explainer, or role-launch behaviour described in this document was altered.",
-    "task": "260715-CFGUI-L1",
+    "statement": "Verified docs/guides/review-page-and-explainer.md after adding the 5th Settings tab in Cockpit.tsx: review page, explanation tabs, tray routing, and review-presenter settings guidance remain accurate.",
+    "task": "260715-CFGUI-L2",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 45,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -186,7 +186,7 @@
       "path": "dashboard/src/explainer/columnState.ts"
     },
     {
-      "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+      "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
       "kind": "file",
       "path": "dashboard/src/cockpit/Cockpit.tsx"
     },
@@ -350,17 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T14:58:20+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "curator-pipeline",
-    "leaf": "260715-CFGUI-L1",
-    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
-    "task": "260715-CFGUI",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

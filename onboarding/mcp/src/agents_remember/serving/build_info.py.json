@@ -388,12 +388,12 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:26561e37b82a0bfda157844f207916a08f8a2d9464e8294380ef66b1e6b58444",
             "locator": {
-              "end": 789,
+              "end": 810,
               "kind": "line_range",
-              "start": 789
+              "start": 810
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },

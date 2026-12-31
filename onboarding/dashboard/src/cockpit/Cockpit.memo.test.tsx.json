@@ -1,10 +1,28 @@
 {
   "path": "dashboard/src/cockpit/Cockpit.memo.test.tsx",
-  "proves": [],
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5708039bcaed2fb2e0f848d52c1176c7101ee80d",
+        "content": "sha256:083bbabba12c24c840b653a3938bfdab82e9550a607ecb4e9fbc72358179f4ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "persistent layers skip the setView reconcile (260721 tab-switch CPU) > keeps the visibility/aria contract and DOM identity across switches (keep-alive intact)"
+        }
+      },
+      "facet": "Proves SettingsPanel retains DOM identity and hide/show ARIA state across tab switches.",
+      "id": "PRF-XZTPRW",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "13": {
-      "note": "The keep-alive case observes the File Viewer layer identity instead of the Engine Room.",
+      "note": "The keep-alive case observes File Viewer, RoleChatsPane, and SettingsPanel DOM identity and visibility across tab switches.\n\nAnchor: `keeps the visibility/aria contract and DOM identity across switches (keep-alive intact)`",
       "targets": [
         {
           "anchor": {
@@ -21,12 +39,12 @@
         },
         {
           "anchor": {
-            "blob": "cd1bd114a1b40d2f90a6a932ce77f8777a6a2880",
-            "content": "sha256:8f0151adeb37bee098c493441214567de8444f180beb291b5db79362e39f49ff",
+            "blob": "5708039bcaed2fb2e0f848d52c1176c7101ee80d",
+            "content": "sha256:083bbabba12c24c840b653a3938bfdab82e9550a607ecb4e9fbc72358179f4ee",
             "locator": {
-              "end": 208,
+              "end": 238,
               "kind": "line_range",
-              "start": 172
+              "start": 187
             }
           },
           "kind": "test"
@@ -38,7 +56,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:306832e2054f2394fcd3196d50acce4eda3ce48b61027b6db3c6995d8bb91a1b",
             "locator": {
               "kind": "symbol",
@@ -51,12 +69,12 @@
       ]
     },
     "15": {
-      "note": "The mounted layers the render counts observe.",
+      "note": "The mounted persistent layers (including `SettingsPanel`) the render counts observe.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:60bc25696b100ddfbef71aa797ce37aced694af3c96337092f369c0042e28c6f",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:1364ebefc7567a21676a67bf8c1d7c77cb4f3d4f451f53d2bc8286f502dfe60c",
             "locator": {
               "kind": "symbol",
               "name": "MainLayers"
@@ -72,12 +90,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd1bd114a1b40d2f90a6a932ce77f8777a6a2880",
+            "blob": "5708039bcaed2fb2e0f848d52c1176c7101ee80d",
             "content": "sha256:99e41a35d9481745fe549e492926d24fd431e2b793af9be11de49a0e3593562c",
             "locator": {
-              "end": 243,
+              "end": 270,
               "kind": "line_range",
-              "start": 229
+              "start": 256
             }
           },
           "kind": "test"

@@ -1,0 +1,172 @@
+{
+  "path": "dashboard/src/panels/settings/useSettingsController.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+        "content": "sha256:919b694e11f4928f560f1c5232f0387910f78fb637e7a6ea5e83b58958c266a0",
+        "locator": {
+          "kind": "symbol",
+          "name": "useInitialSettingsLoader"
+        }
+      },
+      "id": "RLZ-CARN57",
+      "invariant": "INV-T3DSQY",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Depends only on referentially stable setters and loadCatalog, skips state updates after abort, and resets initializedRef on pre-settlement cleanup so StrictMode remounts and interrupted activations retry cleanly.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+        "content": "sha256:10e994695afda21cf08c670c9fc9fcdf698bb268a566310c1e202078bf8f925d",
+        "locator": {
+          "kind": "symbol",
+          "name": "invalidateDraftValidation"
+        }
+      },
+      "id": "RLZ-FC7B2N",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Increments draftMutationGenRef and validateSeqRef while clearing validating, validation, diffOpen, saveNotice, and errorNotice on every updateDraft, toggleRemoveExtraArgs, applyClears, and discardDraft mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+        "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+        "locator": {
+          "kind": "symbol",
+          "name": "useSettingsController"
+        }
+      },
+      "id": "RLZ-GS3SMD",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Calls forgetRememberedRoleDefaults() and bumpSettingsRevision() after successful saves, stabilizes setter identities across renders, and revalidates etag and hostOnline on window focus without discarding unsaved edits.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+        "content": "sha256:aa7f46f20964619ae5faad19305bc5d0097a035b147a84ea097aa4bc289bf10c",
+        "locator": {
+          "kind": "symbol",
+          "name": "useValidateAction"
+        }
+      },
+      "id": "RLZ-KTMC2K",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Tracks each validation request with validateSeqRef so discarded pre-edit replies neither write stale diffs nor leave validating stuck or clobber a newer overlapping request.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`invalidateDraftValidation` and `useValidateAction` invalidate open diffs and isolate in-flight validation responses across every draft mutation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:10e994695afda21cf08c670c9fc9fcdf698bb268a566310c1e202078bf8f925d",
+            "locator": {
+              "kind": "symbol",
+              "name": "invalidateDraftValidation"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:aa7f46f20964619ae5faad19305bc5d0097a035b147a84ea097aa4bc289bf10c",
+            "locator": {
+              "kind": "symbol",
+              "name": "useValidateAction"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`useSaveAction` sends memory-only `writeToken`, classifies `409`/`422`/`503` failures, and triggers `forgetRememberedRoleDefaults` plus `bumpSettingsRevision`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:4eb6689120f2c597b58988a4df8fe4f59fa0c64bcca1e4723c52fe8ab71d56b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "classifyApiSaveError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:1124a068bbeb41b84b29d60958e09f55646db41424af438f0843bdc22fd7923f",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSaveAction"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`useInitialSettingsLoader` and `useSettingsRevalidation` guard StrictMode/abort initial loading and focus `etag`/`hostOnline` revalidation without wiping dirty drafts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:462c1fa5a88d1f7fa76d3ebe0d29d886239a5a2dd4f7baed2dffa721c5b7cce7",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSettingsRevalidation"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:919b694e11f4928f560f1c5232f0387910f78fb637e7a6ea5e83b58958c266a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "useInitialSettingsLoader"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSettingsController"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -5,9 +5,9 @@
 
 ## Purpose
 
-This route contains reusable cockpit panels and focused reading and interaction surfaces. Its parent is the dashboard/src overview. The product bar offers Chats, Operations, Knowledge and File Viewer. Chats is the default; a Knowledge reader hash opens Knowledge. Operations, File Viewer, Knowledge and Chats have retained shell layers so switching destinations preserves their mounted state. Engine Room and other retained layouts are not additional product-bar destinations.
+This route contains reusable cockpit panels and focused reading and interaction surfaces. Its parent is the dashboard/src overview. The product bar offers Chats, Operations, Knowledge, File Viewer and Settings. Chats is the default; a Knowledge reader hash opens Knowledge. Operations, File Viewer, Knowledge, Chats and Settings have retained shell layers so switching destinations preserves their mounted state. Engine Room and other retained layouts are not additional product-bar destinations.
 
-No session-cockpit directory remains as a current owner. Full-page native Chats belongs to cockpit/RoleChats.tsx; lifecycle-list and detail-panel compose Operations navigation and task reading; engine-room owns enclosure/process visualization; file-viewer, changeset and notes-reader own their readers; sprint-graph owns the optional execution graph. ReviewSurface composes the review page through review/reading and review/tree, governed in detail by the [review route overview](review/overview.md). Knowledge-reader composition remains governed here.
+No session-cockpit directory remains as a current owner. Full-page native Chats belongs to cockpit/RoleChats.tsx; lifecycle-list and detail-panel compose Operations navigation and task reading; engine-room owns enclosure/process visualization; file-viewer, changeset and notes-reader own their readers; sprint-graph owns the optional execution graph; [`settings/`](settings/overview.md) owns the Settings tab shell and Agent Roles editor. ReviewSurface composes the review page through review/reading and review/tree, governed in detail by the [review route overview](review/overview.md). Knowledge-reader composition remains governed here.
 
 `review/canvas/` retains shared revision-frame session and evidence protocol: `canvasApi` types the session and evidence destination, sends session revocation and evidence messages, and carries a server refusal as its own error; `canvasModel` checks exact evidence destinations against the shown task and comparison; `canvasHooks` bounds forwarded-message preparation and in-flight admission; and `canvasDocument` watches frame entry, departure and challenge answers so the caller can revoke a departed document's channel. The earlier saved-first phase/start/`CanvasPanel` account, including Generate, Replace presenter and Resume controls, describes a superseded panel. The current explainer chat column belongs to `explainer/ExplainerColumn.tsx`, outside this panels directory; showing it reads state and starts no model turn. Native task-document chat lives under cockpit/document-chat/, outside this panels directory, and occupies the Operations right rail rather than another full-page Chats destination.
 
@@ -55,7 +55,7 @@ The meaning-state join never changes the selected subject, primary change badge,
 
 ### Shell and shared interaction surfaces
 
-The removed session-cockpit, hosted-session chooser/rail, context bar, terminal, composer, reliable submit/withdraw and keyboard/palette surfaces have no current panels owner. Native full-page Chats is RoleChatsPane. Operations and review share cockpit/document-chat in the same retained right rail; review binds its own canonical task reference, preloads while closed and names pending or missing task resolution. The shell’s TrayLayer accepts chat picks and dashboard highlights, with its separate Tray button beside the four view tabs. Native hosts retain unavailable, Retry, acceptance and delivery authority.
+The removed session-cockpit, hosted-session chooser/rail, context bar, terminal, composer, reliable submit/withdraw and keyboard/palette surfaces have no current panels owner. Native full-page Chats is RoleChatsPane. Operations and review share cockpit/document-chat in the same retained right rail; review binds its own canonical task reference, preloads while closed and names pending or missing task resolution. The shell’s TrayLayer accepts chat picks and dashboard highlights, with its separate Tray button beside the five view tabs. Native hosts retain unavailable, Retry, acceptance and delivery authority.
 
 ### Operations and operational diagnostics
 
@@ -175,6 +175,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 | Responsibility | File onboarding |
 | --- | --- |
+| Settings child route — the 5th Settings tab shell and Agent Roles editor | [overview](settings/overview.md) · [SettingsPanel.tsx](settings/SettingsPanel.tsx.md) · [useSettingsController.ts](settings/useSettingsController.ts.md) · [draftOps.ts](settings/draftOps.ts.md) · [model.ts](settings/model.ts.md) |
 | Review child route — the shared change-set model, tree and reading page | [overview](review/overview.md) · [changeSetOrder.ts](review/changeSetOrder.ts.md) · [ReviewTree.tsx](review/tree/ReviewTree.tsx.md) · [ReadingColumn.tsx](review/reading/ReadingColumn.tsx.md)  |
 | Review child route — the workspace and comparison-bound source navigation | [ReviewWorkspace.tsx](review/ReviewWorkspace.tsx.md) · [ChangeSetViewer.tsx](changeset/ChangeSetViewer.tsx.md) |
 | Review child route — the leaf's knowledge panel and its notice | [LeafKnowledgeChanges.tsx](review/LeafKnowledgeChanges.tsx.md) · [LeafKnowledgeNotice.test.tsx](review/LeafKnowledgeNotice.test.tsx.md) |
@@ -202,7 +203,7 @@ MIK-R174 and MIK-R175 changed two visible Operations contracts. The started band
 
 - The current persistent Chats layer mounts one RoleChatsPane; the former SessionsView selected-context wiring is historical, not a current mount. 
 
-- `CockpitShell` defaults `initialView="chats"`; `VIEWS` is the four-entry product bar. 
+- `CockpitShell` defaults `initialView="chats"`; `VIEWS` is the five-entry product bar (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`). 
 
 - **The entry threading the published generation into the viewer target.**
 
@@ -257,10 +258,6 @@ MIK-R174 and MIK-R175 changed two visible Operations contracts. The started band
 - The header count itself: the h2 is a bare `Tasks · {count}` with no tooltip saying what the count counts. [39]
 
 - The bar's request for the net's per-leaf attribution. [40]
-
-- The `Cockpit` view map contains the declared view map. [41]
-
-- Dashboard state authority is held by `DashboardState`, `dashboardStore`, and `applySnapshot`. [44]
 
 - The production application route is owned by `App`. [45]
 
@@ -371,11 +368,6 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 
 - Selected family and invariant centers join recorded steps to their own identities and preserve independent guarantee/statement/source/evidence content. [162]
 
-
-
-- Four product destinations, Chats default and retained Operations/File/Knowledge composition Family-center order shares the outline ranking while retaining the semantic revision roster. [164]
-
-
 - The task-page grant switch keys on native planned stage and the document subTask kind; other granted states show bare words. This does not move grant authority into the browser. [193]
 
 - Whitespace-only classification preserves ordered non-whitespace tokens; rewrite ratio is strict, and bounded list alignment is a separate no-guessed-pairs mechanism. [177]
@@ -485,8 +477,6 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 
 - The persistent Chats layer mounts one RoleChatsPane; no SessionsView selected-context wiring is mounted. Anchor: `RoleChatsPane` [43]
 
-- `CockpitShell` defaults `initialView="chats"`; `VIEWS` is the four-entry product bar. [47]
-
 - ReviewSurface owns page markers around ReviewGrid and ReadingColumn; ReviewWorkspace supplies selected semantic content. [8]
 
 
@@ -530,3 +520,8 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 - KnowledgeTree passes the optional standing text to ExplorerTree as row detail. [238]
 - ExplorerTree renders the detail as a wrapping second line. [239]
 - The family detail lists its members through RecordLink. [240]
+
+- The `Cockpit` five-entry view map (`VIEWS`) contains the declared product bar (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`). [41]
+- Dashboard state authority is held by `DashboardState`, `dashboardStore`, and `applySnapshot`. [44]
+- `CockpitShell` defaults `initialView="chats"`; `VIEWS` is the five-entry product bar. [47]
+- Five product destinations (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`), Chats default and retained Operations/File/Knowledge/Settings composition; family-center order shares the outline ranking while retaining the semantic revision roster. [164]

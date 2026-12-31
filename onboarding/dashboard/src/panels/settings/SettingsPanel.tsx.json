@@ -1,0 +1,92 @@
+{
+  "path": "dashboard/src/panels/settings/SettingsPanel.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+        "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel"
+        }
+      },
+      "id": "RLZ-GDYM2B",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Exports SettingsPanel wrapped in React.memo with stable active prop and collapsible left rail controlled by SidebarToggle.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SettingsPanel` exports a memoized Settings shell with `useSidebar('settings', 'left')`, read-only lock gating, and responsive grid collapse.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "content": "sha256:c726275ac009b8efb5a2c03bc251417314019e43fd012a8bb05b533d63a978c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsPanelImpl"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsPanel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "content": "sha256:8838dc3354b73491b3c50cb2111fb893948fd04d6ca6dd12fc25c88638aa94d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "isEditorReadOnly"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`SettingsSectionRail` renders the collapsible section and 11-role navigation rail with accessible hide-in-place attributes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "content": "sha256:bef7be2daeacc2743616d8526595158d5430e6fd26b1a4a1d16cc000dca4a6c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsSectionRail"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "content": "sha256:f0fca6bfe2859283191154e594ec59bff28164b5297eeebe4656a2792c61002d",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 22
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

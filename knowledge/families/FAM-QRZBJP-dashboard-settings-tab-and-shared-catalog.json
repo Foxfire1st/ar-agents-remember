@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The shared catalog seam, permission-gated feature control, keep-alive Settings tab, safety chrome, Agent Roles editor, and cross-tab RoleChatsPane invalidation jointly deliver safe live user-settings editing without reload or launcher permission regression, which no individual member guarantees alone."
+  },
+  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing badged switches/selects in Settings), enforces memory-only write tokens, host-offline read-only locks, conflict/restore banners, StrictMode-safe initialization, post-edit diff invalidation, and role-specific minimal patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
+  "id": "FAM-QRZBJP",
+  "members": [
+    "INV-DZ9G2K",
+    "INV-R0CWTB",
+    "INV-ZMPH44",
+    "INV-4ABXBW",
+    "INV-8ZSQEE",
+    "INV-N9W56A",
+    "INV-T3DSQY",
+    "INV-TRYSZ3"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "fam-settings-tab",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "routes": [
+    "dashboard/src/data",
+    "dashboard/src/grammar",
+    "dashboard/src/cockpit",
+    "dashboard/src/panels/settings"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Dashboard Settings tab, shared Paseo catalog, and cross-tab invalidation",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "path": "dashboard/src/panels/settings/draftOps.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+        "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+        "locator": {
+          "kind": "symbol",
+          "name": "buildSettingsOperations"
+        }
+      },
+      "id": "RLZ-099WC8",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Diffs baseline and draft into minimal non-overlapping set/remove path operations without emitting null, keeping single-key serviceTier sync and gating off-Claude extraArgs removal on explicit confirmation.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`buildSettingsOperations` emits minimal sorted `set`/`remove` path operations without nulls, synchronizing `serviceTier` and gating `afterTries` and `extraArgs` removals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "content": "sha256:07dd086332222181ed9308e59ba8a2ae712b47e5fb26a5d3010dfadefff7680c",
+            "locator": {
+              "kind": "symbol",
+              "name": "pushServiceTierDiff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "content": "sha256:c179a50101e4a472b8d088b6d718ae0f35b8b1b893a569385302c8974459486c",
+            "locator": {
+              "kind": "symbol",
+              "name": "pushStepUpDiff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+            "locator": {
+              "kind": "symbol",
+              "name": "buildSettingsOperations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`applyDependentClears` clones the draft and clears reported dependent role/stepUp fields by dotted path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "content": "sha256:e2edb2055e5b6e8f730742727c613bcfa04ad51b9a4a347ad680a8d8a512d906",
+            "locator": {
+              "kind": "symbol",
+              "name": "applyDependentClears"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

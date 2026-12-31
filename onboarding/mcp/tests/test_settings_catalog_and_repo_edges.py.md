@@ -24,4 +24,6 @@ Changing `orchestration.roles.worker.model` from `gpt-5` to `gpt-5-mini` changes
 - The settings service evaluates the patched document, catalog outcome and deferred conflicts, and refuses an invalid candidate save with 422 before any write. [6]
 - Repository override provenance carries the source path and the parse error when the repository layer cannot be read. [7]
 - The selected-model catalog response derives `hostOnline`, origin and error from the per-part discovery sources. [8]
+
 - The `unit-regression` lane selects this module. [9]
+

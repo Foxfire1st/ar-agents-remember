@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:576e9d51377d25993beaa73cbb22b6e1d2f4ecfb3d7c8cf27eed15a770948fe6",
         "locator": {
-          "end": 799,
+          "end": 449,
           "kind": "line_range",
-          "start": 798
+          "start": 448
         }
       },
       "id": "RLZ-0T0KXT",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -58,12 +58,12 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:0fadfa1f4862c3c75262c2d832e79106e2fcae83c1923d4039c2935a795d51a7",
         "locator": {
-          "end": 1092,
+          "end": 742,
           "kind": "line_range",
-          "start": 1078
+          "start": 728
         }
       },
       "id": "RLZ-9FTBAR",
@@ -77,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:ae01e6a809cd47819b696aee450d63c9dec59f9e0be5b9c54b718c11e5fdabdb",
         "locator": {
           "kind": "symbol",
@@ -95,12 +95,12 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:2a3f8dafa958e0c35195fcdd23084e38dd88769b7888451af258b78fefadf2a0",
         "locator": {
-          "end": 750,
+          "end": 400,
           "kind": "line_range",
-          "start": 737
+          "start": 387
         }
       },
       "id": "RLZ-DJZJ2C",
@@ -114,7 +114,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:68c3f34dd74ab7d0a11d05f1b89239b7681f897ef42e1372e9a347ef35cbea6a",
         "locator": {
           "kind": "symbol",
@@ -132,7 +132,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:5d931fe05e0a2cc02ebbe1627537037e6b9b47d453f375cb2b921d49e21e1231",
         "locator": {
           "kind": "symbol",
@@ -150,12 +150,12 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:74a4a0bf6399224b7bd7195c7c8a3e0eb5bab58f0faf288f23d851395bf5f88b",
         "locator": {
-          "end": 549,
+          "end": 199,
           "kind": "line_range",
-          "start": 547
+          "start": 197
         }
       },
       "id": "RLZ-GVWM81",
@@ -169,7 +169,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -187,7 +187,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -205,7 +205,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -223,12 +223,12 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:b652497b658e2e5b6a7c137383d8dbd44822b021279f45ae00f17d317a212f0c",
         "locator": {
-          "end": 688,
+          "end": 338,
           "kind": "line_range",
-          "start": 566
+          "start": 216
         }
       },
       "id": "RLZ-N85X2R",
@@ -242,8 +242,8 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-        "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+        "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
         "locator": {
           "kind": "file"
         }
@@ -259,7 +259,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -277,12 +277,12 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:6ff4b1e8763d145b58f88224447bc08cc712c6f0a2e654590120744a2a94b9cc",
         "locator": {
-          "end": 1041,
+          "end": 691,
           "kind": "line_range",
-          "start": 954
+          "start": 604
         }
       },
       "id": "RLZ-TNTSC0",
@@ -296,7 +296,7 @@
     },
     {
       "anchor": {
-        "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
         "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
         "locator": {
           "kind": "symbol",
@@ -311,16 +311,34 @@
       },
       "rationale": "Producer: this renderer owns the selected-value hovers repaired here (SHA-256 df6d027e0799297fce1b09ab6e07f3ad9568deea1c66c9f6a977d240643c7220 in the passed freeze).",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+        "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleLauncher"
+        }
+      },
+      "id": "RLZ-WJVFV2",
+      "invariant": "INV-R0CWTB",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Composes LauncherDocumentFields and RoleLaunchFeatures under 1,100 lines (819 lines) while preserving every existing RoleLauncher behavior and source-contract assertion.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "The final Start guard joins backend startability, preparation and bound-seat occupancy.",
+      "note": "The final Start guard joins backend startability, preparation and bound-seat occupancy.\n\nAnchor: `boundCanStart`; `RoleLauncher`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -366,12 +384,23 @@
       ]
     },
     "2": {
-      "note": "Reference fields follow the role and whether the row is bound to a document.",
+      "note": "Reference fields follow the role and whether the row is bound to a document through extracted `LauncherDocumentFields`.\n\nAnchor: `LauncherDocumentFields`; `RoleLauncher`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+            "content": "sha256:5f9c66bc2413c645c1f19fa31cbecb25028371e781e206cac2cc3bf468acc14a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -381,12 +410,12 @@
       ]
     },
     "3": {
-      "note": "The Start label carries preparation progress. The action bar shows failure and step-up status separately, and the step-up chip uses the receipt’s observed mode when present.",
+      "note": "The Start label carries preparation progress. The action bar shows failure and step-up status separately, and the step-up chip uses the receipt’s observed mode when present.\n\nAnchor: `RoleLauncher`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -413,12 +442,12 @@
       ]
     },
     "6": {
-      "note": "The visual grid keeps whole-control wrapping.",
+      "note": "The visual grid keeps whole-control wrapping.\n\nAnchor: `roleLauncherGrid`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -428,12 +457,23 @@
       ]
     },
     "7": {
-      "note": "The complete selected document label and identity survive truncation in hover; an empty or unmatched document selector instead names only its purpose.",
+      "note": "The complete selected document label and identity survive truncation in hover; an empty or unmatched document selector instead names only its purpose.\n\nAnchor: `docSelectTitle`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+            "content": "sha256:5f9c66bc2413c645c1f19fa31cbecb25028371e781e206cac2cc3bf468acc14a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -443,12 +483,12 @@
       ]
     },
     "8": {
-      "note": "The override row carries the shown model’s feature controls beside mode and shared failure presentation.",
+      "note": "The override row carries the shown model’s feature controls beside mode and shared failure presentation.\n\nAnchor: `RoleLauncher`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }
@@ -458,12 +498,12 @@
       ]
     },
     "9": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: `RoleLauncher`",
       "targets": [
         {
           "anchor": {
-            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
-            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
             "locator": {
               "kind": "file"
             }

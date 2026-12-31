@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans Cockpit.tsx, SidebarToggle.tsx, and SettingsPanel.tsx with Cockpit, memo, and SettingsPanel tests proving five-tab ordering, React.memo isolation, and lazy activation."
+  },
+  "applicability": "Dashboard Cockpit bottom ModeBar, ViewLayer keep-alive mounting, SidebarPage persistence, and SettingsPanel initial activation.",
+  "conditions": [
+    "VIEWS lists Chats, Operations, Knowledge, File Viewer, and Settings in that order, with Chats opening by default and Tray kept outside ModeBar.",
+    "SettingsPanel is exported wrapped in React.memo, mounted in a full-bleed keep-alive ViewLayer, and fetches state/catalog only on first active===true.",
+    "SidebarPage includes 'settings' so the Settings left rail persists under cockpit.sidebar.settings.left."
+  ],
+  "exclusions": [
+    "Injected non-bar views (Engine Room, Memory, Topology, Hangar), which remain unmounted at ordinary load."
+  ],
+  "id": "INV-ZMPH44",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Cockpit.test.tsx (31/31) + Cockpit.memo.test.tsx (4/4) + sidebarToggle.pages.test.tsx (11/11) + trayShell.test.tsx (4/4) + SettingsPanel.test.tsx lazy-load & AbortSignal-honoring plain/StrictMode tests"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §2.1",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Settings is mounted as the 5th full-bleed bottom tab in ModeBar using a keep-alive React.memo ViewLayer that lazy-loads only on first activation, preserves Chats first and Tray outside ModeBar, and uses the shared SidebarToggle page key.",
+  "supersedes": [],
+  "title": "Settings mounts as a fifth keep-alive React.memo tab with lazy load",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

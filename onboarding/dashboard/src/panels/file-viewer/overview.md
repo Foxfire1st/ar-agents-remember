@@ -36,7 +36,7 @@ FileViewer's shared `files` left-sidebar state remembers Explorer visibility ind
 
 The File Viewer reads through the existing files API and owns its component state rather than mutating the dashboard store. Its code editor sets both read-only and non-editable extensions. Panda CSS styles the view, and React Aria supplies selector behaviour. The empty-state video is gated by the effects setting and reduced-motion preference. The base card contains this unresolved observation: “The inherited GSAP/Motion-only, no-CSS-animation intent is not withdrawn here; the reused DualPane currently has a CSS background transition, a source discrepancy rather than proof that the policy was retired.” Its governing authority has not been established; the Manager has referred the question to the Architect outside BUG-R05@v1.
 
-The shell hides the mounted File Viewer on other tabs and hides the rails for this full-bleed view, as it does for Engine Room, Topology and Chats. The repository-catalog effect waits for the first active showing. A completed success or failure settles that attempt for the component lifetime, so later visibility changes do not reread the catalog. Concurrent catalog reads share an in-flight promise, including during development effect replay; the shared slot clears on settlement.
+The shell hides the mounted File Viewer on other tabs and hides the rails for this full-bleed view, as it does for Engine Room, Topology, Knowledge, Chats and Settings. The repository-catalog effect waits for the first active showing. A completed success or failure settles that attempt for the component lifetime, so later visibility changes do not reread the catalog. Concurrent catalog reads share an in-flight promise, including during development effect replay; the shared slot clears on settlement.
 
 Marks use the pane's own file-line numbering; the caller chooses each mark's line and side. An empty marks list supplies no marks gutter. Once editors are drawn, the marks gutter is exposed to assistive technology while the other gutter columns remain hidden, and an unchanged collapsed run containing a mark is expanded, including its counterpart in a side-by-side diff. A returned-to mark is scrolled into view and its button focused when drawn. The subsequent hold uses passive pointer, key and wheel listeners and ends on those reader actions, focus moved elsewhere, pane teardown or the 45-frame cap. At widths up to `40rem`, gutter sizing uses the marks' compact text, or their labels when compact text is absent.
 
@@ -74,10 +74,6 @@ The File Viewer history keeps opened entries, Rendered/Source choices and scroll
 
 - The same-origin client wrapping that API. [7]
 
-- The shell registers and keeps the file view mounted. [8]
-
-
-
 - The markdown renderer the sidecar pane reuses. Anchor: `Markdown` [9]
 
 
@@ -102,3 +98,5 @@ The File Viewer history keeps opened entries, Rendered/Source choices and scroll
 
 
 - The bounded, passive hold released by the reader's pointer, key or wheel. [2]
+
+- The shell registers and keeps the file view mounted. [8]

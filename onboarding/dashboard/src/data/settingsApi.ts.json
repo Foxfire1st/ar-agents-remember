@@ -1,0 +1,135 @@
+{
+  "path": "dashboard/src/data/settingsApi.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+        "content": "sha256:8999e1886e9c5e7fc28afabcd2c9e9e1a724abf0afd38b2803119bc48393ad11",
+        "locator": {
+          "kind": "symbol",
+          "name": "saveSettingsPatch"
+        }
+      },
+      "id": "RLZ-VXARCE",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Sends typed path operations with Content-Type application/json and memory-supplied X-AR-Settings-Token header to POST /api/settings/user and surfaces structured SettingsApiError payloads.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Typed settings state, provenance, patch operation, validate, save, and catalog wire contracts live in one client module.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:1028c14114444c452d1cab79d7e68d39c202f45d1670ecb4749afbdacdb29993",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsStateResponse"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:3a2e7584edf44fbf2b6331a6142acb1940fe4971f04ec9621663411be278bd87",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsPatchOperation"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:03bd74e40a388a2bc6cd22ab070b59a052df701a38430c9cc67686e4791f9a87",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsValidateResponse"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:57a4fc154d8519732fbaa114ab1d2328326f15be12b65a62f231e84e100b1ed6",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsSaveResponse"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "HTTP helpers use `cache: 'no-store'`, throw structured `SettingsApiError`, and attach `X-AR-Settings-Token` only on save calls.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:ecf5c994ccf5a5a3b1fbf2ca501b636c22f6a42241a86587383f3cb8e5829ce0",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsApiError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:77112e713c65906f6f61635d2a22e460c2d70c8ff089f2800b17f02e50541166",
+            "locator": {
+              "kind": "symbol",
+              "name": "fetchSettingsState"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:3a6c79af530e453a2d359190f41dc9619e5e2f9fc2d20d76fff32c8ffd1515f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "fetchSettingsCatalog"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:30ba81b29329fd70cfe0c96917f8f85e18cd738d1468766f68d8b3a8fa234775",
+            "locator": {
+              "kind": "symbol",
+              "name": "validateSettingsPatch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "content": "sha256:8999e1886e9c5e7fc28afabcd2c9e9e1a724abf0afd38b2803119bc48393ad11",
+            "locator": {
+              "kind": "symbol",
+              "name": "saveSettingsPatch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -24,32 +24,13 @@ RoleDefaults has optional configured stepUp model/harness; RoleScopedExecution h
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
 
 
-Declares `CURATOR_PIPELINE_AGENT_ID` (`'curator-pipeline'`) and `GUIDED_PIPELINE_EXECUTION_KIND` (`'guided-curation-pipeline'`), extends `RoleScopedExecution` with `executionKind`, `pipelineProfile`, `stopReason`, `intakeMode`, and `repairRound`, extends model options with `available`/`unavailableReason` and role defaults with `refusal`/`settingsPath` plus `catalogDiscovery.warning`, and enforces exact case-sensitive profile ID matching in `matchesModelChoice` for `curator-pipeline`.
+Imports and re-exports the shared dynamic Paseo catalog types (`CatalogDiscoveryState`, `RoleAgentChoice`, `RoleModelChoice`, `RoleEffortChoice`, `RoleModeChoice`, `RoleFeatureChoice`, `SavedRoleCatalog`), `CURATOR_PIPELINE_AGENT_ID`, `matchesChoice`, `matchesModelChoice`, `unknownModels`, `unknownServiceTiers`, and `unavailableModelReason` from [`dashboard/src/data/paseoCatalog.ts`](../data/paseoCatalog.ts.md), and declares `GUIDED_PIPELINE_EXECUTION_KIND` (`'guided-curation-pipeline'`), extending `RoleScopedExecution` with `executionKind`, `pipelineProfile`, `stopReason`, `intakeMode`, and `repairRound` and role defaults with `refusal`/`settingsPath` plus `catalogDiscovery.warning`.
 
 ## Evidence
 
-
-
 The current source and test assertions below establish the documented ownership; test citations do not claim a rerun in this pass.
 
-
-
-- Current source owner or exact assertion described above. [1]
-
-
-
-
-- Launch validation uses host agent, model, effort and tier catalog data. It leaves mode applicability to the host. [2]
-
 - Override construction retains a named mode and removes an empty override that restates the role. [12]
-
-
-
-
-- Service-tier validation matches known host offers without a fast alias; unknown models or tiers leave the configured tier unchecked. [3]
-
-
-
 
 ## MIK-R95 Bound Selection Helpers
 
@@ -59,42 +40,19 @@ The current source and test assertions below establish the documented ownership;
 
 usesRequestReceipts separates per-request execution cardinality from isTasklessRole altitude. Investigator uses exact request identity at Projects and selected sprint/master scopes. Task-bound storage includes canonical selection scope; the earlier Projects system-specialist storage key remains unchanged for original saved retries. Restoring a selected UUID does not choose a newer sibling or manufacture a new request.
 
-
-
-
-
-
-- The launcher model keys selected Investigator executions by request and preserves the original Projects storage slot. [4]
-
-
-
-- File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [5]
-
-
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [6]
-
-
-
-
-
 
 - The backend checks the explicit reason and the configured failed-review threshold. A step-up reads mode from its own settings row, falls back to spawnHarness when stepping up from curator-pipeline without inheriting pipeline fields, and otherwise follows the same-harness and model inheritance rule. [8]
 
-
-
-
-
-- Saved taskless UUID/pending plus trimmed reason/override restoration keeps the legacy Investigator storage slot. [9]
-
-
-
 - The same start-only reason enters saved retry payload and POST body. [10]
 
-
-- The launcher model carries the requested step-up reason, an explicit mode override, and optional receipt choice metadata with a distinct observed-mode field. [11]
-
-
-
-
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [7]
+
+- Re-exports shared Paseo catalog types/matchers from `paseoCatalog.ts` and owns launcher role/document/scope helpers. [1]
+- Launch validation uses host agent, model, effort and tier catalog data. It leaves mode applicability to the host. [2]
+- Service-tier validation matches known host offers without a fast alias; unknown models or tiers leave the configured tier unchecked. [3]
+- The launcher model keys selected Investigator executions by request and preserves the original Projects storage slot. [4]
+- File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [5]
+- Saved taskless UUID/pending plus trimmed reason/override restoration keeps the legacy Investigator storage slot. [9]
+- The launcher model carries the requested step-up reason, an explicit mode override, and optional receipt choice metadata with a distinct observed-mode field. [11]
 

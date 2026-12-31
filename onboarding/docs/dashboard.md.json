@@ -118,12 +118,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-            "content": "sha256:31e1ff14d04084f54bad5ce0ccbe54b38baf4b987a7ab48903488981851f6295",
+            "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+            "content": "sha256:f508048a41ab04fb5f34dc0af0b9e772f574621236db80061fbfc8f7ce5c168b",
             "locator": {
-              "end": 173,
-              "kind": "line_range",
-              "start": 118
+              "kind": "symbol",
+              "name": "useShownModelOptions"
             },
             "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
           },
@@ -131,12 +130,24 @@
         },
         {
           "anchor": {
-            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
-            "content": "sha256:a6d210598c8fa19164f4da857ace115d3f4892461ad7a05948752174798977f3",
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:19c7ac0ffdd9c411884cc08c44e2b521c2f530cba4938f63ab6d7c799f1c6664",
             "locator": {
-              "end": 152,
+              "kind": "symbol",
+              "name": "useRoleChatsPresentation"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:3483d99975948340e2f3d4645d8de1fe8fb5931ec91b6726edb7983192a9aec0",
+            "locator": {
+              "end": 245,
               "kind": "line_range",
-              "start": 134
+              "start": 183
             },
             "path": "dashboard/src/cockpit/RoleChatsView.tsx"
           },

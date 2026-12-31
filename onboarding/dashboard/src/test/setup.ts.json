@@ -120,12 +120,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:cbbe653b315395ef2da54e42b201a5f5f2958d15816226993642c93b9a294f67",
             "locator": {
-              "end": 397,
+              "end": 398,
               "kind": "line_range",
-              "start": 336
+              "start": 337
             },
             "path": "dashboard/src/cockpit/Cockpit.test.tsx"
           },

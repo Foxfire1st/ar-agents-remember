@@ -7,8 +7,8 @@
   },
   "applicability": "The dashboard role launcher’s shown-model option lookup.",
   "conditions": [
-    "The metadata generation is current and the pane has a provider and model selection.",
-    "A held answer for the pair is reused through selection and post-Start metadata rereads until Refresh."
+    "The metadata generation and settingsRevision are current and the pane has a provider and model selection.",
+    "A held answer for the pair is reused through selection and post-Start metadata rereads until Refresh or a Settings save."
   ],
   "exclusions": [
     "Start itself can check its resolved model and validate supplied features during creation."
@@ -25,27 +25,20 @@
     "leaf": "261112-BUG-L19",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The panel lists the catalogue and requests options for only its current provider and model, keeping each answer until Refresh.",
+  "statement": "The panel lists the catalogue and requests options for only its current provider and model, keeping each answer until Refresh or a Settings save.",
   "supersedes": [],
+  "title": "Shown-model options cache holds each pair until Refresh or Settings save",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L19",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

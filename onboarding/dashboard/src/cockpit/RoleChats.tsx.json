@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
         "locator": {
           "kind": "symbol",
           "name": "RoleChatsPane"
@@ -21,12 +21,12 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
         "locator": {
-          "end": 142,
+          "end": 145,
           "kind": "line_range",
-          "start": 48
+          "start": 49
         }
       },
       "id": "RLZ-6WEANN",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
         "locator": {
           "kind": "symbol",
           "name": "RoleChatsPane"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
         "locator": {
           "kind": "symbol",
           "name": "RoleChatsPane"
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
         "locator": {
           "kind": "symbol",
           "name": "RoleChatsPane"
@@ -94,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:cd4f2a69be15d9494449810b5d2d7991eb4bf34194dc7b8543c64ce8758c2118",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:9f19f466a20870d44762e88bece3d6e226c5858b76ea5e4adebdd17da6f97586",
         "locator": {
           "kind": "file"
         }
@@ -111,12 +111,30 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
         "locator": {
-          "end": 142,
+          "kind": "symbol",
+          "name": "RoleChatsPane"
+        }
+      },
+      "id": "RLZ-PTQ5QF",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Reads dashboardStore settingsRevision and wires it into the options loader and RoleChatsView model-options cache.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
+        "locator": {
+          "end": 145,
           "kind": "line_range",
-          "start": 48
+          "start": 49
         }
       },
       "id": "RLZ-XXYE2Y",
@@ -130,12 +148,12 @@
     },
     {
       "anchor": {
-        "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-        "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+        "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+        "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
         "locator": {
-          "end": 142,
+          "end": 145,
           "kind": "line_range",
-          "start": 48
+          "start": 49
         }
       },
       "id": "RLZ-YGH2ER",
@@ -150,16 +168,15 @@
   ],
   "references": {
     "1": {
-      "note": "The pane binds task scope, options metadata and actions to the launcher and preserves its frame and report owner.",
+      "note": "The pane binds task scope, options metadata, `settingsRevision` invalidation, and actions to the launcher and preserves its frame and report owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
-            "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
             "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 48
+              "kind": "symbol",
+              "name": "RoleChatsPane"
             }
           },
           "kind": "code"
@@ -205,12 +222,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:9cc625bbffb74f914b8257dd4a266dd55c8cc98753b43fd6df8fc6c924e224b5",
             "locator": {
-              "end": 726,
+              "end": 727,
               "kind": "line_range",
-              "start": 700
+              "start": 701
             },
             "path": "dashboard/src/cockpit/Cockpit.test.tsx"
           },
@@ -223,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
             "content": "sha256:d2dafae6234971018bb4d7ac2cefb8c271f5e7fe1ddefc2c3dd7bc160cb08d96",
             "locator": {
               "kind": "symbol",

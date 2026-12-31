@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents React StrictMode double-mount or pre-settlement abort from permanently stranding the Settings tab in an unloaded state; guarded by an AbortSignal-honoring plain and StrictMode test."
+  },
+  "applicability": "Initial Settings state and catalog loading inside useInitialSettingsLoader.",
+  "conditions": [
+    "State setters stay referentially stable across renders so loadInitial does not re-trigger and self-abort.",
+    "Pre-settlement effect cleanup aborts the in-flight request and resets initializedRef so React StrictMode remounts or re-activations retry cleanly."
+  ],
+  "exclusions": [
+    "Manual Reload or window-focus revalidation after initial load has settled."
+  ],
+  "id": "INV-T3DSQY",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "SettingsPanel.test.tsx::completes initial state and catalog load under an AbortSignal-honoring fetch in plain and StrictMode renders (PASS)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02-F1",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Settings lazy initial state and catalog loading stabilizes state-setter identities and resets its initialized guard if aborted before completion so AbortSignal-honoring fetches complete cleanly under both plain and React StrictMode renders.",
+  "supersedes": [],
+  "title": "Settings lazy initial load survives StrictMode and pre-settlement abort",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

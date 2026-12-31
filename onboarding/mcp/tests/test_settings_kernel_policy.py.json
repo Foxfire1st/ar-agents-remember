@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation.\n\nAnchor: `unit-regression`",
+      "note": "The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation.",
       "targets": [
         {
           "anchor": {
-            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
-            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
             "locator": {
               "kind": "file"
             },
@@ -159,8 +159,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
-            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
             "locator": {
               "kind": "file"
             },

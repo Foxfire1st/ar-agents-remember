@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "b1955115db1075c9b22fee15a088834006f7e57a",
+    "commit": "5fb71ef844a4c3d38fc24cc7e6d0662352a732e5",
     "role": "curator",
-    "statement": "docs/reference/harnesses.md still stands on the harness-id surfaces it cites: kernel harness registry, agentic settings layer loading, user-settings location, role-launch defaults/catalog/step-up resolution, and the dashboard role-launcher views. The changed blob of mcp/src/agents_remember/kernel/agentic_settings.py only refactors layer loading into the new exported validate_agentic_settings_layers(user_data, user_source, repo_data=..., repo_source=..., emit_alias_warnings=...) seam while load_agentic_settings keeps its documented read-and-merge behaviour, so every cited harness-id claim remains accurate; the new pure settings policy module additionally constrains which harness ids may be edited through the settings page (curator-pipeline admitted only on the curator role harness and never inside stepUp or orchestration.harnesses), which strengthens rather than contradicts the reference.",
-    "task": "260715-CFGUI-L1",
+    "statement": "Verified docs/reference/harnesses.md after extracting LauncherDocumentFields from RoleLauncher.tsx: harness IDs, role settings precedence, curator-pipeline, and extraArgs documentation remain accurate.",
+    "task": "260715-CFGUI-L2",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+      "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
@@ -157,17 +157,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T14:58:20+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "curator-pipeline",
-    "leaf": "260715-CFGUI-L1",
-    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
-    "task": "260715-CFGUI",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

@@ -471,7 +471,7 @@ The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modu
 
 
 
-- The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
+- The direct options route requests its exact pair. The pane reuses that answer via shared `createModelOptionsCache`, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
 
 - Durable parts preserve successful answers and distinguish saved from unknown after failures. [392]
 - Host names match IDs before labels, without case. [393]

@@ -26,4 +26,6 @@ Uses a module-local `_RealGitWorld` helper to construct isolated real code and e
 ## Evidence
 
 - The integration suite exercises real-Git regressions for series reopen re-cut spine closure, OID-bound rollback, `local_branch_ref` ref qualification, OID-bound branch deletion, retained-code checkout refresh, CAS refusal classification, fail-closed Git probes, `--untracked-files=all`, dual upstream unrecorded checks, bypass-to-`main` PR finalize/carryover parity, and uncleaned standalone PR master reopen. [1]
+
 - The module is registered in the integration evidence lane and in the settings-guard and Node-lockfile exact consumer lists of the lifecycle catalog. The consumer row text now occurs more than once in that catalog, so the membership is cited against the whole catalog file rather than one ambiguous line. [2]
+

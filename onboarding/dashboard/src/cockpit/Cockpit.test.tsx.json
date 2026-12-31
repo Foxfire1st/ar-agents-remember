@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+        "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
+        "content": "sha256:6088bd7ceef37d63f55fd5abf3d8d443755bb64d865e8f0c54cd38d2b6da7639",
+        "locator": {
+          "kind": "symbol",
+          "name": "visible tab contract (MIK-R79; five-tab settings shell) > opens Chats, orders five tabs, and mounts hidden pages only through injected initialView"
+        }
+      },
+      "facet": "Proves the five-tab ModeBar order with Chats first and non-bar pages excluded from ordinary load.",
+      "id": "PRF-3HHZ42",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
         "content": "sha256:ce11b30237099bab337b37aa26ff64e62e565ec7c8efc8513b39676bdbaa6cde",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+        "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
+        "content": "sha256:ddfb6eaddfa8efa82f9ba726e6b31e4946d8747ac526e5a8600459255ee591e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "persistent layers are exported memoized (260721 tab-switch CPU) > exports every persistent layer as a React.memo component"
+        }
+      },
+      "facet": "Proves SettingsPanel is exported wrapped in React.memo alongside the other persistent cockpit layers.",
+      "id": "PRF-PJ7M8Q",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
         "content": "sha256:ee75c2931740e75cec001fcb99949c68d7c028c03d7338502de28a8225e83bf2",
         "locator": {
           "kind": "symbol",
@@ -43,12 +77,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:43826bb4fef8b57bcf6e58bad88b4b391c448f2711fabe050e3eee927ec7f52f",
             "locator": {
-              "end": 518,
+              "end": 519,
               "kind": "line_range",
-              "start": 493
+              "start": 494
             }
           },
           "kind": "test"
@@ -56,28 +90,28 @@
       ]
     },
     "14": {
-      "note": "The layout matrix sources the retained pages only through their injected views.\n\nAnchor: `preserves the %s layout through initialView` / `visible tab contract (MIK-R79)`, `Source`: `dashboard/src/cockpit/Cockpit.test.tsx:520-538` and `dashboard/src/cockpit/Cockpit.test.tsx:729-747`",
+      "note": "The visible tab contract asserts five tabs (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`), mounts retained pages only through injected `initialView`, and checks `SettingsPanel` is exported memoized.\n\nAnchor: `visible tab contract (MIK-R79; five-tab settings shell)`; `persistent layers are exported memoized (260721 tab-switch CPU)`",
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:7a9b8b3c5a1f030f253645e24c8773873d4be96a5d6eba11b975a015fd2834e8",
             "locator": {
-              "end": 538,
+              "end": 539,
               "kind": "line_range",
-              "start": 520
+              "start": 521
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
-            "content": "sha256:7d77a5fe6533e11b895fe6c1c3a97fcc972487c24b2e802000a38085ed09b6eb",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
+            "content": "sha256:f9f04e0cab487c59f2c5e58dcea326d42e1530f4bb17ef9461a21fe36311cf99",
             "locator": {
-              "end": 747,
+              "end": 770,
               "kind": "line_range",
-              "start": 729
+              "start": 730
             }
           },
           "kind": "test"
@@ -85,12 +119,12 @@
       ]
     },
     "15": {
-      "note": "The view list the bar renders.",
+      "note": "The five-entry view list the bar renders.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:29d3d4539fa8862f31ceefba386db2c2bb6805610e1898aeb18a22f4b2ab535f",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
             "locator": {
               "kind": "symbol",
               "name": "VIEWS"
@@ -102,16 +136,27 @@
       ]
     },
     "28": {
-      "note": "`CockpitShell` under test, and the `fullBleed` derivation the rails-hide cases exercise.",
+      "note": "`CockpitShell` under test, and the `fullBleed` derivation (`FULL_BLEED_VIEWS` including `settings`) the rails-hide cases exercise.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:3c3ded0e1f7a335a1f2d1fdfafdc0682f578b3ff8350dbf12d7fe6a27b391b68",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:6c8b2a236a880a9f7e477b6406502013ba4e2d56837d91723dfee0690ec4e985",
             "locator": {
-              "end": 189,
-              "kind": "line_range",
-              "start": 177
+              "kind": "symbol",
+              "name": "FULL_BLEED_VIEWS"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:a866ae4d4dc4910c7fd2d3c535c4673f9f4dada8e1eacb23f61569dc8da0efe4",
+            "locator": {
+              "kind": "symbol",
+              "name": "shellFlags"
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -124,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:0006f532816355515ca7b8825f236bddaa6c76fc721f96234f8f71b2e07b3932",
             "locator": {
               "kind": "symbol",
@@ -158,12 +203,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:fd961a5cbd96d3f97343942a049d1058c1275f3122a3c4a8fc650d0e3a650996",
             "locator": {
-              "end": 298,
+              "end": 299,
               "kind": "line_range",
-              "start": 193
+              "start": 194
             }
           },
           "kind": "test"
@@ -175,12 +220,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:bc44ba107280a2fd6b36d76ca59c06324c9943f182e7256a26596210693ea54a",
             "locator": {
-              "end": 727,
+              "end": 728,
               "kind": "line_range",
-              "start": 699
+              "start": 700
             }
           },
           "kind": "test"
@@ -192,12 +237,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:0e083528be45ad099dc01a9c0c450064660ea4947830ae120697f07fd2b38969",
             "locator": {
-              "end": 582,
+              "end": 599,
               "kind": "line_range",
-              "start": 579
+              "start": 596
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -210,12 +255,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:3f9f761b58dc7cb58b79c22ed925e1649e6b500736c3f4567e966a47074577d0",
             "locator": {
-              "end": 372,
+              "end": 373,
               "kind": "line_range",
-              "start": 300
+              "start": 301
             }
           },
           "kind": "test"
@@ -227,7 +272,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:b4791650566375b4260bb00f2228c3f52491151add3ae1afcf15afcb81f545d4",
             "locator": {
               "kind": "symbol",
@@ -238,7 +283,7 @@
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:34744b157af119c726b54cc658ac875eec45ffd02167c4c0da73b1224c0aa82a",
             "locator": {
               "kind": "symbol",
@@ -318,24 +363,24 @@
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:723c09ea8948930577ca4d755bae6a32d95e1f1d30f6ecc96b6691deb10d50e5",
             "locator": {
-              "end": 852,
+              "end": 854,
               "kind": "line_range",
-              "start": 832
+              "start": 834
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:82326f1f5504d8b79c95d04b5f8a1f48c8f638b901e9faa1fb8fec7fa26f78c7",
             "locator": {
-              "end": 840,
+              "end": 842,
               "kind": "line_range",
-              "start": 821
+              "start": 823
             }
           },
           "kind": "test"
@@ -369,12 +414,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:27259aef247b4a9f86929f408a7b392f622b9f184e80a80dcc93cb2011191f70",
             "locator": {
-              "end": 606,
+              "end": 607,
               "kind": "line_range",
-              "start": 579
+              "start": 580
             }
           },
           "kind": "test"
@@ -386,12 +431,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:dedd356da114612fba633256dd98292913781ccccbdd3cd047d01e1dc86db8c7",
             "locator": {
-              "end": 577,
+              "end": 578,
               "kind": "line_range",
-              "start": 541
+              "start": 542
             }
           },
           "kind": "test"
@@ -403,12 +448,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:51debc9bcc2b8aab744770bb307591f0d6bfc8783df4dc89a5b32d97526252c5",
             "locator": {
-              "end": 389,
+              "end": 390,
               "kind": "line_range",
-              "start": 374
+              "start": 375
             }
           },
           "kind": "test"
@@ -420,24 +465,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:83e78d5f862d6cd2e82b5ae2a54d4bf832eebdbbe1f51917d1a98b348fbcb087",
             "locator": {
-              "end": 893,
+              "end": 895,
               "kind": "line_range",
-              "start": 874
+              "start": 876
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:5d0b9ab9e2276e64483183d44dc40946af82bd4791d8038215bec19e7535c0e7",
             "locator": {
-              "end": 881,
+              "end": 883,
               "kind": "line_range",
-              "start": 862
+              "start": 864
             }
           },
           "kind": "test"
@@ -449,24 +494,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:ee75c2931740e75cec001fcb99949c68d7c028c03d7338502de28a8225e83bf2",
             "locator": {
-              "end": 330,
+              "end": 331,
               "kind": "line_range",
-              "start": 301
+              "start": 302
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "fa1b3845f2f71c5db589e7fe758b8888a451e21a",
+            "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
             "content": "sha256:ce11b30237099bab337b37aa26ff64e62e565ec7c8efc8513b39676bdbaa6cde",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 332
+              "start": 333
             }
           },
           "kind": "test"

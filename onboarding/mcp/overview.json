@@ -3440,8 +3440,32 @@
       ]
     },
     "391": {
-      "note": "The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery.",
+      "note": "The direct options route requests its exact pair. The pane reuses that answer via shared `createModelOptionsCache`, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:3e6c3b2896d8df1f5859985d5ad516edfb2a55edf899b4f4f276b84cc2f50a89",
+            "locator": {
+              "kind": "symbol",
+              "name": "createModelOptionsCache"
+            },
+            "path": "dashboard/src/data/paseoCatalog.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+            "content": "sha256:f508048a41ab04fb5f34dc0af0b9e772f574621236db80061fbfc8f7ce5c168b",
+            "locator": {
+              "kind": "symbol",
+              "name": "useShownModelOptions"
+            },
+            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
@@ -3478,19 +3502,6 @@
               "start": 220
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-            "content": "sha256:9507f194f1fcd5aef67148991aa444ab80f8cd3917b081a28f8e384489751e57",
-            "locator": {
-              "end": 83,
-              "kind": "line_range",
-              "start": 49
-            },
-            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
           },
           "kind": "code"
         }

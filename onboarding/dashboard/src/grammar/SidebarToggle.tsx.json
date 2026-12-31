@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:8008b51e5e6bde95003b2dced8908986e23dbd13bb8e4ac561d4eab73d5fcfe7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:a5d87fcbd2418edbc9fb60156a1e27e081fd15f0c131368e6979b4c0ef4ce091",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
+        "content": "sha256:5749dfa3eae199274aae8bb5b1f39a3f4573bf5ccdb03197921a4c95fda1a1c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "SidebarPage"
+        }
+      },
+      "id": "RLZ-M65VJ8",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Adds 'settings' to the shared SidebarPage union so the Settings left rail persists toggle state under cockpit.sidebar.settings.left.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:0dbb21f019aea950c7fda0e89a710b698f228c2e6c63ccf5eeac7fc8a2ef802b",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
         "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
         "locator": {
           "kind": "symbol",
@@ -152,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
             "content": "sha256:8008b51e5e6bde95003b2dced8908986e23dbd13bb8e4ac561d4eab73d5fcfe7",
             "locator": {
               "end": 75,
@@ -169,7 +187,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
             "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
             "locator": {
               "end": 101,
@@ -186,7 +204,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
             "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
             "locator": {
               "end": 211,

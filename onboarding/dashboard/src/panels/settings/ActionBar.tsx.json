@@ -1,0 +1,87 @@
+{
+  "path": "dashboard/src/panels/settings/ActionBar.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+        "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsDiffPanel"
+        }
+      },
+      "id": "RLZ-FT8MF1",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Displays the inline collapsible unified diff preview returned by POST /api/settings/user/validate with no forced modal.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+        "content": "sha256:a53d93acecd3336aedd05398c9e277f90254a3a2f389e9bce3e6858e9f648d8f",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsActionBar"
+        }
+      },
+      "id": "RLZ-J5XXX4",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Renders active settings path, host/protection chips, dirty change count, Review JSON diff toggle, Discard, Reload, and amber primary Save button.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SettingsActionBar` renders file path, host/protection status, dirty count, sidebar toggle, and Review JSON diff / Discard / Reload / Save controls.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "content": "sha256:6725b781009d3cc3f10905aad974cd2554aeae84f16d734eab9c3177eb80ec07",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProtectionChip"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "content": "sha256:a53d93acecd3336aedd05398c9e277f90254a3a2f389e9bce3e6858e9f648d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsActionBar"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`SettingsDiffPanel` renders the inline collapsible JSON diff preview from server validation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsDiffPanel"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

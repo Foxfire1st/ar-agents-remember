@@ -23,6 +23,19 @@
     },
     {
       "condition": {
+        "file": "docs/dashboard.md",
+        "note": "Update docs/dashboard.md for the 5th Settings tab and shared catalog/settings controls in Leaf 3 (CFGUI-R03@v1)."
+      },
+      "createdAt": "2026-12-31T22:11:19.268935Z",
+      "createdByLeaf": "260715-CFGUI-L2",
+      "fileBlob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+      "id": "DFR-A7WZ05",
+      "owner": "260715-CFGUI",
+      "passage": "docs/dashboard.md product bar tabs and Settings tab / shared Paseo catalog documentation",
+      "reason": "CFGUI-R02@v1 adds the 5th Settings tab and extracts shared paseoCatalog.ts; docs/dashboard.md updates are explicitly assigned to Leaf 3 (CFGUI-R03@v1), outside Leaf 2 scope."
+    },
+    {
+      "condition": {
         "file": "docs/dashboard.md"
       },
       "createdAt": "2026-11-30T21:26:22.859297Z",
@@ -69,7 +82,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -490,5 +503,16 @@
       },
       "kind": "anchor"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
 }
