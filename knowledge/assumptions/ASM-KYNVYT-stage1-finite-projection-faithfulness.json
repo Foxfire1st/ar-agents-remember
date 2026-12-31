@@ -1,0 +1,105 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:aa3862713aa93de238a907ac86a87ec36eed4e737235a880a3f62e087df6efed",
+      "reason": "Accepted (revised entry): projectors read real bundle fields and captured candidate trees (observed_code_tree + git diff-tree --find-renames --find-copies), fail closed on unreadable Git/base-memory reads, and the edited-untracked-rename class is rejected (probe probe2.out; real-bundle test). Round 1 dispute resolved.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/26123120-0002-4000-8000-261112000116/role-launch/261112-BUG-L116-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:aa3862713aa93de238a907ac86a87ec36eed4e737235a880a3f62e087df6efed",
+      "candidateRef": "code-tree:dbb0ac09032b215171e10a1481697d7d169a34e0",
+      "ref": {
+        "kind": "code",
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/targets.py"
+      },
+      "role": "worker",
+      "summary": "Imperative Stage 1 observation projectors faithfully populate Stage1TargetObs from real bundle fields, captured Git trees, base memory trees, and confined lstat walks, failing closed on OSError, non-deleted status, renames/copies, non-representative group cards, or unreadable Git/base-memory reads.",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "basis": "Verified by confined component-wise os.lstat walking, captured-tree observed_code_tree + git diff-tree --find-renames --find-copies checks (including edited untracked-destination renames and unreadable base ref fail-closed), real build_for_request bundle tests, exhaustive 36,864-state Python table-parity sweep, negative-control filesystem/Git/symlink/rename/group tests, and real-Git/real-bundle/real-writer end-to-end tests.",
+  "id": "ASM-KYNVYT",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-YAWCR1"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-K478W9"
+    },
+    {
+      "relation": "conditions",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "content": "sha256:dd80ea6ed851d6df99054cc9c7408863038b5b16b243898373f026545e87b925",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/targets.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:2d8968d8748a9f521a6251fcec1cbcf6105dabbd6f1970d329115a9401b13570",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/models/curation_pipeline/records.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "d2b515b3f7581099204d2a1ee57192ca5efdb6b2",
+        "content": "sha256:c65b43ae6810c15339c963d42e17957b7a2ca66363b75d8cae6755d81df5bae9",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/cards.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:stage1-finite-projection-faithfulness",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "proposition": "The imperative Stage 1 observation projectors (_scan_bundle, _observe_card, inspect_confined_lstat, _git_tree_renames_and_non_deletions, observe_scoped_card_target) faithfully populate Stage1TargetObs from real bundle fields (unexplainedHunks, obligations.worklistItems onboarding_trace items, obligations.referenceAnchors.bySidecar, gitMeta), captured candidate Git trees (including untracked files via observed_code_tree + git diff-tree --find-renames --find-copies), base memory trees, and confined component-wise os.lstat walks without following symlinks outside code_root or memory_root, failing closed on OSError, missing or non-deleted status, rename or copy signals (including edited untracked destinations), non-representative group cards, or unreadable Git/base-memory reads.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

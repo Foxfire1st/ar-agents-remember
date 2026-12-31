@@ -5071,7 +5071,7 @@
       ]
     },
     "352": {
-      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `\"unstructured_review_directives\"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records.",
+      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `\"unstructured_review_directives\"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), run telemetry/provenance records, and pure finite Stage 1 target/action and provenance-admission policy tables.",
       "targets": [
         {
           "anchor": {
@@ -5110,8 +5110,8 @@
         },
         {
           "anchor": {
-            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
-            "content": "sha256:3e8feed2c101c8aa9232212c6724990b7d8946ae803d260825ba2b76c7540958",
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:2d8968d8748a9f521a6251fcec1cbcf6105dabbd6f1970d329115a9401b13570",
             "locator": {
               "kind": "file"
             },
@@ -5122,7 +5122,7 @@
       ]
     },
     "353": {
-      "note": "Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`.",
+      "note": "Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported alongside the Stage 1 and provenance policy types by `models/curation_pipeline/__init__.py`.",
       "targets": [
         {
           "anchor": {
@@ -5137,8 +5137,8 @@
         },
         {
           "anchor": {
-            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
-            "content": "sha256:dddc060290699f5ae5aeabbced6dfddf6915bd053686748d3e2e6c8bf18a72fd",
+            "blob": "e267a607d1c1ffa4ef0d134d1e99cd62f654dddc",
+            "content": "sha256:35b68de4d8c34836050f45281ebeea15983d48590e60ba267295f2314ced8a55",
             "locator": {
               "kind": "file"
             },

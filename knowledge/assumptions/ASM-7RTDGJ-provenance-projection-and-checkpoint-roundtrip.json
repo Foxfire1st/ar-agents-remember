@@ -1,0 +1,105 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:268ac15c7c09d666ba9e7438a84bd678bcd4570f4403afbea7c4845b3b48bbee",
+      "reason": "Accepted (unchanged): entry and code unchanged since Round 1; accepted there and not re-opened.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/26123120-0002-4000-8000-261112000116/role-launch/261112-BUG-L116-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:268ac15c7c09d666ba9e7438a84bd678bcd4570f4403afbea7c4845b3b48bbee",
+      "candidateRef": "code-tree:dbb0ac09032b215171e10a1481697d7d169a34e0",
+      "ref": {
+        "kind": "code",
+        "path": "mcp/src/agents_remember/models/curation_pipeline/records.py"
+      },
+      "role": "worker",
+      "summary": "build_provenance_admission_obs faithfully projects handoff/provenance values into ProvenanceAdmissionObs; post_mqc_checkpoint preserves DeterministicOrigin verbatim with legacy None fallback; _apply_patch_core invalidates removed items.",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "basis": "Verified by exhaustive 3,072-state Python table-parity sweep, zero-call and mixed-run provenance tests, checkpoint round-trip/legacy/tamper tests, and repair replacement/removal rollback tests.",
+  "id": "ASM-7RTDGJ",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-YAWCR1"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-K478W9"
+    },
+    {
+      "relation": "conditions",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:2d8968d8748a9f521a6251fcec1cbcf6105dabbd6f1970d329115a9401b13570",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/models/curation_pipeline/records.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+        "content": "sha256:3467f8ae48334ca1f030bcdf2afe0fd71a25b3cae0d287949e7639338292e1d6",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
+        "content": "sha256:fcb57bee27b8a484749ed2c7d5677477ab184882eff675146a2908a139b0b4c3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:provenance-projection-and-checkpoint-roundtrip",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "proposition": "build_provenance_admission_obs faithfully projects HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 evidence digests into ProvenanceAdmissionObs; post_mqc_checkpoint preserves DeterministicOrigin verbatim across Round 1/Round 2 restarts, loads older checkpoints without deterministicOrigin as None, and _apply_patch_core invalidates removed deterministic items.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

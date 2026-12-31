@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-KYNVYT"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage1/targets.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage1/cards.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all Stage1TargetObs inputs that should_short_circuit_deleted_uncarded returns False whenever isOverview is True.",
+    "targetId": "INV-YAWCR1",
+    "targetRevision": 7,
+    "uncoveredClauses": [
+      "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
+      "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests)."
+    ]
+  },
+  "declarationDigest": "sha256:4feb7ad6c1431839cf61fd007f997dc3a6c234af6cd3ee1f3d228626acd8660c",
+  "declarationName": "short_circuit_forbids_overview",
+  "dependsOnClaims": [],
+  "id": "FCL-V62AM8",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-short-circuit-forbids-overview",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Stage 1 short-circuit never fires on overview targets",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

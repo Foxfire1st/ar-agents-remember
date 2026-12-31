@@ -8106,7 +8106,7 @@
       ]
     },
     "552": {
-      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
+      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
       "targets": [
         {
           "anchor": {
@@ -8132,8 +8132,8 @@
         },
         {
           "anchor": {
-            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
-            "content": "sha256:2578560c7658528c597528a3b229bb21266545f1f829c66ef2c41bb0a3d55e84",
+            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "content": "sha256:3467f8ae48334ca1f030bcdf2afe0fd71a25b3cae0d287949e7639338292e1d6",
             "locator": {
               "kind": "file"
             },

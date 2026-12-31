@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
-        "content": "sha256:bff42a0dcd6836b76af98f66015625ac734b2d246b1e9c3b90b8607c2ed2d5be",
+        "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
+        "content": "sha256:52e1fc5155a8c07d390b870fdb4976100c10361e729d70e17f1f1a4b7749ad24",
         "locator": {
           "kind": "symbol",
           "name": "restore_stage_objects"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+        "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
         "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+        "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
         "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+        "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
         "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
         "locator": {
           "kind": "symbol",
@@ -76,11 +76,11 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` (including `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests`) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.",
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` (including `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests` and `deterministicOrigin` round-trip with legacy `None` fallback) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.",
       "targets": [
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
             "content": "sha256:3fe31215c31eb01fcf9fe9191cbb0e4033f137d6adc3fb9d03c30ed6490a4df7",
             "locator": {
               "kind": "symbol",
@@ -91,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
             "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
             "locator": {
               "kind": "symbol",
@@ -102,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
             "content": "sha256:ffe1e6084d267158804a548d21035c725ef174ed168176afcde6ca91a52460be",
             "locator": {
               "kind": "symbol",
@@ -113,7 +113,7 @@
         },
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
             "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
             "locator": {
               "kind": "symbol",
@@ -124,7 +124,7 @@
         },
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
             "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
             "locator": {
               "kind": "symbol",
@@ -135,8 +135,8 @@
         },
         {
           "anchor": {
-            "blob": "d81991be1c0d08bad3c1cf37a7df4b41ef44c7f7",
-            "content": "sha256:bff42a0dcd6836b76af98f66015625ac734b2d246b1e9c3b90b8607c2ed2d5be",
+            "blob": "8a0f812b960bb43c9331c171f363d2aa5b228a11",
+            "content": "sha256:52e1fc5155a8c07d390b870fdb4976100c10361e729d70e17f1f1a4b7749ad24",
             "locator": {
               "kind": "symbol",
               "name": "restore_stage_objects"

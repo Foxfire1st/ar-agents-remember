@@ -1,0 +1,288 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage1_targets.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:bfd4172fc60844c9c0999b556b2659d51c06ba9c4f7c19d454603379c38e3e90",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_exhaustive_provenance_admission_obs_table_parity"
+        }
+      },
+      "facet": "Exhaustively verifies all 3,072 ProvenanceAdmissionObs states against the narrow deterministic exemption and zero-call non-widening invariants.",
+      "id": "PRF-0Q12RD",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "l116-inv-0gbwn7-provenance-strictness",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:725b10b85daff0442e6242c807f6871a9b284622abf03f7ad27bc0da9d6b6d5d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_deleted_uncarded_not_reconfirmed_after_stage1_rebuild"
+        }
+      },
+      "facet": "Proves emit_deleted_uncarded_traces emits no history row when the rebuilt post-Stage-1 bundle drops or satisfies the target.",
+      "id": "PRF-3GFWXE",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:b1930734de1773a5afb6d8cd7dd35f7ef382ce84c27fb65d45203fc65312e8a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_allowed_actions_chunks_scoped_repair_and_prompt_prefix"
+        }
+      },
+      "facet": "Proves per-card, per-chunk, and scoped-repair allowed_actions enforcement and static-first Stage 1 prompt header stability.",
+      "id": "PRF-6EM83W",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:ca8e6511e3e170dc58c68ea1db2eeb8c74ec4271f73b66f1e962a09304d917b7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_real_bundle_untracked_edited_rename_and_worklist_guards"
+        }
+      },
+      "facet": "Proves real build_for_request bundles reject edited untracked-destination renames, live deleteOnly edits, counted card edits, and base-only cards while short-circuiting pure deletions.",
+      "id": "PRF-BCX5RB",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:3e88fc336224b190507ffe063950a71aa974aafb95111dc67bc0b72182555542",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_exhaustive_stage1_target_obs_table_parity"
+        }
+      },
+      "facet": "Exhaustively verifies all 36,864 Stage1TargetObs states against the finite short-circuit and allowed_actions invariants.",
+      "id": "PRF-C5FXTY",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:53d187a8251279ce9fe52113411a8db0ecff8fd029eab25fd1e57fb4e1c9dc6f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_provenance_zero_call_strictness_and_mixed_runs"
+        }
+      },
+      "facet": "Proves zero-call handoff verification rejects entries, records, non-onboarding history, non-no_impact dispositions, forged rules/digests, and hybrid call+deterministic items while admitting allowlisted deterministic and mixed runs.",
+      "id": "PRF-HGF755",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "l116-inv-0gbwn7-provenance-strictness",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:85764e4bbf4aa0aa3c8ec8d6d1473ab6e4308a4220075644b168b6a09f1f4f30",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_card_sidecar_and_status_guards"
+        }
+      },
+      "facet": "Proves overview targets, existing/base/orphan/symlink cards, modified deleteOnly files, and missing status never short-circuit.",
+      "id": "PRF-JP4795",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:d3ebdbc750adca216f16c28ebed96fd1efc79add2a26f5206900ee921e6c08f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_rename_group_and_fact_guards"
+        }
+      },
+      "facet": "Proves rename markers, git mv, unreadable base refs, mixed groups, reference anchors, sidecarUnreadable, and countedChange fail closed.",
+      "id": "PRF-NMF92W",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:d2f0c7fa804574b85702d89e95f8e7667d42f5bae32b01bb896133ca0dfb7436",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_post_mqc_checkpoint_roundtrip_compat_and_repair_invalidation"
+        }
+      },
+      "facet": "Proves DeterministicOrigin survives post_mqc_checkpoint round-trip, loads legacy checkpoints without deterministicOrigin as None, rejects tampered origins at zero calls, and clears on repair replacement/removal.",
+      "id": "PRF-Q5CBN5",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "l116-inv-k478w9-deterministic-origin-checkpoint",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:7d41f29240029009cfdcd90effcb46125727f58a1e7b1482ac06fa419067c29c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_deleted_uncarded_zero_llm_e2e_single_group_binary_and_real_writer"
+        }
+      },
+      "facet": "Proves 0-LLM short-circuiting of single double-.md, grouped identicalGroupMembers, and binary deletions through real AR leaf_write_report closure with 0 open worklist items.",
+      "id": "PRF-V88C08",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+        "content": "sha256:932b1170a14c360f953ad0b71c6546a239f23c2a0623ad19796d3ac5f3a4a373",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_confined_lstat"
+        }
+      },
+      "facet": "Proves inspect_confined_lstat fails closed on symlinks, broken symlinks, directories, parent-symlink escapes, traversal paths, and OSError.",
+      "id": "PRF-Y7P64J",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Exhaustive Cartesian table-parity tests sweep all 36,864 `Stage1TargetObs` states and all 3,072 `ProvenanceAdmissionObs` states against the finite Stage 1 and provenance admission invariants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:3e88fc336224b190507ffe063950a71aa974aafb95111dc67bc0b72182555542",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_exhaustive_stage1_target_obs_table_parity"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:bfd4172fc60844c9c0999b556b2659d51c06ba9c4f7c19d454603379c38e3e90",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_exhaustive_provenance_admission_obs_table_parity"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Real-Git end-to-end and negative-control tests prove 0-LLM short-circuiting with real AR writer closure, post-rebuild non-reconfirmation, confined `lstat` guards, card/sidecar/status/rename/group guards, and edited untracked-destination rename rejection on real `build_for_request` bundles.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:7d41f29240029009cfdcd90effcb46125727f58a1e7b1482ac06fa419067c29c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage1_deleted_uncarded_zero_llm_e2e_single_group_binary_and_real_writer"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:ca8e6511e3e170dc58c68ea1db2eeb8c74ec4271f73b66f1e962a09304d917b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage1_real_bundle_untracked_edited_rename_and_worklist_guards"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Provenance, checkpoint, and `allowed_actions` tests verify zero-call strictness, mixed runs, `post_mqc_checkpoint` round-trip/legacy/tamper/repair-invalidation, chunked and scoped `allowed_actions`, and static-first Stage 1 prompt header stability.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:53d187a8251279ce9fe52113411a8db0ecff8fd029eab25fd1e57fb4e1c9dc6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_provenance_zero_call_strictness_and_mixed_runs"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:d2f0c7fa804574b85702d89e95f8e7667d42f5bae32b01bb896133ca0dfb7436",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_post_mqc_checkpoint_roundtrip_compat_and_repair_invalidation"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "97c75933bf0ef0065240032ea12a3e67375211f9",
+            "content": "sha256:b1930734de1773a5afb6d8cd7dd35f7ef382ce84c27fb65d45203fc65312e8a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage1_allowed_actions_chunks_scoped_repair_and_prompt_prefix"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

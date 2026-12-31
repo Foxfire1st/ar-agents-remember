@@ -1,0 +1,90 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:3ed68eac43a8d00a44cf86b565855066e758a1e42f57ccb11e270f554b8f11b1",
+      "reason": "Accepted (unchanged): entry and code unchanged since Round 1; accepted there and not re-opened.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/26123120-0002-4000-8000-261112000116/role-launch/261112-BUG-L116-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:3ed68eac43a8d00a44cf86b565855066e758a1e42f57ccb11e270f554b8f11b1",
+      "candidateRef": "code-tree:dbb0ac09032b215171e10a1481697d7d169a34e0",
+      "ref": {
+        "kind": "code",
+        "path": "mcp/tests/test_curation_pipeline_stage1_targets.py"
+      },
+      "role": "worker",
+      "summary": "emit_deleted_uncarded_traces reconfirms targets against the rebuilt post-Stage-1 bundle before emitting onboarding:<rep> no_impact rows, and AR authoring_rows._onboarding_row binds identicalGroupMembers to blob='absent'.",
+      "task": "261112-BUG-L116"
+    }
+  ],
+  "basis": "Verified by real-Git end-to-end test invoking build_for_request, run_stage1 with 0 LLM calls, write_strict_handoff with empty logged_call_ids, leaf_write_report(commit=True), and post-write build_for_request confirming 0 open worklist items, plus non-reconfirmation negative test.",
+  "id": "ASM-ANBYVP",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-YAWCR1"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "content": "sha256:dd80ea6ed851d6df99054cc9c7408863038b5b16b243898373f026545e87b925",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/targets.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "ae87ce3b6af64359a18af4b1e059fac70da61770",
+        "content": "sha256:db19a9363bec7ed15c69e10dd2bf38fbe5f9915f1cd72748172848410a45ca4c",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:post-stage1-bundle-and-authoring-row-boundary",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "proposition": "emit_deleted_uncarded_traces reconfirms every short-circuited target against the rebuilt post-Stage-1 bundle before emitting onboarding:<rep> no_impact rows, and AR knowledge_write/authoring_rows._onboarding_row binds all identicalGroupMembers from worklist facts.sourceBlobs to blob='absent' without modifying MIK-R53 or knowledge_worklist/unexplained.py.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

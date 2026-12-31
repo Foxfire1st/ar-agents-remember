@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-KYNVYT"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage1/targets.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage1/cards.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all Stage1TargetObs inputs that should_short_circuit_deleted_uncarded returns False whenever allSourcesBundleDeleted is False, allSourcesLstatAbsent is False, sourceLiveRegular is True, or renameOrMixedGroup is True.",
+    "targetId": "INV-YAWCR1",
+    "targetRevision": 7,
+    "uncoveredClauses": [
+      "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
+      "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests)."
+    ]
+  },
+  "declarationDigest": "sha256:e28ed1fd90429b006fdd8bbca94f84bd951d017f3d2eef4c66f8ed8b25e1cc1f",
+  "declarationName": "short_circuit_forbids_non_deleted_or_live_or_rename",
+  "dependsOnClaims": [],
+  "id": "FCL-YC1J8S",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-short-circuit-forbids-non-deleted-or-live-or-rename",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Stage 1 short-circuit fails closed on non-deleted, present, live, or renamed sources",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

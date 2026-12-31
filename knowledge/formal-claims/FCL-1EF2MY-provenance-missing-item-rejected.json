@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-7RTDGJ"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/draft.py",
+    "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that provenance_item_admitted returns False whenever hasProvenanceItem is False.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 7,
+    "uncoveredClauses": [
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests)."
+    ]
+  },
+  "declarationDigest": "sha256:2439b04af734c46bb35c7e98667fab358ed4482376bd192ea92c4d4f9fefde94",
+  "declarationName": "missing_provenance_rejected",
+  "dependsOnClaims": [],
+  "id": "FCL-1EF2MY",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-missing-provenance-rejected",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Missing provenance item is always rejected regardless of call logs",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

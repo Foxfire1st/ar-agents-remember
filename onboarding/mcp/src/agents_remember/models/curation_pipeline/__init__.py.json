@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry/stage-schema types, `default_max_tokens_for_context`, and all seven shared defaults in `__all__`.",
+      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry/stage-schema/Stage 1 policy/provenance-admission types and predicates, `default_max_tokens_for_context`, and all seven shared defaults in `__all__`.",
       "targets": [
         {
           "anchor": {
-            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
-            "content": "sha256:1c4053804b6422f44d188253757877dd3c1f93c315449de351af455398e2a2d1",
+            "blob": "e267a607d1c1ffa4ef0d134d1e99cd62f654dddc",
+            "content": "sha256:25347eeb7ab5383a49a53f23a7d9c0e9ef6b79531714ce5ca47b5666a498837d",
             "locator": {
               "kind": "symbol",
               "name": "__all__"
@@ -23,7 +23,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
+            "blob": "e267a607d1c1ffa4ef0d134d1e99cd62f654dddc",
             "content": "sha256:fd8d5d637785dfb94b0ecc21495784e46fb4adca4707842197095320c1dc45a5",
             "locator": {
               "end": 27,

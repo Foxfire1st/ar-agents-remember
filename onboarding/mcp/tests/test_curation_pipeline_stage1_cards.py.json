@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7720adbf886b2628fcff680ba65fa8d935511e97",
-        "content": "sha256:6c5ebc85533f7feec3d8b10b38adb22d4c3f77b50e14f7d535dc87bbd9e0a9dc",
+        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
+        "content": "sha256:8f3e6f621a99d1ba7739a8a0edbdac5eb5cb7c0790bd09639508b484a24a6d1a",
         "locator": {
           "kind": "symbol",
           "name": "test_stage1_cards_small_batch_and_onboarding_traces"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "7720adbf886b2628fcff680ba65fa8d935511e97",
+        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
         "content": "sha256:38fee22ae1e1024888ecad2d6497ea2223ce884731f99e3204caece5381bbd96",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "7720adbf886b2628fcff680ba65fa8d935511e97",
+        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
         "content": "sha256:c3cd2a8a10183fa48a7bc50a147cf3519628173b4d083eb4a78755d50288a03d",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "7720adbf886b2628fcff680ba65fa8d935511e97",
+        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
         "content": "sha256:5ebc7b041b52538c50a40e54b4909852643b6ea8abc11d8983a3e8cbb3314f07",
         "locator": {
           "kind": "symbol",
@@ -73,14 +73,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 1 card tests prove large-card heading-range batching (request counts and range edits), typed `CardDecision`/`SectionEdit` rendering, double-`.md` identity and R80.7 relocation, untargeted child-heading preservation, structured citation and byte-identical note-revision application, chunked stale-ref handling, untruncated judgment anchors, and duplicate-ref rejection.",
+      "note": "Stage 1 card tests prove large-card heading-range batching (request counts and range edits), typed `CardDecision`/`SectionEdit` rendering, double-`.md` identity and R80.7 relocation, untargeted child-heading preservation, live-source small-batch `allowed_actions` creation, structured citation and byte-identical note-revision application, chunked stale-ref handling, untruncated judgment anchors, and duplicate-ref rejection.",
       "targets": [
         {
           "anchor": {
-            "blob": "7720adbf886b2628fcff680ba65fa8d935511e97",
-            "content": "sha256:8c6afb62f69d5a5e66beecd150b789aa972d387771329363fce53a2daa3d07dd",
+            "blob": "856476d984c30953a008cff1144781a89a24a8d2",
+            "content": "sha256:8f3e6f621a99d1ba7739a8a0edbdac5eb5cb7c0790bd09639508b484a24a6d1a",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_stage1_cards_small_batch_and_onboarding_traces"
             }
           },
           "kind": "test"

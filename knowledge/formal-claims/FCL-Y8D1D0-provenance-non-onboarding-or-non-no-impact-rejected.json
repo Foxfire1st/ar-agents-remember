@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-7RTDGJ"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/draft.py",
+    "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that at loggedCallPresent=False, KindHistory rows with keyIsOnboarding=False or historyDispositionNoImpact=False are always rejected.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 7,
+    "uncoveredClauses": [
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests)."
+    ]
+  },
+  "declarationDigest": "sha256:20abcaac67430257b20ba47337bce78bc62febbcec08c6d87d051660cb5e1d97",
+  "declarationName": "non_onboarding_or_non_no_impact_rejected_at_zero_calls",
+  "dependsOnClaims": [],
+  "id": "FCL-Y8D1D0",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-non-onboarding-or-non-no-impact-rejected-at-zero-calls",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Non-onboarding or non-no_impact history rows are rejected at zero logged calls",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

@@ -18,4 +18,4 @@ Tests `application/curation_pipeline/apply.py` and `application/curation_pipelin
 
 ## Evidence
 
-- Stage 1 card tests prove large-card heading-range batching (request counts and range edits), typed `CardDecision`/`SectionEdit` rendering, double-`.md` identity and R80.7 relocation, untargeted child-heading preservation, structured citation and byte-identical note-revision application, chunked stale-ref handling, untruncated judgment anchors, and duplicate-ref rejection. [1]
+- Stage 1 card tests prove large-card heading-range batching (request counts and range edits), typed `CardDecision`/`SectionEdit` rendering, double-`.md` identity and R80.7 relocation, untargeted child-heading preservation, live-source small-batch `allowed_actions` creation, structured citation and byte-identical note-revision application, chunked stale-ref handling, untruncated judgment anchors, and duplicate-ref rejection. [1]

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
         "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
         "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
         "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
         "locator": {
           "kind": "symbol",
@@ -54,6 +54,24 @@
       },
       "rationale": "Preserves verbatim source evidence keys (including diffs and source_diffs) while normalizing volatile metadata with zero regexes.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+        "content": "sha256:b660ed90eb336504ce17d3e445f368d84c069231a8f32bca8969696cf3175314",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage1_cards_prompt"
+        }
+      },
+      "id": "RLZ-ZN5KTS",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "States static-first allowed_actions and exists=false rules in the KV-cacheable Stage 1 prompt header without regexes.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
             "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
@@ -73,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
             "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
             "locator": {
               "kind": "symbol",
@@ -84,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
             "content": "sha256:42ab33d9f13207635cfeb0c6494deb8753836e71ea2abaa6929696666bb193bb",
             "locator": {
               "kind": "symbol",
@@ -95,7 +113,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
             "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
@@ -107,15 +125,38 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair (including `ASM-id` / `assumption` guidance and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
+      "note": "Structured prompt builders render Stage 1 typed cards (including static-first `allowed_actions` and `exists=false` guidance in `build_stage1_cards_prompt`), Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair (including `ASM-id` / `assumption` guidance and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "content": "sha256:b660ed90eb336504ce17d3e445f368d84c069231a8f32bca8969696cf3175314",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage1_cards_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
             "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_repair_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "content": "sha256:c008723d46655a55ca0f12a791d0ea6016c96093570d01307e05d8d27fc3528e",
+            "locator": {
+              "end": 483,
+              "kind": "line_range",
+              "start": 265
             }
           },
           "kind": "code"

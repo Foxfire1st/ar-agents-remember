@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-7RTDGJ"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/draft.py",
+    "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that provenance_item_admitted returns False whenever both hasDeterministicOrigin and hasSourceCallId are True.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 7,
+    "uncoveredClauses": [
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests)."
+    ]
+  },
+  "declarationDigest": "sha256:a45182a5d796683e9c48221a2d324b79f8521a1362a77b4fe2f7304fc93a2a0c",
+  "declarationName": "hybrid_deterministic_and_call_rejected",
+  "dependsOnClaims": [],
+  "id": "FCL-B31Y0Z",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-hybrid-deterministic-and-call-rejected",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Hybrid provenance items carrying both deterministicOrigin and source_call_id are rejected",
+  "writer": {
+    "at": "2026-12-31T22:28:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L116",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123120-0003-4000-8000-261112000116",
+    "task": "261112-BUG"
+  }
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "dbb0ac09032b215171e10a1481697d7d169a34e0",
+    "commit": "04898f8b3aae4b279ee0be5cd6ba2c6d85513e56",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate after L115 registered the two new DPD removal test modules in test-evidence-lanes.toml, evidence-lifecycle.toml, and dependency_ownership.py.",
-    "task": "261112-BUG-L115",
+    "statement": "docs/design/python-evidence-system.md remains accurate after L116 registered mcp/tests/test_curation_pipeline_stage1_targets.py in test-evidence-lanes.toml and evidence-lifecycle.toml.",
+    "task": "261112-BUG-L116",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+      "blob": "e1b02a5f704bb280cdaa66de878d7e162138c934",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
+      "blob": "59f81ec2a55d507e8cac96df8de65efbdf8b47cd",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2026-12-31T22:28:10+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L116",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123120-0003-4000-8000-261112000116",
     "task": "261112-BUG"
   }
 }
