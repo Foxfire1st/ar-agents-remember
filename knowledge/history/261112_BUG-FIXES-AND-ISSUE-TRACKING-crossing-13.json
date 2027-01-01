@@ -1,0 +1,34 @@
+{
+  "closed": true,
+  "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-F5B7BA",
+      "items": [],
+      "reason": "Resolved crossing-13 conflict on DPD-78737N (CONTRIBUTING.md) preserving both 261112-BUG-L122 (mcp/tests/test-evidence-lanes.toml) and main v3.9.1 / 270101-SETUI-L1/L2 (mcp/certification-profile-v1.json) confirmations and refreshing stands_on blobs against the settled merged code commit 247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd.",
+      "revision": 93,
+      "subject": "DPD-78737N"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:beb8fa3bcc700b87dcdcbe50f9a55e989770bf9a1a50ee54947ac94afa4b35e2",
+      "record": "DPD-78737N",
+      "revision": 93,
+      "writer": {
+        "at": "2027-01-01T21:08:12+01:00",
+        "by": "agent",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

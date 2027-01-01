@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
-        "content": "sha256:5f4f8e02468a6d9da05e5556636a5fbcc1f05c9232208e275ff898dcedd2ec81",
+        "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+        "content": "sha256:8e6f7a86e71f4d5ec5b3e61586753e0611dd0d7e18f8ef6253cf9ea4c4d86293",
         "locator": {
           "kind": "symbol",
           "name": "WorkflowQualitySection"
@@ -18,15 +18,33 @@
       },
       "rationale": "Renders positive-integer workflow inputs with lifted invalid-draft state, the masterFullCheck role=switch control, memoryCapBytes with GiB/MiB readout, and the read-only preserved-keys disclosure card.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+        "content": "sha256:8e6f7a86e71f4d5ec5b3e61586753e0611dd0d7e18f8ef6253cf9ea4c4d86293",
+        "locator": {
+          "kind": "symbol",
+          "name": "WorkflowQualitySection"
+        }
+      },
+      "id": "RLZ-J72HQZ",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the 58/42 Workflow & Gates split pairing the five runtime-read editable controls (with aligned Master Full-Check switch and GiB badge) beside the read-only Preserved On Disk card.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`PositiveIntWorkflowField` and `PreservedDiskKeysCard` lift invalid integer drafts into parent state and disclose top-level, deferred, `extraArgs`, and unused keys read-only.",
+      "note": "`PositiveIntWorkflowField` and `PreservedDiskKeysCard` lift invalid integer drafts into parent state and disclose top-level, deferred, `extraArgs`, and unused keys read-only in the right pane.",
       "targets": [
         {
           "anchor": {
-            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
             "content": "sha256:01dfd2fb1ab45bf07db880006510a1e939d953a86c0dc87ecba7e2f52dd1d6bb",
             "locator": {
               "kind": "symbol",
@@ -37,11 +55,35 @@
         },
         {
           "anchor": {
-            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
-            "content": "sha256:5a92ef108a2b737afec5bfcff0249732045088b436349baf203761d8fb0441ea",
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:6e3bc077b06a1eb55982d67422333918a645e4d700340d842aaeda7428540224",
             "locator": {
               "kind": "symbol",
               "name": "PreservedDiskKeysCard"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:a5badc7b77ab63590a0f3c3dffebf60cb4c59843570f9553925fbfa24aeb1618",
+            "locator": {
+              "end": 103,
+              "kind": "line_range",
+              "start": 46
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:c5053d4e67e43dc2053fee08272e60f3e8b6fc57ab255b089c33864be7813afa",
+            "locator": {
+              "end": 205,
+              "kind": "line_range",
+              "start": 142
             }
           },
           "kind": "code"
@@ -49,34 +91,45 @@
       ]
     },
     "2": {
-      "note": "`WorkflowQualitySection`, `WorkflowNumericFields`, and `QualityGateFields` edit the five per-use runtime-read keys with `role=\"switch\"` and human-readable byte readout.",
+      "note": "`WorkflowQualitySection`, `ReviewAndMessagingGroup`, `LandingGroup`, and `QualityGateGroup` edit the five per-use runtime-read keys with `role=\"switch\"` and human-readable byte readout in the 58/42 split.",
       "targets": [
         {
           "anchor": {
-            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
-            "content": "sha256:7fc13194034889e64ff2e532b4f47703b5cfcd70ee4255da2558359ad9f1472e",
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:bab2549288e692c688136afb56c3a9f974c3774a9e6ca25e3bb90a6cd2da9f2a",
             "locator": {
               "kind": "symbol",
-              "name": "WorkflowNumericFields"
+              "name": "ReviewAndMessagingGroup"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
-            "content": "sha256:8b663735218609a8b8ad26efe05c93293ffdfc20c7e0402d98acd18d2d9f81f5",
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:ca2481e24464d92c257d9d318aea72304c108980ec8eb3d091abca951558e72c",
             "locator": {
               "kind": "symbol",
-              "name": "QualityGateFields"
+              "name": "LandingGroup"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
-            "content": "sha256:5f4f8e02468a6d9da05e5556636a5fbcc1f05c9232208e275ff898dcedd2ec81",
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:134bc3c6e31d55fc72d39b94c3d4e05ac0b6522cf2c939d5d48239ff739c4477",
+            "locator": {
+              "kind": "symbol",
+              "name": "QualityGateGroup"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "323dd889a01854c27754cfb2f77daa0995e8e8ea",
+            "content": "sha256:8e6f7a86e71f4d5ec5b3e61586753e0611dd0d7e18f8ef6253cf9ea4c4d86293",
             "locator": {
               "kind": "symbol",
               "name": "WorkflowQualitySection"

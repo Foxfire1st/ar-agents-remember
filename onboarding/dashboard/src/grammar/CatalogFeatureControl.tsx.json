@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
-        "content": "sha256:859e11afa91793ac182813e698aae21e2e20a86c6701be4aff75debad5b36c6a",
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
+        "content": "sha256:c4902e04483932c55884b7edc55eef166eb87e5c1b3915ad6f233cfd62fde2a6",
         "locator": {
           "kind": "symbol",
           "name": "CatalogFeatureControl"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
         "content": "sha256:776d31e95ad2d819b3d8e5f18f95ce1f8439b42e3c5d4f7c257e4c8c4091714b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
         "content": "sha256:4408d8fb6adb6457af878d18d41e9bb2bd12a9c41ad034fbad8423aea56ba8b4",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
-        "content": "sha256:859e11afa91793ac182813e698aae21e2e20a86c6701be4aff75debad5b36c6a",
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
+        "content": "sha256:c4902e04483932c55884b7edc55eef166eb87e5c1b3915ad6f233cfd62fde2a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "CatalogFeatureControl"
+        }
+      },
+      "id": "RLZ-MEQ6M6",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders settings-variant permission-bearing boolean features as an amber-caution Default/Off/On radiogroup with PERMISSION badge and Clear override while preserving RoleLauncher's read-only permission chip contract unchanged.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
+        "content": "sha256:c4902e04483932c55884b7edc55eef166eb87e5c1b3915ad6f233cfd62fde2a6",
         "locator": {
           "kind": "symbol",
           "name": "CatalogFeatureControl"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+        "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
         "content": "sha256:96fd2b9880f5347ef710fbc8c3a28a3ea1274c9ef5a4a2305308c8d76bee7eac",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
             "content": "sha256:4408d8fb6adb6457af878d18d41e9bb2bd12a9c41ad034fbad8423aea56ba8b4",
             "locator": {
               "kind": "symbol",
@@ -109,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
             "content": "sha256:776d31e95ad2d819b3d8e5f18f95ce1f8439b42e3c5d4f7c257e4c8c4091714b",
             "locator": {
               "kind": "symbol",
@@ -121,11 +139,11 @@
       ]
     },
     "2": {
-      "note": "`CatalogFeatureControl` enforces read-only `PermissionFeatureNote` chips when `allowPermissionBearing` is false, preserves launcher hover provenance in `LauncherFeatureSelect`, and renders badged switches/selects in settings variant.",
+      "note": "`CatalogFeatureControl` enforces read-only `PermissionFeatureNote` chips when `allowPermissionBearing` is false, preserves launcher hover provenance in `LauncherFeatureSelect`, and renders amber-caution tri-state radiogroups or selects in settings variant.",
       "targets": [
         {
           "anchor": {
-            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
             "content": "sha256:75d46aa90f56f0ac60bb6a90d1b1f03e793bd31a183785067a302d82bd7fd0c0",
             "locator": {
               "kind": "symbol",
@@ -136,7 +154,7 @@
         },
         {
           "anchor": {
-            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
             "content": "sha256:96fd2b9880f5347ef710fbc8c3a28a3ea1274c9ef5a4a2305308c8d76bee7eac",
             "locator": {
               "kind": "symbol",
@@ -147,8 +165,8 @@
         },
         {
           "anchor": {
-            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
-            "content": "sha256:859e11afa91793ac182813e698aae21e2e20a86c6701be4aff75debad5b36c6a",
+            "blob": "9d6b246c69be60d6c1660e4067d095b11adde46f",
+            "content": "sha256:c4902e04483932c55884b7edc55eef166eb87e5c1b3915ad6f233cfd62fde2a6",
             "locator": {
               "kind": "symbol",
               "name": "CatalogFeatureControl"

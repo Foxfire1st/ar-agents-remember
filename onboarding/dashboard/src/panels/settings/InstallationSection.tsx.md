@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Strictly read-only Installation & Protection Settings section displaying the allowlist-projected, secret-redacted `agents-remember-settings.json` summary alongside `settings.json` protection posture, honest loopback/dirfd trust-boundary guidance, and copyable open/close commands.
+Strictly read-only Installation & Protection Settings section arranged in a 55/45 two-pane blueprint split displaying the allowlist-projected, secret-redacted `agents-remember-settings.json` summary alongside `settings.json` protection posture, honest loopback/dirfd trust-boundary guidance, and copyable open/close commands.
 
 ## Code Commentary
 
@@ -19,5 +19,5 @@ Rendered by `SettingsPanel.tsx` when `activeSection === 'installation'`, remaini
 
 ## Evidence
 
-- `PaseoRuntimeSummary` and `AppSettingsCard` render allowlist-projected installation settings and provider `envKeys` with `redacted` badges and zero editable inputs. [1]
-- `InstallationSection` displays file/folder protection status, the dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows. [2]
+- `PaseoRuntimeSummary` and `AppSettingsCard` render allowlist-projected installation settings and provider `envKeys` with `Read-only`/`redacted` badges and zero editable inputs. [1]
+- `InstallationSection` and `CopyCommandRow` display the 55/45 split, file/folder protection status, dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows. [2]

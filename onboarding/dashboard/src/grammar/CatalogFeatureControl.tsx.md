@@ -12,7 +12,7 @@ Shared Paseo model-feature control rendered read-only for permission-bearing fea
 
 `featureValueText` and `chosenFeatureText` resolve toggle (`On`/`Off`) and select labels against host-offered options via `matchesChoice` without built-in aliases. When `feature.permissionBearing && !allowPermissionBearing`, `CatalogFeatureControl` renders `PermissionFeatureNote` as a read-only `launcherChip` whose tooltip states the choice is set in the user's settings.
 
-In `variant="launcher"`, selectable features render `LauncherFeatureSelect` with `launcherSelect`, preserving the role-default option and complete hover provenance. In `variant="settings"`, each feature renders a row with an explicit `permission` badge when `feature.permissionBearing` is true, using a `role="switch"` toggle plus Clear button (`SettingsToggleFeature`) for boolean features and `SettingsSelectFeature` (preserving stale `<id> · no longer listed` options) for choice/select features.
+In `variant="launcher"`, selectable features render `LauncherFeatureSelect` with `launcherSelect`, preserving the role-default option and complete hover provenance. In `variant="settings"`, each feature renders a compact recessed row with an explicit amber `permission` badge and optional concise description (`FEATURE_DESCRIPTIONS`) when `feature.permissionBearing` is true, using a `Default`/`Off`/`On` `role="radiogroup"` (`SettingsToggleFeature`, styling active `On` in warm amber caution for permission-bearing toggles rather than mint green, paired with a `Clear override` link when explicitly set) for boolean features and `SettingsSelectFeature` (preserving stale `<id> · no longer listed` options) for choice/select features.
 
 ## Invariants And Boundaries
 
@@ -21,4 +21,4 @@ In `variant="launcher"`, selectable features render `LauncherFeatureSelect` with
 ## Evidence
 
 - `featureValueText` and `chosenFeatureText` match host feature options via `matchesChoice` and format toggle/select labels. [1]
-- `CatalogFeatureControl` enforces read-only `PermissionFeatureNote` chips when `allowPermissionBearing` is false, preserves launcher hover provenance in `LauncherFeatureSelect`, and renders badged switches/selects in settings variant. [2]
+- `CatalogFeatureControl` enforces read-only `PermissionFeatureNote` chips when `allowPermissionBearing` is false, preserves launcher hover provenance in `LauncherFeatureSelect`, and renders amber-caution tri-state radiogroups or selects in settings variant. [2]

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
-        "content": "sha256:76b3709f9a78605b0211cc4d1326949115579b7ba4fdc68a53aa4b193717642f",
+        "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
+        "content": "sha256:c52d8ef5aad2d62d2e90009fae727cc124630ae5fd86fdabca57129a8fc95695",
         "locator": {
           "kind": "symbol",
           "name": "CuratorProfileFields"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
             "content": "sha256:4419f145241e00651bd2a1b576f038fcb1d89568128453bcae41640821e6ced0",
             "locator": {
               "kind": "symbol",
@@ -37,8 +37,8 @@
         },
         {
           "anchor": {
-            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
-            "content": "sha256:149a1b1dbd5d569ce2600a42efe70b5e404579b1f115d75b73d2050c6dc40787",
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
+            "content": "sha256:dc7698928de9e13c1477b7fa151b1275694a581ec4de96565cdf957b743610e9",
             "locator": {
               "kind": "symbol",
               "name": "CliCheckRow"
@@ -48,7 +48,7 @@
         },
         {
           "anchor": {
-            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
             "content": "sha256:02b75315aab89e190b5a8ec3904adde0668c3f48c8df2b33c0748bfd212bb7b4",
             "locator": {
               "kind": "symbol",
@@ -60,26 +60,38 @@
       ]
     },
     "2": {
-      "note": "`CuratorProfileFields` and `OpenAiAuthAndOutputFields` enforce env-var-only `apiKeyEnv` validation, `structuredOutput` selection, and `openai_compatible` vs `host_seat` dispatch.",
+      "note": "`CuratorProfileFields` and `OpenAiAuthAndOutputRow` enforce env-var-only `apiKeyEnv` validation, `structuredOutput` selection, collapsed `Advanced` disclosure, and `openai_compatible` vs `host_seat` dispatch.",
       "targets": [
         {
           "anchor": {
-            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
-            "content": "sha256:d90636209bd1d158f2c85e16892e2c664042594b642c3c66241c8bb02ab2efd5",
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
+            "content": "sha256:3d4e597928bdb863863528417ea345eb0d52bad0ea93e1b20034cdc6f3ac47e8",
             "locator": {
               "kind": "symbol",
-              "name": "OpenAiAuthAndOutputFields"
+              "name": "OpenAiAuthAndOutputRow"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
-            "content": "sha256:76b3709f9a78605b0211cc4d1326949115579b7ba4fdc68a53aa4b193717642f",
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
+            "content": "sha256:c52d8ef5aad2d62d2e90009fae727cc124630ae5fd86fdabca57129a8fc95695",
             "locator": {
               "kind": "symbol",
               "name": "CuratorProfileFields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
+            "content": "sha256:d0839310970ec6caceee4df0f16b768a87df73091b93a14532f8a4642fcabb83",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 251
             }
           },
           "kind": "code"

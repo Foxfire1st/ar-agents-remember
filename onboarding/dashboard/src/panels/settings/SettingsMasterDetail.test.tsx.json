@@ -1,0 +1,94 @@
+{
+  "path": "dashboard/src/panels/settings/SettingsMasterDetail.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
+        "content": "sha256:127d7d0c4636fba09af5df7f4827ddae82269d174c6cb3df4998f7bd8fe81d2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings v2 native Master–Detail console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
+        }
+      },
+      "facet": "Verifies <=40rem narrow drill-in resets tabpanel scrollTop from 220 to 0, Back to roles restores scrollTop 220 and row focus, and section switch resets scrollTop from 215 to 0.",
+      "id": "PRF-0EQQ64",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
+        "content": "sha256:127d7d0c4636fba09af5df7f4827ddae82269d174c6cb3df4998f7bd8fe81d2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings v2 native Master–Detail console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
+        }
+      },
+      "facet": "Verifies byte-safe Append/Overwrite transitions, empty <overwrite> alert and Save blocking, Fix error jump, and Escape diff focus return.",
+      "id": "PRF-6GWESG",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
+        "content": "sha256:218d16772fc302230632a8535ea4cb80972b5e826cb5c0f6193c29229651cc7b",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings v2 native Master–Detail console > supports Fleet Roster keyboard traversal, amber caution modes, quiet user provenance, Revert vs Clear overrides, and Step-Up More disclosure"
+        }
+      },
+      "facet": "Verifies clean inspector title, quiet user vs repo provenance badges, amber caution mode cells, Fleet keyboard traversal, amber tri-state Auto Accept with Clear override, isolated Revert vs Clear overrides, numeric After Tries, and More step-up disclosure.",
+      "id": "PRF-8XNQJE",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
+        "content": "sha256:a84996d77f6e8a58f369cb3d59935c4c1c6f20deeee6b9b1cd170fcfd590556b",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings v2 native Master–Detail console > renders single-row top tablist with roving tabIndex, ArrowLeft/ArrowRight, Read-only tag, hoisted Catalog, and slim footer"
+        }
+      },
+      "facet": "Verifies single-row horizontal role=tablist, roving tabIndex, ArrowLeft/ArrowRight switching, Read-only Installation badge, hoisted Catalog refresh, copyable slim footer, absence of left rail/SidebarToggle, and 0 axe-core violations.",
+      "id": "PRF-GCDT5X",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Covers single-row horizontal tablist, Fleet Roster keyboard traversal and caution modes, amber tri-state permission features, Revert vs Clear overrides, numeric Step-Up After Tries, byte-safe Append/Overwrite, Escape diff focus return, Fix error jump, `<= 40rem` scroll-resetting drill-in, and zero `axe-core` violations.\n\nAnchor: `Settings v2 native Master–Detail console`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
+            "content": "sha256:9fadb57fd98ea186e7a80f5e46aaaa6e31556b650af1a75c296e513d4926a010",
+            "locator": {
+              "end": 400,
+              "kind": "line_range",
+              "start": 215
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

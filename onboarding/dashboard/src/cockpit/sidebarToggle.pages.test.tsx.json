@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
         "content": "sha256:ac4c415adbf61c9b36699d8a878ddaadfa1bb363ee3d59ecb147be9a145310cf",
         "locator": {
           "kind": "symbol",
@@ -20,11 +20,11 @@
     },
     {
       "anchor": {
-        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
-        "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
+        "content": "sha256:bf925f3910ca38629c1b884d46abf50068e06819e9a7d122c76ddb10ee3258ec",
         "locator": {
           "kind": "symbol",
-          "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+          "name": "every sidebar has the one shared toggle (MIK-R89 v2 rule 8) > draws no toggle where a page has no sidebar: the notes reader without a rail and Settings"
         }
       },
       "facet": "A notes-reader decisions view without a rail is drawn and has no notes-left sidebar toggle.",
@@ -37,11 +37,11 @@
     },
     {
       "anchor": {
-        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
-        "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
+        "content": "sha256:bf925f3910ca38629c1b884d46abf50068e06819e9a7d122c76ddb10ee3258ec",
         "locator": {
           "kind": "symbol",
-          "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+          "name": "every sidebar has the one shared toggle (MIK-R89 v2 rule 8) > draws no toggle where a page has no sidebar: the notes reader without a rail and Settings"
         }
       },
       "facet": "A notes reader without a rail draws no rail toggle.",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
         "content": "sha256:f09a55704de8a1c83277762ba42e4d621e08647e516575341fee54c81bfcadc5",
         "locator": {
           "kind": "symbol",
@@ -71,12 +71,29 @@
     },
     {
       "anchor": {
-        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
+        "content": "sha256:bf925f3910ca38629c1b884d46abf50068e06819e9a7d122c76ddb10ee3258ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "every sidebar has the one shared toggle (MIK-R89 v2 rule 8) > draws no toggle where a page has no sidebar: the notes reader without a rail and Settings"
+        }
+      },
+      "facet": "Verifies Settings renders settings-section-tablist with neither sidebar-toggle-settings-left nor settings-section-rail.",
+      "id": "PRF-XX7ABB",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
         "content": "sha256:d5c00e4b5090b2a8fb461ad472be9f1e300377b2c04f25dee871f422767e3633",
         "locator": {
-          "end": 267,
+          "end": 256,
           "kind": "line_range",
-          "start": 238
+          "start": 227
         }
       },
       "facet": "Each resizable page's sidebar hides to a zero-flex panel with its separator removed, keeps the toggle reachable outside it, gives the main column the width, stores the choice and restores it on a new mount.",
@@ -91,12 +108,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Exact eight-entry page-side population including Settings left rail.",
+      "note": "Exact seven-entry page-side population (excluding Settings after left-rail retirement).",
       "targets": [
         {
           "anchor": {
-            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
-            "content": "sha256:537b1fb60a5dfd235bf5851972dc3c68974265d96d04c18034c00fd21190c97a",
+            "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
+            "content": "sha256:322a1ebd4a1e14325054803882febe5d91461f14df6f74d822c2f5df2f1e1fe4",
             "locator": {
               "kind": "symbol",
               "name": "PAGES"
@@ -111,12 +128,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+            "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
             "content": "sha256:c3e90daec7ea808088ac39ef4ea744b90b77c61b4baddb637ec8bd764ec7b39a",
             "locator": {
-              "end": 266,
+              "end": 255,
               "kind": "line_range",
-              "start": 237
+              "start": 226
             }
           },
           "kind": "test"
@@ -124,16 +141,16 @@
       ]
     },
     "3": {
-      "note": "No-sidebar exception\n\nAnchor: \"it('draws no toggle where a page has no sidebar: the notes reader without a rail', () => {\"",
+      "note": "No-sidebar exception covering both the notes reader without a rail and Settings (`settings-section-tablist`, no `sidebar-toggle-settings-left` or `settings-section-rail`).\n\nAnchor: `draws no toggle where a page has no sidebar: the notes reader without a rail and Settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
-            "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+            "blob": "ef5388446d1af03953cf8c5b07b734f796db1084",
+            "content": "sha256:419d33e2a3fd4925b6644cb080f9d7622f7878b4d99b3479f76231947ed6be13",
             "locator": {
-              "end": 275,
+              "end": 272,
               "kind": "line_range",
-              "start": 269
+              "start": 258
             }
           },
           "kind": "test"

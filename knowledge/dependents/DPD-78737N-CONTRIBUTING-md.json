@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "1c4295e4c0e3b02d85bd998f378b2e1b41dc0940",
-    "commit": "937295fab0d2e4e74a0b64fb725dab2e1d2b232f",
+    "codeTree": "80fb4e336667c6ed43e9e6ad2cfe1b5ec37e0fbc",
+    "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate after BUG-R122@v1 registered six new unit-regression curation_pipeline test modules in mcp/tests/test-evidence-lanes.toml.",
-    "task": "261112-BUG-L122",
-    "uncommitted": true
+    "statement": "Confirmed CONTRIBUTING.md remains accurate preserving both 261112-BUG-L122's six new unit-regression curation_pipeline test registrations in mcp/tests/test-evidence-lanes.toml and main v3.9.1 / 270101-SETUI-L1/L2's lockDigest/profileDigest refresh in mcp/certification-profile-v1.json; Dagger v0.21.12, four certification gates, quality adapter, seven lanes, and contributor rules remain unchanged.",
+    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 92,
+  "revision": 93,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+      "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T16:58:29+01:00",
+    "at": "2027-01-01T21:08:12+01:00",
     "by": "agent",
+    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010112-0003-4000-8000-261112000122",
+    "seat": "27010117-0003-4000-8000-261112000123",
     "task": "261112-BUG"
   }
 }

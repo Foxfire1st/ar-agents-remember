@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+        "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel"
+        }
+      },
+      "id": "RLZ-AMT1DR",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Composes the unified Settings shell without SettingsSectionRail or useSidebar('settings', 'left'), wiring SettingsTabs, SettingsActionBar, SettingsBanners, non-modal SettingsDiffPanel, active role=\"tabpanel\" with scroll-top reset on section changes and narrow drill-in, Fix error jump navigation, and SettingsFooter.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
         "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
         "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
         "locator": {
           "kind": "symbol",
@@ -40,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "`SettingsPanel` exports a memoized Settings shell with `useSidebar('settings', 'left')`, lifted local validation drafts and `resetGeneration`, read-only lock gating, and responsive grid collapse.",
+      "note": "`SettingsPanel` exports a memoized Settings shell composing `SettingsTabs`, compact utility bar, lifted local validation drafts and `resetGeneration`, `Fix error` navigation, read-only lock gating, and slim footer without a left rail or `SidebarToggle`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
-            "content": "sha256:978907ccd5632cd1061161d94ac61c747e5b3a5464e077f6d221fa889ad307b0",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "content": "sha256:732f5e4d8452018613ab663d33d985260b28d618495f1482f9a837e96fb7a6b4",
             "locator": {
               "kind": "symbol",
               "name": "SettingsPanelImpl"
@@ -55,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
             "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
             "locator": {
               "kind": "symbol",
@@ -66,7 +84,7 @@
         },
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
             "content": "sha256:8838dc3354b73491b3c50cb2111fb893948fd04d6ca6dd12fc25c88638aa94d6",
             "locator": {
               "kind": "symbol",
@@ -74,30 +92,42 @@
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "content": "sha256:0c0019ab803d5cf1a51fc98bb90cc58a77e1be39066929206465ff926150e3f7",
+            "locator": {
+              "end": 44,
+              "kind": "line_range",
+              "start": 41
+            }
+          },
+          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "`SettingsSectionRail` renders the four-section keyboard-navigable rail and 11-role sub-navigation with accessible hide-in-place attributes.",
+      "note": "`useTabPanelScrollHandoff` and `usePanelNavigation` reset `tabpanel` `scrollTop` to `0` on section switches and `<= 40rem` narrow drill-in while capturing and restoring roster scroll position and row focus on Back.",
       "targets": [
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
-            "content": "sha256:3e41a41e72fbaefd76fce02985ed8bcfa250ab3cf328b0ba5b48d09b4c1f8403",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "content": "sha256:e77e61f60ead8bbf00f2d0d4aba19dc6fb294cfdb516176cacf823410012c646",
             "locator": {
               "kind": "symbol",
-              "name": "SettingsSectionRail"
+              "name": "useTabPanelScrollHandoff"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
-            "content": "sha256:bb3676f1b73bc9c9bae92dd2f2f0b47710e6756bac901f2e98743603a17be7ff",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "content": "sha256:00127b5949796597838bc37eb5a96d96419710147a9b0136495bd98d2ac425e8",
             "locator": {
               "kind": "symbol",
-              "name": "handleRailKeyDown"
+              "name": "usePanelNavigation"
             }
           },
           "kind": "code"

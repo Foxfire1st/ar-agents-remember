@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-        "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsDiffPanel"
+        }
+      },
+      "id": "RLZ-08ZF36",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the closed-by-default non-modal JSON Diff tray that closes on Escape and restores focus to the Review JSON diff trigger without obscuring Save.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
         "locator": {
           "kind": "symbol",
           "name": "SettingsDiffPanel"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -54,30 +72,89 @@
       },
       "rationale": "Enables Discard when local invalid drafts exist even at dirtyCount === 0 while keeping dirtyCount equal to effective patch operations.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsActionBar"
+        }
+      },
+      "id": "RLZ-VNWQ3X",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the compact right utility bar with live Host Online/Offline indicator, Protected at rest/Unlocked badge, hoisted Catalog refresh, Review JSON diff toggle, conditional N unsaved pill, Fix error jump button, canDiscard-gated Discard, Reload, and Save/Save all button.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+        "content": "sha256:477e18904eaf8e24ec8df16e8f92e5bf5696b74c71520241254483d04e470d33",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsFooter"
+        }
+      },
+      "id": "RLZ-Y374J2",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the slim bottom status footer carrying the copyable middle-truncated userPath, at-rest protection reassurance, and catalog freshness timestamp.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`SettingsActionBar` renders file path, host/protection status, dirty count, sidebar toggle, and Review JSON diff / Discard (via `canDiscard`) / Reload / Save controls.",
+      "note": "`SettingsActionBar`, `ProtectionStatus`, and `SettingsFooter` render live host/protection chips, hoisted `Catalog ↻` refresh, `Review JSON diff`, `Fix error`, `canDiscard`-gated `Discard`, `Reload`, `Save`, and the copyable slim status footer.",
       "targets": [
         {
           "anchor": {
-            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-            "content": "sha256:6725b781009d3cc3f10905aad974cd2554aeae84f16d734eab9c3177eb80ec07",
+            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "content": "sha256:5b1a38c26e288c56bbef9fd96b673fd321e17c0744a0a745ff9bdfb5cc67e187",
             "locator": {
               "kind": "symbol",
-              "name": "ProtectionChip"
+              "name": "ProtectionStatus"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-            "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
             "locator": {
               "kind": "symbol",
               "name": "SettingsActionBar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "content": "sha256:477e18904eaf8e24ec8df16e8f92e5bf5696b74c71520241254483d04e470d33",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsFooter"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "content": "sha256:58ace183e05f64f87d1d18088846fb13c4f504c73548cc9953840afefff7dbb0",
+            "locator": {
+              "end": 87,
+              "kind": "line_range",
+              "start": 70
             }
           },
           "kind": "code"
@@ -85,12 +162,12 @@
       ]
     },
     "2": {
-      "note": "`SettingsDiffPanel` renders the inline collapsible JSON diff preview from server validation.",
+      "note": "`SettingsDiffPanel` renders the closed-by-default non-modal JSON diff preview from server validation and closes on `Escape`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
-            "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
             "locator": {
               "kind": "symbol",
               "name": "SettingsDiffPanel"

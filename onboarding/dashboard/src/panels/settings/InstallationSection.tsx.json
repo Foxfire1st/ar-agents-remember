@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
-        "content": "sha256:8d9fa39881232daae01839440b985454c23bee84eb4bf5b796ae3cb81cada372",
+        "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+        "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
         "locator": {
           "kind": "symbol",
           "name": "InstallationSection"
@@ -18,16 +18,34 @@
       },
       "rationale": "Renders the strictly read-only allowlist-projected installation summary, provider envKeys with redacted badges, protection status, trust-boundary note, and copyable close/edit commands.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+        "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
+        "locator": {
+          "kind": "symbol",
+          "name": "InstallationSection"
+        }
+      },
+      "id": "RLZ-H6XQ39",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the read-only 55/45 Installation & Paseo Runtime vs Protection & Trust Boundary split while preserving the exact two Paseo ADDRESS references counted by paseo_allowance_table.py.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`PaseoRuntimeSummary` and `AppSettingsCard` render allowlist-projected installation settings and provider `envKeys` with `redacted` badges and zero editable inputs.",
+      "note": "`PaseoRuntimeSummary` and `AppSettingsCard` render allowlist-projected installation settings and provider `envKeys` with `Read-only`/`redacted` badges and zero editable inputs.",
       "targets": [
         {
           "anchor": {
-            "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
-            "content": "sha256:ac63768c0a026ce91b844582bcc7f510c7205161428981328eb80145604b0a64",
+            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+            "content": "sha256:bf18fb93b82efc8321e5fbe63b01bd71cb7839b41ee5b05b5daf3b1090b83f37",
             "locator": {
               "kind": "symbol",
               "name": "PaseoRuntimeSummary"
@@ -37,8 +55,8 @@
         },
         {
           "anchor": {
-            "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
-            "content": "sha256:96a271b7c8bc978cc38d0ba7c587695cdeded136dfb1dbdc3e1980e3b246225a",
+            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+            "content": "sha256:d777c149287b2255d1933daf626d22a09aa44a57dfce4b061d1bc445c7df8446",
             "locator": {
               "kind": "symbol",
               "name": "AppSettingsCard"
@@ -49,12 +67,12 @@
       ]
     },
     "2": {
-      "note": "`InstallationSection` displays file/folder protection status, the dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows.",
+      "note": "`InstallationSection` and `CopyCommandRow` display the 55/45 split, file/folder protection status, dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows.",
       "targets": [
         {
           "anchor": {
-            "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
-            "content": "sha256:8d9fa39881232daae01839440b985454c23bee84eb4bf5b796ae3cb81cada372",
+            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+            "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
             "locator": {
               "kind": "symbol",
               "name": "InstallationSection"
@@ -64,8 +82,8 @@
         },
         {
           "anchor": {
-            "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
-            "content": "sha256:0e1e5a6d379f00586a66f17390f92f7f8b934d2633145a5d6863ba491f97c80a",
+            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+            "content": "sha256:64e4d619f412422b64ba901aa1a1962ca47fa19d50359ad2d90d0e5ef5025709",
             "locator": {
               "kind": "symbol",
               "name": "CopyCommandRow"

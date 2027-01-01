@@ -6,19 +6,19 @@
 
 ## Purpose
 
-Renders the dense 11-role Agent Roles fleet overview table and the global `orchestration.spawn.harness` / `orchestration.harnesses` defaults strip.
+Renders the single-source 11-role Agent Roles Fleet Roster table and the pinned one-line expandable `Global Defaults` strip for `orchestration.spawn.harness` and `orchestration.harnesses`.
 
 ## Code Commentary
 
-`FleetOverviewTable` scans all 11 entries of `SETTINGS_ROLES` (`worker` through `consolidation-reviewer`), showing Role, Harness, Model, Effort, Mode, Step-Up summary, Provenance badge (`user`, `repo override`, `host profile`, `host + repo`), and dirty state. Clicking any row selects that role in `RoleEditor`.
+`FleetOverviewTable` scans all 11 entries of `SETTINGS_ROLES` (`worker` through `consolidation-reviewer`) in a clean hairline 4-column roster (`Role`, `Model & Harness`, `Effort / Mode`, `Step-Up`). Each row uses a real `<button>` (`fleet-role-row-<id>`) with `ArrowUp`/`ArrowDown`/`Home`/`End` keyboard traversal, 3px left amber selection rule, alarm error or amber dirty dot, non-user-only provenance pill (`repo`, `host`, `host + repo`; uniform `user` stays quiet), stacked `ModelHarnessCell`, amber caution tint (`data-caution="true"`) on `bypass`/`full-access` modes via `EffortModeCell`, and `StepUpCell` with a non-shrinking `(<afterTries>)` span so counts never clip at `1440×900`.
 
-`GlobalRoleDefaultsStrip` composes `SpawnHarnessPicker` (`orchestration.spawn.harness`, preserving unlisted saved harnesses) and `CustomHarnessesEditor` (`orchestration.harnesses`, adding/removing custom harness IDs while preserving existing entries and preventing removal of harnesses with preserved `extraArgs`).
+`GlobalRoleDefaultsStrip` renders a compact pinned 1-line summary (`Spawn: <harness>`, removable `CustomHarnessChips` honoring `preservedExtraArgs` disable locks with `aria-label="Remove custom harness <id>"`, `+ Add`, and `Edit ▾` toggle) that expands inline to `GlobalDefaultsInlineEditor` (`SpawnHarnessPicker` + custom harness input).
 
 ## Invariants And Boundaries
 
-Delegates draft mutations through `onUpdateDraft`; role capability metadata stays in `model.ts`.
+Delegates draft mutations through `onUpdateDraft`; role capability metadata and caution-mode matching stay in `model.ts`.
 
 ## Evidence
 
-- `FleetOverviewTable` displays all 11 roles with harness/model/effort/mode/stepUp/provenance summary and row selection. [1]
-- `GlobalRoleDefaultsStrip` edits `orchestration.spawn.harness` and `orchestration.harnesses` custom IDs. [2]
+- `FleetOverviewTable` and `StepUpCell` display all 11 roles in a hairline keyboard-traversable roster with amber caution modes, quiet user provenance, and non-shrinking step-up `(<afterTries>)` spans. [1]
+- `GlobalRoleDefaultsStrip` renders the pinned 1-line expandable `orchestration.spawn.harness` and `orchestration.harnesses` defaults strip honoring `preservedExtraArgs` removal locks. [2]

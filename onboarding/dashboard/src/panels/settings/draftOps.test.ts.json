@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
         "content": "sha256:de9bcdc97909f90cd18756ce96f2c9387e3d8a7eea3b043124b51540fa17d789",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
         "content": "sha256:7bfc3eaab3ade6196e6c43bda5e908e9fd684a2a84603c686873abf4340e2573",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
         "content": "sha256:b05a4c7de114ad7387b2b676daef765148dcb252b5ed25fd67819ef1e0573b13",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,24 @@
     },
     {
       "anchor": {
-        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
+        "content": "sha256:3286bddc20e322c79cd8a1c28008a622447bf18a8e9ff97ce063990444efec3a",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > maps byte-safe Append/Overwrite instructions, caution modes, section dirtiness, and per-role revert/clear"
+        }
+      },
+      "facet": "Verifies parseInstructionNotes, switchInstructionMode, applyInstructionTextChange, isCautionMode, dirtySectionsForOperations, revertRoleInDraft, and clearRoleOverridesInDraft unit contracts.",
+      "id": "PRF-FSKGVF",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
         "content": "sha256:e64c20b399df3532d6be75e3f7e69fa9c6590efeb165e3d7624cc60bf8b7bad1",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
         "content": "sha256:ef31d0d1b5d228b0510aab83a63238cb2ad5493ebdb459c3f24a3819a318ae15",
         "locator": {
           "kind": "symbol",
@@ -90,16 +107,16 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Verifies non-overlapping patch operations without nulls across roles, Curator Pipeline, and Workflow & Quality Gates, plus serviceTier sync, afterTries gating, dependent clears, empty `<overwrite>` detection, and Curator Pipeline helpers.\n\nAnchor: `settings draft path operations`",
+      "note": "Verifies non-overlapping patch operations without nulls across roles, Curator Pipeline, and Workflow & Quality Gates, plus serviceTier sync, afterTries gating, dependent clears, empty `<overwrite>` detection, byte-safe Append/Overwrite mapping, per-role revert/clear, and Curator Pipeline helpers.\n\nAnchor: `settings draft path operations`",
       "targets": [
         {
           "anchor": {
-            "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
-            "content": "sha256:4eaee419c32757fc33cc6f05bfbe494c47f9e861f97df2a205cee27500dfa2ba",
+            "blob": "8c6dde93e1f84ad1042dd8a9287d1e243d4a12bd",
+            "content": "sha256:46aa7611b0645c40b7169744db7644d4023f44dec429a9ca495f5f2efedf6bfb",
             "locator": {
-              "end": 215,
+              "end": 300,
               "kind": "line_range",
-              "start": 29
+              "start": 49
             }
           },
           "kind": "test"

@@ -10,7 +10,7 @@
   "conditions": [
     "VIEWS lists Chats, Operations, Knowledge, File Viewer, and Settings in that order, with Chats opening by default and Tray kept outside ModeBar.",
     "SettingsPanel is exported wrapped in React.memo, mounted in a full-bleed keep-alive ViewLayer, and fetches state/catalog only on first active===true.",
-    "SidebarPage includes 'settings' so the Settings left rail persists under cockpit.sidebar.settings.left."
+    "SidebarPage omits 'settings' because Settings retired its collapsible left rail in favor of a single-row horizontal top role=\"tablist\"."
   ],
   "exclusions": [
     "Injected non-bar views (Engine Room, Memory, Topology, Hangar), which remain unmounted at ordinary load."
@@ -27,20 +27,20 @@
     "leaf": "260715-CFGUI-L2",
     "task": "260715-CFGUI"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Settings is mounted as the 5th full-bleed bottom tab in ModeBar using a keep-alive React.memo ViewLayer that lazy-loads only on first activation, preserves Chats first and Tray outside ModeBar, and uses the shared SidebarToggle page key.",
+  "statement": "Settings is mounted as the 5th full-bleed bottom tab in ModeBar using a keep-alive React.memo ViewLayer that lazy-loads only on first activation, preserves Chats first and Tray outside ModeBar, and omits any SidebarToggle page key because Settings uses horizontal top section tabs instead of a collapsible left rail.",
   "supersedes": [],
   "title": "Settings mounts as a fifth keep-alive React.memo tab with lazy load",
   "writer": {
-    "at": "2026-12-31T23:11:16+01:00",
+    "at": "2027-01-01T14:25:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L2",
+    "leaf": "270101-SETUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
   }
 }

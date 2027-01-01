@@ -1,62 +1,62 @@
 {
   "confirmed": {
-    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
-    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
+    "codeTree": "770eb957e02718be5b392211403128c8e1f6fd62",
+    "commit": "3ea889102443a2e2c6b1061df4e0e9b682807835",
     "role": "curator",
-    "statement": "Confirmed docs/dashboard.md accurately documents the five-tab cockpit, Settings tab sections, host-offline lock, dirfd save flow, and live-loopback-only /api/settings/* routes, resolving DFR-A7WZ05 and re-anchoring useShownModelOptions while updating shifted line numbers on re-deferred 261112-BUG passages.",
-    "task": "260715-CFGUI-L3",
+    "statement": "Confirmed docs/dashboard.md accurately describes the shipped v3.9.1 Master-Detail Settings UI (single-row horizontal section tabs, compact utility bar, non-modal Escape-closable JSON diff, slim bottom footer, Agent Roles Master-Detail console with <=40rem Back-to-roles drill-in, unified two-pane secondary tabs, and updated keyboard table), resolving DFR-TWWF83 and re-anchoring SidebarToggle.tsx while preserving all five invariant anchors and re-deferring the four untouched 261112-BUG passages onto the new candidate blob at unchanged lines 133 and 267-273.",
+    "task": "270101-SETUI-L2",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "docs/dashboard.md",
-        "note": "Update docs/dashboard.md line 133 (shifted from 131) to note that the Agent selector omits role-start-refused providers such as native antigravity."
+        "file": "docs/dashboard.md"
       },
-      "createdAt": "2027-01-01T00:49:19.820595Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
-      "id": "DFR-BTFT5P",
+      "createdAt": "2027-01-01T15:27:44.122284Z",
+      "createdByLeaf": "270101-SETUI-L2",
+      "fileBlob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+      "id": "DFR-6JH9KH",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md lines 267-273 (shifted from 256-262; Chats frame timeout and first-visit 20 s recovery)",
+      "reason": "Pre-existing deferred passage untouched by 270101-SETUI-L2 (remains at lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+    },
+    {
+      "condition": {
+        "file": "docs/dashboard.md"
+      },
+      "createdAt": "2027-01-01T15:27:44.122258Z",
+      "createdByLeaf": "270101-SETUI-L2",
+      "fileBlob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+      "id": "DFR-D3FKQW",
       "owner": "261112-BUG",
       "passage": "docs/dashboard.md line 133 (shifted from 131; 'then every harness that the host knows')",
-      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from line 131 to line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+      "reason": "Pre-existing deferred passage untouched by 270101-SETUI-L2 (remains at line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
         "file": "docs/dashboard.md",
         "note": "Update docs/dashboard.md lines 267-273 (shifted from 256-262) to reflect BUG-R62@v1 onLoad-anchored readiness, 45 s non-reloading cold-load cap, and unconfirmed URL-landed waiting notice with Retry."
       },
-      "createdAt": "2027-01-01T00:49:19.820347Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
-      "id": "DFR-EQNJHV",
+      "createdAt": "2027-01-01T15:27:44.122204Z",
+      "createdByLeaf": "270101-SETUI-L2",
+      "fileBlob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+      "id": "DFR-QPYPVJ",
       "owner": "261112-BUG",
       "passage": "docs/dashboard.md lines 267-273 (shifted from 256-262; Chats frame timeout and first-visit 20 s recovery)",
-      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from lines 256-262 to lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+      "reason": "Pre-existing deferred passage untouched by 270101-SETUI-L2 (remains at lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
-        "file": "docs/dashboard.md"
+        "file": "docs/dashboard.md",
+        "note": "Update docs/dashboard.md line 133 (shifted from 131) to note that the Agent selector omits role-start-refused providers such as native antigravity."
       },
-      "createdAt": "2027-01-01T00:49:19.820626Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
-      "id": "DFR-GKE569",
+      "createdAt": "2027-01-01T15:27:44.121914Z",
+      "createdByLeaf": "270101-SETUI-L2",
+      "fileBlob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+      "id": "DFR-R7PQCD",
       "owner": "261112-BUG",
       "passage": "docs/dashboard.md line 133 (shifted from 131; 'then every harness that the host knows')",
-      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from line 131 to line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
-    },
-    {
-      "condition": {
-        "file": "docs/dashboard.md"
-      },
-      "createdAt": "2027-01-01T00:49:19.820537Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
-      "id": "DFR-WE6D0D",
-      "owner": "261112-BUG",
-      "passage": "docs/dashboard.md lines 267-273 (shifted from 256-262; Chats frame timeout and first-visit 20 s recovery)",
-      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from lines 256-262 to lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+      "reason": "Pre-existing deferred passage untouched by 270101-SETUI-L2 (remains at line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "docs/dashboard.md",
@@ -69,7 +69,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -158,7 +158,7 @@
       "path": "dashboard/src/panels/detail-panel/StepDot.tsx"
     },
     {
-      "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
+      "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
       "kind": "file",
       "path": "dashboard/src/grammar/SidebarToggle.tsx"
     },
@@ -491,14 +491,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:49:15+01:00",
+    "at": "2027-01-01T16:27:42+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8600-270101000002",
+    "task": "270101-SETUI"
   }
 }

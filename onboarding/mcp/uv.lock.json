@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
-        "content": "sha256:8e39619c5bdbf4569625b02d8e2fc268655e502a097e43a5f5b07c70d04f3eef",
+        "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+        "content": "sha256:0dbbc3c9f8e27768c0c1fa0946f2e344de72a11c1bb2bfedc00707345cbf1ff0",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
-        "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+        "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+        "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
-        "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+        "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+        "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
-        "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+        "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+        "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
         "locator": {
           "kind": "file"
         }
@@ -74,12 +74,12 @@
   ],
   "references": {
     "2": {
-      "note": "The lock records the editable Agents Remember distribution (`3.9.0`), its Python requirement and its resolved dependencies.\n\nAnchor: `version = \"3.9.0\"`",
+      "note": "The lock records the editable Agents Remember distribution (`3.9.1`), its Python requirement and its resolved dependencies.\n\nAnchor: `version = \"3.9.1\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
-            "content": "sha256:c2280328686f27bb2f6502b0b47e3b450b7fb93cd362de2257b2448dbc6b7b5e",
+            "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+            "content": "sha256:cb5e6dbdd644b4072e157399a0a84c53e932b9c1b246dadc2d18cfaccd433a74",
             "locator": {
               "end": 20,
               "kind": "line_range",

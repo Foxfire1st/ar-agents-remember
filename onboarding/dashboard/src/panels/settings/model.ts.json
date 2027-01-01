@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
-        "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+        "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+        "content": "sha256:e8919240ad4685774fcadcc5737f7f8510b72b2f0f2dc606ba0ad22772bd84f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "clearRoleOverridesInDraft"
+        }
+      },
+      "id": "RLZ-4QCTWW",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Clears a role's saved overrides (and level overrides) back to inherited host defaults while preserving other roles intact.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+        "content": "sha256:9a5608a740c37ee9b338a42d1d61a475905c339459617ee1538b0b1216d10332",
+        "locator": {
+          "kind": "symbol",
+          "name": "parseInstructionNotes"
+        }
+      },
+      "id": "RLZ-AV7ZBP",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Parses the single wire notes string into Append vs Overwrite mode without mutating untouched loaded bytes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+        "content": "sha256:64649d3f7a73fa5e689021997dbcc6136110e3665394c157d5810c8756d63508",
+        "locator": {
+          "kind": "symbol",
+          "name": "revertRoleInDraft"
+        }
+      },
+      "id": "RLZ-B0906A",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Reverts only unsaved draft changes for one role (including its rolesPerLevel entries) back to the loaded baseline.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+        "content": "sha256:de5ee0374f1c2102bb688908857031acbbe56b80ab53986a57f0518965bc60c3",
         "locator": {
           "kind": "symbol",
           "name": "SETTINGS_ROLES"
@@ -18,16 +72,34 @@
       },
       "rationale": "Declares metadata for all 11 roles (9 core roles plus review-presenter and consolidation-reviewer) encoding effectiveLevel, stepUp, afterTries, curator-pipeline, and extraArgs eligibility.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+        "content": "sha256:bf5214d2d60e8e18585b59318612f554b66a2f6f034b697f46890c5c8df906dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "switchInstructionMode"
+        }
+      },
+      "id": "RLZ-P6Z4AP",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Maps Append/Overwrite toggle transitions cleanly to/from the <overwrite>\\n wire prefix without double-prefixing or corrupting untouched drafts.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`SETTINGS_ROLES` encodes effective level, `stepUp`, `afterTries`, `curator-pipeline`, and `extraArgs` rules for all 11 roles.",
+      "note": "`SETTINGS_ROLES` and `roleMetaFor` encode display labels, subtitles, effective level, `stepUp`, `afterTries`, `curator-pipeline`, and `extraArgs` rules for all 11 roles.",
       "targets": [
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
-            "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:de5ee0374f1c2102bb688908857031acbbe56b80ab53986a57f0518965bc60c3",
             "locator": {
               "kind": "symbol",
               "name": "SETTINGS_ROLES"
@@ -37,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
             "content": "sha256:63261b0ed016e5b83036b9f35d0ab6540372edc9b4945d4e8bf973305467f583",
             "locator": {
               "kind": "symbol",
@@ -53,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
             "content": "sha256:bec9ff5b3920dcd08fe389b7593ecb7f27e322abf94ac7ef8134bb50ee154141",
             "locator": {
               "kind": "symbol",
@@ -64,7 +136,7 @@
         },
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
             "content": "sha256:3dfd733c42a2ad4c361d7965a0ccacd5c2dab34c626db0eec671f5effec9ed34",
             "locator": {
               "kind": "symbol",
@@ -75,7 +147,7 @@
         },
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
             "content": "sha256:4a2ef54ec1e692429ee11b40ddd53a29ba0780849c6de25d3940a58faa01eda4",
             "locator": {
               "kind": "symbol",
@@ -86,11 +158,60 @@
         },
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
             "content": "sha256:0347f4f95693ce0fda8471f714f2fde4a9d1f8eb4957765f880f0133933c6d24",
             "locator": {
               "kind": "symbol",
               "name": "collectEmptyOverwritePaths"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`parseInstructionNotes`, `switchInstructionMode`, `applyInstructionTextChange`, `isCautionMode`, `revertRoleInDraft`, and `clearRoleOverridesInDraft` implement byte-safe `<overwrite>` transitions, caution-mode detection, and isolated single-role revert/clear operations.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:9a5608a740c37ee9b338a42d1d61a475905c339459617ee1538b0b1216d10332",
+            "locator": {
+              "kind": "symbol",
+              "name": "parseInstructionNotes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:bf5214d2d60e8e18585b59318612f554b66a2f6f034b697f46890c5c8df906dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "switchInstructionMode"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:64649d3f7a73fa5e689021997dbcc6136110e3665394c157d5810c8756d63508",
+            "locator": {
+              "kind": "symbol",
+              "name": "revertRoleInDraft"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:e8919240ad4685774fcadcc5737f7f8510b72b2f0f2dc606ba0ad22772bd84f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "clearRoleOverridesInDraft"
             }
           },
           "kind": "code"
