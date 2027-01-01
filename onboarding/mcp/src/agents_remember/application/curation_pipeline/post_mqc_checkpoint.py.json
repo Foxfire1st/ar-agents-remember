@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:1bad2ae0f73b6b4dbb9298477af44cd3d2f706a5648e602ead0bba2c37911185",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:8fc232ad67a1736ed96ea8f2b7c88fdadec5b4faf501aea840a79fa3fd93fac7",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:bd24ed1d751238a05e9ebf4c8fb1668587117dc2608e898a0799d9a92ea994b0",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:b2ef7b5becff474a98ad89dfe776e91d3fc5a607098ec9599aec53f51defd629",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:b2ef7b5becff474a98ad89dfe776e91d3fc5a607098ec9599aec53f51defd629",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:8fc232ad67a1736ed96ea8f2b7c88fdadec5b4faf501aea840a79fa3fd93fac7",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
         "content": "sha256:4c56c017e32140bc95b9d5a882ac1bea2bc009bce276fbf1a6c6f1b0e97a5d78",
         "locator": {
           "kind": "symbol",
@@ -165,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
-        "content": "sha256:9017f6032385ceb5d098c59a8d170fb82bf1b2446628677d2690295c94ecbeb2",
+        "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
+        "content": "sha256:3e6c077ef89318953cc82d46013dba49b77d92c2c72b026330e510c95065d144",
         "locator": {
           "kind": "symbol",
           "name": "build_post_mqc_checkpoint"
@@ -184,12 +184,12 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `verify_stageable_env_checkpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_identity`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` pre-stage and dual-verify SHA-256 of both `checkpoint_refs.json` and `post_mqc_checkpoint.json` inside one rollback block, enforce leaf/contract/task-doc/receipt/round identity checks, and fail closed on live-tree or canonical-directive drift.",
+      "note": "`PostMqcCheckpoint`, `build_post_mqc_checkpoint` (passing `memory_root=inp.memory_root` to `merge_checkpoint_cover_maps`), `verify_stageable_env_checkpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_identity`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` pre-stage and dual-verify SHA-256 of both `checkpoint_refs.json` and `post_mqc_checkpoint.json` inside one rollback block, enforce leaf/contract/task-doc/receipt/round identity checks, and fail closed on live-tree or canonical-directive drift.",
       "targets": [
         {
           "anchor": {
-            "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
-            "content": "sha256:d651f8afc851e6f40aa6e09dc6923043c8c0d5cbcff00434280d7d8d1e401362",
+            "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
+            "content": "sha256:329ead1bde39b5a4f24f49c03b3f80368f714904fa3254e0f379ee982eb6c921",
             "locator": {
               "kind": "file"
             }

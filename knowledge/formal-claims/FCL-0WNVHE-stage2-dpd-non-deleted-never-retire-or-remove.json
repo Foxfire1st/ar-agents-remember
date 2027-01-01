@@ -10,7 +10,7 @@
   "covers": {
     "clauseSummary": "Proves over all deferred x stale x DependentAction inputs that StateLive, StateEdited, StateRenamed, and StateUnknown never set emitRemove=True and never require DispRetired.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 12,
+    "targetRevision": 13,
     "uncoveredClauses": [
       "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
       "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
@@ -18,7 +18,8 @@
       "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest).",
       "Stage 2B blocking due-deferral joining (merge_obligation_deferrals), redefer/lift target and confirmation-field validation (validate_blocking_deferral_reply, deferral_record_allows_lift), and deferral-only sanitize_dependent_record hygiene added in 261112-BUG-L120 leave the 80-state decide_dependent_action table untouched and are verified by pytest outside this proof.",
       "261112-BUG-L121 hardened Stage 2B/3 dependent alias resolution, key-only handle checks, strict split_record_filename parsing, fail-closed unreadable/contract/bridge bounds, persisted reverse-retarget docs, and early redefer disposition parity while leaving the 80-state decide_dependent_action table untouched (verified by pytest outside this proof).",
-      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), tightened Stage 2B key-only alias shadowing, unreadable-handoff fail-closed handling (aliases_unreadable, is_ambiguous_unreadable_handoff_subject), and merge_obligation_deferrals in dependent_removal.py without modifying DocumentState, DependentAction, RequiredDisposition, DependentActionObs, DependentActionDecision, or decide_dependent_action (verified by pytest outside this proof)."
+      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), tightened Stage 2B key-only alias shadowing, unreadable-handoff fail-closed handling (aliases_unreadable, is_ambiguous_unreadable_handoff_subject), and merge_obligation_deferrals in dependent_removal.py without modifying DocumentState, DependentAction, RequiredDisposition, DependentActionObs, DependentActionDecision, or decide_dependent_action (verified by pytest outside this proof).",
+      "261112-BUG-L123 (BUG-R123@v1) added Stage 3 committed MQC sidecar indexing (stage3/sidecar_index.py), canonical record/entry refusal parsing, exact rendered-prompt batch repacking and attempt-2 feedback fitting, round-indexed handoff-mqc-r{rn}.json persistence, and prompt/telemetry/coherence hardening without modifying DocumentState, DependentAction, RequiredDisposition, DependentActionObs, DependentActionDecision, or decide_dependent_action (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:e63c22d9614cb1b43b2453447fd983d285a5d771da671542ddce6f702b2e578c",
@@ -34,18 +35,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J1Z84Y",
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-formal-claim/v1",
   "title": "Live, edited, renamed, and unknown dependent documents never retire or emit remove",
   "writer": {
-    "at": "2027-01-01T17:06:02+01:00",
+    "at": "2027-01-01T21:26:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L122",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010112-0003-4000-8000-261112000122",
+    "seat": "27010117-0003-4000-8000-261112000123",
     "task": "261112-BUG"
   }
 }

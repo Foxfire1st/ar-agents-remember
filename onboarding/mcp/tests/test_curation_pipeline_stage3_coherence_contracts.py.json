@@ -1,0 +1,41 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "083c787f0e43255a234f31db344b926f3209c2c4",
+        "content": "sha256:fe990328179f53435b91b61b6d137ded005be98c9b34c792e346c27c7fb0b669",
+        "locator": {
+          "kind": "symbol",
+          "name": "Stage3CoherenceContractsTests.test_one_based_index_coherence_repair_and_patch_ownership"
+        }
+      },
+      "facet": "Proves 1-based judgments[1]/judgments[2] publish refusal targeting re-judges the exact offending coherence candidate.",
+      "id": "PRF-62D87C",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R123-coherence-one-based",
+        "leaf": "261112-BUG-L123"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`Stage3CoherenceContractsTests` proves 1-based coherence index repair, patch handle ownership guards, coherence `evidenceRef` validation and re-ask hints, and entity/diff grounding.\n\nAnchor: `Stage3CoherenceContractsTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "083c787f0e43255a234f31db344b926f3209c2c4",
+            "content": "sha256:5e1737c6a032bf98e90506d2f070a13a162a10ff548e63acff255d5eb04c9336",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

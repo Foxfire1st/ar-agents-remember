@@ -45,7 +45,10 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 
 
 
+
 - The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation. [1]
+
+
 
 
 
@@ -57,13 +60,16 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 
 
 
+
 - The editable role vocabulary and the effective per-level role map the registry case compares against. [3]
 - The batch admission checks that refuse duplicate, overlapping, null-valued, and non-allowlisted path operations. [4]
 - The verbatim-preserving patcher that syncs service-tier keys, verifies extraArgs removals, and prunes empty ancestors without writing null. [5]
 - The in-memory global and repo-local layer merge the validation cases drive without re-reading disk. [6]
 - The candidate validation seam reporting deferred extraArgs conflicts, curator profile references, and launch-time invariants. [7]
 - The single-owned fail-closed prompt budget formula and its two constants. [8]
+
 - The backend gate now delegates to the kernel formula and re-exports the same constants. [9]
+
 - The strict request DTOs that forbid extra fields, whole documents, null sets, and values on remove. [10]
 - The editable-role and effective-level assertions against the identity registry. [11]
 - The allowlist refusals for duplicates, overlaps, unknowns, and nulls. [12]

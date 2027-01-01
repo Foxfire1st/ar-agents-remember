@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "80fb4e336667c6ed43e9e6ad2cfe1b5ec37e0fbc",
+    "codeTree": "c668d2677684bfc60bd6b19a6e039f9bf6172f89",
     "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate preserving both 261112-BUG-L122's six new unit-regression curation_pipeline test registrations in mcp/tests/test-evidence-lanes.toml and main v3.9.1 / 270101-SETUI-L1/L2's lockDigest/profileDigest refresh in mcp/certification-profile-v1.json; Dagger v0.21.12, four certification gates, quality adapter, seven lanes, and contributor rules remain unchanged.",
-    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
-    "uncommitted": false
+    "statement": "Confirmed CONTRIBUTING.md remains accurate after registering L123 curation-pipeline test suites in test-evidence-lanes.toml and refreshing v3.9.2 lock/profile digests in certification-profile-v1.json.",
+    "task": "261112-BUG-L123",
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 93,
+  "revision": 94,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+      "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+      "blob": "7595b48091eebeb7c94067f15bedce571643e952",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,11 +212,11 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T21:08:12+01:00",
+    "at": "2027-01-01T22:11:59+01:00",
     "by": "agent",
-    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-13",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
     "seat": "27010117-0003-4000-8000-261112000123",

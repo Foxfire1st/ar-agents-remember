@@ -3,7 +3,79 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+        "content": "sha256:a142ca6e8391d715df2f4595b2e4604dd4975aa5c3aad40f35e199d32dec42eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "refusal_overhead_tokens"
+        }
+      },
+      "id": "RLZ-044C8E",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Computes exact token overhead of previous_write_refusals carried into MQC repair prompts.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+        "content": "sha256:05c3cfd39b8dfe1bf6434de2dfe95179c1b2b6bd261a2c6ee9f969d8defcd3df",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_mqc_repair_payload"
+        }
+      },
+      "id": "RLZ-2RA1NM",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Assembles MQC repair prompt payloads carrying up to 8 prior write refusals.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+        "content": "sha256:b3320221a5b877eb8f6461d9a916c7d31dfc5727091a239ed8d68db8753fd95b",
+        "locator": {
+          "kind": "symbol",
+          "name": "typed_record_ids"
+        }
+      },
+      "id": "RLZ-65NKGT",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Extracts canonical typed record IDs from structured findings and slugged knowledge paths.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+        "content": "sha256:0b06b1dfe5b916d4d26580b057aa1cb28f0e9d4891a7f23bd907d1ab9ca8fb4b",
+        "locator": {
+          "kind": "symbol",
+          "name": "render_stage3_repair_prompt_fitted"
+        }
+      },
+      "id": "RLZ-EFS65T",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Fits Stage 3 MQC and scoped-directive attempt-2 refusal/error feedback to client.prompt_budget before backend dispatch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
         "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
         "locator": {
           "kind": "symbol",
@@ -21,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+        "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
         "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
         "locator": {
           "kind": "symbol",
@@ -44,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
             "content": "sha256:489c7339d3363bc77c101b3260ef91537674fb5fd1317e95c7371ed670468caa",
             "locator": {
               "kind": "symbol",
@@ -55,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
             "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
             "locator": {
               "kind": "symbol",
@@ -66,11 +138,60 @@
         },
         {
           "anchor": {
-            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
             "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
             "locator": {
               "kind": "symbol",
               "name": "extract_structured_mqc_findings"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`build_mqc_repair_payload`, `refusal_overhead_tokens`, `typed_record_ids`, and `render_stage3_repair_prompt_fitted` assemble MQC payloads, measure refusal token overhead, extract canonical slugged record IDs, and fit optional attempt-2 feedback lists inside `client.prompt_budget` before backend dispatch.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:05c3cfd39b8dfe1bf6434de2dfe95179c1b2b6bd261a2c6ee9f969d8defcd3df",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_mqc_repair_payload"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:a142ca6e8391d715df2f4595b2e4604dd4975aa5c3aad40f35e199d32dec42eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "refusal_overhead_tokens"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:b3320221a5b877eb8f6461d9a916c7d31dfc5727091a239ed8d68db8753fd95b",
+            "locator": {
+              "kind": "symbol",
+              "name": "typed_record_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:0b06b1dfe5b916d4d26580b057aa1cb28f0e9d4891a7f23bd907d1ab9ca8fb4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_stage3_repair_prompt_fitted"
             }
           },
           "kind": "code"

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a908ab186615a575463099f297d711971a58be9f",
+        "blob": "3947c9c72658b6bda9bad3d1e1e7e3ced303a352",
         "content": "sha256:6942e9b8b2316f6cabba9b7666651aa576ad808fc6170955761808b709b0385b",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineScopedRepairTests` proves typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, scoped `remove_history_subjects` authorization, target confinement, scratch-isolated rollback, and in-process KIC delta enforcement.",
+      "note": "`CurationPipelineScopedRepairTests` proves typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, scoped `remove_history_subjects` authorization, `round_num=rn` MQC gate threading, target confinement, scratch-isolated rollback, and in-process KIC delta enforcement.",
       "targets": [
         {
           "anchor": {
-            "blob": "a908ab186615a575463099f297d711971a58be9f",
-            "content": "sha256:94746d2ae787813b7bb0728f85e9d9964b5facbed8fd3e9944040a3877d18e8e",
+            "blob": "3947c9c72658b6bda9bad3d1e1e7e3ced303a352",
+            "content": "sha256:76695cd746f44c460e59073aee4c584aace5d78dca6a799498ef0919ed86a1e2",
             "locator": {
               "kind": "file"
             }

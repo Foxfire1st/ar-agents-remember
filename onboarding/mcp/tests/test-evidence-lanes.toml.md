@@ -300,7 +300,10 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 
@@ -356,7 +359,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 
@@ -412,6 +419,8 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
@@ -438,7 +447,10 @@ Membership selects evidence without proving invocation.
 
 
 
-- The parsed catalog declares each module path once across the seven lanes, including `test_cli_curate.py`, thirty-two `test_curation_pipeline_*.py` modules in `unit-regression` (plus `test_curation_pipeline_rails.py` in `architecture-fitness`), and the FV3-R03 verification suites (`test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py`) in `unit-regression`; the four settings-page modules join the same unique, canonically ordered lists. [938]
+
+
+- The parsed catalog declares each module path once across the seven lanes, including `test_cli_curate.py`, thirty-six `test_curation_pipeline_*.py` modules in `unit-regression` (plus `test_curation_pipeline_hardened_e2e_integration.py` in `integration` and `test_curation_pipeline_rails.py` in `architecture-fitness`), and the FV3-R03 verification suites (`test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py`) in `unit-regression`; the four settings-page modules join the same unique, canonically ordered lists. [938]
+
 
 
 
@@ -464,4 +476,6 @@ Membership selects evidence without proving invocation.
 The catalog now declares four settings-page modules. `mcp/tests/test_settings_catalog_and_repo_edges.py`, `mcp/tests/test_settings_dirfd_writer.py` and `mcp/tests/test_settings_kernel_policy.py` are each selected once in `unit-regression`, in the list's canonical order beside the other serving and settings-adjacent suites. `mcp/tests/test_settings_http_api.py` is selected once in `integration`, beside the other serving integration modules. These declarations select the population a check names; they establish no invocation, timing, pass or acceptance, and no lane, population ceiling or case budget changes.
 
 
+
 - The lane catalog declares the four settings-page modules: three in `unit-regression` and `test_settings_http_api.py` in `integration`; membership selects evidence and certifies no invocation. [948]
+

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
-        "content": "sha256:3029832e0a510abce93005bdc0c078bd5d800c74865a2df748090a0ffa676a79",
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+        "content": "sha256:7d861a8da50665f65884a9e79426f20c3b1e2d7e27b0ee6d7e68477b2487fab4",
+        "locator": {
+          "kind": "symbol",
+          "name": "profile_fingerprint_with_digest"
+        }
+      },
+      "id": "RLZ-1J6HDK",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Sanitizes profile fields via sanitize_profile_fingerprint before attaching the canonical SHA-256 digest.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+        "content": "sha256:c8e91f7f9d98831e29b38012d67c0dc8a8edd03fbd99dd8cfb59b1af1fbda17a",
         "locator": {
           "kind": "symbol",
           "name": "check_request_budget"
@@ -21,7 +39,43 @@
     },
     {
       "anchor": {
-        "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+        "content": "sha256:c912bb6b80d919d814065b05fd0d556363099cf3904e788653b563e6fc24b2b9",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_profile_fingerprint"
+        }
+      },
+      "id": "RLZ-BW9062",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Redacts extraBody/extra_body keys inside profile fingerprint dicts and recomputes outer sha256.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+        "content": "sha256:b0add1e748882d73fa63bd833971cfb6ac120f99de95792fb88af0c63a573dd6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_RedactedExtraBody"
+        }
+      },
+      "id": "RLZ-NTTJ15",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Internal dict subclass emitted solely by sanitize_extra_body_for_fingerprint so raw caller dicts cannot spoof redaction bypass.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
         "content": "sha256:a19780e598f85dd7ead6ed66a94871a52a8a93427803b78f5651886f6e1352aa",
         "locator": {
           "kind": "symbol",
@@ -36,16 +90,34 @@
       },
       "rationale": "Computes single fail-closed prompt budget from required max_context with 4,096 margin, >=8,192 floor, and no 160K ceiling.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+        "content": "sha256:3462b208dd9bd60189606004b8d2e1515863afa35b55798a1865a347e5921a1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_extra_body_for_fingerprint"
+        }
+      },
+      "id": "RLZ-Z8MB3V",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Replaces arbitrary extraBody mappings with sorted key names plus canonical SHA-256 digest wrapped in _RedactedExtraBody.",
+      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "token_gate re-exports the single-owned prompt-budget constants and delegates compute_prompt_budget to kernel.settings.prompt_budget.compute_curator_prompt_budget, preserving the fail-closed 8,192-token floor, the 4,096-token protocol margin, and identical CurationBackendError text.\n\nAnchor: `compute_prompt_budget`; `compute_curator_prompt_budget`; `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS`; `MIN_PROMPT_BUDGET_TOKENS`",
+      "note": "`token_gate` re-exports the single-owned prompt-budget constants and delegates `compute_prompt_budget` to `kernel.settings.prompt_budget.compute_curator_prompt_budget` while redacting `extraBody`/`extra_body` values via unspoofable `_RedactedExtraBody` in `sanitize_extra_body_for_fingerprint`, `sanitize_profile_fingerprint`, `profile_fingerprint_with_digest`, and `check_request_budget`.\n\nAnchor: `compute_prompt_budget`; `sanitize_extra_body_for_fingerprint`; `sanitize_profile_fingerprint`; `check_request_budget`",
       "targets": [
         {
           "anchor": {
-            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
-            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:7141c043c4765964428a9e1198f25e96a4c9881c9e9e3b7c0faf5248db934c9c",
             "locator": {
               "kind": "file"
             }

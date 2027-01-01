@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:c8c01b6a2970c8b09bff3be1b5456813aee9194b0e08918a33b17ff60719b6de",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:1de87b02f3588abf9a7a4b2bc305bdbe6bf1db8caf559991ac5b95d7b4ce31d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scoped_directive_patch"
+        }
+      },
+      "id": "RLZ-3Q7EF8",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Supplies shared CommittedSidecarIndex and changed-file candidate paths when loading committed affected entries for scoped directives.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:1e2e13250993cf69be1c07b7ec78cdc947af08003f43268b8b27d2fdbc51cdb3",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-        "content": "sha256:28328d7cc1aa16b6cc41d3394b92e788b933af9275ca174aecaf310f051523a3",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:c9624dc8faa997fe3ba4293d0cdb60f055e2b648764bc39b0d9a1942bec59905",
         "locator": {
           "kind": "symbol",
           "name": "_call_and_commit_patch"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-        "content": "sha256:d2cfb47100ec4c26140a8fe132725acc5fdda1cb53791610a3b74065c9c4d48d",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:1f819dc920735929c34a13b7ea55050c89eb457afb64944f3d7009fdc6fed8d1",
         "locator": {
           "kind": "symbol",
           "name": "_stage_and_commit_mqc_patch"
@@ -93,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-        "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:e0258e0530ee8f80a9782a43d64d5cd415fae734ed3a024fb955ea926fa11750",
+        "locator": {
+          "kind": "symbol",
+          "name": "_select_affected_committed"
+        }
+      },
+      "id": "RLZ-RYSKWE",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Populates affected['entries'] via load_affected_sidecar_entries sharing the per-round CommittedSidecarIndex.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:5f620126abdc98ab6384a4a8887d93b0f95fe98a1a4340443c9b15455b3b8728",
         "locator": {
           "kind": "symbol",
           "name": "_run_mqc_gate"
@@ -111,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:c8c01b6a2970c8b09bff3be1b5456813aee9194b0e08918a33b17ff60719b6de",
         "locator": {
           "kind": "symbol",
@@ -129,8 +165,26 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-        "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:0753816d518be2fa5ab1e2944ba918a1828a291e8d47eee83da234946cc50d0e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_unmatched_inv_problem"
+        }
+      },
+      "id": "RLZ-XC7EDQ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Resolves unmatched minted invariant paths canonically via record_id_from_knowledge_path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:d95a8b67e585dd44782e0d35bbe349fae6cf01589597b45abe17ae0791ceebb7",
         "locator": {
           "kind": "symbol",
           "name": "_select_affected"
@@ -147,7 +201,25 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+        "content": "sha256:980c2b2f41a3596fa9dd4c018458510127d5c0c4da71b3fcc2ae547f5997f952",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_one_mqc_batch"
+        }
+      },
+      "id": "RLZ-XVVANJ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Threads the shared round CommittedSidecarIndex and active round_num into MQC repair batches.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:15029f52a7feadd49c677a9a604605f6b3cbe36f9aa104208169964c0e92becc",
         "locator": {
           "kind": "symbol",
@@ -165,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+        "blob": "eb6017500a22de1db89624e75a29495a499321b6",
         "content": "sha256:c8c01b6a2970c8b09bff3be1b5456813aee9194b0e08918a33b17ff60719b6de",
         "locator": {
           "kind": "symbol",
@@ -184,12 +256,12 @@
   ],
   "references": {
     "1": {
-      "note": "`_run_prewrite_alignments`, `_check_mqc`, and `_run_mqc_gate` run `stage2/closure.py` alignments (passing `known_entries` and `known_history` on incremental slices), evaluate MQC via `ctx.bridge.memory_quality_check`, emit `gate_checked` telemetry, and drive single-round halving MQC repair with `GATE_FAILED` on remaining blocking findings.",
+      "note": "`_run_prewrite_alignments`, `_check_mqc`, `_call_and_commit_patch`, and `_run_mqc_gate` run `stage2/closure.py` alignments, evaluate MQC via `ctx.bridge.memory_quality_check`, emit `gate_checked` telemetry, thread `round_num` into prompts and `handoff-mqc-r{round_num}.json` writes, budget affected committed entries and growing refusals via `PackedBatchSpec` and `render_stage3_repair_prompt_fitted`, and abort `GATE_FAILED` on remaining blocking findings.",
       "targets": [
         {
           "anchor": {
-            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-            "content": "sha256:c78a1674a8fc0df0aa17e69da29bfc92bd2cf5b6ca4663f9b87f771f340b3436",
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:651a7165e9359e6c3e86b449f5650e451dd521cdf2821abb363a93552b29098e",
             "locator": {
               "kind": "file"
             }
@@ -199,12 +271,12 @@
       ]
     },
     "2": {
-      "note": "`_validate_patch_pre`, `_bind_patch_payload`, `_bind_scoped_patch`, `_select_affected`, `_apply_staged_commit`, `_stage_and_commit_mqc_patch`, `_entry_allowed_in_repair_scope`, and `build_repair_patch_scope` pre-validate patch shapes, authorize omitted-`invariant_id` and `handoff:`-linked entries strictly from `allowed_hist` while retaining `INV-*` permissions from `allowed_recs`, enforce live dependent removal bounds and per-subject cover ownership, and perform deep-copy transactional incremental MQC commits propagating `deleted_dependent_docs_by_id`.",
+      "note": "`_validate_patch_pre`, `_bind_patch_payload`, `_bind_scoped_patch`, `_select_affected`, `_select_affected_committed`, `_apply_staged_commit`, `_stage_and_commit_mqc_patch`, `_entry_allowed_in_repair_scope`, and `build_repair_patch_scope` pre-validate patch shapes, parse canonical slugged paths and `entry <id>[.<field>]` refusals before target short-circuiting, load affected stored sidecar entries via shared `CommittedSidecarIndex`, enforce live dependent removal bounds and per-subject cover ownership, and perform deep-copy transactional incremental MQC commits propagating `deleted_dependent_docs_by_id`.",
       "targets": [
         {
           "anchor": {
-            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-            "content": "sha256:c78a1674a8fc0df0aa17e69da29bfc92bd2cf5b6ca4663f9b87f771f340b3436",
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:651a7165e9359e6c3e86b449f5650e451dd521cdf2821abb363a93552b29098e",
             "locator": {
               "kind": "file"
             }
@@ -214,12 +286,12 @@
       ]
     },
     "3": {
-      "note": "`extract_open_worklist_items` and `extract_structured_mqc_findings` (defined in `stage3/mqc_findings.py`, re-exported by `stage3/mqc.py`) project structured MQC findings without regexes while `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` execute bounded MQC and scoped repair batches.",
+      "note": "`extract_open_worklist_items` and `extract_structured_mqc_findings` (defined in `stage3/mqc_findings.py`, re-exported by `stage3/mqc.py`) project structured MQC findings without regexes while `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` execute bounded MQC and scoped repair batches sharing `ctx.get_sidecar_index()`.",
       "targets": [
         {
           "anchor": {
-            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
-            "content": "sha256:c78a1674a8fc0df0aa17e69da29bfc92bd2cf5b6ca4663f9b87f771f340b3436",
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:651a7165e9359e6c3e86b449f5650e451dd521cdf2821abb363a93552b29098e",
             "locator": {
               "kind": "file"
             }

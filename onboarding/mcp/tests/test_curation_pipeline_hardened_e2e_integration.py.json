@@ -1,0 +1,58 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_hardened_e2e_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9a42516012487f651985ab84cf00743d96c86255",
+        "content": "sha256:e57b1f746d28dbfa96fd40926cb62e162deebb5bbc5d445a5b71c31176cb85bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_hardened_e2e_s7_coherence_1based_redaction_mqc_r2_and_row_fast_fail"
+        }
+      },
+      "facet": "Proves Stage 3 MQC affected entries, rn > 1 non-overwrite handoff-mqc-r2.json, 1-based coherence repair, ROW-* fast-fail, and redacted provenance end to end.",
+      "id": "PRF-524J6T",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9a42516012487f651985ab84cf00743d96c86255",
+        "content": "sha256:205cb255f8a055f1d159594b23e328b89bcb7c25fd2737c77d9ba8ee85ff82a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_hardened_e2e_s2_dirty_fam_stage3_context_and_rejudge_ownership"
+        }
+      },
+      "facet": "Proves post-MQC checkpoints capture sibling realizations across onboarding/ and restore exact cover ownership for Round 2+.",
+      "id": "PRF-Q4YMKS",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R123-checkpoint-cover-union",
+        "leaf": "261112-BUG-L123"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The seven deterministic offline integration tests exercise real `run_curation_pipeline` and `run_scoped_review_repair` across all L116-L123 contracts in isolated temporary Git and external-memory environments.\n\nAnchor: `test_hardened_e2e_s1_deleted_uncarded_stage1_zero_llm_calls`; `test_hardened_e2e_s7_coherence_1based_redaction_mqc_r2_and_row_fast_fail`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9a42516012487f651985ab84cf00743d96c86255",
+            "content": "sha256:7e42696bd953a916928174d924385ae0ce2b368f88ad33ff5114794ee216f138",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

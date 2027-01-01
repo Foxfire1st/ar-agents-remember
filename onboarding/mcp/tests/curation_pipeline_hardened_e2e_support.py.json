@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/curation_pipeline_hardened_e2e_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`HardenedWorld`, `FpReplayBackend`, `seed_world`, `make_cfg`, and the scenario world builders (`seed_s2_world`, `seed_s5_world`, `seed_s6_world`, `seed_s7_world`, `write_s7_verdict`) construct isolated temporary Git, external-memory, and coordination environments for the hardened L116-L123 E2E suite.\n\nAnchor: `HardenedWorld`; `FpReplayBackend`; `seed_world`; `make_cfg`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0b9731d3461923b0e64f681a8a4fe9f1b1a519ec",
+            "content": "sha256:5f7b786ea46d77296d800bcaa465238393177065cfa68d50c932a27573edc1a4",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-        "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-BRR66K",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Sanitizes backend profile fingerprints defensively before persisting run_provenance.json.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-        "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:d4de2d0f148053e1cd21eca12be631fb62281e09b776ac9887b2692ed3348fcf",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
@@ -111,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-        "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:1642030677a23167f32b3f78293a7d1d80b8466518e784f2f5df5cb034caaa94",
         "locator": {
           "kind": "symbol",
@@ -147,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
         "locator": {
           "kind": "symbol",
@@ -165,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
         "locator": {
           "kind": "symbol",
@@ -183,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:26c378f0c21e9e0d62540233f66f4e5dc0f1ae832a138ba5046e13602e692fc5",
         "locator": {
           "kind": "symbol",
@@ -201,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
         "locator": {
           "kind": "symbol",
@@ -220,33 +238,22 @@
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline`, `_run_managed_curation`, `_execute_stages`, `promote_repair_transaction`, and `_finalize_run` pre-verify and persist Round-1 and repair checkpoints inside `after_finalize` under nested SIGTERM deferral/shielding, unwind prior artifacts whenever `tx.last_publication is None`, keep `stage1_cards` as path lists, and preserve publication, checkpoint, and completed dimensions across errors and late `TerminationRequested` including at the `round_finished` sink.",
+      "note": "`run_curation_pipeline`, `_run_managed_curation`, `_execute_stages`, `promote_repair_transaction`, and `_finalize_run` pre-verify and persist Round-1 and repair checkpoints inside `after_finalize` under nested SIGTERM deferral/shielding, unwind prior artifacts whenever `tx.last_publication is None`, keep `stage1_cards` as path lists, sanitize `backend.profile_fingerprint()` before persisting `run_provenance.json`, and preserve publication, checkpoint, and completed dimensions across errors and late `TerminationRequested` including at the `round_finished` sink.",
       "targets": [
         {
           "anchor": {
-            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-            "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
             "locator": {
               "kind": "symbol",
-              "name": "promote_repair_transaction"
+              "name": "run_curation_pipeline"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-            "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_execute_stages"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
             "content": "sha256:d4de2d0f148053e1cd21eca12be631fb62281e09b776ac9887b2692ed3348fcf",
             "locator": {
               "kind": "symbol",
@@ -257,8 +264,30 @@
         },
         {
           "anchor": {
-            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
-            "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
+            "locator": {
+              "kind": "symbol",
+              "name": "promote_repair_transaction"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
             "locator": {
               "kind": "symbol",
               "name": "_finalize_run"

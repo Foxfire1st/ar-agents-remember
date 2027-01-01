@@ -26,4 +26,6 @@ Changing `orchestration.roles.worker.model` from `gpt-5` to `gpt-5-mini` changes
 - The selected-model catalog response derives `hostOnline`, origin and error from the per-part discovery sources. [8]
 
 
+
 - The `unit-regression` lane selects this module. [9]
+

@@ -1,0 +1,143 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:373b255de421262c52dd2f6aa894295fb7cdf9e41ca35a6026b66d592d443c3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_extra_body_fingerprint_redaction_in_backend_overflow_and_provenance"
+        }
+      },
+      "facet": "Proves OpenAICompatBackend, check_request_budget, and orchestrator._finalize_run redact raw extraBody secrets into sorted keys plus SHA-256.",
+      "id": "PRF-HCT61J",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:da9df68968636904ee20478fca9085d7e39053fb1dea2724e8b029683dd707e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_coherence_one_based_judgment_index_structured_legacy_and_scratch_binding"
+        }
+      },
+      "facet": "Proves structured where_index, legacy judgments[N], and stage_scratch_coherence_publish all align on 1-based 1..len(judgments) indexing.",
+      "id": "PRF-KGZECB",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R123-coherence-one-based",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:b1e6e99e224049405a109d0ae191efa17c45359f768a61daddde3f1cd099a3db",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_packed_batches_budget_coherence_ground_truth_and_mqc_affected_and_refusals"
+        }
+      },
+      "facet": "Proves PackedBatchSpec accounts for coherence ground-truth enrichment and MQC affected records, entries, and prior refusals.",
+      "id": "PRF-M24WNY",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:15acdd7709771185f02078b28f16a9d43ca6d5e7d1cbf170d06f64734eab22a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_mqc_dynamic_repacking_accounts_for_growing_previous_write_refusals"
+        }
+      },
+      "facet": "Proves MQC batch packing dynamically repacks queued batches as previous_write_refusals grows.",
+      "id": "PRF-N8K430",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:6916874dd3a50650e1dd675f34aec4efeb0125a928ed4e980fd128c6db46cd2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_scoped_repair_plan_fast_fails_on_unresolved_row_ids"
+        }
+      },
+      "facet": "Proves plan_scoped_repair aborts REPAIR_TARGET_VIOLATION naming all unresolved ROW-* IDs before any LLM call.",
+      "id": "PRF-NHA1N0",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R123-scoped-repair-row-fast-fail",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:638ac80a96c044f14b5210bbc5521fbd8e589c6478fa912df59c640aa40ae59e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sigterm_guard_uninstall_clears_sigterm_received_state"
+        }
+      },
+      "facet": "Proves sigterm_guard uninstall clears sigterm_received and sigterm_received() returns False once uninstalled.",
+      "id": "PRF-S33A6H",
+      "invariant": "INV-2QVQQV",
+      "origin": {
+        "handoffEntry": "BUG-R123-sigterm-guard-nesting",
+        "leaf": "261112-BUG-L123"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+        "content": "sha256:cc621e3e39a896bd1fefcc2c663e0a01b8c2c153a226d59b2f3828a5baec420d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_select_affected_committed_loads_stored_sidecar_entries_and_confines_symlinks"
+        }
+      },
+      "facet": "Proves committed sidecar entry loading resolves stored realizations while aborting on symlinked candidate sidecars.",
+      "id": "PRF-SXE1G8",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Unit tests prove Stage 3 1-based coherence indexing, symlink-confined committed MQC sidecar entry loading, real prompt budgeting and dynamic refusal repacking, unresolved `ROW-*` fast-fail, `extraBody` fingerprint redaction, and `sigterm_guard` uninstall state cleanup.\n\nAnchor: `test_coherence_one_based_judgment_index_structured_legacy_and_scratch_binding`; `test_extra_body_fingerprint_redaction_in_backend_overflow_and_provenance`; `test_scoped_repair_plan_fast_fails_on_unresolved_row_ids`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:e560671af327168d979f16f699b3630838e19c6d79dab68d7ecfb5d7fe36d3ae",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

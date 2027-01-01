@@ -22,6 +22,8 @@ Uses `worktree_tx.{ScratchCoherenceBinding,capture_memory_tree}`, `application.k
 
 - `build_scratch_census`, `ScratchMqcContext`, `_run_scratch_style_checks`, `_collect_scratch_findings`, and `run_scratch_mqc` evaluate isolated scratch MQC via `evaluate_pre_review_leaf_gate` with full leaf-gate, style, census, entity-evidence, and missing-onboarding parity and zero live writes. [1]
 
+
 - `canonical_candidates_digest`, `observe_semantic_prepare_bindings`, `prepare_scratch_coherence`, `check_expected_evidence_digests`, and `stage_scratch_coherence_publish` (implemented in `coherence_binding.py` and re-exported by `scratch_routes.py`) prepare scratch coherence bindings and validate judgment schemas, candidate coverage, tree identity, semantic prepare fields, and evidence SHA-256 digests before staging. [2]
+
 - `validate_scratch_coherence_binding`, `verify_live_coherence_prepare`, `verify_live_coherence_candidates`, and `build_live_coherence_publish_payload` (implemented in `coherence_binding.py` and re-exported by `scratch_routes.py`) re-verify judged trees, cited evidence bytes, candidate-list digests, and non-null semantic prepare bindings across promotion. [3]
 - `StagingOpenQuestions`, `OpenQuestionFlushResult`, `publish_staged_open_questions`, `refresh_evidence_digests_for_written`, `flush_staged_questions_for_coherence`, and `compensate_flushed_open_questions` (implemented in `publication_gates.py` and re-exported by `scratch_routes.py`) buffer scratch `raise` openQuestions, shield live flush and ownership registration, enforce locked preimage digest equality, and compensate strictly owned edits on rollback. [4]

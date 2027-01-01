@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "1c4295e4c0e3b02d85bd998f378b2e1b41dc0940",
-    "commit": "937295fab0d2e4e74a0b64fb725dab2e1d2b232f",
+    "codeTree": "c668d2677684bfc60bd6b19a6e039f9bf6172f89",
+    "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate after BUG-R122@v1 registered six new unit-regression curation_pipeline test modules in mcp/tests/test-evidence-lanes.toml and re-anchored the shifted provider-conformance line range (987-989 -> 993-995).",
-    "task": "261112-BUG-L122",
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate after registering L123 unit-regression and integration suites in test-evidence-lanes.toml.",
+    "task": "261112-BUG-L123",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 93,
+  "revision": 94,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+      "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
-        "content": "sha256:6c856b2966dbfbc42df801563f8826fae13666195c5f24f65cb6bb9130478341",
+        "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+        "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
           "end": 995,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T16:58:29+01:00",
+    "at": "2027-01-01T22:11:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L122",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010112-0003-4000-8000-261112000122",
+    "seat": "27010117-0003-4000-8000-261112000123",
     "task": "261112-BUG"
   }
 }

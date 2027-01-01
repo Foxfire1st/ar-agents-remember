@@ -14,7 +14,8 @@
     "orchestrator.py::_finalize_run (invoked in finally by _run_managed_curation for both Round-1 and repair/scoped_repair.py) preserves cross-process prior_logged_call_ids, catches TerminationRequested across the entire finalization boundary including round_finished sink emission, and preserves publication, checkpoint_path, and completed dimensions on every exit.",
     "ProvenanceItem.to_document persists optional deterministicOrigin (rule, phase, subject, evidenceDigest) and post_mqc_checkpoint.py::restore_stage_objects restores it via DeterministicOrigin.from_document, defaulting legacy checkpoints omitting deterministicOrigin to None so zero-call verification fails closed on missing or tampered origins.",
     "PostMqcCheckpoint persists memory_base_commit (memoryBaseCommit, sourced from gitMeta and defaulting to '' for legacy checkpoints) and restore_stage_objects restores gitMeta.memoryBaseCommit into post_stage1_bundle so stage2/dependent_evidence.py::_resolve_memory_base_ref resolves canonical memory base across Round 2+ repairs.",
-    "PostMqcCheckpoint and checkpoint_refs.json persist deleted_dependent_docs (deletedDependentDocs, sourced from Stage2Result.deleted_dependent_docs_by_id) and restore_stage_objects restores it so reverse-retargeted deleted dependent documents retain verified authority across repair rounds without superseding present disk records."
+    "PostMqcCheckpoint and checkpoint_refs.json persist deleted_dependent_docs (deletedDependentDocs, sourced from Stage2Result.deleted_dependent_docs_by_id) and restore_stage_objects restores it so reverse-retargeted deleted dependent documents retain verified authority across repair rounds without superseding present disk records.",
+    "post_mqc_checkpoint.py::build_post_mqc_checkpoint passes memory_root=inp.memory_root to stage3/rejudge_context.py::merge_checkpoint_cover_maps, which unions invariant_outcomes and stored_base_by_id subjects via _merge_inv_str_map so untouched sibling realizations across onboarding/ persist in checkpoint_refs.json."
   ],
   "exclusions": [],
   "id": "INV-K478W9",
@@ -29,20 +30,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 9,
+  "revision": 10,
   "schema": "ar-invariant/v1",
-  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) and SHA-256 verified checkpoint_refs.json (carrying fileDiffs, storedBaseById, invariantCatalog, linkedPathsByInv, ownedEntryIdsByInv, requiredCoverIdsByInv, sharedPrefix, sharedDiffFiles, and sharedHasVerifiedTests) as two separate files restoring exact Stage 0 shared_prefix and Stage 3 rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree, round-tripping typed DeterministicOrigin on ProvenanceItem verbatim across checkpoints while defaulting legacy checkpoints without deterministicOrigin to None, and persists memoryBaseCommit (memory_base_commit) on PostMqcCheckpoint restored into post_stage1_bundle['gitMeta'] by restore_stage_objects so Round 2+ dependent removal bounds resolve against canonical memory base rather than a mutated leaf HEAD. Checkpoint refs also persist and restore deleted_dependent_docs (deletedDependentDocs / Stage2Result.deleted_dependent_docs_by_id) so verified reverse-retarget dependent deletions survive across repair rounds. Round-1 checkpoints are pre-verified before live writes and persisted inside after_finalize under nested SIGTERM deferral/shielding with both checkpoint_refs.json and post_mqc_checkpoint.json SHA-256 verified inside one rollback block, and verify_checkpoint_identity enforces exact leaf_id, resolved contract_path, task_doc_rel, receipt identity pair, and prior round before repair consumption.",
+  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) and SHA-256 verified checkpoint_refs.json (carrying fileDiffs, storedBaseById, invariantCatalog, linkedPathsByInv, ownedEntryIdsByInv, requiredCoverIdsByInv, sharedPrefix, sharedDiffFiles, and sharedHasVerifiedTests) as two separate files restoring exact Stage 0 shared_prefix and Stage 3 rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree, round-tripping typed DeterministicOrigin on ProvenanceItem verbatim across checkpoints while defaulting legacy checkpoints without deterministicOrigin to None, and persists memoryBaseCommit (memory_base_commit) on PostMqcCheckpoint restored into post_stage1_bundle['gitMeta'] by restore_stage_objects so Round 2+ dependent removal bounds resolve against canonical memory base rather than a mutated leaf HEAD. Checkpoint refs also persist and restore deleted_dependent_docs (deletedDependentDocs / Stage2Result.deleted_dependent_docs_by_id) so verified reverse-retarget dependent deletions survive across repair rounds. Round-1 checkpoints are pre-verified before live writes and persisted inside after_finalize under nested SIGTERM deferral/shielding with both checkpoint_refs.json and post_mqc_checkpoint.json SHA-256 verified inside one rollback block, and verify_checkpoint_identity enforces exact leaf_id, resolved contract_path, task_doc_rel, receipt identity pair, and prior round before repair consumption. build_post_mqc_checkpoint passes inp.memory_root into merge_checkpoint_cover_maps, which unions invariant_outcomes and stored_base_by_id subjects when incorporating onboarding-wide sibling realizations into ownedEntryIdsByInv.",
   "supersedes": [],
   "title": "Post-MQC checkpoint and live-tree drift guard for repair rounds",
   "writer": {
-    "at": "2027-01-01T16:58:29+01:00",
+    "at": "2027-01-01T21:03:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L122",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010112-0003-4000-8000-261112000122",
+    "seat": "27010117-0003-4000-8000-261112000123",
     "task": "261112-BUG"
   }
 }
