@@ -1,0 +1,133 @@
+{
+  "closed": true,
+  "leaf": "270101-SETUI-L2",
+  "review": {
+    "handedOverBy": {
+      "at": "2027-01-01T16:39:03+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "270101-SETUI-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "27010101-f7b0-4000-8600-270101000002",
+      "task": "270101-SETUI"
+    },
+    "reviewer": {
+      "at": "2027-01-01T16:39:03+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "270101-SETUI-L2",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "27010101-f7b0-4000-8500-270101000002",
+      "task": "270101-SETUI"
+    },
+    "round": 1,
+    "tree": "c08a5b71c9a745df1cb811bc3e03b10042f539c0",
+    "verdictRef": "notes/reports/reviewer/27010101-f7b0-4000-8500-270101000002/270101-SETUI-L2-memory-review-round-1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6VQR5P",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md remains accurate without prose edits after L1's mechanical v3.9.1 mcp/certification-profile-v1.json digest refresh.",
+      "revision": 87,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-B0QMB7",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md remains accurate without prose edits after L1's mechanical v3.9.1 mcp/certification-profile-v1.json digest refresh and mcp/pyproject.toml version bump.",
+      "revision": 42,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "deferralIds": [
+        "DFR-R7PQCD",
+        "DFR-QPYPVJ",
+        "DFR-D3FKQW",
+        "DFR-6JH9KH",
+        "DFR-TWWF83"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Q96ZD6",
+      "items": [
+        "sha256:83c24bed8c563a74df68ed8ded50c3478b9522aa3b498823195133a803ec0c58"
+      ],
+      "reason": "Confirmed docs/dashboard.md against shipped v3.9.1 Master-Detail Settings UI (clearing DFR-TWWF83 and re-anchoring SidebarToggle.tsx) and re-deferred the four untouched 261112-BUG passages (DFR-BTFT5P, DFR-EQNJHV, DFR-GKE569, DFR-WE6D0D) onto the new candidate blob at unchanged lines 133 and 267-273.",
+      "revision": 20,
+      "subject": "DPD-23C91T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TWGYEW",
+      "items": [],
+      "reason": "Updated onboarding/docs/dashboard.md.md Settings tab summary to reflect the shipped v3.9.1 horizontal section tabs, compact utility bar, slim bottom footer, two-pane Master-Detail layouts, and <=40rem Back-to-roles drill-in, and refreshed sidecar citations [1] and [4] via citation_fix.",
+      "sources": [
+        {
+          "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+          "path": "docs/dashboard.md"
+        }
+      ],
+      "subject": "onboarding:docs/dashboard.md"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:a57c8384005609500e1f3821d5376bfa6693e09fb119248701127a655f74cc6c",
+      "record": "DPD-23C91T",
+      "revision": 20,
+      "writer": {
+        "at": "2027-01-01T16:27:42+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "270101-SETUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-f7b0-4000-8600-270101000002",
+        "task": "270101-SETUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:32ae25bd6f315eeed454f0ec3fa659bc3d1e03c91824523bafa4d53099852ecd",
+      "record": "DPD-78737N",
+      "revision": 87,
+      "writer": {
+        "at": "2027-01-01T16:27:42+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "270101-SETUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-f7b0-4000-8600-270101000002",
+        "task": "270101-SETUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:677177a64f23ae208de79e329ed05619232e701196053ea34f942ca658d9c900",
+      "record": "DPD-FR0VZP",
+      "revision": 42,
+      "writer": {
+        "at": "2027-01-01T16:27:42+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "270101-SETUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-f7b0-4000-8600-270101000002",
+        "task": "270101-SETUI"
+      }
+    }
+  ]
+}

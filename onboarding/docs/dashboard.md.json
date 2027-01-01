@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
         "content": "sha256:16d78ed5ce3e1a8c849848cbe3a3752629cb745916c18a5cd86e479e72cc4dd4",
         "locator": {
           "end": 190,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
         "content": "sha256:1d354da8cf4b95a9cab62a6316951683f51fde8e88f09859fb09304cb325a608",
         "locator": {
           "end": 131,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
         "content": "sha256:2e9448bb661e0025b0431bf579556f54dc4408f14cde9d8823df6deb97c8e063",
         "locator": {
           "end": 203,
@@ -60,7 +60,7 @@
     },
     {
       "anchor": {
-        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
         "content": "sha256:96a35052361f8bcce02b2abac47475d058521ddfa4ff1d2624aa0392a616126a",
         "locator": {
           "end": 357,
@@ -79,7 +79,7 @@
     },
     {
       "anchor": {
-        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
         "content": "sha256:0329e130ac8f552e548165776fe5e12f64ccd3ab60de746effceebff168ff68c",
         "locator": {
           "end": 214,
@@ -99,12 +99,12 @@
   ],
   "references": {
     "1": {
-      "note": "The guide describes ordered Refresh, selectable saved inventory, separate feature-override handling on Start and Retry, and the five-tab cockpit including the Settings tab and live-loopback-only `/api/settings/*` routes.\n\nAnchor: `## Settings`",
+      "note": "The guide describes ordered Refresh, selectable saved inventory, separate feature-override handling on Start and Retry, and the five-tab cockpit including the Settings tab's horizontal section tabs, utility bar, slim footer, two-pane Master–Detail layouts, and live-loopback-only `/api/settings/*` routes.\n\nAnchor: `## Settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
-            "content": "sha256:535bd77312a45bd35808892dbe44ae42504aadc8fb4dac9e6f86d62a82489145",
+            "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
+            "content": "sha256:3471cea7a6b5578c127b38d29be6d83dd4e8ea89f3d8b592692a42373cdf830e",
             "locator": {
               "kind": "file"
             }
@@ -160,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+            "blob": "057c1a9af2880497c2a40d7658cf842ad23367ec",
             "content": "sha256:d492525e1bf249bbfbe3018a6e7685a651786a03cb4a5103062c0a18d13049c9",
             "locator": {
               "end": 9,

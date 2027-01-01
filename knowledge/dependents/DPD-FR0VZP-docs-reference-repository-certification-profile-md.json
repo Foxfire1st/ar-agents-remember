@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
-    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
+    "codeTree": "770eb957e02718be5b392211403128c8e1f6fd62",
+    "commit": "3ea889102443a2e2c6b1061df4e0e9b682807835",
     "role": "curator",
-    "statement": "Confirmed docs/reference/repository-certification-profile.md remains accurate after mcp/certification-profile-v1.json refreshed its v3.9.0 lockDigest and profileDigest values.",
-    "task": "260715-CFGUI-L3",
+    "statement": "Confirmed docs/reference/repository-certification-profile.md remains accurate without prose edits after 270101-SETUI-L1's mechanical v3.9.1 lockDigest/profileDigest refresh in mcp/certification-profile-v1.json and version bump in mcp/pyproject.toml.",
+    "task": "270101-SETUI-L2",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+      "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+      "blob": "8bc94764e6610610397d6af2185d485607d70284",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:24:02+01:00",
+    "at": "2027-01-01T16:27:42+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8600-270101000002",
+    "task": "270101-SETUI"
   }
 }

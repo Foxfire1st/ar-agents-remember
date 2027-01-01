@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ef2897d94a18a9961cc939c7c6c3c4d3ad22225b",
-    "commit": "0a1932ca545f11257396c00113612a820891b5e4",
+    "codeTree": "770eb957e02718be5b392211403128c8e1f6fd62",
+    "commit": "3ea889102443a2e2c6b1061df4e0e9b682807835",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md against candidate tree ef2897d94a18a9961cc939c7c6c3c4d3ad22225b: line 15 now lists shipped package_data/citations/ and verification/, lines 74-96 now document all four steps of scripts/bootstrap-mcp-venv.sh (including post-transaction languages warm) plus --ensure alongside --replace, resolving DFR-6CA6KK, and L3's v3.9.0 mcp/certification-profile-v1.json digest refresh leaves the seven-lane registry, commit-check, and certification rules unchanged.",
-    "task": "260715-CFGUI-L4",
+    "statement": "Confirmed CONTRIBUTING.md remains accurate without prose edits after 270101-SETUI-L1's mechanical v3.9.1 lockDigest/profileDigest refresh in mcp/certification-profile-v1.json; Dagger v0.21.12, four certification gates, quality adapter, lanes, and contributor rules remain unchanged.",
+    "task": "270101-SETUI-L2",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 86,
+  "revision": 87,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+      "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T03:21:17+01:00",
+    "at": "2027-01-01T16:27:42+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L4",
+    "leaf": "270101-SETUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071504-cf04-4000-8000-260715000403",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8600-270101000002",
+    "task": "270101-SETUI"
   }
 }
