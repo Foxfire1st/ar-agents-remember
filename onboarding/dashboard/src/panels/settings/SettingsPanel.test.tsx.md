@@ -10,7 +10,7 @@ Vitest + Testing Library + `axe-core` suite covering `SettingsPanel` lazy loadin
 
 ## Code Commentary
 
-Contains 10 integration tests: lazy initial fetch only on first `active=true`; editing role and permission-bearing feature, previewing inline diff, saving with `X-AR-Settings-Token` (zero `localStorage` persistence) and bumping `settingsRevision`; host-offline read-only lock and focus recovery preserving dirty drafts; `409` conflict inspection, `protectionRestoreError`, and corrupt `loadError`; off-Claude `extraArgs` prompt, role-specific `stepUp`/`afterTries`/level rules, repo provenance, and empty `<overwrite>`; `<= 40rem` collapse, `SidebarToggle`, and zero `axe-core` violations; Discard, Reload, custom mode warnings, global defaults, service tier sync, and one-click dependent clears; AbortSignal-honoring plain and `StrictMode` initial load (using zero-delay `window.setTimeout(..., 0)` to satisfy `loadIndependence.test.ts` rule 12); and open-diff/in-flight validation invalidation on subsequent edits.
+Contains 10 integration tests: lazy initial fetch only on first `active=true`; editing role and permission-bearing feature (via amber-caution tri-state radiogroup), previewing inline diff, saving with `X-AR-Settings-Token` (zero `localStorage` persistence) and bumping `settingsRevision`; host-offline read-only lock and focus recovery preserving dirty drafts; `409` conflict inspection, `protectionRestoreError`, and corrupt `loadError`; off-Claude `extraArgs` prompt, role-specific `stepUp`/`afterTries`/level rules, repo provenance, and empty `<overwrite>`; `<= 40rem` Roster->Inspector drill-in without a left rail and zero `axe-core` violations; Discard, Reload, custom mode warnings, global defaults, service tier sync, and one-click dependent clears; AbortSignal-honoring plain and `StrictMode` initial load (using zero-delay `window.setTimeout(..., 0)` to satisfy `loadIndependence.test.ts` rule 12); and open-diff/in-flight validation invalidation on subsequent edits.
 
 ## Invariants And Boundaries
 
@@ -18,4 +18,4 @@ Mounted Vitest + jsdom suite with mocked `/api/settings/*` responses; no live ba
 
 ## Evidence
 
-- Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, StrictMode abort-safe init, validation invalidation, and zero axe violations. [1]
+- Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, `<= 40rem` Roster->Inspector drill-in without left rail, StrictMode abort-safe init, validation invalidation, and zero axe violations. [1]

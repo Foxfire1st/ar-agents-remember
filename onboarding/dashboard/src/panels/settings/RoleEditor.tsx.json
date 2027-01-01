@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
-        "content": "sha256:0c78d7a96a67c40247b4dcfee2f63c7a9e597a48cbaaf59ed0cebd1b5e406f9b",
+        "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+        "content": "sha256:ff4c42f5b324be53ef85d92387cf41216a7110044aeed19d05902a03bbc89628",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleEditor"
+        }
+      },
+      "id": "RLZ-5WSJTA",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the right-pane Role Inspector with clean display title, Revert vs Clear overrides actions, primary 2x2 controls grid, aligned permission features strip, Step-Up Alternative with More step-up options fold, Instructions block, and collapsed Advanced footer.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+        "content": "sha256:ff4c42f5b324be53ef85d92387cf41216a7110044aeed19d05902a03bbc89628",
         "locator": {
           "kind": "symbol",
           "name": "RoleEditor"
@@ -22,11 +40,11 @@
   ],
   "references": {
     "1": {
-      "note": "`RoleEditor` composes primary `RoleFields`, `StepUpSection`, `AdvancedSection`, `ExtraArgsPrompt`, and `ProvenancePanel` using `useRoleEditorOptions`.",
+      "note": "`RoleEditor` composes `RoleInspectorChrome`, primary `RoleFields`, `StepUpSection` (with `More step-up options` fold), `NotesField`, `AdvancedSection`, `ExtraArgsPrompt`, and `ProvenancePanel` using `useRoleEditorOptions`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+            "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
             "content": "sha256:8c2b9cecab1429ee75732d85b6c209c470cefebcd19f415acd9b586ec8eb8051",
             "locator": {
               "kind": "symbol",
@@ -37,8 +55,8 @@
         },
         {
           "anchor": {
-            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
-            "content": "sha256:49d2669a0cec2e5221048dab4a260daa44ce54feb4336d35bd30464dd4f92252",
+            "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+            "content": "sha256:1c0bcd7e4bd8707a5fcd39682c299c48804b58f8bf47db14cb69ba18148a77ac",
             "locator": {
               "kind": "symbol",
               "name": "StepUpSection"
@@ -48,8 +66,8 @@
         },
         {
           "anchor": {
-            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
-            "content": "sha256:66a79662c123c8de318c3fff9fc4df729ab42ff83badd53903f8a13093a6fc76",
+            "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+            "content": "sha256:db9ca5a3f575f49702fe7f42ef31b3099242985713ec4cc41eeb438b619a1a22",
             "locator": {
               "kind": "symbol",
               "name": "AdvancedSection"
@@ -59,11 +77,23 @@
         },
         {
           "anchor": {
-            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
-            "content": "sha256:0c78d7a96a67c40247b4dcfee2f63c7a9e597a48cbaaf59ed0cebd1b5e406f9b",
+            "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+            "content": "sha256:ff4c42f5b324be53ef85d92387cf41216a7110044aeed19d05902a03bbc89628",
             "locator": {
               "kind": "symbol",
               "name": "RoleEditor"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "33aefe4ee1570a0cbec07cb1b7b6da542758b202",
+            "content": "sha256:480fae7802d77775bee321d4e96286a9b62601a3bd4512204d937cde76efccf1",
+            "locator": {
+              "end": 109,
+              "kind": "line_range",
+              "start": 74
             }
           },
           "kind": "code"

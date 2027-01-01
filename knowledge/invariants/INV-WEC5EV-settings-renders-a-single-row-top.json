@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans SettingsTabs, SettingsPanel, ActionBar, and SidebarToggle with Vitest proofs to keep the retired left rail, horizontal tablist, Escape diff focus return, and slim footer aligned."
+  },
+  "applicability": "Dashboard SettingsPanel shell, SettingsTabs navigation, SettingsActionBar/SettingsDiffPanel/SettingsFooter chrome, and SidebarPage type union.",
+  "conditions": [
+    "Settings replaces the retired left section rail and SidebarToggle page key with a single-row horizontal role=\"tablist\" with roving tabIndex, keyboard navigation, section counts, explicit Read-only tag on Installation, and dirty/error dots.",
+    "The compact utility bar hoists global Catalog refresh, renders live host and at-rest protection chips, non-modal Escape-closable JSON diff returning trigger focus, Fix error jump, canDiscard-gated Discard, Reload, and Save.",
+    "The slim bottom footer displays copyable middle-truncated userPath, at-rest protection summary, and catalog freshness."
+  ],
+  "exclusions": [
+    "Shared viewTabLook.ts metrics used by ModeBar and RoleLauncher, which remain unchanged."
+  ],
+  "id": "INV-WEC5EV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "270101-SETUI-L1-freeze-3-expanded-evidence.md#setui-r01--v1 — clean-copy tree 9988cde4ba69a018a5a170b0fd31d194e163cce4 (dashboard code unchanged from Code-PASS tree 3ee5d6f8; full Vitest 313/313 / 2628/2628, .githooks/_gate.sh fast PASS)."
+      ],
+      "path": "270101-SETUI-L1-curator-handoff.json"
+    },
+    "handoffEntry": "SETUI-R01@v1 §1",
+    "leaf": "270101-SETUI-L1",
+    "task": "270101-SETUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Settings renders a single-row top role=\"tablist\" replacing the retired left rail and Settings SidebarToggle, paired with a compact utility bar (live host status, at-rest protection status, hoisted Catalog refresh, non-modal Escape-closable JSON Diff, conditional Discard/Fix error/Save) and a slim bottom footer displaying copyable userPath, protection summary, and catalog freshness.",
+  "supersedes": [],
+  "title": "Settings uses top horizontal tablist, compact utility bar, and slim footer",
+  "writer": {
+    "at": "2027-01-01T15:35:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "270101-SETUI-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
+  }
+}

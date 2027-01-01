@@ -48,6 +48,19 @@
     },
     {
       "condition": {
+        "file": "docs/dashboard.md",
+        "note": "Update docs/dashboard.md lines 100-103, 724-805, and 865 for SETUI-R01@v1 horizontal top Settings tabs, retired left rail, slim footer, two-pane Master-Detail layouts, and <=40rem Back-to-roles drill-in."
+      },
+      "createdAt": "2027-01-01T13:34:06.677117Z",
+      "createdByLeaf": "270101-SETUI-L1",
+      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+      "id": "DFR-TWWF83",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md lines 100-103, 724-805, and 865 (Settings section rail, sticky top action bar with path, Installation (Read-Only) heading, and rail keyboard table)",
+      "reason": "docs/dashboard.md was intentionally kept untouched in 270101-SETUI-L1 for parallel-master isolation with 261112-BUG; defer updating the Settings documentation to describe the retired left rail, single-row horizontal top tablist, compact utility bar with hoisted Catalog refresh and slim copyable footer, two-pane Master-Detail layouts, and <=40rem Roster-to-Inspector drill-in."
+    },
+    {
+      "condition": {
         "file": "docs/dashboard.md"
       },
       "createdAt": "2027-01-01T00:49:19.820537Z",
@@ -69,7 +82,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -491,14 +504,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:49:15+01:00",
+    "at": "2027-01-01T14:33:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
   }
 }

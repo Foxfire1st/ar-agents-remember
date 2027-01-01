@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
-        "content": "sha256:226f46380685c7d93929fb9a37a056570e4ad74561d981a96fdfad6591c33fdf",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "content": "sha256:86c88f06d0452d306cf0759b36b45983642b1874841c9a0c924704cf9e9c091d",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > supports Curator Pipeline CRUD, live effective_max_tokens, apiKeyEnv/extraBody validation, host_seat note, and copyable CLI --check"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
         "content": "sha256:b77c96d64ffcd6a2dc13c16a18cb0907f18db950605c9fac68aac7fa0e270d6a",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
-        "content": "sha256:d3d4711ef924488df93924377d331a00aa324796756bd6808ee040668e745f3e",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "content": "sha256:2236348207ea3f4a590a41f737a3bc1222861654697e4a2a95a328b911a47616",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > enforces Curator Pipeline referential integrity guard on rename and delete with atomic updates"
@@ -54,8 +54,25 @@
     },
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
-        "content": "sha256:e5ff21feaa4ae9df05272820382e70b6843534c3132a263c2fd8abaa4124e053",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "content": "sha256:b77c96d64ffcd6a2dc13c16a18cb0907f18db950605c9fac68aac7fa0e270d6a",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > supports keyboard section navigation, locks all editable sections when host is offline, collapses at <=40rem, and passes axe-core across all secondary sections"
+        }
+      },
+      "facet": "Verifies keyboard navigation, offline locking, <=40rem collapse, and 0 axe-core violations across all three secondary sections.",
+      "id": "PRF-JMTZG5",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "content": "sha256:c51869b65dd05a167ae0d4aa7ac46458f8ef455f2a2030422a6c50401db32ab1",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > keeps local validation gating consistent across dirty-0, section/profile switches, and Discard/Reload, and resets profile action drawers"
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
         "content": "sha256:43872e206c25cecb0934fabdf65e450a16556029867887d7ed24b47e9b26d4a5",
         "locator": {
           "kind": "symbol",
@@ -88,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
-        "content": "sha256:088921844b8fa27ede0c75d34b62826afd7b3e2faf70b703f0205a0f0691dcce",
+        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "content": "sha256:f930f2f06b6e252f03b1ca61fc8cf135b70a19a5acb5ba9a9e730528ce491e0f",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > edits Workflow & Quality Gates with GiB readout and discloses preserved inert/deferred keys read-only"
@@ -111,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
+            "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
             "content": "sha256:5332ca8bd8b3d9adcae373e6737b90e4853605b882b0a210d53fb167454fde65",
             "locator": {
               "kind": "symbol",

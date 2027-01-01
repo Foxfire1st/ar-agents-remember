@@ -5,7 +5,7 @@
     ],
     "justification": "The shared catalog seam, permission-gated feature control, keep-alive Settings tab, safety chrome, Agent Roles editor, and cross-tab RoleChatsPane invalidation jointly deliver safe live user-settings editing without reload or launcher permission regression, which no individual member guarantees alone."
   },
-  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing badged switches/selects in Settings), provides keyboard-navigable Agent Roles, Curator Pipeline CRUD (with referential integrity guards, live prompt-budget readouts, env-var apiKeyEnv and lifted extraBody validation, Paseo 0.17.4 claude host_seat notice, synchronous drawer resets, and copyable CLI --check), Workflow & Quality Gates (editing only five per-use runtime-read keys with read-only preserved/deferred key disclosure), and strictly read-only redacted Installation & Protection (counted in paseo_allowance_table.py), enforces memory-only write tokens, host-offline read-only locks, lifted local validation gating across switches/Discard/Reload, conflict/restore banners, StrictMode-safe initialization, post-edit diff invalidation, and minimal non-overlapping set/remove patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
+  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab (without a left rail or SidebarToggle) that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing amber-caution tri-state/select controls in Settings), navigates via a single-row horizontal top role=\"tablist\" paired with a compact utility bar (hoisted Catalog refresh, non-modal Escape-closable JSON diff, Fix error jump) and slim copyable status footer, renders a two-pane Agent Roles Master-Detail console (pinned 1-line Global Defaults, 11-role keyboard-traversable Fleet Roster with amber caution modes and unclipped step-up afterTries, numeric Step-Up After Tries with secondary disclosure, byte-safe Append/Overwrite <overwrite> toggle, and scoped Revert vs Clear overrides), unifies Curator Pipeline CRUD (referential integrity guards, live prompt-budget readouts, env-var apiKeyEnv and lifted extraBody validation, Paseo 0.17.4 claude host_seat notice, synchronous drawer resets, copyable CLI --check), Workflow & Quality Gates (editing only five per-use runtime-read keys with read-only preserved/deferred disclosure), and strictly read-only redacted Installation & Protection (counted in paseo_allowance_table.py) on two-pane blueprint splits with <=64rem collapse and <=40rem scroll-resetting drill-in, enforces memory-only write tokens, host-offline read-only locks, lifted local validation gating across switches/Discard/Reload, conflict/restore banners, StrictMode-safe initialization, post-edit diff invalidation, and minimal non-overlapping set/remove patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
   "id": "FAM-QRZBJP",
   "members": [
     "INV-DZ9G2K",
@@ -19,7 +19,10 @@
     "INV-8M9RTX",
     "INV-MNZAC6",
     "INV-482RJ7",
-    "INV-ZDAJ6X"
+    "INV-ZDAJ6X",
+    "INV-WEC5EV",
+    "INV-G0AAM7",
+    "INV-KAN8G5"
   ],
   "origin": {
     "handoff": {
@@ -29,7 +32,7 @@
     "leaf": "260715-CFGUI-L2",
     "task": "260715-CFGUI"
   },
-  "revision": 2,
+  "revision": 3,
   "routes": [
     "dashboard/src/cockpit",
     "dashboard/src/data",
@@ -43,14 +46,14 @@
   "schema": "ar-family/v1",
   "title": "Dashboard Settings tab, shared Paseo catalog, and cross-tab invalidation",
   "writer": {
-    "at": "2027-01-01T01:24:02+01:00",
+    "at": "2027-01-01T14:25:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
   }
 }

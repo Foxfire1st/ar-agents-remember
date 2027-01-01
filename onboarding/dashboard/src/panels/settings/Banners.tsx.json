@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
-        "content": "sha256:6b427f375ed8994e7f7f48edc871ed9a5c8ee5c31c5136dcf4891496748afb59",
+        "blob": "c59f47bbe13dc5cad1c2919d744e54ea3b4f163a",
+        "content": "sha256:c022797bb2262e293e574b3b5930550195b37eb66c150da631e986534a03efa8",
         "locator": {
           "kind": "symbol",
           "name": "SettingsBanners"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "blob": "c59f47bbe13dc5cad1c2919d744e54ea3b4f163a",
             "content": "sha256:d2d4f7e87f719f99e43f0ff00b3b74629c30c2c037d7c71cd4ece07c8688a195",
             "locator": {
               "kind": "symbol",
@@ -37,7 +37,7 @@
         },
         {
           "anchor": {
-            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "blob": "c59f47bbe13dc5cad1c2919d744e54ea3b4f163a",
             "content": "sha256:46d5ea7e82282e376aca2e7f0b2c0beb9f60fd709fdcbe1455aed854bf644620",
             "locator": {
               "kind": "symbol",
@@ -48,7 +48,7 @@
         },
         {
           "anchor": {
-            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "blob": "c59f47bbe13dc5cad1c2919d744e54ea3b4f163a",
             "content": "sha256:f52cbce4547b74e5cc2244f698ecf943835ad978005730574ee2758415ded4e9",
             "locator": {
               "kind": "symbol",
@@ -59,8 +59,8 @@
         },
         {
           "anchor": {
-            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
-            "content": "sha256:6b427f375ed8994e7f7f48edc871ed9a5c8ee5c31c5136dcf4891496748afb59",
+            "blob": "c59f47bbe13dc5cad1c2919d744e54ea3b4f163a",
+            "content": "sha256:c022797bb2262e293e574b3b5930550195b37eb66c150da631e986534a03efa8",
             "locator": {
               "kind": "symbol",
               "name": "SettingsBanners"

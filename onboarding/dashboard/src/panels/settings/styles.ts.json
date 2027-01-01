@@ -1,13 +1,31 @@
 {
   "path": "dashboard/src/panels/settings/styles.ts",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
+        "content": "sha256:b49af988a7f1673825180327aea9287b0f397a548b9edfa1c49126ecbf7cda82",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-B4HDWT",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Defines the shared native 2-3px OKLCH blueprint layout tokens, single-row top header bar, 53/47 master-detail grid, balanced 23.5/30.5/19.5/26.5% hairline roster table, and <=64rem / <=40rem responsive breakpoints without modifying viewTabLook.ts.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Declares Podracer token-based Panda styles and responsive `<= 40rem` collapse recipes for the Settings shell, banners, diff panel, fleet table, and role editor.\n\nAnchor: `actionBar`",
+      "note": "Declares native 2–3px OKLCH blueprint Panda styles and `<= 64rem` / `<= 40rem` responsive recipes for the Settings top header, 53/47 Master–Detail grid, balanced hairline fleet table, banners, diff panel, and status footer.",
       "targets": [
         {
           "anchor": {
-            "blob": "9d13c4368831ff3da04226a43ae2c0f135aca210",
+            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
             "content": "sha256:1ee25801fd227c64dd0fee25e9be53508967d2591a09e4f6a883207cc9fdc0a9",
             "locator": {
               "kind": "symbol",
@@ -18,11 +36,44 @@
         },
         {
           "anchor": {
-            "blob": "9d13c4368831ff3da04226a43ae2c0f135aca210",
-            "content": "sha256:7a33730b16b2a9cf0528166f9546063fd95563892c8cb19d1312a6c46b240fad",
+            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
+            "content": "sha256:fe544beb9cde88622251ab4f721c291759a5331b205dcf108677f66a680be568",
             "locator": {
               "kind": "symbol",
-              "name": "workspaceGrid"
+              "name": "topHeaderBar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
+            "content": "sha256:194c4bcce4fd538b9f3734b777b2d54ef9a187d2f58fa79e3ebc63efa645f05f",
+            "locator": {
+              "kind": "symbol",
+              "name": "masterDetailGrid"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
+            "content": "sha256:9de50485dc3177fb5dcb30a3b6a330dc0de770803b9f8a05ecb24466a96a3072",
+            "locator": {
+              "kind": "symbol",
+              "name": "fleetTable"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
+            "content": "sha256:f2550337022a885b64bbc01b8a2fab496779ad3587372446bfd3287f5636608f",
+            "locator": {
+              "kind": "symbol",
+              "name": "statusFooter"
             }
           },
           "kind": "code"

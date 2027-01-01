@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:86ec9f4c24eb81b8ad32dc8d2244d57c8a7aacc850e41b84350dc37d81b23a27",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > invalidates the open inline JSON diff on subsequent draft or extraArgs edits and re-validates on the next click"
+        }
+      },
+      "facet": "Verifies non-modal JSON diff preview invalidation and closing on subsequent edits.",
+      "id": "PRF-4635PG",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
         "content": "sha256:da867c9f1800495c8e0891006e9ac970fa0fd11f88993c4fd68816ae5740d4b5",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
         "content": "sha256:86ec9f4c24eb81b8ad32dc8d2244d57c8a7aacc850e41b84350dc37d81b23a27",
         "locator": {
           "kind": "symbol",
@@ -37,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
-        "content": "sha256:85d2a52e469f6c3500540b9d222abb9513d0cee8f769af1eabfb983ea3bf7435",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:b98193b3851ddea47eeb06dc210c248e371771231c693480a99f55471f8d81a9",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > handles off-claude extraArgs prompt, role-specific stepUp/level rules, provenance repo selector, and empty <overwrite> live error"
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
         "content": "sha256:0a4553f0f9c0418082492e7ae430d292e771a20df80cd436a1197b5dd77ecbbb",
         "locator": {
           "kind": "symbol",
@@ -71,8 +88,42 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
-        "content": "sha256:f9356cf6305d6cb8c3ca7fd7100b91d39af4906ccfb5aaaf7b201234361b105f",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:3defdab856306dce516469084bfc5621595eb07e2e2b4711e3293aa86b407049",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > collapses into Roster->Inspector drill-in at <= 40rem without left rail and passes axe-core with zero violations"
+        }
+      },
+      "facet": "Verifies <=40rem Agent Roles drill-in without a left rail passes axe-core with zero violations.",
+      "id": "PRF-H31QV4",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:990d6c6da8a4eccf499eba2de983852a13e3187efc78f3328b092f88e8a8dd3e",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > edits role + permission-bearing feature, previews inline diff, saves with X-AR-Settings-Token, and bumps settingsRevision"
+        }
+      },
+      "facet": "Verifies editing a role and permission-bearing feature through SettingsPanel saves cleanly with X-AR-Settings-Token and bumps settingsRevision.",
+      "id": "PRF-M5V932",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §2",
+        "leaf": "270101-SETUI-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:990d6c6da8a4eccf499eba2de983852a13e3187efc78f3328b092f88e8a8dd3e",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > edits role + permission-bearing feature, previews inline diff, saves with X-AR-Settings-Token, and bumps settingsRevision"
@@ -88,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
         "content": "sha256:853beb5d2668c1d0018a9bbf707ea7b455024935d7767fe631de04dab7e2767b",
         "locator": {
           "kind": "symbol",
@@ -105,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
-        "content": "sha256:1fcd9ded463bf82067aea302dcb420f8b8eac1289dbde225be7c2abee441183c",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:b1627c0d0f400ae90e78d0d4131114869abfa0457f7a36c7e1819a6065f24815",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > renders 409 external conflict (preserving draft), protectionRestoreError, and corrupt loadError cleanly"
@@ -122,8 +173,8 @@
     },
     {
       "anchor": {
-        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
-        "content": "sha256:44643df07bf4fcea02dbc2dfdb50bcddf46a6eca29180dfbbd959e2c7c1099f8",
+        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "content": "sha256:052aacd65030bee23e11e6053daa558d631272bd2b1226228206157291ebd0c9",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > locks read-only when host is offline and preserves dirty drafts across offline/online recovery"
@@ -141,16 +192,16 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, StrictMode abort-safe init, validation invalidation, and zero axe violations.\n\nAnchor: `SettingsPanel core behavior and safety chrome`",
+      "note": "Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, `<= 40rem` Roster->Inspector drill-in without left rail, StrictMode abort-safe init, validation invalidation, and zero axe violations.\n\nAnchor: `SettingsPanel core behavior and safety chrome`",
       "targets": [
         {
           "anchor": {
-            "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
-            "content": "sha256:ad025f5206f37d6913e3697892680d94d24d6d978f56372f394aed8b5d8a75dd",
+            "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+            "content": "sha256:11b3c1b4ae42d765b175f28c18460e0263e126dc61d633ba9c885c8dbe3e44a2",
             "locator": {
-              "end": 927,
+              "end": 931,
               "kind": "line_range",
-              "start": 297
+              "start": 296
             }
           },
           "kind": "test"

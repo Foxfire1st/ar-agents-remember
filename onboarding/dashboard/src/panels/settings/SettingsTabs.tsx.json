@@ -1,0 +1,64 @@
+{
+  "path": "dashboard/src/panels/settings/SettingsTabs.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9a0cdf60df430fa69d11c16286f086cf7891a258",
+        "content": "sha256:a2941c53c27b222d84fda5178db61c6671ec744a0876b5f125ce8243ee962882",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsTabs"
+        }
+      },
+      "id": "RLZ-AYPWQS",
+      "invariant": "INV-WEC5EV",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §1",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Owns the horizontal role=\"tablist\" section navigation with roving tabIndex, ArrowLeft/ArrowRight/ArrowUp/ArrowDown/Home/End keyboard switching, section counts, explicit Read-only tag on Installation, and amber dirty or alarm error dots.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SETTINGS_SECTIONS` and `SettingsTabs` render the single-row horizontal `role=\"tablist\"` with roving `tabIndex`, keyboard wrapping (`ArrowLeft`/`ArrowRight`/`ArrowUp`/`ArrowDown`/`Home`/`End`), section counts, explicit `Read-only` badge on Installation, and dirty/error indicators.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9a0cdf60df430fa69d11c16286f086cf7891a258",
+            "content": "sha256:005a7bb18b8c00c9591257734070ac822963f69565d00030a460967c5e082b29",
+            "locator": {
+              "kind": "symbol",
+              "name": "SETTINGS_SECTIONS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9a0cdf60df430fa69d11c16286f086cf7891a258",
+            "content": "sha256:a2941c53c27b222d84fda5178db61c6671ec744a0876b5f125ce8243ee962882",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsTabs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9a0cdf60df430fa69d11c16286f086cf7891a258",
+            "content": "sha256:1eaf34029fdfbed83b39e9513a056115a9a04b813febb1ab08fc00b085e90d23",
+            "locator": {
+              "kind": "symbol",
+              "name": "nextIndexForKey"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
-    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
+    "codeTree": "3ee5d6f8be155803dc978e6a54a91811fc976a84",
+    "commit": "ecad94b8e7c124112244411190648c5b705503c3",
     "role": "curator",
-    "statement": "Confirmed README.md accurately reports package version 3.9.0 (line 187) while keeping untouched pre-base Paseo-only role-host passage at lines 80-82 re-deferred.",
-    "task": "260715-CFGUI-L3",
+    "statement": "Confirmed README.md accurately reports package version 3.9.1 (line 187) matching mcp/pyproject.toml while keeping untouched pre-base Paseo-only role-host passage at lines 80-82 re-deferred.",
+    "task": "270101-SETUI-L1",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2027-01-01T00:24:10.126892Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
-      "id": "DFR-6C2BHN",
+      "createdAt": "2027-01-01T13:34:06.636567Z",
+      "createdByLeaf": "270101-SETUI-L1",
+      "fileBlob": "e9c9f7f0e306342614b55522746a6a204fd53482",
+      "id": "DFR-JF41HM",
       "owner": "261112-BUG",
       "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats.",
-      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3; re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+      "reason": "Pre-existing deferred passage at README.md lines 80-82 untouched by 270101-SETUI-L1; re-deferred onto the 3.9.1 candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "README.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 45,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+      "blob": "8bc94764e6610610397d6af2185d485607d70284",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,14 +106,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:49:15+01:00",
+    "at": "2027-01-01T14:33:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
   }
 }

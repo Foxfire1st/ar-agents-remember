@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
-        "content": "sha256:bfefc7547d7bbe65af21392f8b8c7c18f5293dec69b679622222f8b52401d574",
+        "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+        "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineSection"
@@ -18,16 +18,34 @@
       },
       "rationale": "Renders the defaultProfile picker, add-profile bar, profile list with reference badges, and selected profile editor coordinating synchronous action-drawer resets and rename/delete flows.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+        "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineSection"
+        }
+      },
+      "id": "RLZ-YXG6Y4",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "SETUI-R01@v1 §3",
+        "leaf": "270101-SETUI-L1"
+      },
+      "rationale": "Renders the 38/62 Curator Pipeline split with pinned Default Profile card, hairline Profile Roster with dirty/error dots, grouped Profile Inspector, collapsed Advanced extraBody/timeout disclosure, and copyable CLI curate --check footer.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`CuratorPipelineSection` resolves `effectiveId` with `Object.hasOwn`, derives `actionMode` synchronously against `(effectiveId, resetGeneration)`, and coordinates profile selection and addition.",
+      "note": "`CuratorPipelineSection` resolves `effectiveId` with `Object.hasOwn`, derives `actionMode` synchronously against `(effectiveId, resetGeneration)`, and coordinates the 38/62 profile roster and inspector split.",
       "targets": [
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
-            "content": "sha256:bfefc7547d7bbe65af21392f8b8c7c18f5293dec69b679622222f8b52401d574",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+            "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
             "locator": {
               "kind": "symbol",
               "name": "CuratorPipelineSection"
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
             "content": "sha256:de301cb113503706ffe89d6a3d7d324da713bb7597af28df8ddba21d2cfa7d45",
             "locator": {
               "kind": "symbol",
@@ -53,12 +71,12 @@
         },
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
             "content": "sha256:69753545b32921bb6bc570f27913cc51334e32b395963b86b5b0422bb0de0f85",
             "locator": {
-              "end": 362,
+              "end": 369,
               "kind": "line_range",
-              "start": 310
+              "start": 317
             }
           },
           "kind": "code"
@@ -66,37 +84,49 @@
       ]
     },
     "3": {
-      "note": "`ProfileListCard` renders `defaultProfile` selection, duplicate-checked profile creation, and live reference-count badges.",
+      "note": "`ProfileRosterPane`, `DefaultProfileBar`, and `AddProfileBar` render `defaultProfile` selection, duplicate-checked profile creation, dirty/error dots, and live reference-count badges.",
       "targets": [
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
-            "content": "sha256:9bb522ac735be72c91e7786b9b02cd83c85f2b275d4348bb4e709859edb3c911",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+            "content": "sha256:d968ae8322c8942c2941ed95435902ce3aeac5ca86178fb74ca6f15d17305a3d",
             "locator": {
               "kind": "symbol",
-              "name": "ProfileListCard"
+              "name": "ProfileRosterPane"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
-            "content": "sha256:405e61c778b656a97f244c0735120beee8186cb8a7dbd6a891f16061a69f102d",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+            "content": "sha256:d04af09c05de69d8d5adab41ae11d0be2e95826ba1ba5f5cd7536d0320a69c3f",
             "locator": {
               "kind": "symbol",
-              "name": "DefaultProfilePicker"
+              "name": "DefaultProfileBar"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
-            "content": "sha256:4676e9255effa664633ea74436b002fbdf80827941601ed3738aaef843997279",
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+            "content": "sha256:7ccabb827dff94be3a345e3119c61b27d6926e3f88a28181576264f06f95617a",
             "locator": {
               "kind": "symbol",
               "name": "AddProfileBar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
+            "content": "sha256:21dc5c26582bcf96c300b4e540864925e7888af9f097d73389e8b6227dd06008",
+            "locator": {
+              "end": 304,
+              "kind": "line_range",
+              "start": 222
             }
           },
           "kind": "code"

@@ -2,17 +2,29 @@
   "path": "dashboard/src/panels/settings",
   "references": {
     "1": {
-      "note": "`SettingsPanel` composes sticky action bar, safety banners, inline diff, collapsible section rail, fleet table, and role editor behind `React.memo`.",
+      "note": "`SettingsPanel` composes `SettingsTabs`, compact utility bar, safety banners, non-modal Escape-closable diff, two-pane Master–Detail tabs with narrow scroll handoff, and slim status footer behind `React.memo`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
             "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
             "locator": {
               "kind": "symbol",
               "name": "SettingsPanel"
             },
             "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9a0cdf60df430fa69d11c16286f086cf7891a258",
+            "content": "sha256:a2941c53c27b222d84fda5178db61c6671ec744a0876b5f125ce8243ee962882",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsTabs"
+            },
+            "path": "dashboard/src/panels/settings/SettingsTabs.tsx"
           },
           "kind": "code"
         }
@@ -23,7 +35,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e9a5c28812c4f5f78cc8499b7b68224b5d280f1",
+            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
             "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
             "locator": {
               "kind": "symbol",
@@ -36,12 +48,12 @@
       ]
     },
     "3": {
-      "note": "`model.ts` and `draftOps.ts` define all 11 role capabilities and minimal non-overlapping patch-operation generation without nulls across roles, Curator Pipeline, and Workflow & Quality Gates.",
+      "note": "`model.ts` and `draftOps.ts` define all 11 role capabilities, byte-safe `<overwrite>` and revert/clear helpers, and minimal non-overlapping patch-operation generation without nulls across roles, Curator Pipeline, and Workflow & Quality Gates.",
       "targets": [
         {
           "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
-            "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+            "blob": "ca17dadca5075f015612eccc7b5bab0166855c3f",
+            "content": "sha256:de5ee0374f1c2102bb688908857031acbbe56b80ab53986a57f0518965bc60c3",
             "locator": {
               "kind": "symbol",
               "name": "SETTINGS_ROLES"
@@ -59,19 +71,6 @@
               "name": "buildSettingsOperations"
             },
             "path": "dashboard/src/panels/settings/draftOps.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
-            "content": "sha256:23b6e0149005709d7522aa06412168dc5f1e2deea50616ec5cd59f7b8d568d86",
-            "locator": {
-              "end": 90,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "dashboard/src/panels/settings/model.ts"
           },
           "kind": "code"
         }

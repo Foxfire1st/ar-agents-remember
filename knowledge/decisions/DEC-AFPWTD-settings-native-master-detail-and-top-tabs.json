@@ -1,0 +1,86 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed retiring the collapsible left Settings rail against keeping the v3.9.0 stacked rail layout, constraining future Settings navigation and SidebarPage membership."
+  },
+  "alternatives": [
+    {
+      "option": "Replace the collapsible left SettingsSectionRail and Settings SidebarToggle with a single-row horizontal top role=\"tablist\" and a native Mission Control two-pane Master-Detail console across all four Settings tabs (SETUI-R01@v1).",
+      "reason": "Eliminates the redundant left rail, fits the Agent Roles roster and inspector above the fold at 1440x900, keeps feature controls tightly coupled inside inspector width, unifies all four tabs on the native 2-3px OKLCH blueprint grammar, and preserves zero backend API/schema changes and untouched viewTabLook.ts metrics.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain the v3.9.0 collapsible left SettingsSectionRail with SidebarToggle and the vertically-stacked full-width form.",
+      "reason": "Preserves the duplicated navigation surface, pushes the primary Role Editor below the fold at 1440x900, and forces wide horizontal eye travel between feature labels and controls.",
+      "reconsider_when": "Settings grows to significantly more top-level sections than fit cleanly in a single-row horizontal tablist at desktop widths.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "SidebarPage drops 'settings' and INV-ZMPH44, INV-ZDAJ6X, and INV-7QYXJP are intentionally amended to reflect horizontal top section tabs.",
+    "ModeBar and RoleLauncher viewTabLook.ts metrics and backend /api/settings/* API, schema, and protection contracts stay untouched."
+  ],
+  "context": "The shipped v3.9.0 Settings page duplicated the 11-role picker in both a collapsible left SettingsSectionRail (using SidebarToggle) and a full-width table, pushed the Role Editor below the fold at 1440x900, and stretched label-to-control pairs across 1,500+ px.",
+  "decider": "Developer (direct approval 2027-01-01) with 4/4 Architect Council consensus (SETUI-R01@v1)",
+  "id": "DEC-AFPWTD",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-ZMPH44"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-ZDAJ6X"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-7QYXJP"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-QRZBJP"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-WEC5EV"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-G0AAM7"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-KAN8G5"
+    },
+    {
+      "relation": "constrains",
+      "target": "route:dashboard/src/panels/settings"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "270101-SETUI-L1-curator-handoff.json"
+    },
+    "handoffEntry": "dec-settings-master-detail",
+    "leaf": "270101-SETUI-L1",
+    "task": "270101-SETUI"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2027-01-01T14:25:53+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "270101-SETUI-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-f7b0-4000-8300-270101000001",
+    "task": "270101-SETUI"
+  }
+}
