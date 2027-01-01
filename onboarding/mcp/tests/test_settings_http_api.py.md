@@ -50,10 +50,14 @@ Eight cases drive the routes through `fastapi.testclient.TestClient` over `_guar
 ## Evidence
 
 
+
 - The integration lane selects mcp/tests/test_settings_http_api.py; membership selects evidence and establishes no invocation. [1]
 
 
+
+
 - The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
 
 
 - The installation JSON whose paseoRuntime command, headers, env values, internalSecret and undocumented top-level secret must never surface in a settings response. [3]

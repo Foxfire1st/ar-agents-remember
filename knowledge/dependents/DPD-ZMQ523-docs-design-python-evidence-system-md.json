@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7215e2bca61e0a3239f2302ce5acf23f9a1186e",
-    "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
+    "codeTree": "d61a9d7ece74cbcec53b895f7363ae9687b3f20d",
+    "commit": "9d84d3be2bd1e1bba9b20e334a2143cf409f9ce2",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate on synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e: preserves mcp-v3.9.0 (260715-CFGUI four settings test modules) and 261112-BUG-L115/L116/L117/L118 (L118 only registered two unit-regression Stage 2B dependent-removal test modules on existing support consumer lists; 19 contracts and 138 governed artifacts unchanged).",
-    "task": "261112-BUG-L118",
+    "statement": "docs/design/python-evidence-system.md remains accurate: canonicalizing test_paseo_role_messages_agreement.py into test-evidence-lanes.toml and evidence-lifecycle.toml preserves all lane and lifecycle catalog rules.",
+    "task": "261112-BUG-L119",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 78,
+  "revision": 79,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+      "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+      "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T05:23:59+01:00",
+    "at": "2027-01-01T06:38:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L118",
+    "leaf": "261112-BUG-L119",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-0003-4000-8000-261112000118",
+    "seat": "27010104-0003-4000-8000-261112000119",
     "task": "261112-BUG"
   }
 }

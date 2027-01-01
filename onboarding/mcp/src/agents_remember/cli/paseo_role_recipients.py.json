@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:23ed35b6c0bb5fe8ad659c1f5d528f44975ce7bf5c948b2fffe6badcc0b46f5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_recipient_agreement"
+        }
+      },
+      "id": "RLZ-47GGWB",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Orchestrates fail-closed agreement checking of supplied role and document references against the resolved receipt while leaving pure agent_id-only calls untouched.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
         "content": "sha256:b0bf53728de4411d8749e98977b4e10f4c738ce7008aaa357f16a50f9d6b6b5d",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,80 @@
     },
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
-        "content": "sha256:08e867468f7046e6162e8636fd4a289b83d7ad4f4e323b8b8625abd2a1862105",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:be5f12b165da507312c4240d6e78d9ef82c27560314e8d7198054095ea62a48c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_expected_ref_for_slot"
+        }
+      },
+      "id": "RLZ-9209VH",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Maps each supplied reference slot to its canonical recorded target, admitting task_document_ref against masterDocumentRef only when the resolved receipt is a manager with taskDocumentRef unset.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:26b680b3b9864d675293a53f57981015e744be4edb46b4e2c69fd384c89928e2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_document_refs"
+        }
+      },
+      "id": "RLZ-C8F9NT",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Validates every supplied sprint_document_ref, master_document_ref, and task_document_ref via TaskDocumentRef normalization against the receipt selection and refuses absent slots or mismatched repository/path values fail-closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:1992ea65ee232af5215763fcaf3bd5113018eda65c48b672b0dcf24f4ecbf651",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_role_agreement"
+        }
+      },
+      "id": "RLZ-EBBXQS",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Normalizes requested role aliases (system-specialist -> investigator) and refuses any role contradiction with recipientAgentId and explicit recorded-vs-requested detail.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:ea42d3759b2e61e5e013ccec4fe531057fc6c4eb647c8d363fc13c28f79cff7b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_recorded_receipt_role"
+        }
+      },
+      "id": "RLZ-EC5ZCA",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Extracts and canonicalizes the recipient's recorded role from top-level and selection fields, refusing missing or internally conflicting roles fail-closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:7cb248420a28e3532231f652d536223c7cbff47ac1d4da0256fe822b84eed35a",
         "locator": {
           "kind": "file"
         }
@@ -38,7 +128,43 @@
     },
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:20ba6030301345bce7f71599bc3779fcbbee1c78a84616f0b9f9cff171db2d27",
+        "locator": {
+          "kind": "symbol",
+          "name": "_store_candidates"
+        }
+      },
+      "id": "RLZ-M4X1HZ",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Selects current non-history line receipts by agent_id whenever call.agent_id is set instead of constructing RoleSelection from partial call.role/refs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:2a0e29d33c3d06c9d4ef69287bf426aca05bec337687dcfa6bced0106e23b532",
+        "locator": {
+          "kind": "symbol",
+          "name": "_receipt_path_by_agent_id"
+        }
+      },
+      "id": "RLZ-PEX687",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Shared read-only current-or-history receipt path lookup by agent_id used by refusal readback.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
         "content": "sha256:8537b3a00f61a8e35243a931c88f5adeafb1bec33dbf3b886dff697a3de13e7b",
         "locator": {
           "kind": "symbol",
@@ -56,7 +182,7 @@
     },
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
         "content": "sha256:be6da47b0d113d53282861f60b1f4ffc4f6cb342652c347a3744ff10933c8461",
         "locator": {
           "kind": "symbol",
@@ -74,8 +200,8 @@
     },
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
-        "content": "sha256:26441e862ece572f667deb48174ae19e888bf3b89657956797cd358eee27f0a4",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:7b1a92b40eaa9a77c6e4459da31b335064b631dd4cdc89c5f70d2668fd5666c8",
         "locator": {
           "kind": "symbol",
           "name": "_resolve_recipient"
@@ -87,12 +213,30 @@
         "handoffEntry": "PNT-R06@v1 §5 / G7 / F3 / A1",
         "leaf": "260928-MIK-L90"
       },
-      "rationale": "The facade resolver requires exactly one receipt-bound address form and refuses self-addressing; unfinished starts are refused via _unfinished_start (returned and converted to workspace holding at paseo_role_tools.py:236-243 when a held store is known) rather than _resolve_recipient raising recipient-busy.",
+      "rationale": "The facade resolver requires agent_id or role, dispatches to _recipient_by_id plus _verify_recipient_agreement whenever agent_id is supplied (or unchanged _recipient_by_selection when omitted), and refuses self-addressing; unfinished starts still route through _unfinished_start.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+        "content": "sha256:1da51ab5c31dbbd07a70bd158518461c6394d2dda2b4945e8ba2e1f5a7a59382",
+        "locator": {
+          "kind": "symbol",
+          "name": "_locate_recipient_store"
+        }
+      },
+      "id": "RLZ-WH8SB4",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Resolves the recipient's current held store via _store_candidates while retaining generation-fenced _check_store_selection enforcement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
         "content": "sha256:df479746f40db59067c80caa3325d98a172d6ae6a6c353fe6896e76f337259d3",
         "locator": {
           "kind": "symbol",
@@ -115,8 +259,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
-            "content": "sha256:08e867468f7046e6162e8636fd4a289b83d7ad4f4e323b8b8625abd2a1862105",
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:7cb248420a28e3532231f652d536223c7cbff47ac1d4da0256fe822b84eed35a",
             "locator": {
               "kind": "file"
             }
@@ -131,6 +275,90 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_resolve_recipient` and `_verify_recipient_agreement` accept agreeing `agent_id` + `role`/document refs (with Manager `task_document_ref` tolerance) while refusing contradictions fail-closed; `_store_candidates`, `_locate_recipient_store`, and `_receipt_path_by_agent_id` resolve held stores and refusal receipt paths by `agent_id` whenever `call.agent_id` is supplied.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:7b1a92b40eaa9a77c6e4459da31b335064b631dd4cdc89c5f70d2668fd5666c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_recipient"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:23ed35b6c0bb5fe8ad659c1f5d528f44975ce7bf5c948b2fffe6badcc0b46f5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_recipient_agreement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:20ba6030301345bce7f71599bc3779fcbbee1c78a84616f0b9f9cff171db2d27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_store_candidates"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:1da51ab5c31dbbd07a70bd158518461c6394d2dda2b4945e8ba2e1f5a7a59382",
+            "locator": {
+              "kind": "symbol",
+              "name": "_locate_recipient_store"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:2a0e29d33c3d06c9d4ef69287bf426aca05bec337687dcfa6bced0106e23b532",
+            "locator": {
+              "kind": "symbol",
+              "name": "_receipt_path_by_agent_id"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:87cce38122ed38906ea0dc8970cd534f00b5bd8220ae9c81929524d5f8a04e44",
+            "locator": {
+              "end": 86,
+              "kind": "line_range",
+              "start": 72
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:aad8e76fb1567e5f4b173483ee2c00add1ea06b9d99ea164618ed3e8ae7a381b",
+            "locator": {
+              "end": 355,
+              "kind": "line_range",
+              "start": 335
+            }
           },
           "kind": "code"
         }

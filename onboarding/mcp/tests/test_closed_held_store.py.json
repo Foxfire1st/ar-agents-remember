@@ -38,6 +38,23 @@
     {
       "anchor": {
         "blob": "cae0231d1ba5b121b1fb8158c24276e6afbbc740",
+        "content": "sha256:327c6af6dd3e470ff3940a88c7a3b2f7ea33108d09d10b6d9d929ec22d8880a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "ClosedHeldStoreTests.test_public_send_refuses_its_generation_after_same_id_restart"
+        }
+      },
+      "facet": "Generation-fenced _check_store_selection enforcement remains intact on agent_id store lookup after a same-id restart.",
+      "id": "PRF-878Z15",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cae0231d1ba5b121b1fb8158c24276e6afbbc740",
         "content": "sha256:07b2f429bf376ecd0eed4d0d6185654bccf1ecd95354c0ec77b0e9466bd743a3",
         "locator": {
           "kind": "symbol",

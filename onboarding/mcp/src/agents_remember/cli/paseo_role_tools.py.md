@@ -36,7 +36,7 @@ Only the leaf’s owning Manager may call `start_leaf_set`; the ordinary caller 
 
 `role_message_limit` reloads effective settings and `send_role_message` applies the shared text refusal. Only after recipient resolution succeeds does the ordinary prologue collect reports, locate the recipient, file the message and dispatch locally. An unfinished-start resolution instead returns through `_hold_for_unresolved` before report collection and `_file_message`; its `_MessageSend` has no filed identity, so this branch does not establish a retained body/attachment file or file/hash wake pointer. That implementation gap does not weaken the normative filing obligation.
 
-`_deliver_or_hold` preserves held-message ordering, holding behind any open `heldStoreMigration` (`has_pending_migration(located[1])`) as well as existing waiting rows. Its unheld branch enters facade-local `_deliver`, admits Investigator capacity before native send/resume, waits outside the lock and invokes the imported long-reply helper only when `filed` exists. `_hold_for_seat` delegates post-drain answer construction (`_MessageSend`, `answer_post_drain_hold`, `held_then_delivered`, `name_replacement`, `held_readback`, `held_refusal`) to `cli/role_held_answers.py` (where `held_then_delivered` merges `wait_for_turn` directly without `_file_long_reply`, so a successful held drain does not establish the ordinary character-cut/full-reply-file guarantee). `_refusal_answer` attaches `held_readback` for `"seat-lost"` as well as `"recipient-archived"` and `"recipient-not-found"`. The local capacity refusal is caught by the prologue and retains the filed refusal record; `role_message_delivery` holds no private delivery dispatcher to contrast it with. These are source-attribution limits for Owner/Worker disposition, not a new runtime result, waiver or CODE repair. Body/attachments travel as a file/hash line only on branches whose filed identity exists.
+`_deliver_or_hold` preserves held-message ordering, holding behind any open `heldStoreMigration` (`has_pending_migration(located[1])`) as well as existing waiting rows. Its unheld branch enters facade-local `_deliver`, admits Investigator capacity before native send/resume, waits outside the lock and invokes the imported long-reply helper only when `filed` exists. `_hold_for_seat` delegates post-drain answer construction (`_MessageSend`, `answer_post_drain_hold`, `held_then_delivered`, `name_replacement`, `held_readback`, `held_refusal`) to `cli/role_held_answers.py` (where `held_then_delivered` merges `wait_for_turn` directly without `_file_long_reply`, so a successful held drain does not establish the ordinary character-cut/full-reply-file guarantee). `_refusal_answer` attaches `held_readback` for `"seat-lost"` as well as `"recipient-archived"` and `"recipient-not-found"`; `_refusal_receipt_path` looks up recorded `recipientAgentId` via `_receipt_path_by_agent_id` and returns `None` whenever `call.agent_id` is supplied without `recipientAgentId` so non-UUID or self-send refusals never fall back to `call.role`. The local capacity refusal is caught by the prologue and retains the filed refusal record; `role_message_delivery` holds no private delivery dispatcher to contrast it with. These are source-attribution limits for Owner/Worker disposition, not a new runtime result, waiver or CODE repair. Body/attachments travel as a file/hash line only on branches whose filed identity exists.
 
 `role_message_delivery` is the selected shared library for file preparation/storage, links, text refusal, successor naming and long-reply filing; its remaining recipient-resolution helpers are not this public call path. The prologue's shared archived answer can name a known live successor, while local resume/refusal constructors preserve their own explicit recovery boundaries. No-runtime/host-unreachable advice, actual-parent-ID questions and ordinary role/task returns remain separate; no remedy unarchives an old agent.
 
@@ -76,11 +76,8 @@ The role-message facade, native held ordering, recipient identity, parent contai
 
 
 
-- Frozen implementation of _resolve_recipient supporting the stated file behavior. [3]
-
-
-
-- Checks foreign IDs and self-addresses are refused. [6]
+- Implementation of `_resolve_recipient` supporting receipt-bound recipient resolution and fail-closed agreement checks. [3]
+- Checks foreign IDs, contradicting `agent_id`/`role` pairs, missing addresses, and self-addresses are refused. [6]
 
 - Checks live taskless-role ambiguity reports IDs and sends no message. [7]
 

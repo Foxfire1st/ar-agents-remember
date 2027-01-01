@@ -8,7 +8,7 @@
 
 Covers role messaging between role agents against a fake bridge: how a role resolves to its live agent
 through the receipts, which recipients are refused and which are held, and how a refused or unanswered send
-is delivered exactly once. Delivery is at-most-once even when the recipient's own timeline already holds the copy. Wait follow-up and wire-vocabulary literal pins live in the sibling suite [test_paseo_role_messages_wait.py](test_paseo_role_messages_wait.py.md).
+is delivered exactly once. Delivery is at-most-once even when the recipient's own timeline already holds the copy. Wait follow-up and wire-vocabulary literal pins live in the sibling suite [test_paseo_role_messages_wait.py](test_paseo_role_messages_wait.py.md), and agreeing/contradicting `agent_id` + `role`/document-ref combinations live in [test_paseo_role_messages_agreement.py](test_paseo_role_messages_agreement.py.md).
 
 ## Code Commentary
 
@@ -22,7 +22,8 @@ is delivered exactly once. Delivery is at-most-once even when the recipient's ow
   `test_a_leaf_seat_with_two_live_agents_refuses_by_role` refuse ambiguity instead of picking, and
   `test_the_caller_is_no_candidate_of_its_own_role_address` keeps a caller out of its own address.
 - **Reachability.** `test_only_an_agent_id_of_this_lines_receipts_is_a_recipient` bounds recipients to
-  the line's receipts; `test_every_execution_of_a_taskless_role_that_is_not_stopped_is_asked_about`
+  the line's receipts (including contradicting `agent_id` + `role`, neither `agent_id` nor `role`,
+  and self-address refusals); `test_every_execution_of_a_taskless_role_that_is_not_stopped_is_asked_about`
   asks about every unstopped execution of a taskless role, and
   `test_more_executions_than_are_asked_about_are_refused_and_the_cut_is_said` refuses past that bound
   and says where it cut.

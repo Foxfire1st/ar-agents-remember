@@ -44,10 +44,14 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 ## Evidence
 
 
+
 - The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation. [1]
 
 
+
+
 - The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
 
 - The editable role vocabulary and the effective per-level role map the registry case compares against. [3]
 - The batch admission checks that refuse duplicate, overlapping, null-valued, and non-allowlisted path operations. [4]

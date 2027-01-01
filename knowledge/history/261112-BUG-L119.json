@@ -1,0 +1,1405 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L119",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fa85efaf360a5ad1da5d337ae6a678ee9bdae71e9244146eba27bd039b4beff0",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J1Z84Y",
+          "packageRevision": 2,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:38b97a131bed783ee803419efa8f2496c1e10c73fcf669e1c40360446472329d"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:0c2b6752b6b3b91c451789da69034f7f15a43d57496c2d1516346228165063e8",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J74STG",
+          "packageRevision": 4,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:524922c516aafcdd69c4a32cf4b1aff1de8fe1f5d5e501d90315981221dff230"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2027-01-01T06:59:59+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L119",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "27010104-0003-4000-8000-261112000119",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2027-01-01T06:59:59+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L119",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "27010104-0002-4000-8000-261112000119",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "83aff8ebcdd87e46ab9b554f0860ecc1589d3c11",
+    "verdictRef": "notes/reports/reviewer/27010104-0002-4000-8000-261112000119/role-launch/261112-BUG-L119-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "content": "sha256:3f26d08ee366159647acbe5126db58d433ebb418e6b3b95980f8cb88a28ed822",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-05YMDH",
+      "items": [
+        "sha256:e66a162c2be557a7d7a4ceb2fe1d5a49887aa11587d0269a08a5e493a2d954d3"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated role_message addressing prose; 9-role/10-operation and consolidation count declarations are unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "015181790760a712220883576c63b6106395c5da",
+            "content": "sha256:70d0671f85d8e439768a74bfaaa7d7477be9b5723e6be6a24496be0120cf4521",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+            "content": "sha256:5446c6aef4cde0a94661c87169e59795b045d3bbde6d0a52c030d7ddb680c9ea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-4AJ94X"
+        },
+        {
+          "after": {
+            "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+            "content": "sha256:d78e8d4c1c5cbb7caf9ea6883ef19f85abb641652a390d8425c972146cac89f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
+            "content": "sha256:113ff1212b3ed68415f67225736102cfd2a6e118c62bbe20a27a5257a745dd25",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0CCCGF",
+      "items": [
+        "sha256:dba47a602adfdfd75e38d9a82ed2e132aaac57e3a9fff221aba543e539891596"
+      ],
+      "reason": "paseo_role_tools.py only changed _refusal_receipt_path to use _receipt_path_by_agent_id and avoid falling back to call.role when call.agent_id is set, and the two test catalogs only added test_paseo_role_messages_agreement.py; silent turn-end wake and provider-limit hold behavior are unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+            "content": "sha256:d78e8d4c1c5cbb7caf9ea6883ef19f85abb641652a390d8425c972146cac89f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-317P00",
+      "items": [
+        "sha256:c34bfeddc1014196d1cac5f0e75fea1902a7688cb96e4a4b221ff9323dd1204f"
+      ],
+      "reason": "test-evidence-lanes.toml added existing module mcp/tests/test_paseo_role_messages_agreement.py to unit-regression; surviving rail list and lane-module existence remain satisfied.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-GA7X4W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-48CZ4X",
+      "items": [
+        "sha256:20100c485aebbe721743d2f2fe7ce570e4bae5025d75e0016c17b93d22933214"
+      ],
+      "reason": "role_agents.py only updated the role_message docstring inside register_role_agent_tools; lazy payload delegation and post-discovery startup behavior are unchanged.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-4EPZN8",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Reached solely via whole-file role_agents.py anchor on INV-7DMXZ3; role_message docstring edit does not alter role-launch host-offering resolution.",
+      "revision": 7,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4HXJZ6",
+      "items": [
+        "sha256:6746cdc85f5b68b766c82062ce970eab1898103855361bc6cd8e81bb934b791c",
+        "sha256:899bcc28dcfcdc977c4b89a0f59fb09aea6206f11023ce2f2bf8590ac5b16dc4"
+      ],
+      "reason": "Created new file card and cited evidence [1] documenting RoleMessageRecipientAgreementTests agreement, taskless disambiguation, busy/held store lookup, document-bound investigator, and fail-closed zero-delivery coverage.",
+      "sources": [
+        {
+          "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+          "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_role_messages_agreement.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-62K13K",
+      "items": [
+        "sha256:e32fda44ba529db333c710a8d6aaa34baa91bcdad71b7f3a0b3fc1b1413b5373"
+      ],
+      "reason": "Confirmed updated docs/reference/mcp-tools.md role_message summary row and Messages section against candidate code and added stands_on links to paseo_role_recipients.py and INV-R9S24S.",
+      "revision": 63,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "considered": [
+        "FAM-7ZPFMC",
+        "FAM-AHHW29",
+        "FAM-FD58VB",
+        "FAM-N17BB4",
+        "FAM-N6S3XT",
+        "FAM-ZWJ8XR"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-67ZJSA",
+      "items": [
+        "sha256:f6ca987d9c1ffd742f03f2fc15d6d714f5427bc740b1c0286010e0a0c6816c3a"
+      ],
+      "reason": "Examined all four reached families and the two adjacent role-messaging families (FAM-N6S3XT seat identity, FAM-ZWJ8XR bounded wake/message-file payloads); none governs agent_id-first held-store lookup or refusal receipt readback isolation, and INV-R9S24S itself stands outside any family.",
+      "revision": 1,
+      "subject": "membership:INV-TD9ZJP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-DM1NZ1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6T83YB",
+      "items": [
+        "sha256:f94b3c7ca5d163661bf32d06e73e246ccae97b51d03a98741268a11fa85d2c69"
+      ],
+      "reason": "role_agents.py only updated the role_message docstring inside register_role_agent_tools; role_start Context injection and caller_harness_name are unchanged.",
+      "revision": 1,
+      "subject": "INV-82K3AM"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-73KGEM",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Reached solely via whole-file docs/reference/mcp-tools.md anchor on INV-3ZXAD9; role_message addressing prose edit does not alter the consolidation pass lifecycle guarantee.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-75PHBZ",
+      "items": [
+        "sha256:66d20561c308c0ee7cb7473d99159f1817c81536d22343c2280c54b4cb7c1679"
+      ],
+      "reason": "Linked new sibling test_paseo_role_messages_agreement.py, updated test_only_an_agent_id_of_this_lines_receipts_is_a_recipient summary for contradicting role and missing address checks, and refreshed [1].",
+      "sources": [
+        {
+          "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+          "path": "mcp/tests/test_paseo_role_messages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_role_messages.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:5911c469de33310e19d8a663ac15bf2ec9f25ac79aba9f46ccab426743a12958",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:ed9ae118c73a53d68141bead405be75b6694ff2d7603811bc6cebac761c33d07",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-N3G49R"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7705FQ",
+      "items": [
+        "sha256:d1c61c310dcb5ef56104b0ae15f51aefc75d94db9bdea46854aa47d6f1295bd1"
+      ],
+      "reason": "role_message description in role_agents.py:197 is 406 raw characters (within the 500-char ceiling) and preserves all pinned contract substrings, AST docstring shape, and docs/reference/mcp-tools.md pointer.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-6ND0CV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7KQ1J8",
+      "items": [
+        "sha256:18f77de8fd9081662e24204c713715c48efeb34ecf0096362ec606fc08a804aa"
+      ],
+      "reason": "role_agents.py only updated the role_message docstring inside register_role_agent_tools; role-start worker drain behavior is unchanged.",
+      "revision": 1,
+      "subject": "INV-V4WR2R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:5911c469de33310e19d8a663ac15bf2ec9f25ac79aba9f46ccab426743a12958",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:ed9ae118c73a53d68141bead405be75b6694ff2d7603811bc6cebac761c33d07",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-C3R4TK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-95PWRP",
+      "items": [
+        "sha256:3b0eb12948a32dd99ac33aa23a7b2344e965f46bbbfe734c940be5b53a3184be"
+      ],
+      "reason": "role_agents.py only updated the role_message docstring; role-start permission mode selection and launch parameters are unchanged.",
+      "revision": 4,
+      "subject": "INV-7DMXZ3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+            "content": "sha256:0dba7aa4e47c70df91e7cdbf849fb8a8d21b82bb7c72c7e0c21931487dec19f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "before": {
+            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
+            "content": "sha256:bd008c23082e04d7724fbb94380cc38b83d3f76c55182aced89ef085ea573145",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "id": "PRF-ZXXEXP"
+        },
+        {
+          "after": {
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+            "content": "sha256:0dba7aa4e47c70df91e7cdbf849fb8a8d21b82bb7c72c7e0c21931487dec19f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "before": {
+            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
+            "content": "sha256:bd008c23082e04d7724fbb94380cc38b83d3f76c55182aced89ef085ea573145",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "id": "RLZ-QSMYXH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-99Q7C0",
+      "items": [
+        "sha256:2182f18af027f883419044a110fd3176767e62d72ca159240707b676d141754b"
+      ],
+      "reason": "Retired historical leaf-evidence invariant whose RoleMessageTests class anchor shifted by three lines when replacing the XOR subtest with the contradicting-role subtest; no meaning changed.",
+      "revision": 1,
+      "subject": "INV-3PV53M"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9GKRFF",
+      "items": [],
+      "reason": "Confirmed mcp/README.md remains accurate after role_message documentation update in docs/reference/mcp-tools.md.",
+      "revision": 60,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B55XA1",
+      "items": [
+        "sha256:6fe8085ffdfe25f086082cd3f464c7368331ea2d414901f194a4026b4070baf1"
+      ],
+      "reason": "Updated Current source contract and references [1], [3], [8], [9], [10] to reflect the 406-character role_message description documenting agent_id, role+refs, or matching both (mismatch refuses) while preserving pinned strings.",
+      "sources": [
+        {
+          "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+          "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/role_agents.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BFRQCW",
+      "items": [
+        "sha256:928c614b418c1c86181cfcb8d5ecea4d5b3209bea906f5e1c9696703af1ea36e"
+      ],
+      "reason": "Added current contract sentence for _refusal_receipt_path delegating to _receipt_path_by_agent_id and never falling back to call.role when call.agent_id is set; refreshed stale references [3], [6], [14] and mechanical anchors.",
+      "sources": [
+        {
+          "blob": "015181790760a712220883576c63b6106395c5da",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_tools.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ETQ4AF",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Added test_paseo_role_messages_agreement.py beside test_paseo_role_messages_wait.py on the five shared support/fixture rows, dropped stale 925 consumer count, and refreshed all 62 whole-file catalog references.",
+      "sources": [
+        {
+          "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
+            "content": "sha256:113ff1212b3ed68415f67225736102cfd2a6e118c62bbe20a27a5257a745dd25",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+            "content": "sha256:d78e8d4c1c5cbb7caf9ea6883ef19f85abb641652a390d8425c972146cac89f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-EWHZ85",
+      "items": [
+        "sha256:f0493f60b44f4b66b78d697c3de475b1f5d9e0f42f9bcb28544ce79fcfb8518e"
+      ],
+      "reason": "evidence-lifecycle.toml and test-evidence-lanes.toml added test_paseo_role_messages_agreement.py canonically with no duplicate identities or deleted modules.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-F53CTZ",
+      "items": [
+        "sha256:fbf2baa2f86837a3bbd7429827f09ee9df56a26418845e6585288315071a04fb"
+      ],
+      "reason": "Reviewed package overview against role_message recipient agreement and test-catalog additions; high-level package architecture and ownership prose remain accurate.",
+      "sources": [
+        {
+          "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+          "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+        },
+        {
+          "blob": "015181790760a712220883576c63b6106395c5da",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "content": "sha256:3f26d08ee366159647acbe5126db58d433ebb418e6b3b95980f8cb88a28ed822",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GX65N3",
+      "items": [
+        "sha256:38cd3d935780b8859b3a09fa186f0be4ff409826b5a776d8e1bd4e4e3cdc6afa"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated role_message addressing prose; all twelve knowledge_read views and text-bearing reply documentation are unchanged.",
+      "revision": 3,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JCPNGV",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Added test_paseo_role_messages_agreement.py beside test_paseo_role_messages_wait.py in unit-regression prose and refreshed all 7 whole-file lane references.",
+      "sources": [
+        {
+          "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KPF5NE",
+      "items": [
+        "sha256:34040c36d1668914383271d6d99b05829bc30595bc315835443070b65acdd804"
+      ],
+      "reason": "Added test_paseo_role_messages_agreement.py summary beside test_paseo_role_messages_wait.py, deduplicated repeated [1931] evidence line, and refreshed all 10 catalog references.",
+      "sources": [
+        {
+          "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+          "path": "mcp/tests/test_paseo_role_messages.py"
+        },
+        {
+          "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+          "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KVE0GR",
+      "items": [
+        "sha256:94ce51584c64c766b3d6eee50404d08e138765b308ae00a4888b2edbd295beec"
+      ],
+      "reason": "Updated Logic prose for agreement-checked agent_id + role/document-ref resolution, Manager task_document_ref tolerance, _store_candidates/_locate_recipient_store agent_id lookup, and _receipt_path_by_agent_id; removed past move note ('These functions move intact from paseo_role_tools.'); refreshed [1] and added [2].",
+      "sources": [
+        {
+          "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+          "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_recipients.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-MK0HH7",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Reached solely via whole-file docs/reference/mcp-tools.md anchor on INV-6ZZXV3; role_message addressing prose edit does not alter provider-limit reset or suppression guarantees.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "content": "sha256:3f26d08ee366159647acbe5126db58d433ebb418e6b3b95980f8cb88a28ed822",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MMPTN4",
+      "items": [
+        "sha256:463612dbdf2b6353935551415b5a49ab888eb94ade2c5a6eba1d6ebea28902b8"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated role_message addressing prose; five-minute recheck, provider-limit suppression, and early-release documentation are unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-N7ZX3Q",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md remains accurate after test_paseo_role_messages_agreement.py registration in test-evidence-lanes.toml.",
+      "revision": 89,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PFWFE0",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md remains accurate after test_paseo_role_messages_agreement.py registration in both evidence catalogs.",
+      "revision": 79,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QPZ6ZC",
+      "items": [
+        "sha256:b1e8e4ff440027accfec8fcfca9460b923528fddfcc4267f1366bbdec29e4239"
+      ],
+      "reason": "Reviewed registration overview against role_agents.py docstring update; tool roster, argument shapes, and delegation contracts are unchanged (only mechanical anchor hashes on [24] and [40] were refreshed).",
+      "sources": [
+        {
+          "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+          "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "content": "sha256:3f26d08ee366159647acbe5126db58d433ebb418e6b3b95980f8cb88a28ed822",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
+            "content": "sha256:c27ac6e47891d2d7cbdf93b0988b8a2ca53fc22c821d01e473125e4802de82d7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-Q26ZAJ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RGJED4",
+      "items": [
+        "sha256:56d3894495ade967b8024cd97f26c1c4c4a3123ebea35bef32c651a4267ef78b"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated role_message addressing prose; curator ingestion doctrine, budgets, and certification profile digests are unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+            "content": "sha256:d78e8d4c1c5cbb7caf9ea6883ef19f85abb641652a390d8425c972146cac89f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "611434b6747709581dce93a07bcbb721ecb5ddbc",
+            "content": "sha256:113ff1212b3ed68415f67225736102cfd2a6e118c62bbe20a27a5257a745dd25",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RNM3E0",
+      "items": [
+        "sha256:46e4d5d2917d40f95f78fe850910dd5b38bb2a5ff097149e9d1b828a97fa6b54"
+      ],
+      "reason": "test-evidence-lanes.toml and evidence-lifecycle.toml only registered test_paseo_role_messages_agreement.py; enclosure outside-scratch generation derivation is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:9f68c146fbe21828d62dbc2b909e2e2152d4ffddcb6f8f745e568643eab09ccb",
+            "locator": {
+              "kind": "symbol",
+              "name": "role_message"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:a5365f8a7710bcdc7aa7b67f0f58fa3971b47e09918e9ec4995da9b47f501a98",
+            "locator": {
+              "kind": "symbol",
+              "name": "role_message"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-7RVFSN"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V6VMGN",
+      "items": [
+        "sha256:3c5d7c795fd75805238aaa4924afb1fe100fadf176d505eb9e7b51f017e57d3a"
+      ],
+      "reason": "role_agents.py::role_message only updated its docstring to document agreeing-address resolution; no new public tool or dashboard change was added and body/attach contracts remain intact.",
+      "revision": 1,
+      "subject": "INV-XZ766Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WMSCNN",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate after test_paseo_role_messages_agreement.py registration in test-evidence-lanes.toml.",
+      "revision": 90,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-141H2J",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPHVCN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JB9D62",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4WR2R",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YF9HZ2",
+      "items": [
+        "sha256:a80bc15496cf07f252d29e3d28c68af4d04de4bb028fd86a266c2357b6307e5b"
+      ],
+      "reason": "Reached solely via register_role_agent_tools anchor on INV-V4WR2R; role_message docstring edit does not alter native request observation lifetime.",
+      "revision": 1,
+      "subject": "FAM-AHHW29"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+            "content": "sha256:3544cac98cba4226cfb2c5fce7da8e706adb2ac037dbe83a0cfa4caef4a5e7b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageRecipientAgreementTests.test_matching_agent_id_and_role_disambiguates_multiple_live_taskless_agents"
+            },
+            "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-4KPXZ6"
+        },
+        {
+          "after": {
+            "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+            "content": "sha256:59b198852a19d0bc893d81119d43f482a67eba423e4a9e1e73dc8a6f2b835c33",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageRecipientAgreementTests.test_document_bound_investigator_matches_master_ref_and_refuses_task_ref"
+            },
+            "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-NEPH3T"
+        },
+        {
+          "after": {
+            "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+            "content": "sha256:ae51fd0c012b88beb453c494f3ac1b1d50e50739da7daae8978defb4b3165cad",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageRecipientAgreementTests.test_matching_agent_id_with_role_and_document_refs_delivers_cleanly"
+            },
+            "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-NTNBXS"
+        },
+        {
+          "after": {
+            "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+            "content": "sha256:b48c22c8e239586ad20aac8c24e228f6cade6f4eb7185940bd2beca949870cb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageRecipientAgreementTests.test_contradicting_or_missing_addresses_fail_closed_with_zero_delivery"
+            },
+            "path": "mcp/tests/test_paseo_role_messages_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-Q8J3BM"
+        },
+        {
+          "after": {
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+            "content": "sha256:7a51d13bcb2ace031c3170878c53600ecd872398f7956cc5a2fe6e8fe6d4bb4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests.test_only_an_agent_id_of_this_lines_receipts_is_a_recipient"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "before": {
+            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
+            "content": "sha256:80a3281585d1be4c73b123a58af65b844ed7c70176c54b2d15b4da26359046ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageTests.test_only_an_agent_id_of_this_lines_receipts_is_a_recipient"
+            },
+            "path": "mcp/tests/test_paseo_role_messages.py"
+          },
+          "id": "PRF-YAM9QW"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:23ed35b6c0bb5fe8ad659c1f5d528f44975ce7bf5c948b2fffe6badcc0b46f5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_recipient_agreement"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": "absent",
+          "id": "RLZ-47GGWB"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:be5f12b165da507312c4240d6e78d9ef82c27560314e8d7198054095ea62a48c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_expected_ref_for_slot"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": "absent",
+          "id": "RLZ-9209VH"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:26b680b3b9864d675293a53f57981015e744be4edb46b4e2c69fd384c89928e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_document_refs"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": "absent",
+          "id": "RLZ-C8F9NT"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:1992ea65ee232af5215763fcaf3bd5113018eda65c48b672b0dcf24f4ecbf651",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_role_agreement"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": "absent",
+          "id": "RLZ-EBBXQS"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:ea42d3759b2e61e5e013ccec4fe531057fc6c4eb647c8d363fc13c28f79cff7b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recorded_receipt_role"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": "absent",
+          "id": "RLZ-EC5ZCA"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:7cb248420a28e3532231f652d536223c7cbff47ac1d4da0256fe822b84eed35a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": {
+            "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+            "content": "sha256:08e867468f7046e6162e8636fd4a289b83d7ad4f4e323b8b8625abd2a1862105",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "id": "RLZ-HJ854G"
+        },
+        {
+          "after": {
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:7b1a92b40eaa9a77c6e4459da31b335064b631dd4cdc89c5f70d2668fd5666c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_recipient"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "before": {
+            "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
+            "content": "sha256:26441e862ece572f667deb48174ae19e888bf3b89657956797cd358eee27f0a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_recipient"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+          },
+          "id": "RLZ-VQW9WE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-Z4DCT7",
+      "items": [
+        "sha256:f5bf73b230cda1bd5ff17cf7f83c451914f5faaebac32a819b711226e6ca03bd"
+      ],
+      "reason": "BUG-R119@v1 replaces the strict XOR refusal in _resolve_recipient with fail-closed agreement verification when agent_id is supplied alongside role and/or document references (including Manager task_document_ref pointing to masterDocumentRef when taskDocumentRef is unset), while preserving unchanged _recipient_by_selection semantics, self-send refusal, multi-live ambiguity refusal, and the 24-candidate taskless cut bound; attached the five new agreement-helper realizations and four agreement test proofs and updated RLZ-VQW9WE rationale. Evidence (BUG-R119@v1 §1): Clean-copy focused pytest (19 modules, tree d61a9d7ece74cbcec53b895f7363ae9687b3f20d): report role-reports/worker/27010104-0001-4000-8000-261112000119/role-launch/261112-BUG-L119-worker-27010104-0001-4000-8000-261112000119.md and Code PASS verdict role-reports/reviewer/27010104-0002-4000-8000-261112000119/role-launch/261112-BUG-L119-code-review-verdict-r2.md",
+      "revision": 3,
+      "subject": "INV-R9S24S"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZD2MPH",
+      "items": [],
+      "reason": "Confirmed docs/guides/cost-aware-bootstrap.md remains accurate after role_message docstring update in role_agents.py.",
+      "revision": 22,
+      "subject": "DPD-1DXK6Q"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:c53da5fc91dd1f280e32a90222893ef478d8c24f051262a72705a13c2942857b",
+      "record": "DPD-1DXK6Q",
+      "revision": 22,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b8cf12486657447126254147f39b1adfd9447b182abeb24e7531653fd55d1585",
+      "record": "DPD-78737N",
+      "revision": 89,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e45060956c108844791843fabe84dd8cae34de95e7ecfecf7112c7d91b560424",
+      "record": "DPD-Q4APMS",
+      "revision": 60,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:086122bfbc6498f8fc7cd24950fc2a3bdf856ce02459dda881890cc7cbeb83b0",
+      "record": "DPD-X6G7K3",
+      "revision": 63,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e2b5c162e1eef209f68b01c6df368e2745cb4d0b9b8c9b36fb2cc572800a655f",
+      "record": "DPD-ZMQ523",
+      "revision": 79,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d9942c0666c52d794c2ab72226cb24e131ee0d69272d1123d82ec2f470ee9b6c",
+      "record": "DPD-ZT8YY7",
+      "revision": 90,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7c32ccd41dd4b543ab962bfe46b1a0651c99d423ddded35fa1efdebbbab7825f",
+      "record": "INV-R9S24S",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3b7ba39ec0fe8c87915163fdeca763b1edb72efc408fe8120b9626c43f6641a3",
+      "record": "INV-TD9ZJP",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T06:38:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7f30d0995f429b4b9ac2306421a8bba42ed87833b72c3fc5ccc60b2446df3cec",
+      "record": "PPK-J1Z84Y",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T06:44:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:57faea8673569aa07bdec5ba22ff64fff771ffbe7d2088411464885ca7d6c088",
+      "record": "PPK-J74STG",
+      "revision": 4,
+      "writer": {
+        "at": "2027-01-01T06:44:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L119",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010104-0003-4000-8000-261112000119",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

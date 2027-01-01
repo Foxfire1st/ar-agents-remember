@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
         "content": "sha256:0a1babe8ae764cba2ed73b4a55e974c1d538c4defadc1da46cbe784447bb8561",
         "locator": {
           "end": 179,
@@ -23,8 +23,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
         "locator": {
           "kind": "symbol",
           "name": "register_role_agent_tools"
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:a5365f8a7710bcdc7aa7b67f0f58fa3971b47e09918e9ec4995da9b47f501a98",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:9f68c146fbe21828d62dbc2b909e2e2152d4ffddcb6f8f745e568643eab09ccb",
         "locator": {
           "kind": "symbol",
           "name": "role_message"
@@ -59,8 +59,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:ed9ae118c73a53d68141bead405be75b6694ff2d7603811bc6cebac761c33d07",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:5911c469de33310e19d8a663ac15bf2ec9f25ac79aba9f46ccab426743a12958",
         "locator": {
           "kind": "file"
         }
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
         "locator": {
           "kind": "symbol",
           "name": "register_role_agent_tools"
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
         "content": "sha256:2dc753c8784eec6be3e34abfd0a202d2bb9b740dc87506cd81df6b56ac84cb6f",
         "locator": {
           "end": 211,
@@ -113,8 +113,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
         "locator": {
           "kind": "symbol",
           "name": "register_role_agent_tools"
@@ -131,8 +131,8 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-        "content": "sha256:ed9ae118c73a53d68141bead405be75b6694ff2d7603811bc6cebac761c33d07",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+        "content": "sha256:5911c469de33310e19d8a663ac15bf2ec9f25ac79aba9f46ccab426743a12958",
         "locator": {
           "kind": "file"
         }
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+        "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
         "content": "sha256:f65236f06392ad25f6cfd6a7ad26d5b114656fe05192777304a464c17d90f00c",
         "locator": {
           "kind": "symbol",
@@ -167,12 +167,12 @@
   ],
   "references": {
     "1": {
-      "note": "The registrar declares typed start/set/message inputs and delegates to their payload owners. The current `role_message` description distinguishes host acceptance from AR acceptance and says held is queued and must never be resent.",
+      "note": "The registrar declares typed start/set/message inputs and delegates to their payload owners. The current `role_message` description states addressing by `agent_id`, `role`+refs, or matching both (mismatch refuses), distinguishes host acceptance from AR acceptance, and says held is queued and must never be resent.",
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"
@@ -183,12 +183,12 @@
       ]
     },
     "10": {
-      "note": "Message docstring clarifies host-only acceptance, queued held delivery and no resend.",
+      "note": "Message docstring states addressing by `agent_id`, `role`+refs, or matching both (mismatch refuses), host-only acceptance, queued held delivery and no resend.",
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:a5365f8a7710bcdc7aa7b67f0f58fa3971b47e09918e9ec4995da9b47f501a98",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:9f68c146fbe21828d62dbc2b909e2e2152d4ffddcb6f8f745e568643eab09ccb",
             "locator": {
               "kind": "symbol",
               "name": "role_message"
@@ -203,7 +203,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:1eb082d708953641bf620537529119dab61f2d296b4239dba03d8158cbda7334",
             "locator": {
               "end": 180,
@@ -215,7 +215,7 @@
         },
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:2dc753c8784eec6be3e34abfd0a202d2bb9b740dc87506cd81df6b56ac84cb6f",
             "locator": {
               "end": 211,
@@ -232,8 +232,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"
@@ -284,7 +284,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:f65236f06392ad25f6cfd6a7ad26d5b114656fe05192777304a464c17d90f00c",
             "locator": {
               "kind": "symbol",
@@ -295,7 +295,7 @@
         },
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:38c30be2a2e21658948451b66488734bf10a181075fa47a08a5e0b761939878a",
             "locator": {
               "kind": "symbol",
@@ -306,7 +306,7 @@
         },
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:a95600af35dc123296a604f37a8d82191db38677e55ea776e6083ebe4b0e9767",
             "locator": {
               "end": 43,
@@ -323,7 +323,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
             "content": "sha256:f65236f06392ad25f6cfd6a7ad26d5b114656fe05192777304a464c17d90f00c",
             "locator": {
               "kind": "symbol",
@@ -339,8 +339,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"
@@ -355,8 +355,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"

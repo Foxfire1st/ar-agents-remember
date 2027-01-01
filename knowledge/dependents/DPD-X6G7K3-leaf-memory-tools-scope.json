@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
-    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
+    "codeTree": "d61a9d7ece74cbcec53b895f7363ae9687b3f20d",
+    "commit": "9d84d3be2bd1e1bba9b20e334a2143cf409f9ce2",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md remains accurate: builder.py::_family_catalog only added optional additive baseMembers on departed family members without changing curation_bundle tool parameters or documented JSON/Markdown structure.",
-    "task": "261112-BUG-L117",
+    "statement": "docs/reference/mcp-tools.md accurately documents role_message recipient addressing by agent_id, role+refs, or matching both (including Manager task_document_ref tolerance and fail-closed mismatch and self-send refusals) beside the updated 406-character role_message docstring.",
+    "task": "261112-BUG-L119",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 62,
+  "revision": 63,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -93,7 +93,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+      "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
     },
@@ -148,7 +148,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
     },
     {
-      "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+      "blob": "015181790760a712220883576c63b6106395c5da",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -608,17 +608,29 @@
       "id": "INV-FDAR22",
       "kind": "record",
       "revision": 1
+    },
+    {
+      "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+      "heading": "Messages",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_role_recipients.py"
+    },
+    {
+      "heading": "Messages",
+      "id": "INV-R9S24S",
+      "kind": "record",
+      "revision": 3
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:23:05+01:00",
+    "at": "2027-01-01T06:38:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L119",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010104-0003-4000-8000-261112000119",
     "task": "261112-BUG"
   }
 }

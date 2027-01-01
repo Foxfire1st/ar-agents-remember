@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans paseo_role_recipients.py and paseo_role_tools.py and is guarded by agreement and closed-held-store tests so combined agent_id calls locate held stores and never leak refusal readback from call.role."
+  },
+  "applicability": "role_message held-store lookup and refusal receipt readback when call.agent_id is supplied.",
+  "conditions": [
+    "_store_candidates selects current non-history line receipts by agent_id whenever call.agent_id is set so _locate_recipient_store preserves generation-fenced _check_store_selection without constructing RoleSelection from partial role/ref inputs.",
+    "_refusal_receipt_path resolves recorded recipientAgentId via _receipt_path_by_agent_id and returns None whenever call.agent_id is set without recipientAgentId so non-UUID or self-send refusals never misroute through call.role."
+  ],
+  "exclusions": [
+    "Role-addressed calls with call.agent_id omitted, which continue to resolve held stores and refusal readback through RoleSelection."
+  ],
+  "id": "INV-TD9ZJP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Clean-copy focused pytest (19 modules, tree d61a9d7ece74cbcec53b895f7363ae9687b3f20d): mcp/tests/test_paseo_role_messages_agreement.py and mcp/tests/test_closed_held_store.py; report role-reports/worker/27010104-0001-4000-8000-261112000119/role-launch/261112-BUG-L119-worker-27010104-0001-4000-8000-261112000119.md"
+      ],
+      "path": "261112-BUG-L119-curator-handoff"
+    },
+    "handoffEntry": "BUG-R119@v1 §2",
+    "leaf": "261112-BUG-L119",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "When call.agent_id is supplied alongside role or document references, held-store lookup locates the recipient's current receipt by agent_id (preserving generation-fenced _check_store_selection) and refusal receipt readback never falls back to call.role.",
+  "supersedes": [],
+  "title": "agent_id held-store lookup and refusal readback never fall back to call.role",
+  "writer": {
+    "at": "2027-01-01T06:38:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L119",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010104-0003-4000-8000-261112000119",
+    "task": "261112-BUG"
+  }
+}

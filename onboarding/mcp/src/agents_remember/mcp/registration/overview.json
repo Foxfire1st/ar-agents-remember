@@ -189,8 +189,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"
@@ -368,12 +368,12 @@
       ]
     },
     "40": {
-      "note": "register_role_agent_tools owns the mounted role-agent declarations and dispatches them to their existing application payload owners.",
+      "note": "`register_role_agent_tools` owns the mounted role-agent declarations and dispatches them to their existing application payload owners.",
       "targets": [
         {
           "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "blob": "1e0e7d558431cd620e66bd3699be96b2a079bc92",
+            "content": "sha256:fab6ac230b371b7570b2868c2e28683fa1f515a9bd729e9ce16173de6c77b0b9",
             "locator": {
               "kind": "symbol",
               "name": "register_role_agent_tools"
