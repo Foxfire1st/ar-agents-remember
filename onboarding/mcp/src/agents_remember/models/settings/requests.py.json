@@ -48,14 +48,15 @@
       ]
     },
     "4": {
-      "note": "Tests assert that extra fields, full documents, null `set` values, and valued `remove` operations all fail validation.\n\nAnchor: `test_request_dtos_forbid_extra_fields_and_full_documents`",
+      "note": "Tests assert that extra fields, full documents, null `set` values, and valued `remove` operations all fail validation.",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:d98d7b5e0a79b9b6f9a7a28def7561b819fbd682ec471604a70bfd4c941ab6c3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_request_dtos_forbid_extra_fields_and_full_documents"
             },
             "path": "mcp/tests/test_settings_kernel_policy.py"
           },

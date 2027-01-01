@@ -1,0 +1,177 @@
+{
+  "path": "dashboard/src/panels/settings/curatorPipelineModel.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+        "content": "sha256:09bd6d5bae1fe1dbbc3f4391b606ada6b9b2a2e5a2a3e323b1a78f94ff530cbd",
+        "locator": {
+          "kind": "symbol",
+          "name": "curateCheckCommand"
+        }
+      },
+      "id": "RLZ-AF1W9K",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Formats the POSIX shell-quoted agents-remember curate --check --profile CLI command displayed for terminal preflight.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+        "content": "sha256:094d6f850c4ca6cdb544dbf8f5cbe88ff8bb8a0bbf06e234aada5a0d26d88910",
+        "locator": {
+          "kind": "symbol",
+          "name": "computePromptBudgetReadout"
+        }
+      },
+      "id": "RLZ-DBBCGE",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Mirrors the backend effective_max_tokens and prompt-budget calculation for live inline budget feedback.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+        "content": "sha256:b644ab038347e1a1aaf10a6907e02f3f248e690516542def57b05ba5dfafd0c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "findCuratorProfileReferences"
+        }
+      },
+      "id": "RLZ-TN1RXB",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Computes all active profile references across defaultProfile, roles.curator.model, and rolesPerLevel.*.curator.model for the referential integrity guard.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Prompt-budget calculation mirrors backend effective_max_tokens, overhead, margin, and minimum floor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:094d6f850c4ca6cdb544dbf8f5cbe88ff8bb8a0bbf06e234aada5a0d26d88910",
+            "locator": {
+              "kind": "symbol",
+              "name": "computePromptBudgetReadout"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:1e4e899948011f73e88a58dd2a53f14901958e2657ab775e0ddba43e0e6fee2a",
+            "locator": {
+              "end": 115,
+              "kind": "line_range",
+              "start": 95
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Reference discovery and atomic rename/delete helpers track defaultProfile, flat curator, and per-level curator slots.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:b644ab038347e1a1aaf10a6907e02f3f248e690516542def57b05ba5dfafd0c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "findCuratorProfileReferences"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:ee893a3663c7c1e27c68228d8299dfd56dc7a61083fe1251d608dc2ff58fc0b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "renameProfileInDraft"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:589edd1630fb104acf8fadc3c581a6d06b9cf389397e9c1ca050158dae82684f",
+            "locator": {
+              "kind": "symbol",
+              "name": "deleteProfileInDraft"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Env-var validation, extraBody JSON object parsing, POSIX CLI preflight formatting, and human byte formatting live in one pure model module.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:1404d4594a601c4799260ac73900cf286e107a70ba9a0ee2e4a29fb5ddb15b06",
+            "locator": {
+              "kind": "symbol",
+              "name": "isValidEnvVarName"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:1743b43f3f3aae217c1a7a6a5316f59714be5e9244181ef535e4c8e2a8ffec49",
+            "locator": {
+              "kind": "symbol",
+              "name": "parseExtraBodyJson"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:09bd6d5bae1fe1dbbc3f4391b606ada6b9b2a2e5a2a3e323b1a78f94ff530cbd",
+            "locator": {
+              "kind": "symbol",
+              "name": "curateCheckCommand"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+            "content": "sha256:aa83968b6022e5b829819d6cbca1e230ac40585771f20d00fb93770d37513837",
+            "locator": {
+              "kind": "symbol",
+              "name": "formatBytesHuman"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

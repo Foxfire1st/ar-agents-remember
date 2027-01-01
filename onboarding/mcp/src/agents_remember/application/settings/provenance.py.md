@@ -23,6 +23,6 @@ Provenance is derived only from documents already read by the caller; this modul
 - A corrupt repository layer is reported with its source path and error [2]
 - Host profile fields are mapped onto editable role field names [3]
 
-- Repo and host provenance are surfaced on the settings state response [4]
+- Repo and host provenance are surfaced on the settings state response. [4]
 
 - Corrupt repo layer provenance keeps source and error [5]

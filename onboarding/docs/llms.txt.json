@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fc9da75668c261c6689454273e3bab908621bc01",
-        "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+        "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+        "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "fc9da75668c261c6689454273e3bab908621bc01",
-        "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+        "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+        "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
         "locator": {
           "kind": "file"
         }
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+        "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
         "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
         "locator": {
           "end": 62,
@@ -57,12 +57,12 @@
   ],
   "references": {
     "1": {
-      "note": "Product summary covering the eight MCP tool groups, harnesses, Paseo host, dashboard tabs, roles, and intent-review gate.",
+      "note": "Product summary covering the eight MCP tool groups, harnesses, Paseo host, five dashboard tabs, roles, and intent-review gate.\n\nAnchor: `Dashboard.`",
       "targets": [
         {
           "anchor": {
-            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
-            "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+            "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+            "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
             "locator": {
               "kind": "file"
             }
@@ -76,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+            "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
             "content": "sha256:04d30cfcd28697d441244fda9016a0b47d95cc64d0a6acd17c43f3b70c276aa8",
             "locator": {
               "end": 67,
@@ -89,12 +89,12 @@
       ]
     },
     "3": {
-      "note": "Four dashboard-first install steps from `uv tool install` through the Bootstrap start.",
+      "note": "Four dashboard-first install steps from `uv tool install` through the Bootstrap start.\n\nAnchor: `uv tool install`",
       "targets": [
         {
           "anchor": {
-            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
-            "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+            "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+            "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
             "locator": {
               "kind": "file"
             }

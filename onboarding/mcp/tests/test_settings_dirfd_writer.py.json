@@ -1,5 +1,41 @@
 {
   "path": "mcp/tests/test_settings_dirfd_writer.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+        "content": "sha256:bfe095d96378babdb774d2382e315816ff5b116b324111b20b9d358685d2ba21",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dirfd_writer_updates_closed_file_with_zero_chmod_on_existing_file"
+        }
+      },
+      "facet": "Verifies closed 444/555 updates never chmod settings.json (0 ms writable window) and restore exact 555 directory permissions.",
+      "id": "PRF-DG08FM",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+        "content": "sha256:fb3a7d5a7f25f7be3898f4d876414736fe944f322e4ec3a9b07b234bfb18de46",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dirfd_writer_reports_protection_restore_error_without_hiding_save"
+        }
+      },
+      "facet": "Verifies post-publication directory relock OSError returns saved outcome with explicit protectionRestoreError and closeCommand.",
+      "id": "PRF-KKPTSZ",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {

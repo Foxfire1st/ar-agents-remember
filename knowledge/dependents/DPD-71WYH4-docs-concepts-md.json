@@ -1,25 +1,38 @@
 {
   "confirmed": {
-    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
-    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "docs/concepts.md remains accurate after L3 bumped mcp/pyproject.toml to 3.8.3, added sanctioned series re-cut reopen-reset verification in lifecycle_enclosure_terminal.py, and made branch existence checks fail-closed in integration_branch_authority.py.",
-    "task": "261230-GIT-L3",
+    "statement": "Confirmed docs/concepts.md now lists all five Dashboard tabs including Settings (lines 126-127), keeping DFR-VYFX39 resolved while deferring untouched pre-base Consolidator and Paseo-only passages.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/concepts.md",
-        "note": "Update the dashboard tab list in docs/concepts.md to include Settings in Leaf 3 (CFGUI-R03@v1)."
+        "note": "Qualify lines 103 and 652 for detached native guided-pipeline Curator seats running outside a Paseo host chat."
       },
-      "createdAt": "2026-12-31T22:11:19.254327Z",
-      "createdByLeaf": "260715-CFGUI-L2",
-      "fileBlob": "f7ab013b0b312434a4913883d744702ffbb00cf8",
-      "id": "DFR-VYFX39",
-      "owner": "260715-CFGUI",
-      "passage": "docs/concepts.md lines 126-127 ('It has four tabs: Chats, Operations, Knowledge and File Viewer')",
-      "reason": "CFGUI-R02@v1 adds Settings as the 5th bottom tab; public documentation updates across the 7 docs are explicitly assigned to Leaf 3 (CFGUI-R03@v1), outside Leaf 2 scope."
+      "createdAt": "2027-01-01T00:49:19.716925Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "62935248292bb3c4a83486db20c57fda391687f7",
+      "id": "DFR-9Y0EM3",
+      "owner": "261112-BUG",
+      "passage": "docs/concepts.md line 103 ('The host is the program that runs role agents and shows their chats. It is Paseo.') and line 652 ('A role agent is a chat of a harness that the host runs in one role for one assignment.'): pre-base unqualified Paseo-only claims omit detached native guided-pipeline seats.",
+      "reason": "CFGUI-R03@v1 edited only lines 126-127 (Dashboard tab list), leaving untouched pre-base unqualified Paseo-only claims at lines 103 and 652."
+    },
+    {
+      "condition": {
+        "file": "docs/concepts.md",
+        "note": "Add consolidator alongside Worker, Reviewer, and Curator in enclosure scratch/role-reports (lines 258-261) and enclosure creation (line 841)."
+      },
+      "createdAt": "2027-01-01T00:49:19.716792Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "62935248292bb3c4a83486db20c57fda391687f7",
+      "id": "DFR-Q08HRN",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/concepts.md lines 258-261 (enclosure scratch/role-reports list omits consolidator) and line 841 (enclosure-creating leaf roles omit consolidator; LEAF_ROLES in models/role_identity.py:38 includes consolidator)",
+      "reason": "CFGUI-R03@v1 edited only lines 126-127 (Dashboard tab list), leaving untouched pre-base Consolidator omissions at lines 258-261 and 841."
     }
   ],
   "document": "docs/concepts.md",
@@ -32,11 +45,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 50,
+  "revision": 51,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
+      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,7 +119,7 @@
       "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
     },
     {
-      "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+      "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
       "kind": "file",
       "path": "dashboard/src/cockpit/Cockpit.tsx"
     },
@@ -665,14 +678,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T23:11:16+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L2",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
+    "seat": "26071503-cf03-4000-8000-260715000305",
     "task": "260715-CFGUI"
   }
 }

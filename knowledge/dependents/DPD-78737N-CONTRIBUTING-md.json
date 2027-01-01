@@ -7,6 +7,21 @@
     "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
     "uncommitted": false
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "CONTRIBUTING.md",
+        "note": "Update CONTRIBUTING.md line 15 to list package_data/{citations,verification} and lines 74-91 to document --ensure and the 4th languages warm step in scripts/bootstrap-mcp-venv.sh."
+      },
+      "createdAt": "2027-01-01T00:49:19.601103Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+      "id": "DFR-6CA6KK",
+      "owner": "260715-CFGUI",
+      "passage": "CONTRIBUTING.md line 15 (package_data/ directory listing omitting citations/ and verification/) and lines 74, 91 (scripts/bootstrap-mcp-venv.sh 'does three things' omitting --ensure and the 4th languages warm step at line 188)",
+      "reason": "Unedited pre-base passages omit shipped package_data/{citations,verification} and scripts/bootstrap-mcp-venv.sh --ensure / languages warm (line 188); CONTRIBUTING.md is outside CFGUI-R03@v1 scope, so pre-base confirmation is retained and these passages are explicitly deferred."
+    }
+  ],
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 84,
+  "revision": 85,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -212,14 +227,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T23:37:51+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
-    "crossing": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
+    "seat": "26071503-cf03-4000-8000-260715000305",
     "task": "260715-CFGUI"
   }
 }

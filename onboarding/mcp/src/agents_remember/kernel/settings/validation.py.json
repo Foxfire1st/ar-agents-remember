@@ -78,14 +78,15 @@
       ]
     },
     "6": {
-      "note": "Unit tests cover the deferred extraArgs escape hatch, profile referential integrity, service-tier sync and conflict, prompt budget, and stepUp distinctness.\n\nAnchor: `mcp/tests/test_settings_kernel_policy.py`",
+      "note": "Unit tests cover the deferred extraArgs escape hatch, profile referential integrity, service-tier sync and conflict, prompt budget, and stepUp distinctness.",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:99f35e67d006064d9759454367c4a31c3c40e4c61c2ddc68e41e764fa48ccc1c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_full_strict_merge_validator_and_launch_time_invariants"
             },
             "path": "mcp/tests/test_settings_kernel_policy.py"
           },

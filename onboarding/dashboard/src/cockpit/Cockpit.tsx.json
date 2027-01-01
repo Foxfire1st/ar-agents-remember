@@ -55,7 +55,7 @@
         "handoffEntry": "MIK-R79@v1 required behavior 16",
         "leaf": "260928-MIK-L79"
       },
-      "rationale": "MainLayers owns the rendering or source-selection boundary that implements this obligation: The bar is Chats, Operations, Knowledge and File Viewer, starts on Chats and does not mount pages outside the bar at ordinary page load.",
+      "rationale": "MainLayers owns the keep-alive rendering boundary that mounts the five-entry product tab bar (Chats, Operations, Knowledge, File Viewer, and Settings), opens on Chats, and excludes hidden legacy pages at ordinary page load.",
       "role": "presentation"
     },
     {
@@ -73,7 +73,7 @@
         "handoffEntry": "MIK-R79@v1 required behavior 16",
         "leaf": "260928-MIK-L79"
       },
-      "rationale": "VIEWS owns the rendering or source-selection boundary that implements this obligation: The bar is Chats, Operations, Knowledge and File Viewer, starts on Chats and does not mount pages outside the bar at ordinary page load.",
+      "rationale": "VIEWS declares the exact ordered five-entry product tab bar (Chats, Operations, Knowledge, File Viewer, and Settings) with Chats first.",
       "role": "presentation"
     },
     {
@@ -512,7 +512,7 @@
         "handoffEntry": "MIK-R79@v1 required behavior 16",
         "leaf": "260928-MIK-L79"
       },
-      "rationale": "CockpitShell owns the rendering or source-selection boundary that implements this obligation: The bar is Chats, Operations, Knowledge and File Viewer, starts on Chats and does not mount pages outside the bar at ordinary page load.",
+      "rationale": "CockpitShell initializes the opening view on Chats and renders only the five-entry product tab bar without mounting hidden legacy views at page load.",
       "role": "presentation"
     }
   ],

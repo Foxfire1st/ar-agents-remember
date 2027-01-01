@@ -1,0 +1,74 @@
+{
+  "path": "dashboard/src/panels/settings/secondaryStyles.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+        "content": "sha256:6ecd11a4d529851b99f019a2de438a2c029d7f79fad71bc8331d06fb4d5a6812",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-MTAE17",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.4",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Defines Podracer OKLCH token-backed styles for destructive actions, definition grids, profile rows, case-sensitive literal chips, and <=40rem responsive stacking.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Secondary Settings styles use semantic tokens, case-preserving `literalChip` and `profileSelectButton`, and `<= 40rem` single-column collapse on `definitionGrid`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+            "content": "sha256:95c950727b1f9f64dd05d93699a48c6711b999220b6fa83db0239a585daf55cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "destructiveButton"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+            "content": "sha256:3e6f1638430d1e36991c4bb77e26d1ec5fcd379054edd63082b6f9bcaa2b7cc4",
+            "locator": {
+              "kind": "symbol",
+              "name": "definitionGrid"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+            "content": "sha256:4f5a9dd92de7226bad56359cd507e346b1783a17cd32017090da3993717ceb41",
+            "locator": {
+              "kind": "symbol",
+              "name": "literalChip"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+            "content": "sha256:ee26e1a42d00284f6d0bfac9f6bed74d123422d26cf2c71e58d8050a83a5d53a",
+            "locator": {
+              "kind": "symbol",
+              "name": "profileSelectButton"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

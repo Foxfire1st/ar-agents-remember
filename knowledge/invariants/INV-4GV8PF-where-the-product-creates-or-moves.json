@@ -7,12 +7,13 @@
   },
   "applicability": "Exclusive creation and explicit whole-file migration of installation user settings.",
   "conditions": [
-    "Leave settings file mode444 and its containing folder mode555 where permission modes are supported.",
-    "The product does not reopen an existing user file for an edit."
+    "Leave settings file mode 444 and its containing folder mode 555 where permission modes are supported.",
+    "install, user_settings_init, server_info, and all read/validation paths never reopen an existing user file or folder for an edit.",
+    "POST /api/settings/user is the sole carved-out surface permitted to transiently add u+w on the verified owner directory descriptor around a pre-moded atomic replace (0 ms writable window on settings.json) and restore the directory mode in finally:."
   ],
   "exclusions": [
     "Unsupported filesystem permission modes are reported rather than failing a start.",
-    "The user may explicitly open the file for the user's edit."
+    "The user may explicitly open the file and folder for a manual edit, or save validated allowlisted patches through the carved-out Dashboard POST /api/settings/user surface (MIK-R137 v2)."
   ],
   "id": "INV-4GV8PF",
   "origin": {
@@ -26,27 +27,20 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Where the product creates or moves the user's settings file it leaves the file at mode 444 and its folder at 555, and it never opens them or changes the file's content by itself.",
+  "statement": "Where the product creates or moves the user's settings file it leaves the file at mode 444 and its folder at 555; install, user_settings_init, server_info, and all read or validation paths never open them or change the file's content, with POST /api/settings/user (MIK-R137 v2 / Developer ruling 2026-12-31) as the sole carved-out surface permitted to transiently add owner-write on the verified directory descriptor around a pre-moded atomic replace and restore the exact directory mode in finally:.",
   "supersedes": [],
+  "title": "Closed 444/555 user settings at rest with sole Settings save carve-out",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L113",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

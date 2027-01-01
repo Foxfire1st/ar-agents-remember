@@ -16,11 +16,11 @@ The launcher offers nine roles, Bootstrap first and taskless: it shows no sprint
 
 A matching saved model list stays selectable when fresh inventory is unavailable or loading. An eligible new Start preserves the selection and omits explicit feature overrides while shown-model options are unavailable or pending. Retry uses the saved request.
 
+The guide documents all five tabs (`Chats`, `Operations`, `Knowledge`, `File Viewer`, and `Settings`), including the Settings tab's four sections (Agent Roles, Curator Pipeline, Workflow & Quality Gates, Installation Read-Only), sticky action bar, inline JSON diff preview, host-offline read-only locking, dirfd save/protection flow, and live-loopback-only `/api/settings/*` backend route exclusion in replay or simulation mode.
+
 ## Evidence
 
-
-
-- The guide describes ordered Refresh, selectable saved inventory, and the separate treatment of feature overrides on Start and Retry. [1]
+- The guide describes ordered Refresh, selectable saved inventory, separate feature-override handling on Start and Retry, and the five-tab cockpit including the Settings tab and live-loopback-only `/api/settings/*` routes. [1]
 
 - The dashboard guide identifies controls by their visible labels or accessible names and explains role starts, chats, tasks and repository knowledge. [4]
 

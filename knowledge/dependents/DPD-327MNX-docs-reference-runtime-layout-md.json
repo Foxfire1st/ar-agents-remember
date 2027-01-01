@@ -7,6 +7,21 @@
     "task": "261222-FV3-L4",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/runtime-layout.md",
+        "note": "Update the settings.json row at line 227 to mention Dashboard Settings tab saves (POST /api/settings/user) beside user_settings_init."
+      },
+      "createdAt": "2027-01-01T00:24:10.541442Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+      "id": "DFR-29SBNB",
+      "owner": "260715-CFGUI",
+      "passage": "docs/reference/runtime-layout.md line 227 ('~/.config/agents-remember/settings.json | the user settings file | the Bootstrap role agent, with the tool user_settings_init')",
+      "reason": "CFGUI-R03@v1 §3 enumerated 7 public docs and left docs/reference/runtime-layout.md unedited; line 227 still lists only user_settings_init as writer of settings.json, omitting the Dashboard Settings tab (POST /api/settings/user)."
+    }
+  ],
   "document": "docs/reference/runtime-layout.md",
   "id": "DPD-327MNX",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -390,14 +405,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T23:09:26+01:00",
+    "at": "2027-01-01T01:24:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L4",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8004-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

@@ -1,16 +1,54 @@
 {
   "path": "mcp/src/agents_remember/application/settings/service.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+        "content": "sha256:24b2c84e96a65bd5bf088fa721768bf0a30bc4a35b7a6abc18e31b0a71aef088",
+        "locator": {
+          "kind": "symbol",
+          "name": "get_settings_state"
+        }
+      },
+      "id": "RLZ-6NXH0F",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Populates preservedDeferredKeys from the read-only settings snapshot during GET /api/settings/state assembly.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+        "content": "sha256:0c93709d96123a13cd7912c6b2bbc87628e7d23eec33ee270634a5563341879c",
+        "locator": {
+          "kind": "symbol",
+          "name": "save_settings_patch"
+        }
+      },
+      "id": "RLZ-QE4131",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Acquires the external state-home flock, enforces the live host-offline gate returning 503 settings-host-offline before any chmod, re-validates strictly inside the lock, and delegates atomic publication to atomic_write_user_settings.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "State is built strictly read-only with provenance and app projection\n\nAnchor: `get_settings_state`",
+      "note": "State is built strictly read-only with provenance, preserved deferred keys, and app projection.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:24b2c84e96a65bd5bf088fa721768bf0a30bc4a35b7a6abc18e31b0a71aef088",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "get_settings_state"
             }
           },
           "kind": "code"
@@ -18,14 +56,27 @@
       ]
     },
     "2": {
-      "note": "Dry-run validation returns field, catalog, clear, and diff results\n\nAnchor: `validate_settings_patch`",
+      "note": "Dry-run validation returns field, catalog, clear, and diff results.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:b949606f4eb2acaaeb4db6ed35fa98a3bdd782eea22b970de1fe6ccfcd64ce4b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "validate_settings_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:5666fc26d722f96738c76ca5aae53dfa89679ee243cc1e7709c29e863b430a2c",
+            "locator": {
+              "end": 172,
+              "kind": "line_range",
+              "start": 127
             }
           },
           "kind": "code"
@@ -33,14 +84,27 @@
       ]
     },
     "3": {
-      "note": "Save holds the write lock and refuses an offline host before any chmod\n\nAnchor: `save_settings_patch`",
+      "note": "Save holds the write lock and refuses an offline host before any chmod.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:0c93709d96123a13cd7912c6b2bbc87628e7d23eec33ee270634a5563341879c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "save_settings_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:9f573a841b5055a3790a468b0b02482e1bf21f6ab53a20fcb45ddb318d704694",
+            "locator": {
+              "end": 255,
+              "kind": "line_range",
+              "start": 174
             }
           },
           "kind": "code"
@@ -48,14 +112,27 @@
       ]
     },
     "4": {
-      "note": "Candidate is re-evaluated inside the writer callback and refused with 422\n\nAnchor: `_evaluate_patch_with_doc`",
+      "note": "Candidate is re-evaluated inside the writer callback and refused with 422.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:053c0aa2d0168b1d0e2099edb7c12b3e0af29017710ca60f3dcff9b52ecea2af",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_evaluate_patch_with_doc"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:3242a96edd8535c0ad38399d87edd72f766038546d73f710e972b2cb705e823f",
+            "locator": {
+              "end": 345,
+              "kind": "line_range",
+              "start": 276
             }
           },
           "kind": "code"
@@ -63,14 +140,27 @@
       ]
     },
     "5": {
-      "note": "Only typed host failures are caught when reading role profiles\n\nAnchor: `_safe_host_profiles`",
+      "note": "Only typed host failures are caught when reading role profiles.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:45ebbb4213f41bbe6efdb53fbc2630b4e492f981b9de14ef1cb0d1daf071dbef",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_safe_host_profiles"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:9f02a9db78c9627639b720715bfcc70d94e54ed2b32fa8dc492d1eb0496d6733",
+            "locator": {
+              "end": 412,
+              "kind": "line_range",
+              "start": 400
             }
           },
           "kind": "code"
@@ -78,14 +168,15 @@
       ]
     },
     "6": {
-      "note": "Offline host refuses save before any permission change\n\nAnchor: `test_host_offline_server_gate_refuses_save_before_any_chmod`",
+      "note": "Offline host refuses save before any permission change.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:a6ffb6bdfc3d422bad194e9ccf0d8fd08a2ba946ced7ff629124c714115d66c7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_host_offline_server_gate_refuses_save_before_any_chmod"
             },
             "path": "mcp/tests/test_settings_http_api.py"
           },

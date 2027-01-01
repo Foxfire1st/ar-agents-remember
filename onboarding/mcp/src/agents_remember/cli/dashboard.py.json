@@ -43,6 +43,24 @@
     {
       "anchor": {
         "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_collaborators"
+        }
+      },
+      "id": "RLZ-86AVT2",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Excludes /api/settings/* routes from replay and simulation dashboard apps by gating register_settings_routes on include_settings_routes and not ar_replay_mode.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:a7f0444539d054ffe7a5df3ba0979aaf81a45d9fec197dbc5b75e66166a50c65",
         "locator": {
           "kind": "symbol",

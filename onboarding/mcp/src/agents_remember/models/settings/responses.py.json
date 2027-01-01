@@ -1,16 +1,36 @@
 {
   "path": "mcp/src/agents_remember/models/settings/responses.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+        "content": "sha256:b35c4dcdafe2032148fb80900b57ac6fc1c200a3746ee51ee407751f976615d7",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsStateResponseDTO"
+        }
+      },
+      "id": "RLZ-PFPMVV",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Publishes the additive preservedDeferredKeys field on the GET /api/settings/state response contract.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Every response DTO forbids extra fields and aliases its attributes to camelCase wire keys.\n\nAnchor: `SettingsStateResponseDTO`",
+      "note": "Every response DTO forbids extra fields and aliases its attributes to camelCase wire keys, including additive `preservedDeferredKeys` on `SettingsStateResponseDTO`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
-            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+            "content": "sha256:b35c4dcdafe2032148fb80900b57ac6fc1c200a3746ee51ee407751f976615d7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "SettingsStateResponseDTO"
             }
           },
           "kind": "code"
@@ -18,14 +38,27 @@
       ]
     },
     "2": {
-      "note": "The app-settings projection redaction flags are typed `Literal[True]`, so the allowlisted projection cannot report itself unredacted.\n\nAnchor: `AppSettingsProjectionDTO`",
+      "note": "The app-settings projection redaction flags are typed `Literal[True]`, so the allowlisted projection cannot report itself unredacted.",
       "targets": [
         {
           "anchor": {
-            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
-            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+            "content": "sha256:5ea3d91a8e60aef53d5ef1c7d4d2ee688a94fdb5c5c99cee602a86ecf5114845",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "AppSettingsProjectionDTO"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+            "content": "sha256:3380e614cdcdbc6e4099aaa316a0119af51dbe1470d28d2c0cd0f27a471766ea",
+            "locator": {
+              "end": 128,
+              "kind": "line_range",
+              "start": 90
             }
           },
           "kind": "code"
@@ -33,14 +66,15 @@
       ]
     },
     "3": {
-      "note": "Save responses carry `durabilityWarning` and `protectionRestoreError` beside the fresh state and new etag.\n\nAnchor: `SettingsSaveResponseDTO`",
+      "note": "Save responses carry `durabilityWarning` and `protectionRestoreError` beside the fresh state and new etag.",
       "targets": [
         {
           "anchor": {
-            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
-            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+            "content": "sha256:8fce4d3d61a8155d64bcd04021cf7a1e74e8a71a2c4e59974f15182e7f4385b7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "SettingsSaveResponseDTO"
             }
           },
           "kind": "code"
@@ -48,14 +82,15 @@
       ]
     },
     "4": {
-      "note": "Validation responses separate field errors from catalog errors, catalog warnings, dependent clears and deferred extra-args conflicts.\n\nAnchor: `SettingsValidateResponseDTO`",
+      "note": "Validation responses separate field errors from catalog errors, catalog warnings, dependent clears and deferred extra-args conflicts.",
       "targets": [
         {
           "anchor": {
-            "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
-            "content": "sha256:53b6ad09e3f6e8c31bd37e301cf1dcb985571fab7d206c69f293c412d9c4a784",
+            "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+            "content": "sha256:cec07a1cef7f15af82125e1d3e632a1cb697752132c88860b9dbfcaf715c2e98",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "SettingsValidateResponseDTO"
             }
           },
           "kind": "code"

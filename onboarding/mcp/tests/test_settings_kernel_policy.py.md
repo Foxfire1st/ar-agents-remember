@@ -12,7 +12,7 @@ The cases are unit-regression lane members (`mcp/tests/test-evidence-lanes.toml`
 
 ## Code Commentary
 
-Eleven cases run entirely in memory over plain dictionaries and `tmp_path` sources. No case touches the dirfd writer, the HTTP transport, or the host bridge; they exercise `kernel.settings` and `kernel.agentic_settings` directly through the `_op` helper that builds typed `PatchOperation` values.
+Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sources. No case touches the dirfd writer, the HTTP transport, or the host bridge; they exercise `kernel.settings` and `kernel.agentic_settings` directly through the `_op` helper that builds typed `PatchOperation` values.
 
 ### Logic
 
@@ -27,6 +27,7 @@ Eleven cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 - `test_curator_profile_delete_rename_referential_integrity_guard` reports exactly three `curator-profile-in-use` paths for a deleted referenced profile (defaultProfile, the flat curator row, and the per-level curator row) and accepts an atomic rename plus repoint in one request.
 - `test_full_strict_merge_validator_and_launch_time_invariants` merges a user candidate with a repo-local layer in memory, refuses an empty `<overwrite>` note, syncs the single service-tier key when only one is edited, reports `conflicting_service_tier` when both are edited with different values, reports `curator-profile-prompt-budget` and `curator-pipeline-profile-not-found` for a tight profile referenced with the wrong case, and refuses an identical stepUp while preserving a notes-only distinction.
 - `test_curator_prompt_budget_constants_and_formula_are_single_owned` asserts the backend gate re-exports the kernel constants and that `token_gate.compute_prompt_budget` and `compute_curator_prompt_budget` return the same budget and raise the same message.
+- `test_extract_preserved_deferred_keys_lists_non_v1_orchestration_entries` asserts `extract_preserved_deferred_keys` returns sorted dotted paths for non-v1 deferred orchestration keys (`concurrency`, `gateDelegation`, `loops.defaults.{complexity,reviewerReuse}`, `loops.{perLevel,perMaster}`) present on disk and omits v1-editable or absent keys.
 
 ### Conventions
 
@@ -62,7 +63,7 @@ Eleven cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 - The alias preservation, normalization, and conflicting-dual-key refusal. [14]
 - The deferred extraArgs conflict, its same-request escape hatch, and the two removal refusals. [15]
 - The curator profile referential-integrity guard across defaultProfile and both curator rows. [16]
-- The full strict merge validator and its launch-time invariant checks. [17]
+- The full strict merge validator, launch-time invariant checks, and deferred-key projection coverage. [17]
 - The single-ownership comparison between the backend gate and the kernel budget formula. [18]
 
 ### Docs References

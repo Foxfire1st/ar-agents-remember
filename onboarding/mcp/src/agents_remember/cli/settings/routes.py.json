@@ -1,6 +1,25 @@
 {
   "path": "mcp/src/agents_remember/cli/settings/routes.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+        "content": "sha256:d325e7bfde376e629fa1c1591750d1036dc2007065d277fe098a2c4f68fd5b70",
+        "locator": {
+          "kind": "symbol",
+          "name": "register_settings_routes"
+        }
+      },
+      "id": "RLZ-HRJQFF",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Mounts the four live-only /api/settings/* routes with Cache-Control: no-store, same-origin-gated token issuance, and 256 KiB streaming body bounds.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "Four live-only settings endpoints are registered and the runtime UI token is pre-minted.\n\nAnchor: `register_settings_routes`",
@@ -78,14 +97,15 @@
       ]
     },
     "6": {
-      "note": "Simulation and replay apps never mount the settings routes while the live app mounts all four.\n\nAnchor: `test_simulation_and_replay_modes_never_mount_settings_routes`",
+      "note": "Simulation and replay apps never mount the settings routes while the live app mounts all four.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:ca41c4c201fb4e7adb78ccf798f6eb9463244e0f76759bbd4c1149ba222b393f",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_simulation_and_replay_modes_never_mount_settings_routes"
             },
             "path": "mcp/tests/test_settings_http_api.py"
           },
@@ -94,14 +114,15 @@
       ]
     },
     "7": {
-      "note": "A client disconnect cancels the in-flight catalog bridge call and reaps the bridge process.\n\nAnchor: `test_catalog_endpoint_disconnect_cancels_and_reaps_bridge`",
+      "note": "A client disconnect cancels the in-flight catalog bridge call and reaps the bridge process.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:d3d792dbb5f97019ca58b45cab74f5dce49e0925ce84e5f2ce816a23fda89bc2",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_catalog_endpoint_disconnect_cancels_and_reaps_bridge"
             },
             "path": "mcp/tests/test_settings_http_api.py"
           },

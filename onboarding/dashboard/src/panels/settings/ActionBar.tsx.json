@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
         "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
-        "content": "sha256:a53d93acecd3336aedd05398c9e277f90254a3a2f389e9bce3e6858e9f648d8f",
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -36,15 +36,33 @@
       },
       "rationale": "Renders active settings path, host/protection chips, dirty change count, Review JSON diff toggle, Discard, Reload, and amber primary Save button.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsActionBar"
+        }
+      },
+      "id": "RLZ-TGE68S",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.4",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Enables Discard when local invalid drafts exist even at dirtyCount === 0 while keeping dirtyCount equal to effective patch operations.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`SettingsActionBar` renders file path, host/protection status, dirty count, sidebar toggle, and Review JSON diff / Discard / Reload / Save controls.",
+      "note": "`SettingsActionBar` renders file path, host/protection status, dirty count, sidebar toggle, and Review JSON diff / Discard (via `canDiscard`) / Reload / Save controls.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
             "content": "sha256:6725b781009d3cc3f10905aad974cd2554aeae84f16d734eab9c3177eb80ec07",
             "locator": {
               "kind": "symbol",
@@ -55,8 +73,8 @@
         },
         {
           "anchor": {
-            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
-            "content": "sha256:a53d93acecd3336aedd05398c9e277f90254a3a2f389e9bce3e6858e9f648d8f",
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+            "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
             "locator": {
               "kind": "symbol",
               "name": "SettingsActionBar"
@@ -71,7 +89,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
             "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
             "locator": {
               "kind": "symbol",

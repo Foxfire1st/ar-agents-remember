@@ -93,14 +93,15 @@
       ]
     },
     "7": {
-      "note": "Policy refusals are asserted directly, including duplicate, overlap, null, level, and stepUp constraints.\n\nAnchor: `test_allowlist_refuses_duplicates_overlaps_unknowns_and_nulls`",
+      "note": "Policy refusals are asserted directly, including duplicate, overlap, null, level, and stepUp constraints.",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:c8ab7e3afbd5c7a65021de9b0a72aef441d9f12d0309eca8f859f295c95a66f2",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_allowlist_refuses_duplicates_overlaps_unknowns_and_nulls"
             },
             "path": "mcp/tests/test_settings_kernel_policy.py"
           },

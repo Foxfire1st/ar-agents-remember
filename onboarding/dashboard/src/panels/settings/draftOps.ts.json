@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
-        "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+        "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+        "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
         "locator": {
           "kind": "symbol",
           "name": "buildSettingsOperations"
@@ -18,15 +18,33 @@
       },
       "rationale": "Diffs baseline and draft into minimal non-overlapping set/remove path operations without emitting null, keeping single-key serviceTier sync and gating off-Claude extraArgs removal on explicit confirmation.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+        "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
+        "locator": {
+          "kind": "symbol",
+          "name": "buildSettingsOperations"
+        }
+      },
+      "id": "RLZ-RE6XAB",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.4",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Computes minimal non-overlapping set and remove patch operations without null values for curatorPipeline, loops.defaults.maxRounds, roleMessageLimit, landing.commitCheckTimeoutSeconds, and qualityGate fields.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`buildSettingsOperations` emits minimal sorted `set`/`remove` path operations without nulls, synchronizing `serviceTier` and gating `afterTries` and `extraArgs` removals.",
+      "note": "`buildSettingsOperations` emits minimal sorted `set`/`remove` path operations without nulls across roles, Curator Pipeline, and Workflow & Quality Gates, synchronizing `serviceTier` and gating `afterTries` and `extraArgs` removals.",
       "targets": [
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
             "content": "sha256:07dd086332222181ed9308e59ba8a2ae712b47e5fb26a5d3010dfadefff7680c",
             "locator": {
               "kind": "symbol",
@@ -37,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
             "content": "sha256:c179a50101e4a472b8d088b6d718ae0f35b8b1b893a569385302c8974459486c",
             "locator": {
               "kind": "symbol",
@@ -48,8 +66,8 @@
         },
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
-            "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+            "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
             "locator": {
               "kind": "symbol",
               "name": "buildSettingsOperations"
@@ -64,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
             "content": "sha256:e2edb2055e5b6e8f730742727c613bcfa04ad51b9a4a347ad680a8d8a512d906",
             "locator": {
               "kind": "symbol",

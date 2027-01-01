@@ -1,6 +1,43 @@
 {
   "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+        "content": "sha256:543986f6ef543b04051f4ca8bd26cff45d75e3c7acb84b57d3480d8afe8683ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "atomic_write_user_settings"
+        }
+      },
+      "id": "RLZ-50SQXT",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Pins the owner-verified directory file descriptor with O_RDONLY | O_DIRECTORY | O_NOFOLLOW, refuses symlinks, non-owner targets, and corrupt JSON, checks raw-bytes ETag concurrency, and dispatches atomic publication.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+        "content": "sha256:809e44eacafefcf519b9db3936d1ddf213f0e6de585ed24a54753c03c0a4dad1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_publish_in_dirfd"
+        }
+      },
+      "id": "RLZ-54A3NM",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Transiently adds owner-write on a closed directory FD only, stages a pre-moded fsync'd temp file for a 0 ms writable window on settings.json, publishes via dirfd os.replace or no-clobber os.link, unlinks leftovers before restoring orig_dir_mode in finally, and reports post-publish protectionRestoreError explicitly.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "Existing settings files are never chmod'd; only the directory descriptor is transiently opened for writing.\n\nAnchor: `_publish_in_dirfd`",

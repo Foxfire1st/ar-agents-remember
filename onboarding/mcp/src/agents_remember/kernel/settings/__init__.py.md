@@ -6,7 +6,7 @@
 
 ## Purpose
 
-This package is the pure, disk-free policy seam for user settings editing. It re-exports four collaborators behind one import surface: the allowlisted path-operation vocabulary and structural admission checks (`allowlist`), the verbatim-preserving JSON patcher (`patcher`), read-only editable projections plus unified diff rendering (`projection`), the single-owned fail-closed prompt-budget formula (`prompt_budget`), and candidate validation with launch-time invariant checks (`validation`). Nothing here reads or writes a settings file; callers supply documents and receive typed results.
+This package is the pure, disk-free policy seam for user settings editing. It re-exports five collaborators behind one import surface: the allowlisted path-operation vocabulary and structural admission checks (`allowlist`), the verbatim-preserving JSON patcher (`patcher`), read-only editable projections plus unified diff rendering (`projection`), the single-owned fail-closed prompt-budget formula (`prompt_budget`), and candidate validation with launch-time invariant checks (`validation`). Nothing here reads or writes a settings file; callers supply documents and receive typed results.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ This package is the pure, disk-free policy seam for user settings editing. It re
 
 `patcher.apply_settings_operations` deep-copies the base document, normalizes `system-specialist` to `investigator` only in mappings that were actually edited, applies each operation, keeps `serviceTier` and `featureValues.service_tier` single-keyed unless both were edited in one request, verifies that `extraArgs` removals only happen when the role's effective harness is off Claude, and prunes emptied ancestor objects upward without ever writing `null` — while preserving explicitly registered custom harness entries.
 
-`projection` renders the deterministic unified diff, projects only v1-editable fields, and extracts preserved `extraArgs` flag names and preserved top-level keys so untouched content stays visible as read-only.
+`projection` renders the deterministic unified diff, projects only v1-editable fields, and extracts preserved `extraArgs` flag names, preserved top-level keys, and preserved non-v1 deferred orchestration keys (`extract_preserved_deferred_keys`) so untouched content stays visible as read-only.
 
 `prompt_budget` is the single owner of `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS`, `MIN_PROMPT_BUDGET_TOKENS`, and `compute_curator_prompt_budget`, which fails closed with `CurationBackendError` when the effective window is below the minimum; the curation backend and kernel validation both call it.
 
@@ -39,7 +39,7 @@ This package is the pure, disk-free policy seam for user settings editing. It re
 - Deferred `extraArgs` conflicts are reported structurally and the removal escape hatch is admitted only off Claude.
 - Curator profile delete/rename referential integrity is guarded across default profile and curator slots.
 - The prompt-budget constants and formula are single-owned and shared with the curation backend.
-- The allowlist refuses duplicate, overlapping, unknown, and null-valued operations with typed codes. [1]
+- The allowlist refuses duplicate, overlapping, unknown, and null-valued operations with typed codes, and `__init__.py` re-exports the settings policy surface including `extract_preserved_deferred_keys`. [1]
 - Editable roles and effective levels match the identity registry. [2]
 - The patcher preserves untouched keys and prunes empty ancestors without leaving null families. [3]
 - The system-specialist alias is preserved until investigator is edited, and conflicting dual keys fail cleanly. [4]

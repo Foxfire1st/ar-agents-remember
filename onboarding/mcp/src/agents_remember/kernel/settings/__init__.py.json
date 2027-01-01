@@ -3,18 +3,19 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The allowlist refuses duplicate, overlapping, unknown, and null-valued operations with typed codes.\n\nAnchor: `validate_operation_batch`",
+      "note": "The allowlist refuses duplicate, overlapping, unknown, and null-valued operations with typed codes, and `__init__.py` re-exports the settings policy surface including `extract_preserved_deferred_keys`.\n\nAnchor: `validate_operation_batch`; `extract_preserved_deferred_keys`",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "b6ef81fa730f7928e076cbd349d711a36c7f6dca",
+            "content": "sha256:bbd0e3ca158c3ab4218ab89d62d6c7099ffc1f8254fecf9b757265c34d6519fc",
             "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/tests/test_settings_kernel_policy.py"
+              "end": 73,
+              "kind": "line_range",
+              "start": 1
+            }
           },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     },

@@ -2012,7 +2012,7 @@
       ]
     },
     "314": {
-      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.",
+      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.\n\nAnchor: `removedPartStores`",
       "targets": [
         {
           "anchor": {
@@ -2027,8 +2027,8 @@
         },
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
-            "content": "sha256:be101a1f4b034315c6561d661bc18571789228ebc3e396b8b87d1d022515932b",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+            "content": "sha256:5af3d4dc04b468fb3db37745c8902b77a906a3df1740613c890f09479baa1642",
             "locator": {
               "kind": "file"
             },
@@ -5012,7 +5012,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
             "locator": {
               "end": 11,

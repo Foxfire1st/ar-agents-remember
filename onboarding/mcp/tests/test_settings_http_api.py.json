@@ -1,5 +1,92 @@
 {
   "path": "mcp/tests/test_settings_http_api.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+        "content": "sha256:a6ffb6bdfc3d422bad194e9ccf0d8fd08a2ba946ced7ff629124c714115d66c7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_host_offline_server_gate_refuses_save_before_any_chmod"
+        }
+      },
+      "facet": "Verifies offline host refuses POST /api/settings/user with 503 settings-host-offline before any chmod or fchmod call.",
+      "id": "PRF-0F4T0C",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+        "content": "sha256:d559c725c8994af78cabe4d81bd502f3f253133cfa6e138a5d3999ba51e2e6c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_http_security_guards_token_issuance_redaction_and_repo_provenance"
+        }
+      },
+      "facet": "Verifies GET /api/settings/state allowlist-projects installation settings and withholds provider commands, headers, env values, and extra secrets.",
+      "id": "PRF-84C865",
+      "invariant": "INV-482RJ7",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.3",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+        "content": "sha256:d559c725c8994af78cabe4d81bd502f3f253133cfa6e138a5d3999ba51e2e6c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_http_security_guards_token_issuance_redaction_and_repo_provenance"
+        }
+      },
+      "facet": "Verifies positive same-origin, Content-Type, runtime X-AR-Settings-Token guards, no-store headers, and six-secret allowlist redaction.",
+      "id": "PRF-878ZSH",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+        "content": "sha256:078be49c850aa8fcec3594e72f34cf4c05d4802c7c633126b8137945848af758",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_save_to_next_role_launch_resolution_round_trip"
+        }
+      },
+      "facet": "Verifies GET /api/settings/state publishes preservedDeferredKeys while saving preserves untouched keys verbatim.",
+      "id": "PRF-G9H5N9",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+        "content": "sha256:ca41c4c201fb4e7adb78ccf798f6eb9463244e0f76759bbd4c1149ba222b393f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_simulation_and_replay_modes_never_mount_settings_routes"
+        }
+      },
+      "facet": "Verifies /api/settings/* routes are excluded in replay and simulation dashboard apps while mounted on live loopback apps.",
+      "id": "PRF-XDEKBF",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -19,14 +106,15 @@
       ]
     },
     "10": {
-      "note": "Saved choices are observed by the next role-launch resolution without a restart, and a stale etag returns 409 with the fresh state.\n\nAnchor: `test_save_to_next_role_launch_resolution_round_trip`",
+      "note": "Saved choices are observed by the next role-launch resolution without a restart, preserved deferred keys are disclosed read-only, and a stale etag returns 409 with the fresh state.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:078be49c850aa8fcec3594e72f34cf4c05d4802c7c633126b8137945848af758",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_save_to_next_role_launch_resolution_round_trip"
             }
           },
           "kind": "test"
@@ -34,14 +122,15 @@
       ]
     },
     "11": {
-      "note": "The real Paseo adapter filters unoffered providers, appends curator-pipeline, degrades on HostCallFailure, and refuses a host_seat candidate profile.\n\nAnchor: `test_real_paseo_adapter_saved_only_filtering_offline_and_host_seat_exclusion`",
+      "note": "The real Paseo adapter filters unoffered providers, appends curator-pipeline, degrades on HostCallFailure, and refuses a host_seat candidate profile.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:55b66f60b71d31a13235a16467d338835340ad3b1e8b6d9a2f14f9da27ab3a1e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_real_paseo_adapter_saved_only_filtering_offline_and_host_seat_exclusion"
             }
           },
           "kind": "test"
@@ -49,14 +138,15 @@
       ]
     },
     "12": {
-      "note": "A chunked stream body over 256 KiB is refused with 413 without a Content-Length header.\n\nAnchor: `test_chunked_stream_body_over_256kib_is_refused_with_413`",
+      "note": "A chunked stream body over 256 KiB is refused with 413 without a Content-Length header.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:5c57d63fa57328fdd67485456af060868f90adaf423d1b91f4834f1ceb335c4a",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_chunked_stream_body_over_256kib_is_refused_with_413"
             }
           },
           "kind": "test"
@@ -96,14 +186,28 @@
       ]
     },
     "15": {
-      "note": "The service that locks, verifies live host reachability, validates strictly, and atomically writes.\n\nAnchor: `save_settings_patch`",
+      "note": "The service that locks, verifies live host reachability, validates strictly, and atomically writes.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:0c93709d96123a13cd7912c6b2bbc87628e7d23eec33ee270634a5563341879c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "save_settings_patch"
+            },
+            "path": "mcp/src/agents_remember/application/settings/service.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:9f573a841b5055a3790a468b0b02482e1bf21f6ab53a20fcb45ddb318d704694",
+            "locator": {
+              "end": 255,
+              "kind": "line_range",
+              "start": 174
             },
             "path": "mcp/src/agents_remember/application/settings/service.py"
           },
@@ -144,14 +248,15 @@
       ]
     },
     "3": {
-      "note": "The installation JSON whose paseoRuntime command, headers, env values, internalSecret and undocumented top-level secret must never surface in a settings response.\n\nAnchor: `_runtime_config`",
+      "note": "The installation JSON whose paseoRuntime command, headers, env values, internalSecret and undocumented top-level secret must never surface in a settings response.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:1080c53715a1daee4a29426a43e04b58e2babe9b5d0b11f3a72ac6a88d6f2db6",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_runtime_config"
             }
           },
           "kind": "test"
@@ -159,14 +264,15 @@
       ]
     },
     "4": {
-      "note": "The in-memory SettingsHostPort double that records catalog calls and liveness and can be forced offline.\n\nAnchor: `_FakeHostAdapter`",
+      "note": "The in-memory SettingsHostPort double that records catalog calls and liveness and can be forced offline.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:473716b99537a3a38de735512fec0f31be891c30f90bb1bf11c47e8d2be9d414",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_FakeHostAdapter"
             }
           },
           "kind": "test"
@@ -174,14 +280,15 @@
       ]
     },
     "5": {
-      "note": "Foreign Host refusal, headerless state with a null write token and no-store, the six-secret redaction assertions, and the save guard matrix.\n\nAnchor: `test_http_security_guards_token_issuance_redaction_and_repo_provenance`",
+      "note": "Foreign Host refusal, headerless state with a null write token and no-store, the six-secret redaction assertions, and the save guard matrix.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:d559c725c8994af78cabe4d81bd502f3f253133cfa6e138a5d3999ba51e2e6c9",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_http_security_guards_token_issuance_redaction_and_repo_provenance"
             }
           },
           "kind": "test"
@@ -189,14 +296,15 @@
       ]
     },
     "6": {
-      "note": "The offline host gate refuses a save with 503 settings-host-offline before any chmod or fchmod call and leaves the bytes unchanged.\n\nAnchor: `test_host_offline_server_gate_refuses_save_before_any_chmod`",
+      "note": "The offline host gate refuses a save with 503 settings-host-offline before any chmod or fchmod call and leaves the bytes unchanged.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:a6ffb6bdfc3d422bad194e9ccf0d8fd08a2ba946ced7ff629124c714115d66c7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_host_offline_server_gate_refuses_save_before_any_chmod"
             }
           },
           "kind": "test"
@@ -204,14 +312,15 @@
       ]
     },
     "7": {
-      "note": "Replay and --sim dashboard builds never mount the four settings routes; the live build mounts all of them.\n\nAnchor: `test_simulation_and_replay_modes_never_mount_settings_routes`",
+      "note": "Replay and --sim dashboard builds never mount the four settings routes; the live build mounts all of them.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:ca41c4c201fb4e7adb78ccf798f6eb9463244e0f76759bbd4c1149ba222b393f",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_simulation_and_replay_modes_never_mount_settings_routes"
             }
           },
           "kind": "test"
@@ -219,14 +328,15 @@
       ]
     },
     "8": {
-      "note": "Catalog validation policy: an untouched unlisted model warns, a newly set unlisted model errors, and a harness switch emits dependent clears.\n\nAnchor: `test_catalog_validation_policy_and_dependent_clears`",
+      "note": "Catalog validation policy: an untouched unlisted model warns, a newly set unlisted model errors, and a harness switch emits dependent clears.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:0962dab5349f4cc2c41e415d09b3fdd945dabed9cc90c8aa4d92267f952daff1",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_catalog_validation_policy_and_dependent_clears"
             }
           },
           "kind": "test"
@@ -234,14 +344,15 @@
       ]
     },
     "9": {
-      "note": "A client disconnect cancels the catalog request and reaps the bridge process without touching the saved catalog.\n\nAnchor: `test_catalog_endpoint_disconnect_cancels_and_reaps_bridge`",
+      "note": "A client disconnect cancels the catalog request and reaps the bridge process without touching the saved catalog.",
       "targets": [
         {
           "anchor": {
-            "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
-            "content": "sha256:9dc22602e21fc0f6d3fb6c11bf26ff9afa7d98a8fa0c1db766b344e80f0bab7a",
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:d3d792dbb5f97019ca58b45cab74f5dce49e0925ce84e5f2ce816a23fda89bc2",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_catalog_endpoint_disconnect_cancels_and_reaps_bridge"
             }
           },
           "kind": "test"

@@ -4,14 +4,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The primary cockpit e2e source; the earlier 202-expectations fix-round caption is historical, not a current reached-assertion count.\n\nAnchor: file / `test(\"attention queue ranks alarms first\"...)`, `Source`: `dashboard/e2e/cockpit.spec.ts:1-138`",
+      "note": "The primary cockpit e2e source covering attention queue, task-rail grouping, Role chats clipboard policy, and the 5th Settings tab; the earlier 202-expectations fix-round caption is historical, not a current reached-assertion count.",
       "targets": [
         {
           "anchor": {
-            "blob": "cd31482e4391b2f76cf36d7ceb4a12853a75f93c",
-            "content": "sha256:6dccc98055424816e4b7c0260f13a09bc36c142fadd9584c38713e44043f9dc4",
+            "blob": "64c961c2eb7156e0453230a3a5475877ac37e21e",
+            "content": "sha256:06a8a2bfd0c1d1b80963c05c3d9dda2459d268a9818722c25a41a300b6f287c5",
             "locator": {
-              "end": 138,
+              "end": 263,
               "kind": "line_range",
               "start": 1
             }
@@ -38,14 +38,14 @@
       ]
     },
     "3": {
-      "note": "The retained Playwright source checks attention queue ranking/empty views, task-rail grouping and cross-origin Role chats clipboard policy. The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance.\n\nAnchor: `test(\"attention queue ranks alarms first\"`, `test('Role chats receives clipboard Permissions Policy...')`, `Source`: `dashboard/e2e/cockpit.spec.ts:12-138`",
+      "note": "The retained Playwright source checks attention queue ranking/empty views, task-rail grouping, cross-origin Role chats clipboard policy, and the 5th Settings tab (switching across Agent Roles, Curator Pipeline, Workflow & Quality Gates, and Installation Read-Only sections). The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance.\n\nAnchor: `Settings tab`",
       "targets": [
         {
           "anchor": {
-            "blob": "cd31482e4391b2f76cf36d7ceb4a12853a75f93c",
-            "content": "sha256:2a9a6dd8e53dbd11bffab34cf9c739bc786559e8dbc605f651829c6176a66c9c",
+            "blob": "64c961c2eb7156e0453230a3a5475877ac37e21e",
+            "content": "sha256:f43b6c91635ac3047f3021f28df682c13b3de38b4d4bd10c08b1cfe0c529ef99",
             "locator": {
-              "end": 138,
+              "end": 263,
               "kind": "line_range",
               "start": 12
             }

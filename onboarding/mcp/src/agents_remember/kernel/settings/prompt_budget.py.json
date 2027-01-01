@@ -84,14 +84,15 @@
       ]
     },
     "5": {
-      "note": "A test asserts the constants and formula are single-owned and both entry points raise identical errors.\n\nAnchor: `test_curator_prompt_budget_constants_and_formula_are_single_owned`",
+      "note": "A test asserts the constants and formula are single-owned and both entry points raise identical errors.",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:061f023e606601ea65652c901b582cc31e6267f85781bb0bb1189f9795de3e11",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_curator_prompt_budget_constants_and_formula_are_single_owned"
             },
             "path": "mcp/tests/test_settings_kernel_policy.py"
           },

@@ -1,6 +1,25 @@
 {
   "path": "mcp/src/agents_remember/kernel/settings/patcher.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+        "content": "sha256:e2ce1015a73a14b64da6b02090633a0b8f7fd02ee20dcc3936360d3cafb1abfc",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_settings_operations"
+        }
+      },
+      "id": "RLZ-9HZ99Y",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Applies allowlisted set/remove patch operations onto a deep copy while preserving untouched top-level, deferred, and inert keys verbatim without writing null.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "Operations are applied to a deep copy and untouched keys are reported as unchanged.\n\nAnchor: `apply_settings_operations`, `PatchResult`",
@@ -93,14 +112,15 @@
       ]
     },
     "7": {
-      "note": "Patcher behavior is asserted for preservation, pruning, alias handling, tier sync, and extraArgs removal.\n\nAnchor: `test_patcher_preserves_untouched_keys_and_prunes_empty_parents_without_null`",
+      "note": "Patcher behavior is asserted for preservation, pruning, alias handling, tier sync, and extraArgs removal.",
       "targets": [
         {
           "anchor": {
-            "blob": "0c6b1b64752369df3a0147517db200d74e724160",
-            "content": "sha256:7f3f57baa5b36ba6e8209fb8594804134e30d67e645b3640285c349e6eddb4d3",
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:f74fa9f095dba4aa2bc6809f95bb0ee9ea4bccdfa6e6909efd2d2bd26caac426",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_patcher_preserves_untouched_keys_and_prunes_empty_parents_without_null"
             },
             "path": "mcp/tests/test_settings_kernel_policy.py"
           },

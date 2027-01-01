@@ -6,7 +6,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
             "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
             "locator": {
               "kind": "symbol",
@@ -23,7 +23,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+            "blob": "4e9a5c28812c4f5f78cc8499b7b68224b5d280f1",
             "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
             "locator": {
               "kind": "symbol",
@@ -36,7 +36,7 @@
       ]
     },
     "3": {
-      "note": "`model.ts` and `draftOps.ts` define all 11 role capabilities and minimal non-overlapping patch-operation generation without nulls.",
+      "note": "`model.ts` and `draftOps.ts` define all 11 role capabilities and minimal non-overlapping patch-operation generation without nulls across roles, Curator Pipeline, and Workflow & Quality Gates.",
       "targets": [
         {
           "anchor": {
@@ -52,8 +52,8 @@
         },
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
-            "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+            "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
             "locator": {
               "kind": "symbol",
               "name": "buildSettingsOperations"
@@ -64,14 +64,14 @@
         },
         {
           "anchor": {
-            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
-            "content": "sha256:1b51ac3c6db8a20290e710f24d9d7cf745ac83b6e59f7e840f98458c2d040fb4",
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:23b6e0149005709d7522aa06412168dc5f1e2deea50616ec5cd59f7b8d568d86",
             "locator": {
-              "end": 186,
+              "end": 90,
               "kind": "line_range",
-              "start": 163
+              "start": 1
             },
-            "path": "dashboard/src/panels/settings/draftOps.ts"
+            "path": "dashboard/src/panels/settings/model.ts"
           },
           "kind": "code"
         }

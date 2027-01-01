@@ -1,75 +1,62 @@
 {
   "confirmed": {
-    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
-    "commit": "80509423928c40f2605d5c142e397082d274201d",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "Verified docs/dashboard.md at the leaf 76 candidate: the dashboard guide still matches the waiting view, now including an agent wait with its awaited words and no check.",
-    "task": "261112-BUG-L76",
+    "statement": "Confirmed docs/dashboard.md accurately documents the five-tab cockpit, Settings tab sections, host-offline lock, dirfd save flow, and live-loopback-only /api/settings/* routes, resolving DFR-A7WZ05 and re-anchoring useShownModelOptions while updating shifted line numbers on re-deferred 261112-BUG passages.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/dashboard.md",
-        "note": "Update docs/dashboard.md lines 256-262 to reflect BUG-R62@v1 onLoad-anchored readiness, 45 s non-reloading cold-load cap, and unconfirmed URL-landed waiting notice with Retry."
+        "note": "Update docs/dashboard.md line 133 (shifted from 131) to note that the Agent selector omits role-start-refused providers such as native antigravity."
       },
-      "createdAt": "2026-11-30T19:06:37.373015Z",
-      "createdByLeaf": "261112-BUG-L76",
-      "fileBlob": "161b10ecbc26412e3845fee795d2383e06ff5576",
-      "id": "DFR-98E0NJ",
+      "createdAt": "2027-01-01T00:49:19.820595Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+      "id": "DFR-BTFT5P",
       "owner": "261112-BUG",
-      "passage": "docs/dashboard.md lines 256-262 (Chats frame timeout and first-visit 20 s recovery)",
-      "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
+      "passage": "docs/dashboard.md line 133 (shifted from 131; 'then every harness that the host knows')",
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from line 131 to line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
         "file": "docs/dashboard.md",
-        "note": "Update docs/dashboard.md for the 5th Settings tab and shared catalog/settings controls in Leaf 3 (CFGUI-R03@v1)."
+        "note": "Update docs/dashboard.md lines 267-273 (shifted from 256-262) to reflect BUG-R62@v1 onLoad-anchored readiness, 45 s non-reloading cold-load cap, and unconfirmed URL-landed waiting notice with Retry."
       },
-      "createdAt": "2026-12-31T22:11:19.268935Z",
-      "createdByLeaf": "260715-CFGUI-L2",
-      "fileBlob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
-      "id": "DFR-A7WZ05",
-      "owner": "260715-CFGUI",
-      "passage": "docs/dashboard.md product bar tabs and Settings tab / shared Paseo catalog documentation",
-      "reason": "CFGUI-R02@v1 adds the 5th Settings tab and extracts shared paseoCatalog.ts; docs/dashboard.md updates are explicitly assigned to Leaf 3 (CFGUI-R03@v1), outside Leaf 2 scope."
+      "createdAt": "2027-01-01T00:49:19.820347Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+      "id": "DFR-EQNJHV",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md lines 267-273 (shifted from 256-262; Chats frame timeout and first-visit 20 s recovery)",
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from lines 256-262 to lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
         "file": "docs/dashboard.md"
       },
-      "createdAt": "2026-11-30T21:26:22.859297Z",
-      "createdByLeaf": "261130-FEA-L1",
-      "fileBlob": "c5062b0248ab581f56391b390ea9a4bb245bd5bd",
-      "id": "DFR-E7A46E",
+      "createdAt": "2027-01-01T00:49:19.820626Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+      "id": "DFR-GKE569",
       "owner": "261112-BUG",
-      "passage": "docs/dashboard.md lines 256-262 (Chats frame timeout and first-visit 20 s recovery)",
-      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
-    },
-    {
-      "condition": {
-        "file": "docs/dashboard.md",
-        "note": "Update docs/dashboard.md line 131 to note that the Agent selector omits role-start-refused providers such as native antigravity."
-      },
-      "createdAt": "2026-11-30T19:06:37.372810Z",
-      "createdByLeaf": "261112-BUG-L76",
-      "fileBlob": "161b10ecbc26412e3845fee795d2383e06ff5576",
-      "id": "DFR-KCYY13",
-      "owner": "261112-BUG",
-      "passage": "docs/dashboard.md line 131 ('then every harness that the host knows')",
-      "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
+      "passage": "docs/dashboard.md line 133 (shifted from 131; 'then every harness that the host knows')",
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from line 131 to line 133); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
         "file": "docs/dashboard.md"
       },
-      "createdAt": "2026-11-30T21:26:22.859129Z",
-      "createdByLeaf": "261130-FEA-L1",
-      "fileBlob": "c5062b0248ab581f56391b390ea9a4bb245bd5bd",
-      "id": "DFR-MJEX9H",
+      "createdAt": "2027-01-01T00:49:19.820537Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+      "id": "DFR-WE6D0D",
       "owner": "261112-BUG",
-      "passage": "docs/dashboard.md line 131 ('then every harness that the host knows')",
-      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+      "passage": "docs/dashboard.md lines 267-273 (shifted from 256-262; Chats frame timeout and first-visit 20 s recovery)",
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from lines 256-262 to lines 267-273); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "docs/dashboard.md",
@@ -82,26 +69,26 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+      "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
       "kind": "file",
       "path": "dashboard/src/cockpit/Cockpit.tsx"
     },
     {
-      "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+      "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
     {
-      "blob": "9587f2f625e895a2933a3474ec4cfab7f630fdc0",
+      "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
     },
     {
-      "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
+      "blob": "de9f1b934bb20c88cb97e94f7c524ef9ad7e511a",
       "kind": "file",
       "path": "dashboard/src/cockpit/roleLaunchModel.ts"
     },
@@ -141,7 +128,7 @@
       "path": "dashboard/src/panels/EventRiver.tsx"
     },
     {
-      "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+      "blob": "96cca80f6952e25677774d05e11c4271824ed470",
       "kind": "file",
       "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
     },
@@ -171,12 +158,12 @@
       "path": "dashboard/src/panels/detail-panel/StepDot.tsx"
     },
     {
-      "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+      "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
       "kind": "file",
       "path": "dashboard/src/grammar/SidebarToggle.tsx"
     },
     {
-      "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
+      "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
       "kind": "file",
       "path": "dashboard/src/cockpit/roleChatResult.ts"
     },
@@ -196,7 +183,7 @@
       "path": "dashboard/src/tray/TrayDock.tsx"
     },
     {
-      "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
+      "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_warmup.py"
     },
@@ -229,8 +216,8 @@
     },
     {
       "anchor": {
-        "blob": "932147f1ec94bc0228c0709d7722b56a9ee1203c",
-        "content": "sha256:34b956fc0cc8e53f661805c9b9c3cf97f635f7166966600af1f083303699f396",
+        "blob": "bcdd8c6b6bb6e38e329d9e0664be998aadee5415",
+        "content": "sha256:7540f81c077be90d2438cbaaab33bfe55ee26abab89b061fd139ff4c842bd68a",
         "locator": {
           "kind": "symbol",
           "name": "document_chats"
@@ -240,12 +227,12 @@
       "kind": "anchor"
     },
     {
-      "blob": "82faa7f83cb35b8694e45182dea12a5c769be7ce",
+      "blob": "10d3e7eca7ce52f144b3c10815c830a69b127bcb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_status.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -335,17 +322,17 @@
       "path": "dashboard/src/cockpit/tabMemory.ts"
     },
     {
-      "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+      "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
       "kind": "file",
       "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
     },
     {
-      "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+      "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
       "kind": "file",
       "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
     },
     {
-      "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+      "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
       "kind": "file",
       "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
     },
@@ -391,12 +378,11 @@
     },
     {
       "anchor": {
-        "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-        "content": "sha256:9507f194f1fcd5aef67148991aa444ab80f8cd3917b081a28f8e384489751e57",
+        "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+        "content": "sha256:f508048a41ab04fb5f34dc0af0b9e772f574621236db80061fbfc8f7ce5c168b",
         "locator": {
-          "end": 83,
-          "kind": "line_range",
-          "start": 49
+          "kind": "symbol",
+          "name": "useShownModelOptions"
         },
         "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
       },
@@ -404,8 +390,8 @@
     },
     {
       "anchor": {
-        "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-        "content": "sha256:fc78b8d841c742efc8baa06ae3e7dbba1cbd3084366712e84c893c5ba8e5e13b",
+        "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+        "content": "sha256:bb4b582ec15dfdc508616722f8503e1fbb347dd81dadbac114175922a66e8a42",
         "locator": {
           "end": 145,
           "kind": "line_range",
@@ -417,8 +403,8 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:277cffe7217549a2c27e8ac1967cfabfde01e1bcce292040f29ae45c0c5ae7a1",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:7bf79f7ebee4374fd636f3dc12527c5e9c793a6c902f8fe85618fc1950780081",
         "locator": {
           "end": 272,
           "kind": "line_range",
@@ -430,8 +416,8 @@
     },
     {
       "anchor": {
-        "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
-        "content": "sha256:10cf548b8fc3ed3354da2acd4d37e02c289a08ec9acffdc92ba16ec00ed15782",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+        "content": "sha256:7a747e6e1418b99c04091a16047127ba001e35ea903a8f14245f93ffa45d0b17",
         "locator": {
           "end": 151,
           "kind": "line_range",
@@ -443,8 +429,8 @@
     },
     {
       "anchor": {
-        "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
-        "content": "sha256:aecac30076872ec8d16980cc261880695b2cb5c518b72ad98efb1ef673075f21",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+        "content": "sha256:8822477fecf764fa361ad017aa1e078023898c06512b8d4f6b8bce9bb45a828c",
         "locator": {
           "end": 223,
           "kind": "line_range",
@@ -456,8 +442,8 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-        "content": "sha256:28a79445bbadd86b10e647ab1db675251565bd9eee9c7030bbb56abce391e018",
+        "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
+        "content": "sha256:2a6678a64e7dce3394ab4b84af32160b6de2716f066cca6c33fe14707e01d13a",
         "locator": {
           "end": 235,
           "kind": "line_range",
@@ -505,14 +491,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T23:11:16+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L2",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
+    "seat": "26071503-cf03-4000-8000-260715000305",
     "task": "260715-CFGUI"
   }
 }

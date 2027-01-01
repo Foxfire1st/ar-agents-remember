@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+        "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
+        "content": "sha256:8eded1f9e9bdba2c9875f71cea91634795b8d360fdadaff8976440c67433193e",
+        "locator": {
+          "kind": "symbol",
+          "name": "AppSettingsProjection"
+        }
+      },
+      "id": "RLZ-FT59P1",
+      "invariant": "INV-482RJ7",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.3",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Types the allowlist-projected, secret-redacted appSettings and preservedDeferredKeys fields consumed from GET /api/settings/state.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
         "content": "sha256:8999e1886e9c5e7fc28afabcd2c9e9e1a724abf0afd38b2803119bc48393ad11",
         "locator": {
           "kind": "symbol",
@@ -22,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "Typed settings state, provenance, patch operation, validate, save, and catalog wire contracts live in one client module.",
+      "note": "Typed settings state, `CuratorProfileSettings`, redacted `AppSettingsProjection`, `preservedDeferredKeys`, provenance, patch operation, validate, save, and catalog wire contracts live in one client module.",
       "targets": [
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
-            "content": "sha256:1028c14114444c452d1cab79d7e68d39c202f45d1670ecb4749afbdacdb29993",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
+            "content": "sha256:022746903b77462b5154329ec3e044d1712601a74409560716901a431c1e1796",
             "locator": {
               "kind": "symbol",
               "name": "SettingsStateResponse"
@@ -37,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:3a2e7584edf44fbf2b6331a6142acb1940fe4971f04ec9621663411be278bd87",
             "locator": {
               "kind": "symbol",
@@ -48,7 +66,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:03bd74e40a388a2bc6cd22ab070b59a052df701a38430c9cc67686e4791f9a87",
             "locator": {
               "kind": "symbol",
@@ -59,7 +77,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:57a4fc154d8519732fbaa114ab1d2328326f15be12b65a62f231e84e100b1ed6",
             "locator": {
               "kind": "symbol",
@@ -75,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:ecf5c994ccf5a5a3b1fbf2ca501b636c22f6a42241a86587383f3cb8e5829ce0",
             "locator": {
               "kind": "symbol",
@@ -86,7 +104,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:77112e713c65906f6f61635d2a22e460c2d70c8ff089f2800b17f02e50541166",
             "locator": {
               "kind": "symbol",
@@ -97,7 +115,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:3a6c79af530e453a2d359190f41dc9619e5e2f9fc2d20d76fff32c8ffd1515f1",
             "locator": {
               "kind": "symbol",
@@ -108,7 +126,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:30ba81b29329fd70cfe0c96917f8f85e18cd738d1468766f68d8b3a8fa234775",
             "locator": {
               "kind": "symbol",
@@ -119,7 +137,7 @@
         },
         {
           "anchor": {
-            "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+            "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
             "content": "sha256:8999e1886e9c5e7fc28afabcd2c9e9e1a724abf0afd38b2803119bc48393ad11",
             "locator": {
               "kind": "symbol",

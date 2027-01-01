@@ -63,12 +63,13 @@ Eight cases drive the routes through `fastapi.testclient.TestClient` over `_guar
 - Replay and --sim dashboard builds never mount the four settings routes; the live build mounts all of them. [7]
 - Catalog validation policy: an untouched unlisted model warns, a newly set unlisted model errors, and a harness switch emits dependent clears. [8]
 - A client disconnect cancels the catalog request and reaps the bridge process without touching the saved catalog. [9]
-- Saved choices are observed by the next role-launch resolution without a restart, and a stale etag returns 409 with the fresh state. [10]
+- Saved choices are observed by the next role-launch resolution without a restart, preserved deferred keys are disclosed read-only, and a stale etag returns 409 with the fresh state. [10]
 - The real Paseo adapter filters unoffered providers, appends curator-pipeline, degrades on HostCallFailure, and refuses a host_seat candidate profile. [11]
 - A chunked stream body over 256 KiB is refused with 413 without a Content-Length header. [12]
 
 - The route registration and the four live-only endpoints the cases drive. [13]
 - The same-origin proof, runtime UI token, Content-Type and bounded-body guards behind the 403, 415 and 413 refusals. [14]
+
 - The service that locks, verifies live host reachability, validates strictly, and atomically writes. [15]
 - The replay-mode flag that keeps settings routes off replay and simulation apps. [16]
 

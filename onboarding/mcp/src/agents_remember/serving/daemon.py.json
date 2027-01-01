@@ -206,10 +206,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:1a985a46d97b845f6978f80a6293ef3c0fd9336f2fbade3a227c725d0b2cedaf",
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_resolve_server_version"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },

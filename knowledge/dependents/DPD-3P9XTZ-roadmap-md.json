@@ -7,6 +7,21 @@
     "task": "261222-FV3-L8",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "ROADMAP.md",
+        "note": "Reconcile ROADMAP.md lines 141-142 against shipped local OpenAI-compatible orchestration.curatorPipeline."
+      },
+      "createdAt": "2027-01-01T00:49:19.576449Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "f13ac69e515f5e13bc81151be9003078a717c96d",
+      "id": "DFR-62M9ZX",
+      "owner": "260715-CFGUI",
+      "passage": "ROADMAP.md lines 141-142 ('Today a frontier model runs every curation turn')",
+      "reason": "Unedited pre-base passage contradicts shipped local OpenAI-compatible orchestration.curatorPipeline (factory.py:67-70, openai_compat.py, cli/curate.py, docs/reference/settings-json.md:971-972); ROADMAP.md is outside CFGUI-R03@v1 scope, so pre-base confirmation is retained and this passage is explicitly deferred."
+    }
+  ],
   "document": "ROADMAP.md",
   "id": "DPD-3P9XTZ",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -42,14 +57,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T20:33:37+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L8",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8008-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

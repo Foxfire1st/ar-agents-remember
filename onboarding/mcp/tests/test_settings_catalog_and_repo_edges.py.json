@@ -79,14 +79,28 @@
       ]
     },
     "6": {
-      "note": "The settings service evaluates the patched document, catalog outcome and deferred conflicts, and refuses an invalid candidate save with 422 before any write.\n\nAnchor: `save_settings_patch`",
+      "note": "The settings service evaluates the patched document, catalog outcome and deferred conflicts, and refuses an invalid candidate save with 422 before any write.",
       "targets": [
         {
           "anchor": {
-            "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
-            "content": "sha256:7cec1d2cb4a631f554e7223fa526e48e2fda074302bdb2abeea45af9f2548262",
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:0c93709d96123a13cd7912c6b2bbc87628e7d23eec33ee270634a5563341879c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "save_settings_patch"
+            },
+            "path": "mcp/src/agents_remember/application/settings/service.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:9f573a841b5055a3790a468b0b02482e1bf21f6ab53a20fcb45ddb318d704694",
+            "locator": {
+              "end": 255,
+              "kind": "line_range",
+              "start": 174
             },
             "path": "mcp/src/agents_remember/application/settings/service.py"
           },

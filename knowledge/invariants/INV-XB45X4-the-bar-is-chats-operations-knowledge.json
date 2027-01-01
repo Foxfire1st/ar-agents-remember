@@ -3,7 +3,7 @@
     "criteria": [
       "prevents_costly_mistake"
     ],
-    "justification": "A bar that keeps a page nobody can open, or opens on a page the developer did not choose, would keep dead surfaces in the product's way; the four-entry bar and the Chats opening prevent that."
+    "justification": "A bar that keeps a page nobody can open, or opens on a page the developer did not choose, would keep dead surfaces in the product's way; the five-entry bar and the Chats opening prevent that."
   },
   "applicability": "The dashboard's product tab bar and its opening view.",
   "conditions": [
