@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+        "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
         "content": "sha256:fe65e0f257590866d7be368e4c0cf1e65f5797cf3d40f92eb80938fc3017faf7",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "657870d142139b0193ac785a7df27f48e31a0479",
-        "content": "sha256:e3129a6d7e84b3059431aa660b46829778f15ff3100ea23fbafe3b9ca54f7624",
+        "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+        "content": "sha256:b209a802011bd5d26085bcf0fca03f5c52ee149ee0706eb54d2874bc46fae391",
         "locator": {
           "kind": "symbol",
           "name": "collect_owned_entry_ids"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+        "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
         "content": "sha256:1de6a13d7ed05d87f33d04510bfb4e05b38d7673e1e8248866c95a4ea16995f0",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+        "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
         "content": "sha256:fcfa6ac58a5168769e5982ad4f533a8353c8c394dc9ab7aa26adea95f6c0f8c9",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+        "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
         "content": "sha256:3bffd467e62fd02966513855df67e4317da190ffe8bff7a1801f8c9b5494729e",
         "locator": {
           "kind": "symbol",
@@ -168,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
             "content": "sha256:d88faafc4600473e30f1c3e012be5db1791a78e8c506ce65a97dceef77a2373e",
             "locator": {
               "kind": "symbol",
@@ -179,7 +179,7 @@
         },
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
             "content": "sha256:fcfa6ac58a5168769e5982ad4f533a8353c8c394dc9ab7aa26adea95f6c0f8c9",
             "locator": {
               "kind": "symbol",
@@ -190,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
             "content": "sha256:51d958424d61f6a044f95e76f2553de0bf276e7e7c4bb729f5241a85be95d4be",
             "locator": {
               "kind": "symbol",
@@ -201,12 +201,12 @@
         },
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
             "content": "sha256:2ff154bcea19b9cd1f29b6bc1ed0381c0774e35f582425afc3f2473da703b34d",
             "locator": {
-              "end": 87,
+              "end": 88,
               "kind": "line_range",
-              "start": 62
+              "start": 63
             }
           },
           "kind": "code"
@@ -214,12 +214,12 @@
       ]
     },
     "4": {
-      "note": "`collect_owned_entry_ids`, `_check_one_cover`, `_cover_hint`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, `_effective_patch_dep_bounds`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, post-patch last-write-wins dependent removal bounds (`handoff:`-normalized), per-subject covers ownership (with actionable `foreign_cover_id`/`unknown_handoff_cover` diagnostics and bundle-aware `collect_owned_entry_ids`), and full AR handoff shapes before draft mutation.\n\nAnchor: `collect_owned_entry_ids`; `_check_one_cover`; `_cover_hint`; `_check_patch_owner_conflicts`; `_check_patch_history_row`; `_effective_patch_dep_bounds`; `validate_patch_pre`",
+      "note": "`collect_owned_entry_ids`, `_check_one_cover`, `_cover_hint`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, `_effective_patch_dep_bounds`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, post-patch last-write-wins dependent removal bounds (`handoff:`-normalized), per-subject covers ownership (unioning prior-pass `knowledge_change_anchor_ids` with actionable `foreign_cover_id`/`unknown_handoff_cover` diagnostics), and full AR handoff shapes before draft mutation.",
       "targets": [
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
-            "content": "sha256:911b9345c7fe5b0fd78efcd1cf5a688312ef6696c01028fab440c9efef990a69",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+            "content": "sha256:4ecdf723578a6af68aff50142246711d73e11b8006b0376aa77bc9f3d48792eb",
             "locator": {
               "kind": "file"
             }
@@ -229,12 +229,12 @@
       ]
     },
     "5": {
-      "note": "`STAGE2_ALLOWED_RECORD_KINDS`, `_check_patch_rec_remove`, and `_check_patch_rec` admit `\"assumption\"` in the Stage 2 record-kind vocabulary, reject unsupported kinds, and enforce canonical verified-deleted dependent removal rules.\n\nAnchor: `STAGE2_ALLOWED_RECORD_KINDS`; `_check_patch_rec_remove`; `_check_patch_rec`",
+      "note": "`STAGE2_ALLOWED_RECORD_KINDS`, `_check_patch_rec_remove`, and `_check_patch_rec` admit `\"assumption\"` in the Stage 2 record-kind vocabulary, reject unsupported kinds, and enforce canonical verified-deleted dependent removal rules.",
       "targets": [
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
-            "content": "sha256:911b9345c7fe5b0fd78efcd1cf5a688312ef6696c01028fab440c9efef990a69",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+            "content": "sha256:4ecdf723578a6af68aff50142246711d73e11b8006b0376aa77bc9f3d48792eb",
             "locator": {
               "kind": "file"
             }

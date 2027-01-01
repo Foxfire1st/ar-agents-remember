@@ -326,7 +326,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
 
 
 
@@ -378,7 +380,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
 
 
 
@@ -428,7 +432,9 @@ Membership selects evidence without proving invocation.
 
 
 
-- The parsed catalog declares each module path once across the seven lanes, including `test_cli_curate.py`, the fifteen `test_curation_pipeline_*.py` modules, and the FV3-R03 verification suites (`test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py`) in `unit-regression`; the four settings-page modules join the same unique, canonically ordered lists. [938]
+
+- The parsed catalog declares each module path once across the seven lanes, including `test_cli_curate.py`, twenty-two `test_curation_pipeline_*.py` modules in `unit-regression` (plus `test_curation_pipeline_rails.py` in `architecture-fitness`), and the FV3-R03 verification suites (`test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py`) in `unit-regression`; the four settings-page modules join the same unique, canonically ordered lists. [938]
+
 
 
 
@@ -453,5 +459,3 @@ The catalog now declares four settings-page modules. `mcp/tests/test_settings_ca
 
 
 - The lane catalog declares the four settings-page modules: three in `unit-regression` and `test_settings_http_api.py` in `integration`; membership selects evidence and certifies no invocation. [948]
-
-

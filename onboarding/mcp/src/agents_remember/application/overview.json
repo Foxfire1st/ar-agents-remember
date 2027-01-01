@@ -2154,7 +2154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "blob": "1699f53923d0d8ef2343d04251ca83a193b788b3",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -4174,7 +4174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "437104618d03dce8b75b16b9e0b2d78124e0f4a6",
+            "blob": "1699f53923d0d8ef2343d04251ca83a193b788b3",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 110,
@@ -8046,12 +8046,12 @@
       ]
     },
     "551": {
-      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.",
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with fail-closed bundle completeness gating (`require_complete_bundle`) and isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.",
       "targets": [
         {
           "anchor": {
-            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
-            "content": "sha256:82f8b4dc1736f340b652ef2cb16b4c6a193b564849dd9f22ee168d9da6f14416",
+            "blob": "f2a69452d722b2d8443e5a177b90a49dd416b1a4",
+            "content": "sha256:07fba78c92032b0c92417878ea2573b0732283a11f8b82de184e5d2b8f51003c",
             "locator": {
               "kind": "file"
             },
@@ -8073,12 +8073,12 @@
       ]
     },
     "552": {
-      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch` and dependent-removal sanitization, last-write-wins dependent bounds, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
+      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, nested `onboarding/` keying, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch`, deferral-only hygiene, and dependent-removal sanitization, last-write-wins dependent bounds, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
       "targets": [
         {
           "anchor": {
-            "blob": "c66b5ee541eb01c223363134f511a24a0eea8882",
-            "content": "sha256:8d2feb5b017464d9f45613c3872738f80b877433814ba9dde2439209157e676f",
+            "blob": "9f02635538a4598d972efbc92470974019096ade",
+            "content": "sha256:9b8b6b3a1188af88185ea4da549618811525bf0e80141d0da5a151674d802cb9",
             "locator": {
               "kind": "file"
             },
@@ -8110,8 +8110,8 @@
         },
         {
           "anchor": {
-            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
-            "content": "sha256:911b9345c7fe5b0fd78efcd1cf5a688312ef6696c01028fab440c9efef990a69",
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+            "content": "sha256:4ecdf723578a6af68aff50142246711d73e11b8006b0376aa77bc9f3d48792eb",
             "locator": {
               "kind": "file"
             },
@@ -8121,8 +8121,8 @@
         },
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
-            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "content": "sha256:e7d5e67434db6777c119d2a8e98d75a6205a17c4a1ba28c713906313700666e4",
             "locator": {
               "kind": "file"
             },

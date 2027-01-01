@@ -103,4 +103,3 @@ returned summary alone.
 
 
 - The lifecycle catalog lists this module as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json. The consumer lines are duplicated across the catalog's repeated consumer blocks, so the citation names the whole file rather than one shifted line. [17]
-

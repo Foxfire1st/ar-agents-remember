@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans bundle_gate.py, stage2/candidate_briefs.py, stage3/rejudge_context.py, and stage3/rejudge.py and is proven by test_sidecar_confinement_whitespace_and_stage3_malformed_json_abort."
+  },
+  "applicability": "Every Stage 2 candidate-brief and Stage 3 rejudgment/context onboarding sidecar JSON read in application/curation_pipeline/.",
+  "conditions": [
+    "Relative source paths are validated without whitespace stripping ahead of inspecting onboarding/, rejecting traversal, absolute paths, backslashes, NUL bytes, and whitespace aliasing even when onboarding/ is absent.",
+    "Genuinely absent sidecars return None while symlinked onboarding/ roots, symlink escapes, decode errors, and malformed/non-object JSON abort SCHEMA_OR_REGISTRY_DRIFT."
+  ],
+  "exclusions": [
+    "AR's own citation_fix and knowledge_validator sidecar readers outside application/curation_pipeline/."
+  ],
+  "id": "INV-E2F20H",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py::test_sidecar_confinement_whitespace_and_stage3_malformed_json_abort"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §3.3",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 2 candidate briefs and Stage 3 rejudgment/context sidecar readers share one symlink-safe confined onboarding sidecar JSON loader that validates relative paths before inspecting onboarding/, rejects leading/trailing whitespace aliasing, skips genuinely absent sidecars, and aborts fail-closed on symlinked onboarding roots, symlink escapes, or malformed/non-object/bad-UTF-8 sidecar JSON.",
+  "supersedes": [],
+  "title": "Stages 2-3 share symlink-confined strict onboarding sidecar JSON loading",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

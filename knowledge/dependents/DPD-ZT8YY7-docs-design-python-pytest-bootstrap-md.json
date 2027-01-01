@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d61a9d7ece74cbcec53b895f7363ae9687b3f20d",
-    "commit": "9d84d3be2bd1e1bba9b20e334a2143cf409f9ce2",
+    "codeTree": "bf5d8ac6c05ba554d25cfc3b87850d9dcd7650f4",
+    "commit": "afd7444bf0490558c0dee39892ba7d00758d7a0b",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md remains accurate: registering test_paseo_role_messages_agreement.py in unit-regression changes no pytest policy, budget, or selection command.",
-    "task": "261112-BUG-L119",
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate after registering the three new BUG-R120 test modules in mcp/tests/test-evidence-lanes.toml.",
+    "task": "261112-BUG-L120",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 90,
+  "revision": 91,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
+      "blob": "1be038e76392392204bc8efb5be612aea168d275",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "6bc97150624ba12f6f01f11744ceb21256ac715f",
-        "content": "sha256:4e4f48d598378107acc657473e9b89d02f6da82e2512f3ebf9c720e3d4df40bd",
+        "blob": "1be038e76392392204bc8efb5be612aea168d275",
+        "content": "sha256:6c856b2966dbfbc42df801563f8826fae13666195c5f24f65cb6bb9130478341",
         "locator": {
           "end": 985,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T06:38:56+01:00",
+    "at": "2027-01-01T09:32:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L119",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010104-0003-4000-8000-261112000119",
+    "seat": "27010106-0003-4000-8000-261112000120",
     "task": "261112-BUG"
   }
 }

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
-        "content": "sha256:8f3e6f621a99d1ba7739a8a0edbdac5eb5cb7c0790bd09639508b484a24a6d1a",
+        "blob": "752f95b544b49d792cb0c753cf2c9e13cc96a5e0",
+        "content": "sha256:681b81176b8d1093e5dc6e0d10de72361980a386d7b3d976bea34157f4ba9ac6",
         "locator": {
           "kind": "symbol",
           "name": "test_stage1_cards_small_batch_and_onboarding_traces"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
+        "blob": "752f95b544b49d792cb0c753cf2c9e13cc96a5e0",
         "content": "sha256:38fee22ae1e1024888ecad2d6497ea2223ce884731f99e3204caece5381bbd96",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
-        "content": "sha256:c3cd2a8a10183fa48a7bc50a147cf3519628173b4d083eb4a78755d50288a03d",
+        "blob": "752f95b544b49d792cb0c753cf2c9e13cc96a5e0",
+        "content": "sha256:289cfecf5c081d3f2e8c979a3fa20edef5bc85c24d76cae81bb7ffce2fddb87c",
         "locator": {
           "kind": "symbol",
           "name": "test_large_card_heading_range_batching_without_card_slicing"
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "856476d984c30953a008cff1144781a89a24a8d2",
+        "blob": "752f95b544b49d792cb0c753cf2c9e13cc96a5e0",
         "content": "sha256:5ebc7b041b52538c50a40e54b4909852643b6ea8abc11d8983a3e8cbb3314f07",
         "locator": {
           "kind": "symbol",
@@ -77,8 +77,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "856476d984c30953a008cff1144781a89a24a8d2",
-            "content": "sha256:8f3e6f621a99d1ba7739a8a0edbdac5eb5cb7c0790bd09639508b484a24a6d1a",
+            "blob": "752f95b544b49d792cb0c753cf2c9e13cc96a5e0",
+            "content": "sha256:681b81176b8d1093e5dc6e0d10de72361980a386d7b3d976bea34157f4ba9ac6",
             "locator": {
               "kind": "symbol",
               "name": "test_stage1_cards_small_batch_and_onboarding_traces"

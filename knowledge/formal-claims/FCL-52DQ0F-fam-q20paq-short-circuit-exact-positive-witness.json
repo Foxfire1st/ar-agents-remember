@@ -14,13 +14,14 @@
   "covers": {
     "clauseSummary": "Proves that the unique 14-guard Stage1TargetObs tuple satisfies should_short_circuit_deleted_uncarded=True, witnessing non-vacuity of the guided curation core's zero-LLM Stage 1 deleted-uncarded short-circuit boundary.",
     "targetId": "FAM-Q20PAQ",
-    "targetRevision": 16,
+    "targetRevision": 17,
     "uncoveredClauses": [
       "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
       "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests).",
       "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
       "Surrounding Stage 0-3 orchestration, MemoryTransaction confinement, Publisher promotion, and observer/seat lifecycle guarantees in FAM-Q20PAQ outside the finite Stage 1 target/action and provenance-admission policy tables.",
-      "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof)."
+      "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof).",
+      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:d7539c79c4fe0f261a6e143a1ee253784e16453cfca4f42e55ce18961baad48f",
@@ -36,18 +37,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-formal-claim/v1",
   "title": "FAM-Q20PAQ exact 14-guard Stage 1 deleted-uncarded short-circuit positive witness",
   "writer": {
-    "at": "2027-01-01T05:23:59+01:00",
+    "at": "2027-01-01T09:38:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L118",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-0003-4000-8000-261112000118",
+    "seat": "27010106-0003-4000-8000-261112000120",
     "task": "261112-BUG"
   }
 }

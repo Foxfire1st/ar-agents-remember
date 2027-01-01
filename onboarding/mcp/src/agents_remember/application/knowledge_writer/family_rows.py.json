@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
         "content": "sha256:40c8d3fb0ef5acc49b56b0779f5ed3971c5e133d528e57795f51a87f49f5608b",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-        "content": "sha256:b4254946b8d55e3e48ce7dfb7055570df4bf6f83c0047b2258df6bd9d8b9467e",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+        "content": "sha256:e67b0bf4afbe1b7296cd020be3085f8f8b902e959599bc47a1cc11946227f84c",
         "locator": {
           "kind": "symbol",
           "name": "build_family_row"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
         "content": "sha256:41ac1feb08323c566441fd8e151ed65fe4adc68776c5a304560999acf5048223",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-        "content": "sha256:b4254946b8d55e3e48ce7dfb7055570df4bf6f83c0047b2258df6bd9d8b9467e",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+        "content": "sha256:ef641db075f95b96b4e315c4f1e29bb114f133c6e1a66898075010c2ffa052ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "_allows_empty_examined"
+        }
+      },
+      "id": "RLZ-C39767",
+      "invariant": "INV-63X5B2",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.4",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Admits empty examined when the produced family record has no members and the K_B family record was empty (verified via _base_family_is_empty), resolving transient empty->B->empty cycles while preserving non-empty refusals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+        "content": "sha256:e67b0bf4afbe1b7296cd020be3085f8f8b902e959599bc47a1cc11946227f84c",
         "locator": {
           "kind": "symbol",
           "name": "build_family_row"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
         "content": "sha256:ed856e2545af22ece48b11cb596480f379ac7757bf84cf8b7b3425718c39b935",
         "locator": {
           "kind": "symbol",
@@ -93,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-        "content": "sha256:b4254946b8d55e3e48ce7dfb7055570df4bf6f83c0047b2258df6bd9d8b9467e",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+        "content": "sha256:e67b0bf4afbe1b7296cd020be3085f8f8b902e959599bc47a1cc11946227f84c",
         "locator": {
           "kind": "symbol",
           "name": "build_family_row"
@@ -111,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-        "content": "sha256:885d694b0e7bf829f81c0dff8de4118697929234fe67c77ced006d590b61c19e",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+        "content": "sha256:ef641db075f95b96b4e315c4f1e29bb114f133c6e1a66898075010c2ffa052ae",
         "locator": {
           "kind": "symbol",
           "name": "_allows_empty_examined"
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+        "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
         "content": "sha256:ed856e2545af22ece48b11cb596480f379ac7757bf84cf8b7b3425718c39b935",
         "locator": {
           "kind": "symbol",
@@ -152,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
             "content": "sha256:57987c8f70ca68cb978a306a45baa8b9ed709a17bdec802a2f6530eaf025ef24",
             "locator": {
               "kind": "symbol",
@@ -163,7 +181,7 @@
         },
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
             "content": "sha256:41ac1feb08323c566441fd8e151ed65fe4adc68776c5a304560999acf5048223",
             "locator": {
               "kind": "symbol",
@@ -174,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
             "content": "sha256:40c8d3fb0ef5acc49b56b0779f5ed3971c5e133d528e57795f51a87f49f5608b",
             "locator": {
               "kind": "symbol",
@@ -186,12 +204,12 @@
       ]
     },
     "2": {
-      "note": "`build_family_row` and `_allows_empty_examined` run effect refusal first, emit structured `ProblemLocation(\"history\", request.position, ..., subject)` diagnostics on refusals, and admit empty or omitted `examined` only when both worklist `facts.members` and the produced family record have no members.",
+      "note": "`build_family_row`, `_base_family_is_empty`, and `_allows_empty_examined` run effect refusal first, emit structured `ProblemLocation(\"history\", request.position, ..., subject)` diagnostics on refusals, and admit empty or omitted `examined` only when a `reached_family` worklist item exists, the produced family record has no members, and either worklist `facts.members` is empty or the `K_B` family record has `members == []`.",
       "targets": [
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-            "content": "sha256:b4254946b8d55e3e48ce7dfb7055570df4bf6f83c0047b2258df6bd9d8b9467e",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+            "content": "sha256:e67b0bf4afbe1b7296cd020be3085f8f8b902e959599bc47a1cc11946227f84c",
             "locator": {
               "kind": "symbol",
               "name": "build_family_row"
@@ -201,8 +219,19 @@
         },
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-            "content": "sha256:885d694b0e7bf829f81c0dff8de4118697929234fe67c77ced006d590b61c19e",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+            "content": "sha256:ab81a8b8856889f9fe6e109aea6d99ccd6b5298b0c828f295140b4652708c56e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_base_family_is_empty"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+            "content": "sha256:ef641db075f95b96b4e315c4f1e29bb114f133c6e1a66898075010c2ffa052ae",
             "locator": {
               "kind": "symbol",
               "name": "_allows_empty_examined"
@@ -217,7 +246,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
             "content": "sha256:ed856e2545af22ece48b11cb596480f379ac7757bf84cf8b7b3425718c39b935",
             "locator": {
               "kind": "symbol",

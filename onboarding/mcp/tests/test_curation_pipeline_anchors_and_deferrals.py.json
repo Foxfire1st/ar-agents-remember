@@ -1,0 +1,126 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_anchors_and_deferrals.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+        "content": "sha256:0c7aa7d5ac468629d878fa08664119ff7e88f78edebcbfab0e2804964368610a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_due_task_blocking_deferrals_redefer_and_lift_end_to_end"
+        }
+      },
+      "facet": "Due-task blocking DFR-* on an unchanged fresh-link document redefer and lift end-to-end through real write_knowledge without injecting document/confirmed/stands_on_patch.",
+      "id": "PRF-8JZN1Q",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+        "content": "sha256:f13fb97a6f19c261ea08adfe38319a8d21d61633387386fa78a0c2517e346b6f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_blocking_deferral_target_id_confirmation_and_prompt_guards"
+        }
+      },
+      "facet": "Wrong deferral targetId, confirmation fields on redefer, and silent skip on blocking deferrals are rejected and prompt guidance matches.",
+      "id": "PRF-D7ZA4S",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+        "content": "sha256:6d01e03e90b80e8898619ec3e9c886cb825e989af4764902e1a558f24530ebc0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_prior_pass_added_retired_reanchored_anchors_match_gate_predicates"
+        }
+      },
+      "facet": "Prior-pass added, retired, and reanchored anchors project into bundle, Stage 2A, and Stage 3 ownership and required covers in 1:1 parity with knowledge_gate.predicates.required_covers.",
+      "id": "PRF-T8KRJ3",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+        "content": "sha256:a4761ba891f5cfd31856aa2158b76744a6d37430eb7dfdbe596b824987e5859b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_duplicate_stale_and_touched_invariant_rows_merge_required_covers"
+        }
+      },
+      "facet": "Simultaneous stale_invariant and touched_invariant rows for one INV-* merge all anchors, owned IDs, hunks, and required covers.",
+      "id": "PRF-ZV8X4F",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Anchor-projection and deferral tests prove 1:1 prior-pass `added`/`retired`/`reanchored` ownership and required-cover parity (including merged duplicate `stale_invariant` + `touched_invariant` rows) alongside end-to-end Stage 2B blocking `DFR-*` `redefer`/`lift` and target/confirmation-field guards.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+            "content": "sha256:6d01e03e90b80e8898619ec3e9c886cb825e989af4764902e1a558f24530ebc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_prior_pass_added_retired_reanchored_anchors_match_gate_predicates"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+            "content": "sha256:a4761ba891f5cfd31856aa2158b76744a6d37430eb7dfdbe596b824987e5859b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_duplicate_stale_and_touched_invariant_rows_merge_required_covers"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+            "content": "sha256:0c7aa7d5ac468629d878fa08664119ff7e88f78edebcbfab0e2804964368610a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_due_task_blocking_deferrals_redefer_and_lift_end_to_end"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c045cba89bd2870f22e7d3a2908521faaeab1efe",
+            "content": "sha256:f13fb97a6f19c261ea08adfe38319a8d21d61633387386fa78a0c2517e346b6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_blocking_deferral_target_id_confirmation_and_prompt_guards"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

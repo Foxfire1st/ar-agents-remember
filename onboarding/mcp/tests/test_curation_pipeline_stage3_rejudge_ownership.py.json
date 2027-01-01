@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "78be4e2f51dfd6c345cdc1d3fa1f80216d8863c2",
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
         "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "78be4e2f51dfd6c345cdc1d3fa1f80216d8863c2",
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
         "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "78be4e2f51dfd6c345cdc1d3fa1f80216d8863c2",
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
         "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
         "locator": {
           "kind": "symbol",
@@ -56,11 +56,11 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint` proves authoritative `SubjectCoverEvidence` resolution, retained draft target diff inclusion, cover filtering across rejudge and prewrite sync, actionable diagnostics, symlink-safe sidecar confinement, scratch-stored rejudgment reachability, and detached checkpoint restore round-trip.",
+      "note": "`test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint` proves authoritative `SubjectCoverEvidence` resolution, retained draft target diff inclusion, cover filtering across rejudge and prewrite sync, actionable diagnostics, fail-closed symlink/traversal sidecar confinement, scratch-stored rejudgment reachability, and detached checkpoint restore round-trip.",
       "targets": [
         {
           "anchor": {
-            "blob": "78be4e2f51dfd6c345cdc1d3fa1f80216d8863c2",
+            "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
             "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
             "locator": {
               "kind": "symbol",
@@ -71,8 +71,8 @@
         },
         {
           "anchor": {
-            "blob": "78be4e2f51dfd6c345cdc1d3fa1f80216d8863c2",
-            "content": "sha256:057c9bdb75fd8d7648035e5ba4d39d0c47aef9df1558a4ab69c9d5d0ab8561f5",
+            "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+            "content": "sha256:28034fc840ceee84ea2920195a9398ea31cbf2eddbc430e4192f7291c15a3fe8",
             "locator": {
               "kind": "symbol",
               "name": "_assert_c04_and_c06_guards"

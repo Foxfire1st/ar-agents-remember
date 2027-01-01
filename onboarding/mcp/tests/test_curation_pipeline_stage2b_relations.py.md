@@ -18,4 +18,4 @@ Tests `application/curation_pipeline/{draft,prompts}.py`, `stage2/{candidate_bri
 
 ## Evidence
 
-- Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, refusal of `retire` on non-deleted documents, and uncoerced dependent confirmation effects. [1]
+- Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, deferral-only `redefer` hygiene, refusal of `retire` on non-deleted documents, and uncoerced dependent confirmation effects. [1]

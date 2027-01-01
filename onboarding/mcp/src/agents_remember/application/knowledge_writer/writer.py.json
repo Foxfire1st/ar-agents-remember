@@ -934,12 +934,12 @@
         },
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
             "content": "sha256:41ac1feb08323c566441fd8e151ed65fe4adc68776c5a304560999acf5048223",
             "locator": {
-              "end": 46,
+              "end": 48,
               "kind": "line_range",
-              "start": 30
+              "start": 32
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/family_rows.py"
           },

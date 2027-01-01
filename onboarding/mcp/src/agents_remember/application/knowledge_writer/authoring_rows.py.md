@@ -31,6 +31,7 @@ A record row's subject kinds are one list, `RECORD_ROW_KINDS`: decisions, incide
 - One constructor delegates family-row population to `family_rows.build_family_row` and validates the resulting `FamilyRow`. [2]
 
 
+
 ### History cover destinations and planned-reference ownership
 
 Invariant-row covers may name a destination source path on `moved`, `extended`, `changed` and `deleted` dispositions. `_invariant_row` passes this permission explicitly to `_covers`; the helper still refuses a path without that permission. Its refusal text still says "only on a moved row", which is narrower than the implemented disposition set and must not be read as the operative allowlist. A requested destination relocates the existing entry into that file's sidecar, keeps its identity and authored fields, and re-anchors it against C; `before` remains the base entry anchor. The destination is not merely a replacement string in the history row.

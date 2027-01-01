@@ -50,7 +50,9 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 
 
 
+
 - The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
 
 
 - The editable role vocabulary and the effective per-level role map the registry case compares against. [3]

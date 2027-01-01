@@ -1,0 +1,349 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:f7a1944bf782ef81011e006dd8f4f6fefe054f6fa96905d9949b0b78f59e8b0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "sidecar_entry_card_rel"
+        }
+      },
+      "id": "RLZ-11X4ZD",
+      "invariant": "INV-TC2R90",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Derives card paths from memory-root-relative bySidecar.sidecar first and probes nested document paths strictly with symlink-safe inspect_confined_lstat.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:a6af0234b5cfaa39b59e6ada3b6f92aa0f95e7c7238059954d86d4acdeca8118",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_invariant_hunk_diffs"
+        }
+      },
+      "id": "RLZ-5DGYCJ",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Validates every clamped invariant hunk against non-blank stage0.file_diffs and verifies hunk presence without letting an earlier unclamped hunk mask a later clamped hunk.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:ad6a410fabb2c21da428fa402028574a5d7ceee75370b7e6dec2d0a6353b5ad3",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_confined_recreated_diff"
+        }
+      },
+      "id": "RLZ-6TH48D",
+      "invariant": "INV-CXTDCX",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Walks parent directories and leaf with os.lstat, emitting non-following symlink metadata for symlinks and building exact unified diffs only from confined regular files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:f99fec8a12032beb35b62a2c89e2ebf44a98973d5722c3875b700f6b12fae92f",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_stage2_hunk_diff"
+        }
+      },
+      "id": "RLZ-7H59G3",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Detects genuine clamped diffText without false-matching source literals, requires non-blank stage0.file_diffs, extracts the matching unified hunk block via extract_hunk_block_from_diff for hunk-scoped quote grounding, and aborts fail-closed when full hunk evidence is absent.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:ae4c3d0de29c7346f0bb9453e534b5dd798549c508c79f45b8a0868572650c7f",
+        "locator": {
+          "kind": "symbol",
+          "name": "required_cover_ids_from_anchors"
+        }
+      },
+      "id": "RLZ-EXHH4Y",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Computes Stage 2/3 required cover IDs including added, retired, and reanchored anchors in exact parity with knowledge_gate.predicates.required_covers.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:0a332a9a88a052de23059d2938beeccfa8e7cda9f52df346fa7980f29daf491b",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_complete_bundle"
+        }
+      },
+      "id": "RLZ-QKEJ48",
+      "invariant": "INV-FJEF7N",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Central zero-regex gate that validates bundle completeness, non-blank incomplete entries, and present non-degraded obligations before aborting with structured diagnostics.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:b77f92105e6c3b8226478b536ad035bed4bc22008309ed82ada3aae5d9df6db8",
+        "locator": {
+          "kind": "symbol",
+          "name": "pass2_bad_card_rel"
+        }
+      },
+      "id": "RLZ-TWDPVA",
+      "invariant": "INV-TC2R90",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Resolves Pass-2 citation_fix refusal/stale entries preserving exact nested onboarding/onboarding/... identity including newly planned cards not yet on disk.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:0cfdf31992cd40fd53fa06f28afc74406ae6560ea6691a605c7d08c4a925a0ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_confined_onboarding_sidecar_json"
+        }
+      },
+      "id": "RLZ-YRF0FN",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.3",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Validates path confinement without whitespace stripping ahead of onboarding-root lstat, returns None only when absent, and aborts SCHEMA_OR_REGISTRY_DRIFT on symlinks, escapes, decode errors, or non-object JSON.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+        "content": "sha256:768a94ad3e217732efecb0049ca6ce4e6d9090d106c130d67541dd2c9484fd21",
+        "locator": {
+          "kind": "symbol",
+          "name": "inspect_confined_lstat"
+        }
+      },
+      "id": "RLZ-YZPPB0",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Walks path components under root with os.lstat without following symlinks so symlinks, non-regular entries, escapes, and OSErrors fail closed.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`require_complete_bundle` fails closed with `SCHEMA_OR_REGISTRY_DRIFT` and structured diagnostics when `state != \"complete\"`, `incomplete` is non-empty, or `obligations` are missing, non-mapping, degraded, or incomplete.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:0a332a9a88a052de23059d2938beeccfa8e7cda9f52df346fa7980f29daf491b",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_complete_bundle"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`is_diff_clamped`, `extract_hunk_block_from_diff`, `compact_clamped_hunks`, `resolve_invariant_hunk_diffs`, and `resolve_stage2_hunk_diff` detect genuine clamped diffs, extract matching unified `@@` hunk blocks without regexes, require non-blank `stage0.file_diffs`, and abort fail-closed when full hunk evidence is absent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:4e66ed9b609d6f7e99f007d4b51d9686e6d0fb06d5eb8d4196f05edd09d3dc6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_diff_clamped"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:420c105c75da228415b62ee6d9739968ae759b64a4bb051f34f9bfa86428d6a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_hunk_block_from_diff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:a6af0234b5cfaa39b59e6ada3b6f92aa0f95e7c7238059954d86d4acdeca8118",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_invariant_hunk_diffs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:f99fec8a12032beb35b62a2c89e2ebf44a98973d5722c3875b700f6b12fae92f",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_stage2_hunk_diff"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`knowledge_change_anchor_ids`, `required_cover_ids_from_anchors`, and `knowledge_change_anchor_paths` project prior-pass `added`, `retired`, and `reanchored` entries into Stage 2/3 ownership, paths, and required covers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:091cedad67089aae150ca78ec113bec73e90c00c69e5d42cb4f4f680e2205c7e",
+            "locator": {
+              "kind": "symbol",
+              "name": "knowledge_change_anchor_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:ae4c3d0de29c7346f0bb9453e534b5dd798549c508c79f45b8a0868572650c7f",
+            "locator": {
+              "kind": "symbol",
+              "name": "required_cover_ids_from_anchors"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:53df8192c30db4879dc29eb47f13dc79821e78241ba6a71e0e882f3ea4b21f87",
+            "locator": {
+              "kind": "symbol",
+              "name": "knowledge_change_anchor_paths"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`as_onboarding_rel`, `onboarding_doc_to_card_rel`, `sidecar_entry_card_rel`, and `pass2_bad_card_rel` preserve exact nested `onboarding/onboarding/...` card/sidecar identity with symlink-safe `inspect_confined_lstat` and fallback-aware Pass-2 resolution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:7be4dc1befee9efa073fb930bf96defd72edb617e4269f36b020e6342e51afdc",
+            "locator": {
+              "kind": "symbol",
+              "name": "as_onboarding_rel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:f7a1944bf782ef81011e006dd8f4f6fefe054f6fa96905d9949b0b78f59e8b0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_entry_card_rel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:b77f92105e6c3b8226478b536ad035bed4bc22008309ed82ada3aae5d9df6db8",
+            "locator": {
+              "kind": "symbol",
+              "name": "pass2_bad_card_rel"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`inspect_confined_lstat`, `read_confined_untracked_diff`, `read_confined_recreated_diff`, `confined_sidecar_under_root`, `resolve_confined_onboarding_sidecar`, and `load_confined_onboarding_sidecar_json` confine Stage 0 diff reads and Stage 2/3 onboarding sidecar JSON reads without following symlinks and fail closed on escapes, whitespace aliasing, or malformed JSON.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:768a94ad3e217732efecb0049ca6ce4e6d9090d106c130d67541dd2c9484fd21",
+            "locator": {
+              "kind": "symbol",
+              "name": "inspect_confined_lstat"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:ad6a410fabb2c21da428fa402028574a5d7ceee75370b7e6dec2d0a6353b5ad3",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_confined_recreated_diff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
+            "content": "sha256:0cfdf31992cd40fd53fa06f28afc74406ae6560ea6691a605c7d08c4a925a0ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_confined_onboarding_sidecar_json"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

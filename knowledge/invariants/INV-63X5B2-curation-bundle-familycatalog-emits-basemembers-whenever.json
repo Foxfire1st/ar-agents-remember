@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans builder.py, stage2/family_history.py, stage2/relations.py, stage3/publish.py, and knowledge_writer/family_rows.py and is proven end-to-end against real write_knowledge and evaluate_leaf_gate."
+  },
+  "applicability": "Every curation_bundle familyCatalog projection, Stage 2B/3 family examined[] check on replacement fields.members, and knowledge_writer empty-examined family row validation.",
+  "conditions": [
+    "builder.py::_family_catalog emits baseMembers whenever set(base_members) != set(record.members) and omits it when unchanged.",
+    "Stage 2B/3 enforce exact base U proposed examined[] (rejecting stale transient dirty members via extra_family_examined) when replacement fields.members is supplied, and family_rows.py::_allows_empty_examined admits empty examined on transient empty->B->empty cycles when K_B family had members == []."
+  ],
+  "exclusions": [
+    "Non-empty reached families and direct write_knowledge calls lacking a resolved worklist, which continue to refuse empty examined."
+  ],
+  "id": "INV-63X5B2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py::test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §3.4",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Curation bundle familyCatalog emits baseMembers whenever set(base_members) != set(record.members) and omits it when unchanged; Stage 2B and Stage 3 enforce exact base union proposed examined members on replacement fields.members, and knowledge_writer admits empty examined on transient empty->B->empty replacement cycles matching the recomputed leaf gate.",
+  "supersedes": [],
+  "title": "Family baseMembers, replacement examined[], and empty-cycle writes align",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

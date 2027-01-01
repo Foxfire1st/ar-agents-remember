@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
         "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
         "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+        "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "expected_family_examined_members"
+        }
+      },
+      "id": "RLZ-JX6RQK",
+      "invariant": "INV-63X5B2",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.4",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Computes required examined members as base union proposed from authoritative familyCatalog baseMembers/members when replacement fields.members is supplied.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
         "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
         "locator": {
           "kind": "symbol",
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:33d2baf6e4495f4bb6a873cf0752fe6672d3cc81770b002debedc1cbfdc06d30",
             "locator": {
               "kind": "symbol",
@@ -73,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
             "locator": {
               "kind": "symbol",
@@ -84,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
             "locator": {
               "kind": "symbol",
@@ -95,7 +113,7 @@
         },
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:68d2eebb810292b3a7e1beca8f1cec0eed2266f05b6ade70410a05e592af7d17",
             "locator": {
               "kind": "symbol",
@@ -111,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:2dd61f30f6c6a22d93b75d68eb6f7efe447365ecd966de2fd4d11cdfb3221f07",
             "locator": {
               "kind": "symbol",
@@ -122,11 +140,60 @@
         },
         {
           "anchor": {
-            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
             "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
             "locator": {
               "kind": "symbol",
               "name": "check_changed_family_record"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`base_family_member_ids`, `proposed_family_member_replacement`, `expected_family_examined_members`, and `merge_family_entry` read authoritative `familyCatalog` base membership and compute exact `base U proposed` required `examined[]` members when `records[]` supplies replacement `fields.members`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "content": "sha256:522249a16dda235e08ee08d4cc1482279459c84e22fdd9b7a0f8993fe59eeaef",
+            "locator": {
+              "kind": "symbol",
+              "name": "base_family_member_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "content": "sha256:4504daec57055ea655ac379798357568514dc85ae21dee1e8c0219eb3d985338",
+            "locator": {
+              "kind": "symbol",
+              "name": "proposed_family_member_replacement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "expected_family_examined_members"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "content": "sha256:0dec510a4061b3a8957eb7e4e3a60e8104d61d376e2dd52ba0a310c4fe7114f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_family_entry"
             }
           },
           "kind": "code"

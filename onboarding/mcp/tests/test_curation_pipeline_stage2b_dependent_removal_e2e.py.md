@@ -19,4 +19,5 @@ Tests `application/curation_pipeline/{post_mqc_checkpoint,stage2/dependent_remov
 ## Evidence
 
 - Council `C-01`–`C-06` and `P2-1`–`P2-3` regressions proving Stage 3 last-write-wins bounds, cross-channel `remove` blocking, outgoing-draft guards, worklist-vs-Stage-2B agreement, candidate-document binding, checkpoint `memoryBaseCommit` restoration, Stage 2B reply validation, and fail-closed Git handling. [1]
+
 - Real linked-worktree `InProcessARBridge` E2E proving Stage 2B deletion retirement through `write_handoff`, `memory_quality_check` (`knowledgeGateSummary.state='pass'`), and `knowledge_integrity_check`, plus pre-mutation symlink and spoofed-`remove` refusals. [2]

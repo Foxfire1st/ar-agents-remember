@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
-        "content": "sha256:7378a073962ec1bbc813dfe2b5de4c0878dac5011b22492b9beacf9713dc547a",
+        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_stage0"
+        }
+      },
+      "id": "RLZ-84K889",
+      "invariant": "INV-FJEF7N",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Enforces require_complete_bundle on initial, post-overview-relocation, and post-assumption-materialization bundle builds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "content": "sha256:fa13c14f5d532dfe6eb0119e8d57cc98f399b518f267498dc86f10983b84e0b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "scan_test_files"
+        }
+      },
+      "id": "RLZ-BSCHMQ",
+      "invariant": "INV-CXTDCX",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Guards test-file reads with inspect_confined_lstat == REGULAR_FILE so symlinked test paths are never followed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
         "locator": {
           "kind": "symbol",
           "name": "run_stage0"
@@ -18,15 +54,33 @@
       },
       "rationale": "Invokes bridge.materialize_assumptions during Stage 0 so arrived assumptions materialize across both multi-item and zero-invariant-worklist leaves.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "content": "sha256:06821eeb8a425d566852366275179bc3ea09fe6c03888cf51568507f639bef05",
+        "locator": {
+          "kind": "symbol",
+          "name": "capture_file_diffs"
+        }
+      },
+      "id": "RLZ-QZQH9Q",
+      "invariant": "INV-CXTDCX",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Invokes git diff --name-only -z, git ls-files -z, and git --literal-pathspecs diff, routing untracked and staged-deleted/recreated files through read_confined_recreated_diff.",
+      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`Stage0State`, `run_stage0`, `verify_registry_kinds`, and `validate_bundle_worklist_kinds` perform zero-LLM Stage 0 prep, Pass-1 `citation_fix`, route-index refresh, overview `R80.7` relocation, deterministic `ASM-*` materialization, and fail-closed bundle worklist kind parity checks (with `verify_registry_kinds` kept for CI tests).",
+      "note": "`Stage0State`, `run_stage0`, `verify_registry_kinds`, and `validate_bundle_worklist_kinds` perform zero-LLM Stage 0 prep, Pass-1 `citation_fix`, route-index refresh, fail-closed `bundle_gate.require_complete_bundle` checks on every bundle build, nested-prefix-safe overview `R80.7` relocation, deterministic `ASM-*` materialization, and fail-closed bundle worklist kind parity checks.",
       "targets": [
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
             "content": "sha256:19f2b27d3fe9d9f1939553968d1b77e39ce81a5493ee792aef00a79f51be58a6",
             "locator": {
               "kind": "symbol",
@@ -37,8 +91,8 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
-            "content": "sha256:7378a073962ec1bbc813dfe2b5de4c0878dac5011b22492b9beacf9713dc547a",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
             "locator": {
               "kind": "symbol",
               "name": "run_stage0"
@@ -49,11 +103,11 @@
       ]
     },
     "2": {
-      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, fail-closed tracked and synthesized untracked diff capture, and static Python AST (`Test*`/`*Test`/`*Tests`/`*TestCase` + `TestCase` subclasses) / TS-JS test discovery.",
+      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, NUL-delimited `--literal-pathspecs` and confined `lstat` diff capture (including staged-deleted/recreated files without following symlinks), and symlink-safe static Python AST / TS-JS test discovery.",
       "targets": [
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
             "content": "sha256:e27fe33b4885a7defc9416c5807c3caa6ef72642fbcc2ca5ec2ee88d1b4394ef",
             "locator": {
               "kind": "symbol",
@@ -64,7 +118,7 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
             "content": "sha256:a69e9c18efd07b5b40afb9a3105f0ba16373166abceeaa87413f760a5c06b51c",
             "locator": {
               "kind": "symbol",
@@ -75,8 +129,8 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
-            "content": "sha256:e69c64f79685379e3d99b875559f45920783c96b9d7b19bb4100a25b334bf43c",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "content": "sha256:06821eeb8a425d566852366275179bc3ea09fe6c03888cf51568507f639bef05",
             "locator": {
               "kind": "symbol",
               "name": "capture_file_diffs"
@@ -86,8 +140,8 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
-            "content": "sha256:753ab29ff7c9f553c5b4f6ccbe9fb6fdc8c5a1e38efec7c0e2269b27832038ab",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "content": "sha256:fa13c14f5d532dfe6eb0119e8d57cc98f399b518f267498dc86f10983b84e0b4",
             "locator": {
               "kind": "symbol",
               "name": "scan_test_files"
@@ -97,7 +151,7 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
             "content": "sha256:36eff0d0e2cd2042573d8f1a5bce549d5d40f8ddbbc9013365c4ea4cd4d527fb",
             "locator": {
               "kind": "symbol",
@@ -108,7 +162,7 @@
         },
         {
           "anchor": {
-            "blob": "7066a189d958d2be9ef2133d261a1c5775ce046f",
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
             "content": "sha256:176392cbaa4193b6625baf3467ffce1e878798c8e6ebd6908ec7e9cdff8311bd",
             "locator": {
               "kind": "symbol",

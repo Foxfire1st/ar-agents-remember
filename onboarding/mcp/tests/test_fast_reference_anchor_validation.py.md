@@ -34,4 +34,3 @@ Registered in the `unit-regression` lane of `mcp/tests/test-evidence-lanes.toml`
 
 
 - Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog. [6]
-

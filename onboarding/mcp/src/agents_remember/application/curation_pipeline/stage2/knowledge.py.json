@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
         "content": "sha256:81db1da2e25b826b62fdac897394bd6e089063a086c099543e8a1e950976ce6a",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
         "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
-        "content": "sha256:c359aed72dccba4a08459c3af9da2dc47f454f2a1774427dd3bf0704c058945d",
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
         "locator": {
           "kind": "symbol",
           "name": "_collect_invariant_rows"
@@ -57,7 +57,43 @@
     },
     {
       "anchor": {
-        "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "content": "sha256:43625fb6cc25b02f8582a734c407b3188d4a860562cbd1e5c8201a9740607f47",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_unexplained_items"
+        }
+      },
+      "id": "RLZ-RDYJN6",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Routes unexplained-hunk diff resolution through resolve_stage2_hunk_diff and removes clamped diffText from prompt facts so triage and quote verification stay hunk-scoped on full diff evidence.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_invariant_rows"
+        }
+      },
+      "id": "RLZ-YBSVKT",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Consumes merged per-invariant rows so Stage 2A owned_entry_ids_by_inv, required_cover_ids_by_inv, and linked_paths_by_inv match knowledge_gate predicates 1:1.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
         "content": "sha256:e43d196d364b292dbf8007fb8060c8336c56949602f1c1b49de78f817a275cba",
         "locator": {
           "kind": "symbol",
@@ -75,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
         "content": "sha256:65565683e309666b86a53a42aa1524d7ce03b221c90a231a6a41148380e644b0",
         "locator": {
           "kind": "symbol",
@@ -94,12 +130,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage (persisting `owned_entry_ids_by_inv` and `required_cover_ids_by_inv` on `Stage2Result`, forbidding `remove` keys on records, enforcing exact `max_items_per_batch`, `record_brief_telemetry`, and `check_non_changed_invariant_edits`/`check_required_covers`) and hand off to `run_stage2b`.\n\nAnchor: `Stage2Result`; `Stage2Inputs`; `prepare_invariant_payload`; `validate_invariant_reply`; `_run_invariants`; `_run_same_file`; `run_stage2`",
+      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` merge duplicate `stale_invariant` + `touched_invariant` rows (`merge_invariant_source_rows`), resolve clamped invariant diffs via `bundle_gate.resolve_invariant_hunk_diffs`, run typed quote-grounded Stage 2A triage (persisting `owned_entry_ids_by_inv` and `required_cover_ids_by_inv` on `Stage2Result`), and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
-            "content": "sha256:09f374f14d3473859e892d7ce6195ca21fc5024b581a46d4a2da2847437825b6",
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:eb12e64e1213bbedd0529bf8507fec607a0d76fb922693b397d0ef8f063aadeb",
             "locator": {
               "kind": "file"
             }
@@ -109,12 +145,12 @@
       ]
     },
     "2": {
-      "note": "`_validate_unexplained`, `_attach_entries_grounded`, and `_run_unexplained` (using `candidate_briefs.load_same_file_live_invariants`) validate unexplained replies (forbidding `remove` keys on records), verify per-target path and quote grounding on `attach` (using `_raw_diff`), downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.\n\nAnchor: `_validate_unexplained`; `_attach_entries_grounded`; `_run_unexplained`",
+      "note": "`_validate_unexplained`, `_attach_entries_grounded`, and `_run_unexplained` (using `candidate_briefs.load_same_file_live_invariants` and `bundle_gate.resolve_stage2_hunk_diff`) strip clamped `diffText` from prompt facts, verify per-target path and hunk-scoped full-diff quote grounding on `attach`, downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
       "targets": [
         {
           "anchor": {
-            "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
-            "content": "sha256:09f374f14d3473859e892d7ce6195ca21fc5024b581a46d4a2da2847437825b6",
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:eb12e64e1213bbedd0529bf8507fec607a0d76fb922693b397d0ef8f063aadeb",
             "locator": {
               "kind": "file"
             }

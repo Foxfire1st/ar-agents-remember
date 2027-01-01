@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c346ef948f4fd7f695040acc84d4012100934638",
-        "content": "sha256:b9271eaefffdf4e8e4eaf9912eee7d9fdfef1cab8a5a2b4e2ef993118755623c",
+        "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+        "content": "sha256:493242d1409b745d92d1cb0efb4739e64f63e1f7f5e20b553744b308eff5ce82",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_invariant_source_rows"
+        }
+      },
+      "id": "RLZ-F1PN33",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Merges all open linkedItems and worklist rows per INV-* (including simultaneous stale_invariant and touched_invariant rows), unioning anchors, owned_entry_ids, per-row required_cover_ids, hunks, and knowledgeChanges paths.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+        "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_same_file_live_invariants"
+        }
+      },
+      "id": "RLZ-NGH0DC",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.3",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Reads onboarding sidecars through load_confined_onboarding_sidecar_json before indexing realizations into per-file briefs and owned_entry_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+        "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
         "locator": {
           "kind": "symbol",
           "name": "load_same_file_live_invariants"
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+        "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
         "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
         "locator": {
           "kind": "symbol",
@@ -44,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:9daf85e9059383277a8fa3021fa47076dd5627fec4f93f07ce13ccd00eb37233",
             "locator": {
               "kind": "symbol",
@@ -55,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:ad64ebcd23dacc4252ae69852cef3283ab1c4d553d7a0486b96ebde2bc930b71",
             "locator": {
               "kind": "symbol",
@@ -71,7 +107,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:3b6110c6268bcad0f20f8632b1fe493d4a839bda47c55dfb6b107a9c73716f27",
             "locator": {
               "kind": "symbol",
@@ -82,7 +118,7 @@
         },
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:cb4b4a8261cc8932f37e128984d6de49262375c16ff26016a37f4b63d155c481",
             "locator": {
               "kind": "symbol",
@@ -93,7 +129,7 @@
         },
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
             "locator": {
               "kind": "symbol",
@@ -109,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:bbf4e3895adbbe7ab54cf2af32998bc2de0c9cc5d45e64a11724455706cf2103",
             "locator": {
               "kind": "symbol",
@@ -125,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:530084ab2d5be70f9dd267186dd6b01542af47032a3d748870d2e4ddea915259",
             "locator": {
               "kind": "symbol",
@@ -136,7 +172,7 @@
         },
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:c9ac317a29f07fcee4a30fb415462381017ec1160a6ea23ed1c4e57a4e393431",
             "locator": {
               "kind": "symbol",
@@ -147,11 +183,60 @@
         },
         {
           "anchor": {
-            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
             "content": "sha256:df5afe926e841aef55687a2c82da0c16ec01630c24c5ee1c050d16c43b4f0670",
             "locator": {
               "kind": "symbol",
               "name": "brief_chars_for_prompt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`load_same_file_live_invariants` reads onboarding sidecars through `bundle_gate.load_confined_onboarding_sidecar_json`, while `strip_stage2_internal`, `build_same_file_items`, and `merge_invariant_source_rows` build same-file items and merge duplicate `stale_invariant` + `touched_invariant` rows per `INV-*` in 1:1 parity with `knowledge_gate.predicates.required_covers`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+            "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_same_file_live_invariants"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+            "content": "sha256:1e7f984833968a6348681cefddb0031d32f5f06e99696537ce0bc28ebb7487c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "strip_stage2_internal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+            "content": "sha256:a8595a2ca0c3fcb8d0d5915141ac00f2454cb356970898cce57a5fce4639e77a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_same_file_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+            "content": "sha256:493242d1409b745d92d1cb0efb4739e64f63e1f7f5e20b553744b308eff5ce82",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_invariant_source_rows"
             }
           },
           "kind": "code"

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "content": "sha256:98c260cf0cfa0cd3095eb47c8d91011eb0cade6f4aba68b23346dc5cff0c0b9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_blocking_deferral_reply"
+        }
+      },
+      "id": "RLZ-3ZAQC9",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Rejects confirmation fields on action='redefer', refuses skip_deferred_unedited and unedited live confirm on blocking due deferrals, and verifies fields.redefer/fields.lift target every ID in blocking_deferral_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
         "content": "sha256:466f5feaa381925ae87da0dab51aec6e50620c86682d256c1dc345e1613acc90",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
         "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
         "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "content": "sha256:274b35b957bd1c7fc29953ef8dee2de3dce0e47c65d708e33efae661b274ea0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_obligation_deferrals"
+        }
+      },
+      "id": "RLZ-K9NGPW",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Joins obligations.deferrals.blocking entries by DPD-* recordId into Stage 2B dependent candidates while keeping obligations.deferrals.warnings non-blocking.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
         "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
         "locator": {
           "kind": "symbol",
@@ -76,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`DocumentState`, `DependentAction`, `RequiredDisposition`, `DependentActionObs`, `DependentActionDecision`, and `decide_dependent_action` implement the total 80-state pure Stage 2B dependent removal decision table formally modeled 1:1 in `stage2_dependent_removal_policy/PROOF.bend`.\n\nAnchor: `DocumentState`; `DependentAction`; `RequiredDisposition`; `DependentActionObs`; `DependentActionDecision`; `decide_dependent_action`",
+      "note": "`DocumentState`, `DependentAction`, `RequiredDisposition`, `DependentActionObs`, `DependentActionDecision`, and `decide_dependent_action` implement the total 80-state pure Stage 2B dependent removal decision table formally modeled 1:1 in `stage2_dependent_removal_policy/PROOF.bend`.",
       "targets": [
         {
           "anchor": {
-            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
-            "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+            "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+            "content": "sha256:b20ee159229a4121eff33aca22e1f97892e339277522b76663c62672934fc5bc",
             "locator": {
               "kind": "file"
             }
@@ -91,12 +127,12 @@
       ]
     },
     "2": {
-      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `has_spoofed_remove`, `check_forbidden_record_removes`, and `validate_outgoing_draft_dependent_removals` enforce canonical `remove: true, fields: {}` shape, `handoff:` alias normalization, cross-channel `remove` blocking, and outgoing-draft dependent removal bounds.\n\nAnchor: `canonical_dependent_removal`; `is_canonical_dependent_removal`; `normalize_dependent_subject`; `has_spoofed_remove`; `check_forbidden_record_removes`; `validate_outgoing_draft_dependent_removals`",
+      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `has_spoofed_remove`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `deferral_record_allows_lift`, and `validate_blocking_deferral_reply` enforce canonical `remove: true, fields: {}` shape, cross-channel `remove` blocking, outgoing-draft bounds, and blocking due-deferral join and `redefer`/`lift` target/confirmation-field guards.",
       "targets": [
         {
           "anchor": {
-            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
-            "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+            "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+            "content": "sha256:b20ee159229a4121eff33aca22e1f97892e339277522b76663c62672934fc5bc",
             "locator": {
               "kind": "file"
             }

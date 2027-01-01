@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage0/prep.py and bundle_gate.py and is proven by test_stage0_symlink_confinement_git_z_glob_and_recreated_overlap."
+  },
+  "applicability": "Every Stage 0 capture_file_diffs and scan_test_files invocation in application/curation_pipeline/stage0/prep.py and bundle_gate.py.",
+  "conditions": [
+    "Git path listing uses -z NUL delimiters and diff uses --literal-pathspecs so quoted or glob-metacharacter paths cannot misparse or expand.",
+    "Untracked paths, staged-deleted/recreated paths, and test-file scans walk path components via os.lstat without following symlinks, emitting symlink metadata rather than target content."
+  ],
+  "exclusions": [
+    "Tracked unmodified regular files outside the base-to-candidate diff set."
+  ],
+  "id": "INV-CXTDCX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py::test_stage0_symlink_confinement_git_z_glob_and_recreated_overlap"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §3.1",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 0 parses Git changed and untracked paths using NUL-delimited -z output and --literal-pathspecs, confines untracked and staged-deleted/recreated diff reads and test file scans via component-wise lstat, and captures exact base-vs-live diffs for staged deletions recreated on disk without following symlinks.",
+  "supersedes": [],
+  "title": "Stage 0 uses Git -z literal pathspecs and lstat-confined diff/test reads",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

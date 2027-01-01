@@ -27,5 +27,3 @@ Changing `orchestration.roles.worker.model` from `gpt-5` to `gpt-5-mini` changes
 
 
 - The `unit-regression` lane selects this module. [9]
-
-

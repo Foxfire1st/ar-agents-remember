@@ -17,7 +17,8 @@
     "uncoveredClauses": [
       "Extractor projection faithfulness (ASM a1), explicit no-base KIC residual (ASM a2), and R22.7 frozen-history / atomic publication / immutable pre-write state.files enforcement outside the finite policy model (ASM a3).",
       "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof).",
-      "Stage 2B/worklist/gate deleted-document DPD-* discovery, changed_document_open refusal while stored, and Stage 2B action='retire' policy added alongside INV-78GNBA r4 in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this absent-subject validator/writer policy proof)."
+      "Stage 2B/worklist/gate deleted-document DPD-* discovery, changed_document_open refusal while stored, and Stage 2B action='retire' policy added alongside INV-78GNBA r4 in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this absent-subject validator/writer policy proof).",
+      "Stage 2B test fixture ID update (DPD-LIVE99 -> DPD-AA9999) in test_curation_pipeline_stage2b_dependent_removal_e2e.py and BUG-R120@v1 curation-pipeline/writer integrity guards verified by pytest outside this dependent-removal policy proof."
     ]
   },
   "declarationDigest": "sha256:26d4f82dc6cd3a5f713653352e98764183ad88e848872fe67ec0dd572050aac3",
@@ -33,18 +34,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 4: multi-write idempotence and 3-boundary agreement",
   "writer": {
-    "at": "2027-01-01T04:43:24+01:00",
+    "at": "2027-01-01T09:38:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L118",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-0003-4000-8000-261112000118",
+    "seat": "27010106-0003-4000-8000-261112000120",
     "task": "261112-BUG"
   }
 }

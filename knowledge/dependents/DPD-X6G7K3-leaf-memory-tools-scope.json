@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d61a9d7ece74cbcec53b895f7363ae9687b3f20d",
-    "commit": "9d84d3be2bd1e1bba9b20e334a2143cf409f9ce2",
+    "codeTree": "bf5d8ac6c05ba554d25cfc3b87850d9dcd7650f4",
+    "commit": "afd7444bf0490558c0dee39892ba7d00758d7a0b",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md accurately documents role_message recipient addressing by agent_id, role+refs, or matching both (including Manager task_document_ref tolerance and fail-closed mismatch and self-send refusals) beside the updated 406-character role_message docstring.",
-    "task": "261112-BUG-L119",
+    "statement": "Confirmed updated docs/reference/mcp-tools.md curation_bundle prose documenting exact baseMembers emission and prior-pass added/retired/reanchored anchors matches builder.py and render_md.py.",
+    "task": "261112-BUG-L120",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 63,
+  "revision": 64,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -560,12 +560,12 @@
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
     {
-      "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
+      "blob": "f10c18b3f656358d7cd58beea2470a94b21151c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
+      "blob": "d3f98676dafe7be4e83f569f051d9af12c9c4941",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
@@ -623,14 +623,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T06:38:56+01:00",
+    "at": "2027-01-01T09:32:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L119",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010104-0003-4000-8000-261112000119",
+    "seat": "27010106-0003-4000-8000-261112000120",
     "task": "261112-BUG"
   }
 }

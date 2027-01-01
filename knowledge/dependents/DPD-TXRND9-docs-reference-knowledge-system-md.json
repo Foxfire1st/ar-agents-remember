@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7215e2bca61e0a3239f2302ce5acf23f9a1186e",
-    "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
+    "codeTree": "bf5d8ac6c05ba554d25cfc3b87850d9dcd7650f4",
+    "commit": "afd7444bf0490558c0dee39892ba7d00758d7a0b",
     "role": "curator",
-    "statement": "docs/reference/knowledge-system.md remains accurate on synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e: mcp/src/agents_remember/application/knowledge_gate/predicates.py::changed_document_open only added documentDeleted=true refusal while a deleted document candidate DPD-* remains stored without changing documented worklist/gate user contracts.",
-    "task": "261112-BUG-L118",
+    "statement": "Confirmed docs/reference/knowledge-system.md curation_bundle overview remains accurate after builder.py baseMembers/prior-pass anchor projection and render_md.py knowledgeChange updates.",
+    "task": "261112-BUG-L120",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -441,12 +441,12 @@
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     },
     {
-      "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
+      "blob": "f10c18b3f656358d7cd58beea2470a94b21151c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
+      "blob": "d3f98676dafe7be4e83f569f051d9af12c9c4941",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T05:23:59+01:00",
+    "at": "2027-01-01T09:32:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L118",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-0003-4000-8000-261112000118",
+    "seat": "27010106-0003-4000-8000-261112000120",
     "task": "261112-BUG"
   }
 }

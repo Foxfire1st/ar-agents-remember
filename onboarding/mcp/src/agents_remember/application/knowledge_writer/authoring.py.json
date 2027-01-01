@@ -601,12 +601,12 @@
         },
         {
           "anchor": {
-            "blob": "b78aa7c755c10238fd6873c365db9b82717490ab",
-            "content": "sha256:b4254946b8d55e3e48ce7dfb7055570df4bf6f83c0047b2258df6bd9d8b9467e",
+            "blob": "1ba1e4c80fb495551f6469add391d90e21133015",
+            "content": "sha256:e67b0bf4afbe1b7296cd020be3085f8f8b902e959599bc47a1cc11946227f84c",
             "locator": {
-              "end": 96,
+              "end": 100,
               "kind": "line_range",
-              "start": 63
+              "start": 65
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/family_rows.py"
           },

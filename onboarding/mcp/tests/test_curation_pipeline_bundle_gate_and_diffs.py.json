@@ -1,0 +1,98 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_bundle_gate_and_diffs.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+        "content": "sha256:625bafdedaa9c13ee76a4e4bc7a13f9b9c145d198467394f2b3836d87ba441f8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_diff_truncation_dogfood_marker_and_empty_unclamped_guard"
+        }
+      },
+      "facet": "Inline [diff clamped] literals and empty diffText with diffTruncated=False are not misclassified as clamped.",
+      "id": "PRF-6JD9V5",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+        "content": "sha256:d5acee0170fff5ad6fd303a9a53a73f32da40e470ddb5a5e28faa9545b5897bc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_diff_truncation_uses_full_stage0_diffs_and_hunk_scoped_grounding"
+        }
+      },
+      "facet": "Clamped diffTruncated hunks resolve against full stage0.file_diffs and reject cross-hunk quotes outside the matched unified hunk block.",
+      "id": "PRF-G0C008",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+        "content": "sha256:c1db1d81da03e938ef0f434867bcd6e8b5cd02aa00bdc35158605544374a21fe",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bundle_completeness_gate_rejects_incomplete_and_degraded_every_stage"
+        }
+      },
+      "facet": "Incomplete state, blank-only incomplete lists, missing/degraded obligations, and pre-write ar_bridge builds all abort SCHEMA_OR_REGISTRY_DRIFT without writing the bundle file.",
+      "id": "PRF-VKBQZ1",
+      "invariant": "INV-FJEF7N",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.1",
+        "leaf": "261112-BUG-L120"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Bundle-completeness and diff-truncation tests prove fail-closed `SCHEMA_OR_REGISTRY_DRIFT` gating across `ar_bridge`, Stage 0, and Stage 1 (without writing aborted bundles), dogfood `[diff clamped]` literal safety, and hunk-scoped full `stage0.file_diffs` fallback in Stage 2.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+            "content": "sha256:c1db1d81da03e938ef0f434867bcd6e8b5cd02aa00bdc35158605544374a21fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bundle_completeness_gate_rejects_incomplete_and_degraded_every_stage"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+            "content": "sha256:625bafdedaa9c13ee76a4e4bc7a13f9b9c145d198467394f2b3836d87ba441f8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_diff_truncation_dogfood_marker_and_empty_unclamped_guard"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "900a05fdf5bb488dc3fbcbadb751209d84cdc93a",
+            "content": "sha256:d5acee0170fff5ad6fd303a9a53a73f32da40e470ddb5a5e28faa9545b5897bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_diff_truncation_uses_full_stage0_diffs_and_hunk_scoped_grounding"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

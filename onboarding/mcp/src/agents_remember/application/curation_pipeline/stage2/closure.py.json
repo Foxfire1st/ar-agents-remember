@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
-        "content": "sha256:4304a30919e478ef8bb891f8a37afb7fe42e5e8b9f94debab6f761eb9d2a14bd",
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "content": "sha256:a62d288c3d21852fa8353d53269e4b57fc0e6a1512e15672d33ccc1b68801c61",
         "locator": {
           "kind": "symbol",
           "name": "sanitize_dependent_record"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
         "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
         "content": "sha256:7733299691c8a06787df02c09f4c627aa89be98a4010f390328a767a85cda012",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "content": "sha256:a62d288c3d21852fa8353d53269e4b57fc0e6a1512e15672d33ccc1b68801c61",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_dependent_record"
+        }
+      },
+      "id": "RLZ-CQ1YV7",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Omits fields.document, fields.confirmed, and unresolvable stands_on_patch on deferral-only writes so knowledge_write routes them cleanly through deferral-only authoring.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
         "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
         "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
         "locator": {
           "kind": "symbol",
@@ -94,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`strip_writer_owned_fields`, `sanitize_keep_row`, `sanitize_record_for_store`, and `sanitize_dependent_record` strip writer-owned fields on top-level `fields` and `stands_on_patch` links/anchors, short-circuit `remove=True` to `canonical_dependent_removal` without injecting `confirmed` (stripping stray `remove` keys otherwise), compute canonical `keep` lists from `KEEPABLE_FIELDS` (stripping absent base fields), conditionally set `confirmed` when no deferral op is present, and merge unresolvable dependent links into `stands_on_patch.remove`.\n\nAnchor: `strip_writer_owned_fields`; `sanitize_keep_row`; `sanitize_record_for_store`; `sanitize_dependent_record`",
+      "note": "`strip_writer_owned_fields`, `sanitize_keep_row`, `sanitize_record_for_store`, and `sanitize_dependent_record` strip writer-owned fields on top-level `fields` and `stands_on_patch` links/anchors, short-circuit `remove=True` to `canonical_dependent_removal` without injecting `confirmed`, omit `document`/`confirmed`/`stands_on_patch` merges on deferral-only writes, compute canonical `keep` lists from `KEEPABLE_FIELDS`, and merge unresolvable dependent links into `stands_on_patch.remove` on non-deferral-only records.",
       "targets": [
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
-            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "content": "sha256:e7d5e67434db6777c119d2a8e98d75a6205a17c4a1ba28c713906313700666e4",
             "locator": {
               "kind": "file"
             }
@@ -113,7 +131,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:e0807105f504828c74c3ac930ca3f3292ec996f999710976c09e0f33cc81e649",
             "locator": {
               "kind": "symbol",
@@ -124,7 +142,7 @@
         },
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:8eb3acaa32a16f514e8a2049e491bf381f93e86e05fc2ed97bd06fa20b5b604e",
             "locator": {
               "kind": "symbol",
@@ -140,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
             "locator": {
               "kind": "symbol",
@@ -151,12 +169,12 @@
         },
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:bfd3b57f6a228aff0ad36c3bf505c35b3d1dbd8c2fb250f4b4038c3aadfdd663",
             "locator": {
-              "end": 203,
+              "end": 210,
               "kind": "line_range",
-              "start": 163
+              "start": 170
             }
           },
           "kind": "code"
@@ -164,12 +182,12 @@
       ]
     },
     "4": {
-      "note": "`sync_family_member_routes` normalizes `FAM-*` `examined[]`, extends uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), and gates `no_impact` -> `rerouted` updates on `allow_disposition_flip`.\n\nAnchor: `_add_uncovered_routes`; `_record_synthesized_family_prov`; `_apply_stored_family_routes`; `sync_family_member_routes`",
+      "note": "`sync_family_member_routes`, `required_cover_ids`, and `compact_invariant_facts` normalize `FAM-*` `examined[]`, extend uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), delegate required-cover calculation to `bundle_gate.required_cover_ids_from_anchors`, and strip clamped `diffText` via `bundle_gate.compact_clamped_hunks`.",
       "targets": [
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
-            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "content": "sha256:e7d5e67434db6777c119d2a8e98d75a6205a17c4a1ba28c713906313700666e4",
             "locator": {
               "kind": "file"
             }
@@ -183,7 +201,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:b7a9ddef313bc785187e5ac4e45ca9d15395cd73f0c460b60233a7e202771ce7",
             "locator": {
               "kind": "symbol",
@@ -194,7 +212,7 @@
         },
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
             "locator": {
               "kind": "symbol",
@@ -205,7 +223,7 @@
         },
         {
           "anchor": {
-            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
             "content": "sha256:5219d2dadfe68259dbef0826a60427916aba880a8ef3ed2b2e63297a4349a594",
             "locator": {
               "kind": "symbol",

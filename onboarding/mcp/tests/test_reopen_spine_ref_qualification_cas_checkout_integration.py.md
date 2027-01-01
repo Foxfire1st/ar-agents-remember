@@ -29,4 +29,3 @@ Uses a module-local `_RealGitWorld` helper to construct isolated real code and e
 
 
 - The module is registered in the integration evidence lane and in the settings-guard and Node-lockfile exact consumer lists of the lifecycle catalog. The consumer row text now occurs more than once in that catalog, so the membership is cited against the whole catalog file rather than one ambiguous line. [2]
-

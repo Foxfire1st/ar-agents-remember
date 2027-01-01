@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
         "content": "sha256:4f5059c1e9e690a16a3ee5a73c9b977d164889f2a0a7525738018fd2339b9153",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
-        "content": "sha256:42227822f8641ed857b7445a10d63d7b8888cedd7d08facf35dd1e742a281f3d",
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
         "locator": {
           "kind": "symbol",
           "name": "_check_family_row"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
         "content": "sha256:654e296ede2093e241a306f407126b54faa44ea460946bcb907a5e3057cd0a62",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
-        "content": "sha256:2d94e2c7efb2d50f953576444e2c1bd38df4f7a7cb59dec0d7a24ef9bf4cd56b",
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "content": "sha256:8a7435b8b864b5560aba71f8d22b6e3e09f8811848c98bbf9dd9bd6c4e4f56d9",
         "locator": {
           "kind": "symbol",
           "name": "_validate_dependent_reply"
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
-        "content": "sha256:571cc0762b2a5d7b6558b1195a32a718def86770f2b35cbc35729d56fa05fcac",
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "content": "sha256:cdbc316bdc6985347273efd87424682a55a7c6da9745034d4599ea54ddb6823c",
         "locator": {
           "kind": "symbol",
           "name": "_collect_family_items"
@@ -90,16 +90,34 @@
       },
       "rationale": "Attaches public prior_leaf_changed_row, base-union-candidate required_members, and stored_revision metadata onto Stage 2B family triage items from scratch memory and real bundles.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_family_row"
+        }
+      },
+      "id": "RLZ-Q1MBN1",
+      "invariant": "INV-63X5B2",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.4",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Enforces exact replacement membership (rejecting stale extra transient members via extra_family_examined) when replacement fields.members is supplied.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, `_proposed_family_members`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, enforce proposed record members in `examined[]`, and triage unassigned invariant memberships using bounded family briefs.\n\nAnchor: `run_stage2b`; `_run_families`; `_collect_family_items`; `_disk_spillover_families`; `_proposed_family_members`; `_check_family_row`; `_validate_family_reply`",
+      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, propagate authoritative `familyCatalog` `base_members`, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, enforce exact `base U proposed` `examined[]` (`extra_family_examined`) on replacement `fields.members`, and triage unassigned invariant memberships using bounded family briefs.",
       "targets": [
         {
           "anchor": {
-            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
-            "content": "sha256:66df8f49ff89915797bb33f883eece54fa02f67e5e5cc67289351a45a3fd98e9",
+            "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+            "content": "sha256:7f70ec0eb7dfa301f4f35a7e436489425447a988c45c5f29bfb469132b28ac91",
             "locator": {
               "kind": "file"
             }
@@ -109,12 +127,12 @@
       ]
     },
     "2": {
-      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action` and live deletion-authority re-verification for canonical `action='retire'` removals (bypassing `sanitize_dependent_record`), reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.\n\nAnchor: `_validate_dependent_reply`; `_validate_generic_reply`; `_collect_dependent_items`; `_run_dependents`; `_run_generic`",
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_check_dependent_row`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action`, `validate_blocking_deferral_reply`, `deferral_record_allows_lift` (`deferral_lifted`), and live deletion-authority re-verification for canonical `action='retire'` removals (bypassing `sanitize_dependent_record`), reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
-            "content": "sha256:66df8f49ff89915797bb33f883eece54fa02f67e5e5cc67289351a45a3fd98e9",
+            "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+            "content": "sha256:7f70ec0eb7dfa301f4f35a7e436489425447a988c45c5f29bfb469132b28ac91",
             "locator": {
               "kind": "file"
             }

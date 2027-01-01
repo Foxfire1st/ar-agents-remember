@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans bundle_gate.py, stage1/renderer.py, and stage1/cards.py and is proven by test_onboarding_nested_prefix_keying_symlink_lstat_and_unplanned_cards."
+  },
+  "applicability": "Every Stage 0/1 sidecar-to-card path mapping, Pass-2 citation_fix forwarding, and Pass-2 bad-card resolution in application/curation_pipeline/.",
+  "conditions": [
+    "sidecar_entry_card_rel derives card paths from bySidecar.sidecar first and probes nested document paths strictly with symlink-safe inspect_confined_lstat.",
+    "Stage 1 forwards canonical onboarding/... paths once and pass2_bad_card_rel preserves exact nested onboarding/onboarding/... identity including newly planned cards."
+  ],
+  "exclusions": [
+    "Non-onboarding paths outside memory_root/onboarding/."
+  ],
+  "id": "INV-TC2R90",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py::test_onboarding_nested_prefix_keying_symlink_lstat_and_unplanned_cards"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §3.2",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 0, Stage 1, and citation_fix preserve exact nested onboarding/onboarding/... card and sidecar identity using symlink-safe inspect_confined_lstat, canonical sidecar keying, fallback-aware Pass-2 bad-card resolution, and single-strip bridge forwarding.",
+  "supersedes": [],
+  "title": "Stages 0-1 preserve nested onboarding/onboarding/ card and sidecar keys",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

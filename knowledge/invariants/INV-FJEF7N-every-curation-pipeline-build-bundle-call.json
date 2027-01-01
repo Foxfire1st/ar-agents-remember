@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across bundle_gate.py, ar_bridge.py, stage0/prep.py, and stage1/cards.py and proven by test_bundle_completeness_gate_rejects_incomplete_and_degraded_every_stage."
+  },
+  "applicability": "Every InProcessARBridge.build_bundle(), Stage 0, and Stage 1 curation bundle build in application/curation_pipeline/.",
+  "conditions": [
+    "require_complete_bundle runs before writing knowledge-curation-bundle.json and before Stage 0/1 consumers read the bundle.",
+    "Non-complete state, non-empty incomplete (including blank-only entries), or missing/non-mapping/degraded/incomplete obligations abort with SCHEMA_OR_REGISTRY_DRIFT and structured diagnostics."
+  ],
+  "exclusions": [
+    "Direct read-only knowledge_read(view='curation_bundle') calls outside the guided curation pipeline, which return state='incomplete' or degraded obligations structurally."
+  ],
+  "id": "INV-FJEF7N",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_bundle_gate_and_diffs.py::test_bundle_completeness_gate_rejects_incomplete_and_degraded_every_stage"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §1.1",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every curation pipeline build_bundle() call fails closed with SCHEMA_OR_REGISTRY_DRIFT and structured diagnostic detail before writing the bundle artifact whenever state != 'complete', incomplete is non-empty (including blank-only entries), or obligations are missing/non-mapping/degraded/incomplete.",
+  "supersedes": [],
+  "title": "Every curation build_bundle() call fails closed on incomplete/degraded bundles",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

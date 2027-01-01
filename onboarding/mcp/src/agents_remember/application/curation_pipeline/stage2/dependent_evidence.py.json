@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
         "content": "sha256:01fde492c4eab6a0b409e9a19eb7f6a7d3551c6574c46a2d709f9fcad8c64457",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
         "content": "sha256:e1f674b20f712d1c1a7f0a9964889120d8ba57079afd875d3b45fc1ff4f64973",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
         "content": "sha256:7de4b8153c466b041d99ca182c6f4be1bc1ceeada62cac8063e9a43a22d3107d",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
-        "content": "sha256:772e54f4d3865cde5e0d903d45e403118f4a2835d9b2cffafd09d74d58e2f49b",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+        "content": "sha256:104ed8f70087c98ec9bfa59a9cabde84d7857315cead0e82abf4b093556d757c",
         "locator": {
           "kind": "symbol",
           "name": "collect_dependent_candidates"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
         "content": "sha256:93eec347e50300a735c84069ef20e7af15c76d18794ebbf7626690b1e850c58b",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
         "content": "sha256:05ef1382a65a6748954fad79914dad39914918078cd9fa9455e12a0d9d4b692b",
         "locator": {
           "kind": "symbol",
@@ -112,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`scan_code_deletion_evidence` and `classify_dependent_document` project sanitized `run_git` diff-tree, uppercase/lowercase sparse skip-worktree, and confined `inspect_confined_lstat` fail-closed into `DocumentState`.\n\nAnchor: `scan_code_deletion_evidence`; `classify_dependent_document`",
+      "note": "`scan_code_deletion_evidence` and `classify_dependent_document` project sanitized `run_git` diff-tree, uppercase/lowercase sparse skip-worktree, and confined `inspect_confined_lstat` fail-closed into `DocumentState`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
-            "content": "sha256:adf02e57664d4f5d8795b2151b9a679dfbb941e8b0ba8688034d3a5282f2feac",
+            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+            "content": "sha256:2a8ab6b7d1c2ce7382f6139e7280e0e635580a9e4ff545be1dbf20a3f8864cf7",
             "locator": {
               "kind": "file"
             }
@@ -127,12 +127,12 @@
       ]
     },
     "2": {
-      "note": "`collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` surface fresh-link deleted `DPD-*` records, bind to stored candidate current documents, preserve canonical memory base across checkpoints/last-DPD removals, and guard Stage 3 dry-run/commit drafts fail-closed.\n\nAnchor: `collect_dependent_candidates`; `verify_dependent_removal_authority`; `authorized_deleted_dependent_ids`; `stage3_dep_removal_bounds`; `guard_outgoing_draft_dependent_removals`",
+      "note": "`collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` join blocking due deferrals (`merge_obligation_deferrals`, exposing `blocking_deferral_ids` and `has_blocking_deferral`), surface fresh-link deleted `DPD-*` records, bind to stored candidate current documents, preserve canonical memory base across checkpoints/last-DPD removals, and guard Stage 3 dry-run/commit drafts fail-closed.",
       "targets": [
         {
           "anchor": {
-            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
-            "content": "sha256:adf02e57664d4f5d8795b2151b9a679dfbb941e8b0ba8688034d3a5282f2feac",
+            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+            "content": "sha256:2a8ab6b7d1c2ce7382f6139e7280e0e635580a9e4ff545be1dbf20a3f8864cf7",
             "locator": {
               "kind": "file"
             }

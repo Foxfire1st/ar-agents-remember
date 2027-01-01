@@ -18,4 +18,4 @@ Tests `application/curation_pipeline/post_mqc_checkpoint.py`, `stage2/{closure,d
 
 ## Evidence
 
-- `test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint` proves authoritative `SubjectCoverEvidence` resolution, retained draft target diff inclusion, cover filtering across rejudge and prewrite sync, actionable diagnostics, symlink-safe sidecar confinement, scratch-stored rejudgment reachability, and detached checkpoint restore round-trip. [1]
+- `test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint` proves authoritative `SubjectCoverEvidence` resolution, retained draft target diff inclusion, cover filtering across rejudge and prewrite sync, actionable diagnostics, fail-closed symlink/traversal sidecar confinement, scratch-stored rejudgment reachability, and detached checkpoint restore round-trip. [1]

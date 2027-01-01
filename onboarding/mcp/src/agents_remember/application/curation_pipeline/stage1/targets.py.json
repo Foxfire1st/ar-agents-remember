@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
         "content": "sha256:95eb6ff4b8fe365e88533f47560a6d0ae8dd15772d6a2cc954580e1c91d4cf89",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
         "content": "sha256:ab10bf81b5a45c3411efb514ca2630c70734fd51cafa934ba888cb090f65b21d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
         "content": "sha256:45503a68a9b0cf9b77af482d357a6fee88d550de34038e22a098655b214d74da",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+        "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
         "content": "sha256:cf3d813f99fcb210b1d75e25641ca3d7bc6693a5ca958a0a7919bd42b3888167",
         "locator": {
           "kind": "symbol",
@@ -72,49 +72,32 @@
       },
       "rationale": "Classifies Stage 1 targets from real emitted bundle fields before diff fitting and separates 0-LLM deleted-uncarded leaf targets.",
       "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
-        "content": "sha256:768a94ad3e217732efecb0049ca6ce4e6d9090d106c130d67541dd2c9484fd21",
-        "locator": {
-          "kind": "symbol",
-          "name": "inspect_confined_lstat"
-        }
-      },
-      "id": "RLZ-YZPPB0",
-      "invariant": "INV-YAWCR1",
-      "origin": {
-        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
-        "leaf": "261112-BUG-L116"
-      },
-      "rationale": "Walks path components under root with os.lstat without following symlinks so symlinks, non-regular entries, escapes, and OSErrors fail closed.",
-      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`inspect_confined_lstat` walks every component under `root` via `os.lstat` without following symlinks and fails closed on symlinks, non-regular entries, escapes, or `OSError`.",
+      "note": "`inspect_confined_lstat` (defined in `bundle_gate.py` and re-exported by `stage1/targets.py`) walks every component under `root` via `os.lstat` without following symlinks and fails closed on symlinks, non-regular entries, escapes, or `OSError`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+            "blob": "9b4dcca00315e815d3b0d76f1ba4a17195855f13",
             "content": "sha256:768a94ad3e217732efecb0049ca6ce4e6d9090d106c130d67541dd2c9484fd21",
             "locator": {
               "kind": "symbol",
               "name": "inspect_confined_lstat"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
-            "content": "sha256:aef0c364ebf6ab076df4586a56f8a7ae097efc3a6ae01a16184a4c49a5c9663d",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
+            "content": "sha256:a4c81996ba36f997f279f903b0e0c759cea73729ba56b4e492c9cb2e0e038a1f",
             "locator": {
-              "end": 123,
+              "end": 30,
               "kind": "line_range",
-              "start": 106
+              "start": 25
             }
           },
           "kind": "code"
@@ -122,11 +105,11 @@
       ]
     },
     "2": {
-      "note": "`_git_tree_renames_and_non_deletions`, `_scan_bundle`, and `classify_stage1_targets` detect renames/copies across captured candidate trees (including untracked files) and classify deleted uncarded Stage 1 targets before diff fitting.",
+      "note": "`_git_tree_renames_and_non_deletions`, `_scan_bundle`, and `classify_stage1_targets` detect renames/copies across captured candidate trees (including untracked files), key `bySidecar` entries via `bundle_gate.sidecar_entry_card_rel`, and classify deleted uncarded Stage 1 targets before diff fitting.",
       "targets": [
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
             "content": "sha256:45503a68a9b0cf9b77af482d357a6fee88d550de34038e22a098655b214d74da",
             "locator": {
               "kind": "symbol",
@@ -137,8 +120,8 @@
         },
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
-            "content": "sha256:691652ce6b6eec7b8a0f7923c13ac68ef85fcd8f87385ac92e9f1d8566426515",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
+            "content": "sha256:4bd59afca1cedebc0c2428b7fa8ea14cb52280679e568cbe58c081f9691a20cf",
             "locator": {
               "kind": "symbol",
               "name": "_scan_bundle"
@@ -148,7 +131,7 @@
         },
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
             "content": "sha256:cf3d813f99fcb210b1d75e25641ca3d7bc6693a5ca958a0a7919bd42b3888167",
             "locator": {
               "kind": "symbol",
@@ -164,7 +147,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
             "content": "sha256:ab10bf81b5a45c3411efb514ca2630c70734fd51cafa934ba888cb090f65b21d",
             "locator": {
               "kind": "symbol",
@@ -175,7 +158,7 @@
         },
         {
           "anchor": {
-            "blob": "e464ef5012ca3d6ed0aa2e1959a4ccedc82452db",
+            "blob": "595af9f9c6ff43ecb2de80c25fd7ab59cc0d0aef",
             "content": "sha256:95eb6ff4b8fe365e88533f47560a6d0ae8dd15772d6a2cc954580e1c91d4cf89",
             "locator": {
               "kind": "symbol",
