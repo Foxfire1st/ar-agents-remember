@@ -11,7 +11,8 @@
     "targetId": "INV-PR8226",
     "targetRevision": 1,
     "uncoveredClauses": [
-      "JSON schema/path inspection in history_check.py::_base_holds_dependent_record and _base_own_retired_dependent (ASM a1)."
+      "JSON schema/path inspection in history_check.py::_base_holds_dependent_record and _base_own_retired_dependent (ASM a1).",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:a3a2d1f6029a97aa43c37367a726b884f21ab09c05864d7f293b813c600ee66f",
@@ -27,18 +28,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 2: writer fails closed without base or grounding",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

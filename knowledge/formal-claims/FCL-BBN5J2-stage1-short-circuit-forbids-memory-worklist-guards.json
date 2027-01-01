@@ -13,7 +13,8 @@
     "targetRevision": 7,
     "uncoveredClauses": [
       "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
-      "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests)."
+      "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests).",
+      "Stage 2A/2B/3 prompt guidance in prompts.py outside the finite Stage 1 target/action policy table (verified by pytest)."
     ]
   },
   "declarationDigest": "sha256:b44f3418bacc3a53c9be2115ef7cdc312e76a7747c658fb33c64b8a547860847",
@@ -29,18 +30,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "Stage 1 short-circuit fails closed on base memory, anchors, or worklist flags",
   "writer": {
-    "at": "2026-12-31T22:28:10+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L116",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123120-0003-4000-8000-261112000116",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

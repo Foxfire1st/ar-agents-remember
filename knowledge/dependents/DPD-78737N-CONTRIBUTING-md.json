@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dbb0ac09032b215171e10a1481697d7d169a34e0",
-    "commit": "04898f8b3aae4b279ee0be5cd6ba2c6d85513e56",
+    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
+    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate after L116 registered mcp/tests/test_curation_pipeline_stage1_targets.py in test-evidence-lanes.toml.",
-    "task": "261112-BUG-L116",
+    "statement": "CONTRIBUTING.md remains accurate: mcp/tests/test-evidence-lanes.toml only added two unit-regression test modules without changing lane names, definitions, or contributor commands.",
+    "task": "261112-BUG-L117",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 84,
+  "revision": 85,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "e1b02a5f704bb280cdaa66de878d7e162138c934",
+      "blob": "b3c55b55fc7452a5cb8dc0de2781e7a3493f55f0",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T22:28:10+01:00",
+    "at": "2027-01-01T01:23:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L116",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123120-0003-4000-8000-261112000116",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

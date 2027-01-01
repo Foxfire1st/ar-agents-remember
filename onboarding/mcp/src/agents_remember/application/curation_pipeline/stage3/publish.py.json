@@ -1,13 +1,68 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+        "content": "sha256:71d7dd40156850b130d501766c8f344ecd4a45eabe237a6198bbe849c0cadac6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_try_carry_forward_family_row"
+        }
+      },
+      "id": "RLZ-BM068R",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Applies deterministic examined[] carry-forward strictly on unchanged-integer-revision, matching-effect, complete member restatements after unconditional member-mutation and stored-member-revision checks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+        "content": "sha256:354794cecf346a0adfb861c6d95d6df6d2853b070751fda3f9f6e5fa5e616ae3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_select_writer_repair_context"
+        }
+      },
+      "id": "RLZ-PXBY11",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Selects affected FAM-* history/record rows and attaches read-only stored_families (base-union-candidate-union-draft required_members) and prior_leaf_changed_rows from scratch memory and real bundle familyCatalog.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+        "content": "sha256:8a94d49ce8f41221d37ad0f77c303bfbff117effd95e50c3e93e8faa82ef97d2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_writer_repair_round"
+        }
+      },
+      "id": "RLZ-YTDT9W",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Supplies read-only stored_families and public prior_leaf_changed_rows in the repair prompt context and validates patches against the shared Stage 3 post-Stage-1 ownership map.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`run_stage3`, `_try_align`, `_commit_with_bounded_repair`, `_run_writer_repair_round`, and `_run_pre_coherence_kic` orchestrate deterministic dry-run cleanup, single-round deduped handoff commit via `apply_repair_patch`, MQC closure, pre-coherence KIC gating (`GATE_FAILED`), and coherence execution.",
+      "note": "`run_stage3`, `_try_align`, `_select_writer_repair_context`, `_prior_member_revisions_current`, `_try_carry_forward_family_row`, `_commit_with_bounded_repair`, `_run_writer_repair_round`, and `_run_pre_coherence_kic` orchestrate deterministic dry-run cleanup, `FAM-*`-enriched single-round deduped writer-repair with narrow `examined[]` carry-forward and shared Stage 3 ownership validation, MQC closure, pre-coherence KIC gating (`GATE_FAILED`), and coherence execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "2b69c3df25d368b99c8f1f661ebf51e529e00c7c",
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
             "content": "sha256:fd30e97e7e7d05e7088cc86372a3dfb76f7b7d3ce113f3c0664c847d9228db6f",
             "locator": {
               "kind": "symbol",
@@ -18,8 +73,41 @@
         },
         {
           "anchor": {
-            "blob": "2b69c3df25d368b99c8f1f661ebf51e529e00c7c",
-            "content": "sha256:813cb041e54077338934b8f5a556b31302f8f378c7e708388bd8f3431e63bc96",
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+            "content": "sha256:354794cecf346a0adfb861c6d95d6df6d2853b070751fda3f9f6e5fa5e616ae3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_select_writer_repair_context"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+            "content": "sha256:2e98f26a5e34abae932b16fae0b65a245221239b42ed456c54f6bbb84f3b3975",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prior_member_revisions_current"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+            "content": "sha256:71d7dd40156850b130d501766c8f344ecd4a45eabe237a6198bbe849c0cadac6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_try_carry_forward_family_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+            "content": "sha256:8a94d49ce8f41221d37ad0f77c303bfbff117effd95e50c3e93e8faa82ef97d2",
             "locator": {
               "kind": "symbol",
               "name": "_run_writer_repair_round"
@@ -29,7 +117,7 @@
         },
         {
           "anchor": {
-            "blob": "2b69c3df25d368b99c8f1f661ebf51e529e00c7c",
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
             "content": "sha256:6f7744bd75cb35f7bd6b53899fdf9a81e907eb983a91d7b6ff2074b3dd19c629",
             "locator": {
               "kind": "symbol",
@@ -40,7 +128,7 @@
         },
         {
           "anchor": {
-            "blob": "2b69c3df25d368b99c8f1f661ebf51e529e00c7c",
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
             "content": "sha256:26ae7514200103139df08c6571b08fb413e204edd6c00c48f1b32f63f2b380bf",
             "locator": {
               "kind": "symbol",
@@ -51,7 +139,7 @@
         },
         {
           "anchor": {
-            "blob": "2b69c3df25d368b99c8f1f661ebf51e529e00c7c",
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
             "content": "sha256:8a71b41a858dec509c3b78a24fc50131618fa6dfeddbf444ab3dc58a93c18d4a",
             "locator": {
               "kind": "symbol",

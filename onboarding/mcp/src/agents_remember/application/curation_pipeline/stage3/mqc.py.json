@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:23372c4918bad396b77d0ad510692410de95037c9b876d35f58e0fa4202755c7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
+        "content": "sha256:81440376b166c1e7c05a38c08951febefb1c29c66758fd3ec1ad9fbe4a6f7dd7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_call_and_commit_patch"
+        }
+      },
+      "id": "RLZ-C2F5K0",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Validates MQC repair patches against the shared post-Stage-1 Stage 3 ownership map instead of the stale Stage 0 bundle.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:e2049fca9b0c5a532312dcee6d509f94e6c9cfcc6be7321a31c046cae45d6bc6",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+        "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
         "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
         "locator": {
           "kind": "symbol",
@@ -134,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:a231c47e645021d44a60b5899498d6bc6f111ff98f25ff7dd6a186666a9df54e",
             "locator": {
               "kind": "symbol",
@@ -145,7 +163,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
             "locator": {
               "kind": "symbol",
@@ -156,7 +174,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
             "locator": {
               "kind": "symbol",
@@ -172,7 +190,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:819bf6cd0c35e2476dcd67343bb9e9bfc6619c65a8cad4f90f5b7691c0c3210d",
             "locator": {
               "kind": "symbol",
@@ -183,7 +201,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
             "locator": {
               "kind": "symbol",
@@ -194,7 +212,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:9c9f8ecb7739c9f31751a57bd254ff2cf1b7326813411d876d56d6080fbb21c1",
             "locator": {
               "kind": "symbol",
@@ -205,7 +223,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:e2049fca9b0c5a532312dcee6d509f94e6c9cfcc6be7321a31c046cae45d6bc6",
             "locator": {
               "kind": "symbol",
@@ -221,7 +239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
             "locator": {
               "kind": "symbol",
@@ -232,7 +250,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
             "locator": {
               "kind": "symbol",
@@ -243,7 +261,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:f0a022942a7815a2a48a6e90d5024ca2564600262c891bec0ed2b63998916666",
             "locator": {
               "kind": "symbol",
@@ -254,7 +272,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:592e3250d2eb253dd90658e2c461c9684f82f624d18fa4770feeabfbdf780e27",
             "locator": {
               "kind": "symbol",
@@ -265,7 +283,7 @@
         },
         {
           "anchor": {
-            "blob": "352f0d3641cb613527381aca23c5bffe0b01cb84",
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
             "content": "sha256:f9f65d41cd18f6370d262396ddb3d8f374faa5e8602af26b554affb938b1b658",
             "locator": {
               "kind": "symbol",

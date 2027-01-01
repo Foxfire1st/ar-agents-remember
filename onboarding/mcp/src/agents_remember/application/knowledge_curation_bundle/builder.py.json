@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
         "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
-        "content": "sha256:e23175b6f45d719a7bdcadc58cbe5154a94f080097fdb6594669c5f60f1e7a13",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
+        "content": "sha256:f5cb54d66d133c7ccf925c37fed57d944f470f1592ac06cafc1ce759141d17b7",
         "locator": {
           "kind": "symbol",
           "name": "_family_catalog"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
         "content": "sha256:2dc2d5a9ac05038538ce65bf4d055667816ccbad548411d33752d1cff3d838b6",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
         "content": "sha256:c9a28a022c97ecc638ceb1671d7d9ae392ff6dbe636e71b9a96c7443b8172404",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
         "content": "sha256:99abaa387e60c72aeaf8a0a81bc0adc88499bb92e0f8db56ed220be971d899ff",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+        "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
         "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
         "locator": {
           "kind": "symbol",
@@ -116,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
             "locator": {
               "kind": "symbol",
@@ -127,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:ad8c7e7bdb00b68c1d42c2efb473ab329cf379e5101ea4589d198e8aac8c0960",
             "locator": {
               "end": 138,
@@ -144,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:c9a28a022c97ecc638ceb1671d7d9ae392ff6dbe636e71b9a96c7443b8172404",
             "locator": {
               "kind": "symbol",
@@ -160,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
             "locator": {
               "kind": "symbol",
@@ -171,7 +171,7 @@
         },
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:75e149440004c4e36739d3a389aafc869ae01068fcf00274671089d156e33393",
             "locator": {
               "end": 516,
@@ -184,11 +184,11 @@
       ]
     },
     "6": {
-      "note": "`_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `\"status\": record_status(record) or None` and exact `recordPath` into lossless JSON catalogs.",
+      "note": "`_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base), project candidate-first canonical lifecycle `\"status\": record_status(record) or None` and exact `recordPath` into lossless JSON catalogs, and emit additive `\"baseMembers\"` on `_family_catalog` entries when `K_B` holds departed family members absent from `K_C`.",
       "targets": [
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:2dc2d5a9ac05038538ce65bf4d055667816ccbad548411d33752d1cff3d838b6",
             "locator": {
               "kind": "symbol",
@@ -199,8 +199,8 @@
         },
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
-            "content": "sha256:e23175b6f45d719a7bdcadc58cbe5154a94f080097fdb6594669c5f60f1e7a13",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
+            "content": "sha256:f5cb54d66d133c7ccf925c37fed57d944f470f1592ac06cafc1ce759141d17b7",
             "locator": {
               "kind": "symbol",
               "name": "_family_catalog"
@@ -210,7 +210,7 @@
         },
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:1e98c72af6bf3d8b70827b85bb7f8f1df21f4ed7bd786dc121ebfe1e39026f34",
             "locator": {
               "end": 351,
@@ -227,7 +227,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:99abaa387e60c72aeaf8a0a81bc0adc88499bb92e0f8db56ed220be971d899ff",
             "locator": {
               "kind": "symbol",
@@ -238,7 +238,7 @@
         },
         {
           "anchor": {
-            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
             "content": "sha256:f03ae5a12828a729ea74cae24b56164bf00e26365a8828796dafa633ae49c78b",
             "locator": {
               "end": 336,

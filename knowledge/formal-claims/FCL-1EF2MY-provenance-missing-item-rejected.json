@@ -10,9 +10,10 @@
   "covers": {
     "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that provenance_item_admitted returns False whenever hasProvenanceItem is False.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 7,
+    "targetRevision": 8,
     "uncoveredClauses": [
-      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests)."
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
+      "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof)."
     ]
   },
   "declarationDigest": "sha256:2439b04af734c46bb35c7e98667fab358ed4482376bd192ea92c4d4f9fefde94",
@@ -28,18 +29,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "Missing provenance item is always rejected regardless of call logs",
   "writer": {
-    "at": "2026-12-31T22:28:10+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L116",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123120-0003-4000-8000-261112000116",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

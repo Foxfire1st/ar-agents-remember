@@ -1,0 +1,138 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
+        "locator": {
+          "kind": "symbol",
+          "name": "bundle_guarantee_changed_families"
+        }
+      },
+      "id": "RLZ-2ZVDFK",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Collects FAM-* IDs carrying guarantee-changed from real bundle familyCatalog.reachedBy as well as obligations.worklistItems.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_prior_leaf_changed_families"
+        }
+      },
+      "id": "RLZ-98EY8H",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Reads canonical leaf history attempts solely from scratch memory_root and folds the latest governing FamilyRow per subject across ordered attempts while honoring closed guarantee-changed boundaries.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+        "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_changed_family_record"
+        }
+      },
+      "id": "RLZ-WTCM8D",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Requires an explicit matching FAM-* record (id==tid, kind in ('','family')) unless restating an unchanged prior changed row with matching integer revisions, non-empty effect, and identical member set.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`stored_family_member_ids`, `bundle_guarantee_changed_families`, `load_prior_leaf_changed_families`, and `public_prior_family_row` extract base-union-candidate members, resolve `guarantee-changed` families from real `familyCatalog.reachedBy` and worklist items, and fold latest governing unlanded `changed` family rows from scratch `memory_root` only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:33d2baf6e4495f4bb6a873cf0752fe6672d3cc81770b002debedc1cbfdc06d30",
+            "locator": {
+              "kind": "symbol",
+              "name": "stored_family_member_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
+            "locator": {
+              "kind": "symbol",
+              "name": "bundle_guarantee_changed_families"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_prior_leaf_changed_families"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:68d2eebb810292b3a7e1beca8f1cec0eed2266f05b6ade70410a05e592af7d17",
+            "locator": {
+              "kind": "symbol",
+              "name": "public_prior_family_row"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_is_unchanged_family_restatement` and `check_changed_family_record` enforce fail-closed integer-revision and member-set equality for history-only `changed` family restatements and require matching `FAM-*` records (`id == tid`, `kind in (\"\", \"family\")`) otherwise.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:2dd61f30f6c6a22d93b75d68eb6f7efe447365ecd966de2fd4d11cdfb3221f07",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_unchanged_family_restatement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e9d366c21b5ea7e7073bb76cb331e5bfe0aeb44",
+            "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_changed_family_record"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

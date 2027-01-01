@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4b13c5bb253e0035fd61fa451c89559be3ce9831",
-    "commit": "5c5dddf907469690348b74d810820a0ca59cf2a1",
+    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
+    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
     "role": "curator",
-    "statement": "Confirmed docs/reference/mcp-tools.md matches landed L1-L3 worktree_sync lagging-leg/adopted-merge/cancel-release/hygiene contracts, unconditional abandon-landed-master/abandon-landed-leaf refusals, refs/heads/-qualified OID-bound branch retirement, worktree_integrate and worktree_checkpoint_landing CAS/refresh/refusal keys, worktree_record_landing strict OID/monotonic checkpoint/master-not-completed/debt rules, task_reopen re-cut spine and standalone PR reopen, and bypass-to-default sprint PR finalize parity.",
-    "task": "261230-GIT-L4",
+    "statement": "docs/reference/mcp-tools.md remains accurate: builder.py::_family_catalog only added optional additive baseMembers on departed family members without changing curation_bundle tool parameters or documented JSON/Markdown structure.",
+    "task": "261112-BUG-L117",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 61,
+  "revision": 62,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -560,7 +560,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
     {
-      "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+      "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
@@ -611,14 +611,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-30T18:15:05+01:00",
+    "at": "2027-01-01T01:23:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L4",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123004-f7b0-4000-8003-261230000004",
-    "task": "261230-GIT"
+    "seat": "26123122-0003-4000-8000-261112000117",
+    "task": "261112-BUG"
   }
 }

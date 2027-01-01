@@ -12,7 +12,8 @@
     "targetRevision": 1,
     "uncoveredClauses": [
       "Computation of active_paths via checked_history_files(context) and base_ids via _base_record_ids_for(context) in rules_history.py.",
-      "R27.4-record-kept candidate/base ID set construction in rules_admission.py."
+      "R27.4-record-kept candidate/base ID set construction in rules_admission.py.",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:3cc8e2567046ec911a6731218bce5df3d56227b137d51d6aff6e8931ce680c7a",
@@ -28,18 +29,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 2: validator blocks active-file fabrication with bases",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

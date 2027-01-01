@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
+    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
     "role": "curator",
-    "statement": "docs/reference/knowledge-system.md remains accurate after L115 tightened exact DPD- retired-dependent recognition in rules_admission.py and wired the pure finite absent-subject policy into rules_history.py.",
-    "task": "261112-BUG-L115",
+    "statement": "docs/reference/knowledge-system.md remains accurate: handoff.py, writer.py, builder.py, and rules_history.py only added structured ValidationProblem target/location metadata and additive familyCatalog.baseMembers on departed members without altering user-facing knowledge-system contracts.",
+    "task": "261112-BUG-L117",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -140,7 +140,7 @@
     },
     {
       "anchor": {
-        "blob": "1125b2ab086609aaf214980f1d4e69bf2fe5c15e",
+        "blob": "8e489753e09bd79fbbe4df94d4322fe41a83b76f",
         "content": "sha256:c1cfe4af795a53db0fa1acb185f6ac4362b997cc5ccd51f28fe119836374267d",
         "locator": {
           "kind": "symbol",
@@ -187,7 +187,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "4116826939c9d827b0790781ceef3c928e418bd4",
+      "blob": "8156888d8496a8754a8e2c306a8dc550627f7026",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
     },
@@ -227,7 +227,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_write_command.py"
     },
     {
-      "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
+      "blob": "79608efe8080ee4dd2f1a0883ad1ebb90609da13",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
     },
@@ -441,7 +441,7 @@
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     },
     {
-      "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+      "blob": "f38affd846ed822cc67cbd3147b8ce5825453060",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
@@ -466,7 +466,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_worklist/consolidation.py"
     },
     {
-      "blob": "0be6f0e16bf6a884eaf8dbe8637943f03b82fb23",
+      "blob": "ad95ac9c98762b8a8923ff209fe8fb8e650d49c8",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:23:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

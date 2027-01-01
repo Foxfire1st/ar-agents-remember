@@ -12,7 +12,8 @@
     "targetId": "INV-HW5ZB2",
     "targetRevision": 1,
     "uncoveredClauses": [
-      "Cryptographic or historical proof that a DPD-* record existed prior to a standalone base-free knowledge_integrity_check run (explicitly modeled as accepted residual ASM a2)."
+      "Cryptographic or historical proof that a DPD-* record existed prior to a standalone base-free knowledge_integrity_check run (explicitly modeled as accepted residual ASM a2).",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:a08673e058d78c118eefc9f1e7f9d7c04c258f3de1c418128e6b4e945c80e05f",
@@ -28,18 +29,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 2: explicit no-base standalone KIC residual",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

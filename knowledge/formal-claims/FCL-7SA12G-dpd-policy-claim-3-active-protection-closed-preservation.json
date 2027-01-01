@@ -13,7 +13,8 @@
     "targetRevision": 1,
     "uncoveredClauses": [
       "Immutability of closed historical leaf files (R22.7-history-frozen) enforced by surrounding validator and Git closeout machinery (ASM a3).",
-      "Construction of grounded_retired_dpd_ids in rules_history.py::_grounded_retired_dpd_ids."
+      "Construction of grounded_retired_dpd_ids in rules_history.py::_grounded_retired_dpd_ids.",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:7e715a902e57c73cedaa4721695f71a64f2c8df40fc058a1f07ee90471f59203",
@@ -29,18 +30,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 3: active protection and closed-history preservation",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

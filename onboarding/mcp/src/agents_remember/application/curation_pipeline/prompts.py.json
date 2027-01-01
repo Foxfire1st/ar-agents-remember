@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
-        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+        "content": "sha256:94a4e7d3643e98511db84a7d89da71caa89546a31ae9cd469634680e9a2832e4",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
-        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+        "content": "sha256:57482a2148683c76678bc8fad66ba84b267e16b1827f19d5a4aa56f68b37a43a",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage2b_prompt"
+        }
+      },
+      "id": "RLZ-HBA9VK",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Documents prior_leaf_changed_row preservation and restatement semantics in the static Stage 2B family prompt rules.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+        "content": "sha256:94a4e7d3643e98511db84a7d89da71caa89546a31ae9cd469634680e9a2832e4",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+        "content": "sha256:6bb1e3f12a3d35d78e28d5abbf6f1aea10ec5a56fc54b923514508953b4e7444",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage2a_knowledge_prompt"
+        }
+      },
+      "id": "RLZ-Q49TM4",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Instructs Stage 2A and rejudgment calls to use {\"id\":\"<id>\"} strictly for owned_entry_ids and {\"handoff\":\"<handle>\"} strictly for existing_handoff_handles or reply entries[].",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
         "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
         "locator": {
           "kind": "symbol",
@@ -57,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+        "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
         "content": "sha256:b660ed90eb336504ce17d3e445f368d84c069231a8f32bca8969696cf3175314",
         "locator": {
           "kind": "symbol",
@@ -80,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
             "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
@@ -91,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
             "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
             "locator": {
               "kind": "symbol",
@@ -102,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
             "content": "sha256:42ab33d9f13207635cfeb0c6494deb8753836e71ea2abaa6929696666bb193bb",
             "locator": {
               "kind": "symbol",
@@ -113,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
             "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
@@ -125,11 +161,11 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 typed cards (including static-first `allowed_actions` and `exists=false` guidance in `build_stage1_cards_prompt`), Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair (including `ASM-id` / `assumption` guidance and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
+      "note": "Structured prompt builders render Stage 1 typed cards (including static-first `allowed_actions` and `exists=false` guidance in `build_stage1_cards_prompt`), Stage 2A knowledge (`owned_entry_ids`/`existing_handoff_handles` cover guidance), Stage 2B relations/dependents (with static-first lifted family briefs and `prior_leaf_changed_row` preservation rules), Stage 3 repair (`context.stored_families`/`context.prior_leaf_changed_rows`, `ASM-id`/`assumption` guidance, and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
             "content": "sha256:b660ed90eb336504ce17d3e445f368d84c069231a8f32bca8969696cf3175314",
             "locator": {
               "kind": "symbol",
@@ -140,8 +176,30 @@
         },
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
-            "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+            "content": "sha256:6bb1e3f12a3d35d78e28d5abbf6f1aea10ec5a56fc54b923514508953b4e7444",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2a_knowledge_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+            "content": "sha256:57482a2148683c76678bc8fad66ba84b267e16b1827f19d5a4aa56f68b37a43a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2b_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+            "content": "sha256:94a4e7d3643e98511db84a7d89da71caa89546a31ae9cd469634680e9a2832e4",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_repair_prompt"
@@ -151,12 +209,11 @@
         },
         {
           "anchor": {
-            "blob": "b18932df752aab1a781eda3ea1a128337732f6ee",
-            "content": "sha256:c008723d46655a55ca0f12a791d0ea6016c96093570d01307e05d8d27fc3528e",
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+            "content": "sha256:f556e6cfc7faba42b732b47b8566767e8073833c55c310e477e05633bd658438",
             "locator": {
-              "end": 483,
-              "kind": "line_range",
-              "start": 265
+              "kind": "symbol",
+              "name": "build_stage3_coherence_prompt"
             }
           },
           "kind": "code"

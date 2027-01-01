@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
-        "content": "sha256:bdb7d2681715ec80828ad841da07ebd29907717af122b022787c4f866a61a9db",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
+        "content": "sha256:d719dbfa28de5ea51796c5013740e67c84458aa0d25d9c5fca507421c6002dd3",
         "locator": {
           "kind": "symbol",
           "name": "_subject_problems"
@@ -22,7 +22,43 @@
     },
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
+        "content": "sha256:d74aee78240c9c464c721c320e6491e90ffa3daea0be07869c60ce2ef86ec19c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_judgment_problems"
+        }
+      },
+      "id": "RLZ-7PT609",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Attaches where_section='history' and target_id=subject on worklist hidden-change refusals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
+        "content": "sha256:d74aee78240c9c464c721c320e6491e90ffa3daea0be07869c60ce2ef86ec19c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_judgment_problems"
+        }
+      },
+      "id": "RLZ-ENXMVZ",
+      "invariant": "INV-XN0FG8",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1-gov",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Emits structured where_section='history' and target_id=subject on writer same-run hidden-change refusals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
         "content": "sha256:04cd79ac67b518d8f85478e0719bea26536b0777e068056999fba198a4e3479c",
         "locator": {
           "kind": "symbol",
@@ -40,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
         "content": "sha256:1205eb547720474a083ac0d512f5e58c732a504ef49a075749f5872c5f0d26ae",
         "locator": {
           "kind": "symbol",
@@ -58,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
         "content": "sha256:e70c613e7e41a705d16e10c769a9182c4a11f6ad0063ba77a0da4ba75a2f0407",
         "locator": {
           "kind": "symbol",
@@ -76,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
         "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
         "locator": {
           "kind": "symbol",
@@ -94,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+        "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
         "content": "sha256:1d73d10f122e29975f7b8a162d0ecf7fa03b79ce25eecff8cb66673abb5b884e",
         "locator": {
           "kind": "symbol",
@@ -117,7 +153,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
             "content": "sha256:1d73d10f122e29975f7b8a162d0ecf7fa03b79ce25eecff8cb66673abb5b884e",
             "locator": {
               "kind": "symbol",
@@ -133,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
             "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
             "locator": {
               "kind": "symbol",
@@ -149,7 +185,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
             "content": "sha256:e70c613e7e41a705d16e10c769a9182c4a11f6ad0063ba77a0da4ba75a2f0407",
             "locator": {
               "kind": "symbol",
@@ -161,12 +197,12 @@
       ]
     },
     "3": {
-      "note": "Own-origin records and repair-pass `still_rejected`/`planned:`/`hunk:` rows need a worklist subject for a genuinely new judgment; hoisted trusted pre-operation same-owner history (`_prior_own_subjects`) permits existing-row renewal (including superseded `reconsider:*` rows) without authorizing candidate-created or foreign rows.",
+      "note": "Own-origin records and repair-pass `still_rejected`/`planned:`/`hunk:` rows need a worklist subject for a genuinely new judgment (refusals carry explicit `where_section=\"history\"` and `target_id=subject`, plus `where_index` on unmatched requests); hoisted trusted pre-operation same-owner history (`_prior_own_subjects`) permits existing-row renewal (including superseded `reconsider:*` rows) without authorizing candidate-created or foreign rows.",
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
-            "content": "sha256:bdb7d2681715ec80828ad841da07ebd29907717af122b022787c4f866a61a9db",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
+            "content": "sha256:d719dbfa28de5ea51796c5013740e67c84458aa0d25d9c5fca507421c6002dd3",
             "locator": {
               "kind": "symbol",
               "name": "_subject_problems"
@@ -176,7 +212,7 @@
         },
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
             "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
             "locator": {
               "kind": "symbol",
@@ -188,12 +224,12 @@
       ]
     },
     "4": {
-      "note": "Only newly authored history rows are passed through the same-run governing-row check.",
+      "note": "Only newly authored history rows are passed through the same-run governing-row check (`_judgment_problems` attaches `where_section=\"history\"` and `target_id=subject` on hidden-change refusals).",
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
-            "content": "sha256:f311b7f3346d1e980728908c06c6b9dda2ad6592540273d1b0908d4b5b22817e",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
+            "content": "sha256:d74aee78240c9c464c721c320e6491e90ffa3daea0be07869c60ce2ef86ec19c",
             "locator": {
               "kind": "symbol",
               "name": "_judgment_problems"
@@ -208,7 +244,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0455b350e1d707fb89c3061b0ae7563b07e064c4",
+            "blob": "0a9a2aa5eeb5ea06e595ea909b15311af347c0d8",
             "content": "sha256:1205eb547720474a083ac0d512f5e58c732a504ef49a075749f5872c5f0d26ae",
             "locator": {
               "kind": "symbol",
@@ -224,7 +260,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
+            "blob": "79608efe8080ee4dd2f1a0883ad1ebb90609da13",
             "content": "sha256:a85154e7f1b520a57c090d4a3c1ee993de5531b65aed097cad766cdaa0eeabdd",
             "locator": {
               "kind": "symbol",

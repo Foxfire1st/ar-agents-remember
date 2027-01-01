@@ -10,9 +10,10 @@
   "covers": {
     "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that when loggedCallPresent is False, provenance_item_admitted equals deterministic_provenance_exempt (eliminating the empty logged_call_ids bypass).",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 7,
+    "targetRevision": 8,
     "uncoveredClauses": [
-      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests)."
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
+      "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof)."
     ]
   },
   "declarationDigest": "sha256:6baa411899efd0e030a8c6383590fd77797b31c2eae4377ed2bf7dbc4dbb1084",
@@ -28,18 +29,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "At zero logged LLM calls, provenance admission holds iff narrow allowlist holds",
   "writer": {
-    "at": "2026-12-31T22:28:10+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L116",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123120-0003-4000-8000-261112000116",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

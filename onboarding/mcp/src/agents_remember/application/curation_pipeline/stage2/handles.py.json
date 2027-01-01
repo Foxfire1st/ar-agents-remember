@@ -1,0 +1,120 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+        "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+        "locator": {
+          "kind": "symbol",
+          "name": "owned_handoff_handles_for_subject"
+        }
+      },
+      "id": "RLZ-R8HSZN",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Derives per-subject handoff handle ownership matching knowledge_writer rules, filtering to sidecar-writing (target/proofs) entries when require_sidecar=True.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+        "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
+        "locator": {
+          "kind": "symbol",
+          "name": "LocalHandleAllocator"
+        }
+      },
+      "id": "RLZ-VFEQ98",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Allocates and checkpoints (owner, kind)-bound opaque local handles, rejects within-scope duplicate raw IDs/keys, reallocates fresh handles on cross-owner reuse, and maps entry IDs, record entry/fields.members, and history subject/covers[*].handoff at bind time (without rewriting arbitrary entry invariant_id or supersedes fields).",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`StoredId`, `ProposalRef`, and `EvidenceRef` enforce strict frozen Pydantic (`extra=\"forbid\"`) validation on stored record IDs, local handoff handles, and relative POSIX `code:`/`memory:`/`task:` evidence references.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:826d184b64972788083bb5196389b5dfe3519d6a9d872f75f8d1d17e6e43df11",
+            "locator": {
+              "kind": "symbol",
+              "name": "StoredId"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:8d2450c5c2ca5ded26c10f0f23871d5effa596629798944e447b30bc730f0a6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProposalRef"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:852b7b03e1015d8e568f397002cf96df140f3efde459e686dbcabead48410a86",
+            "locator": {
+              "kind": "symbol",
+              "name": "EvidenceRef"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_extract_handle_seq`, `owned_handoff_handles_for_subject`, and `LocalHandleAllocator` allocate ASCII-digit monotonic `(owner, kind)`-bound opaque local handles across checkpoints (`from_draft`/`to_state`), filter optional sidecar-writing (`target`/`proofs`) handles, reject within-scope duplicates, and rewrite selected links in `bind_item_handles`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:4dee8a6568d0968277365f7302ecd17e47f709368f79cbbbc2ab48dcf6c727f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_extract_handle_seq"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+            "locator": {
+              "kind": "symbol",
+              "name": "owned_handoff_handles_for_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

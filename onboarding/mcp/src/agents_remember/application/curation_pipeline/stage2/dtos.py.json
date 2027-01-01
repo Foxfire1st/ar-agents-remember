@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+        "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+        "content": "sha256:fe65e0f257590866d7be368e4c0cf1e65f5797cf3d40f92eb80938fc3017faf7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_one_cover"
+        }
+      },
+      "id": "RLZ-30JW8S",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-dtos",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Reports actionable [foreign_cover_id] and [unknown_handoff_cover] diagnostics naming the offending token, allowed owned_entry_ids, existing_handoff_handles, and the {\"handoff\":\"<handle>\"} rule for both string and object covers.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+        "content": "sha256:e3129a6d7e84b3059431aa660b46829778f15ff3100ea23fbafe3b9ca54f7624",
+        "locator": {
+          "kind": "symbol",
+          "name": "collect_owned_entry_ids"
+        }
+      },
+      "id": "RLZ-3VCGNT",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-dtos",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Excludes local draft entry IDs from stored ownership and disables mutable draft.history cover fallback whenever bundle linkedItems or obligations are present.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
         "content": "sha256:bb7047588afc5e12ca8a2b8a3bd4653d1f2d3cbebe72f5f6d6b5060964593b40",
         "locator": {
           "kind": "symbol",
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+        "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
         "content": "sha256:fcfa6ac58a5168769e5982ad4f533a8353c8c394dc9ab7aa26adea95f6c0f8c9",
         "locator": {
           "kind": "symbol",
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+        "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
         "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
         "locator": {
           "kind": "symbol",
@@ -54,94 +90,74 @@
       },
       "rationale": "Pre-validates repair patches for handle owner conflicts, titles, per-subject covers ownership, and (after local checks pass, using validation copies with defaulted record keys) full AR handoff shapes before draft mutation.",
       "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
-        "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
-        "locator": {
-          "kind": "symbol",
-          "name": "owned_handoff_handles_for_subject"
-        }
-      },
-      "id": "RLZ-R8HSZN",
-      "invariant": "INV-SXH9ZM",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-SXH9ZM",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Derives per-subject handoff handle ownership matching knowledge_writer rules, filtering to sidecar-writing (target/proofs) entries when require_sidecar=True.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
-        "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
-        "locator": {
-          "kind": "symbol",
-          "name": "LocalHandleAllocator"
-        }
-      },
-      "id": "RLZ-VFEQ98",
-      "invariant": "INV-SXH9ZM",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-SXH9ZM",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Allocates and checkpoints (owner, kind)-bound opaque local handles, rejects within-scope duplicate raw IDs/keys, reallocates fresh handles on cross-owner reuse, and maps entry IDs, record entry/fields.members, and history subject/covers[*].handoff at bind time (without rewriting arbitrary entry invariant_id or supersedes fields).",
-      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`StoredId`, `ProposalRef`, and `EvidenceRef` enforce strict frozen Pydantic (`extra=\"forbid\"`) validation on stored record IDs, local handoff handles, and relative POSIX `code:`/`memory:`/`task:` evidence references.",
+      "note": "`StoredId`, `ProposalRef`, and `EvidenceRef` (defined in `stage2/handles.py` and re-exported by `stage2/dtos.py`) enforce strict frozen Pydantic (`extra=\"forbid\"`) validation on stored record IDs, local handoff handles, and relative POSIX `code:`/`memory:`/`task:` evidence references.",
       "targets": [
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
             "content": "sha256:826d184b64972788083bb5196389b5dfe3519d6a9d872f75f8d1d17e6e43df11",
             "locator": {
               "kind": "symbol",
               "name": "StoredId"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
             "content": "sha256:8d2450c5c2ca5ded26c10f0f23871d5effa596629798944e447b30bc730f0a6a",
             "locator": {
               "kind": "symbol",
               "name": "ProposalRef"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
             "content": "sha256:852b7b03e1015d8e568f397002cf96df140f3efde459e686dbcabead48410a86",
             "locator": {
               "kind": "symbol",
               "name": "EvidenceRef"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
           },
           "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "`LocalHandleAllocator` and `owned_handoff_handles_for_subject` deterministically allocate and checkpoint (`from_draft`/`to_state`) `(owner, kind)`-bound opaque local handles, reject within-scope duplicate raw IDs, map entry IDs, selected record links (`entry`/`fields.members`), and history subjects/covers, and derive per-subject (optionally sidecar-writing) handoff ownership.",
+      "note": "`LocalHandleAllocator` and `owned_handoff_handles_for_subject` (defined in `stage2/handles.py` and re-exported by `stage2/dtos.py`) deterministically allocate and checkpoint (`from_draft`/`to_state`) `(owner, kind)`-bound opaque local handles, reject within-scope duplicate raw IDs, map entry IDs, selected record links (`entry`/`fields.members`), and history subjects/covers, and derive per-subject (optionally sidecar-writing) handoff ownership.",
       "targets": [
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
             "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
             "locator": {
               "kind": "symbol",
               "name": "LocalHandleAllocator"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+            "locator": {
+              "kind": "symbol",
+              "name": "owned_handoff_handles_for_subject"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
           },
           "kind": "code"
         }
@@ -152,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:d88faafc4600473e30f1c3e012be5db1791a78e8c506ce65a97dceef77a2373e",
             "locator": {
               "kind": "symbol",
@@ -163,7 +179,7 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:fcfa6ac58a5168769e5982ad4f533a8353c8c394dc9ab7aa26adea95f6c0f8c9",
             "locator": {
               "kind": "symbol",
@@ -174,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:51d958424d61f6a044f95e76f2553de0bf276e7e7c4bb729f5241a85be95d4be",
             "locator": {
               "kind": "symbol",
@@ -185,12 +201,12 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:2ff154bcea19b9cd1f29b6bc1ed0381c0774e35f582425afc3f2473da703b34d",
             "locator": {
-              "end": 55,
+              "end": 81,
               "kind": "line_range",
-              "start": 30
+              "start": 56
             }
           },
           "kind": "code"
@@ -198,12 +214,12 @@
       ]
     },
     "4": {
-      "note": "`collect_owned_entry_ids`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, per-subject covers ownership, and full AR handoff shapes before draft mutation.",
+      "note": "`collect_owned_entry_ids`, `_check_one_cover`, `_cover_hint`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, per-subject covers ownership (with actionable `foreign_cover_id`/`unknown_handoff_cover` diagnostics and bundle-aware `collect_owned_entry_ids`), and full AR handoff shapes before draft mutation.",
       "targets": [
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
-            "content": "sha256:af7ea7883593338991bb587e750274164d9cc64460cb545c0250574a5407e179",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+            "content": "sha256:e3129a6d7e84b3059431aa660b46829778f15ff3100ea23fbafe3b9ca54f7624",
             "locator": {
               "kind": "symbol",
               "name": "collect_owned_entry_ids"
@@ -213,7 +229,29 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+            "content": "sha256:fe65e0f257590866d7be368e4c0cf1e65f5797cf3d40f92eb80938fc3017faf7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_one_cover"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+            "content": "sha256:2d5b9ff1d4162cf36691c16741af53048c08400c1570e555fafc770a29cf6943",
+            "locator": {
+              "kind": "symbol",
+              "name": "_cover_hint"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:16d4ea7061861452ba62ff895fe94ae425de9f39fbad9ba89f0847ab33fb3d51",
             "locator": {
               "kind": "symbol",
@@ -224,7 +262,7 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:466e2d09c299efa7d2d9a72dc5e466ca778973317b31a5f68a485cf9a743e3da",
             "locator": {
               "kind": "symbol",
@@ -235,7 +273,7 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
             "locator": {
               "kind": "symbol",
@@ -251,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:873383239eb523261c5ccfd4f45bc91b7fd4feba96c28435ebca522dbc0d5b1e",
             "locator": {
               "kind": "symbol",
@@ -262,7 +300,7 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:bb7047588afc5e12ca8a2b8a3bd4653d1f2d3cbebe72f5f6d6b5060964593b40",
             "locator": {
               "kind": "symbol",
@@ -273,12 +311,12 @@
         },
         {
           "anchor": {
-            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
             "content": "sha256:a96fb86ff545ae682ba5ef8a5b3253bd1b19de9ff9030d40c425ff5c4f1e8aca",
             "locator": {
-              "end": 525,
+              "end": 302,
               "kind": "line_range",
-              "start": 505
+              "start": 282
             }
           },
           "kind": "code"

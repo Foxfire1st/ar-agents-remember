@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
+        "content": "sha256:203f098ebb2d8cbadf9c8af2d814ecc4f035ef85f51a72e866cfdbcd6ba80799",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_hidden_change_subject_propagation_and_zero_regex_problem_locations"
+        }
+      },
+      "facet": "Proves direct validate_tree(..., leaf_publication=LeafCommit()) hidden-change findings set Violation.subject=FAM-* and worklist _judgment_problems emits where_section='history' and target_id=subject.",
+      "id": "PRF-1YYF8F",
+      "invariant": "INV-XN0FG8",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1-gov",
+        "leaf": "261112-BUG-L117"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:dc280fc6fe5b4073757e7a2645887ab5deefbbc2a3399758afc3a16a10593021",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:9b1f9cab60372c5618037aa5b9017bc981a4cba9a86e96627ded362964fcf642",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:42f9602bbd0e5d920f6d66b6afd4b7d9f804070bfb05d6619e1debffcbc33ef3",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,24 @@
     },
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
+        "content": "sha256:203f098ebb2d8cbadf9c8af2d814ecc4f035ef85f51a72e866cfdbcd6ba80799",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_hidden_change_subject_propagation_and_zero_regex_problem_locations"
+        }
+      },
+      "facet": "Proves validator hidden-change Violation.subject propagation into ValidationProblem.target_id (preserving equality/ordering/wire payload), ASCII-digit _parse_where_location fallback, and structured crossing/worklist/family-row/D7 owner-history refusals.",
+      "id": "PRF-AFS27S",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1",
+        "leaf": "261112-BUG-L117"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:e9cc4c7a504de83ac552aa276d9474ec5e7cec2f0ce6165fefb49d3276559e57",
         "locator": {
           "kind": "symbol",
@@ -71,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:fefb147dcec5846e39eee70d08352719ee5b24a8a3fcf0ca92bcf145acabfc10",
         "locator": {
           "kind": "symbol",
@@ -88,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+        "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
         "content": "sha256:bef08a31b8895a80663b41a0eb85e5818c14cb8f15581dcc2f0d22ad5f1dd98b",
         "locator": {
           "kind": "symbol",
@@ -111,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:bef08a31b8895a80663b41a0eb85e5818c14cb8f15581dcc2f0d22ad5f1dd98b",
             "locator": {
               "kind": "symbol",
@@ -127,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:42f9602bbd0e5d920f6d66b6afd4b7d9f804070bfb05d6619e1debffcbc33ef3",
             "locator": {
               "kind": "symbol",
@@ -138,7 +172,7 @@
         },
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:dc280fc6fe5b4073757e7a2645887ab5deefbbc2a3399758afc3a16a10593021",
             "locator": {
               "kind": "symbol",
@@ -149,7 +183,7 @@
         },
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:e9cc4c7a504de83ac552aa276d9474ec5e7cec2f0ce6165fefb49d3276559e57",
             "locator": {
               "kind": "symbol",
@@ -165,7 +199,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:fefb147dcec5846e39eee70d08352719ee5b24a8a3fcf0ca92bcf145acabfc10",
             "locator": {
               "kind": "symbol",
@@ -176,7 +210,7 @@
         },
         {
           "anchor": {
-            "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
             "content": "sha256:9b1f9cab60372c5618037aa5b9017bc981a4cba9a86e96627ded362964fcf642",
             "locator": {
               "kind": "symbol",
@@ -192,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e1b02a5f704bb280cdaa66de878d7e162138c934",
+            "blob": "b3c55b55fc7452a5cb8dc0de2781e7a3493f55f0",
             "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
             "locator": {
-              "end": 217,
+              "end": 219,
               "kind": "line_range",
-              "start": 217
+              "start": 219
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -205,12 +239,12 @@
         },
         {
           "anchor": {
-            "blob": "59f81ec2a55d507e8cac96df8de65efbdf8b47cd",
+            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 349,
+              "end": 351,
               "kind": "line_range",
-              "start": 349
+              "start": 351
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -218,12 +252,12 @@
         },
         {
           "anchor": {
-            "blob": "59f81ec2a55d507e8cac96df8de65efbdf8b47cd",
+            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 3182,
+              "end": 3188,
               "kind": "line_range",
-              "start": 3182
+              "start": 3188
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -231,12 +265,12 @@
         },
         {
           "anchor": {
-            "blob": "59f81ec2a55d507e8cac96df8de65efbdf8b47cd",
+            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 4607,
+              "end": 4613,
               "kind": "line_range",
-              "start": 4607
+              "start": 4613
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -244,14 +278,30 @@
         },
         {
           "anchor": {
-            "blob": "59f81ec2a55d507e8cac96df8de65efbdf8b47cd",
+            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 5949,
+              "end": 5955,
               "kind": "line_range",
-              "start": 5949
+              "start": 5955
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "`test_hidden_change_subject_propagation_and_zero_regex_problem_locations` proves zero-regex structured subject/location propagation across validator hidden-change `Violation.subject`, `Problem.to_validation_problem()`, crossing, worklist, family-row, and D7 owner-history refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c0ca6998c9632eadc1e06d992c4a2780f5c991cb",
+            "content": "sha256:203f098ebb2d8cbadf9c8af2d814ecc4f035ef85f51a72e866cfdbcd6ba80799",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_hidden_change_subject_propagation_and_zero_regex_problem_locations"
+            }
           },
           "kind": "test"
         }

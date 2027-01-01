@@ -15,7 +15,8 @@
     "targetId": "FAM-G9WEBN",
     "targetRevision": 1,
     "uncoveredClauses": [
-      "Extractor projection faithfulness (ASM a1), explicit no-base KIC residual (ASM a2), and R22.7 frozen-history / atomic publication / immutable pre-write state.files enforcement outside the finite policy model (ASM a3)."
+      "Extractor projection faithfulness (ASM a1), explicit no-base KIC residual (ASM a2), and R22.7 frozen-history / atomic publication / immutable pre-write state.files enforcement outside the finite policy model (ASM a3).",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:26d4f82dc6cd3a5f713653352e98764183ad88e848872fe67ec0dd572050aac3",
@@ -31,18 +32,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 4: multi-write idempotence and 3-boundary agreement",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

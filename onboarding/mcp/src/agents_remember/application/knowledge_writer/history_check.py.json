@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:0282880c6b8402b258a956ed99aac0cbc55f0168f7f2e3324c0038d3bee17017",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-        "content": "sha256:e84e212d896d51fb34949fa73e7d64a84fadb4d73fdadbe5fbd6fec512775fd7",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:62b6b9869b1179ed1cf58e2aa394755d2225c32d0cdbfc9c7bd4de2ec7e8b35f",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -74,8 +74,8 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -92,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:41f3be6fc8e9528f91e1b7cdaadf3f5dbc46c84defd0449d944ea15033d51997",
         "locator": {
           "kind": "symbol",
@@ -110,7 +110,7 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:e5f645ae6691dec3e4d6f0d3e89e1fb71920071b6bf92ecdcc47d9c7f23d2150",
         "locator": {
           "kind": "symbol",
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:40be1707438a8d7738149e59c8f36c75ecbfbe11e1cb71c4fd9ba722ff01c2d0",
         "locator": {
           "kind": "symbol",
@@ -146,7 +146,7 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:0beb6ce945491654f3cb35837717b949e0a0148024c58653810d10d100b77c60",
         "locator": {
           "kind": "symbol",
@@ -164,7 +164,7 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:7d9237ddab421f35805cbf53cff4af0e77ded977f230ee9cac15707d4a608dd2",
         "locator": {
           "kind": "symbol",
@@ -182,7 +182,25 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
+        "locator": {
+          "kind": "symbol",
+          "name": "owner_history_problems"
+        }
+      },
+      "id": "RLZ-PGT5J1",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Attaches explicit where_section='history' and target_id=row.subject on row-level owner history refusals including D7 stale examined-member family refusals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
         "content": "sha256:3cd222aedb40c187c6d3bd4813d007c090ed727bf40f4b65fa695ee893f8d186",
         "locator": {
           "kind": "symbol",
@@ -200,8 +218,8 @@
     },
     {
       "anchor": {
-        "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-        "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+        "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+        "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
         "locator": {
           "kind": "symbol",
           "name": "owner_history_problems"
@@ -223,7 +241,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:c57a75f0a25aa52a8c8a6e45108c1a1734ba06beaae78a50b30f151b5905424c",
             "locator": {
               "kind": "symbol",
@@ -235,12 +253,12 @@
       ]
     },
     "10": {
-      "note": "Every non-base-frozen history row reports invalid item tokens with the row identity and current re-authoring remedy; base-frozen rows skip this added token check.",
+      "note": "Every non-base-frozen history row reports invalid item tokens with `where_section=\"history\"`, `target_id=row.subject`, the row identity, and current re-authoring remedy; base-frozen rows skip this added token check.",
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+            "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
             "locator": {
               "kind": "symbol",
               "name": "owner_history_problems"
@@ -255,7 +273,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:0beb6ce945491654f3cb35837717b949e0a0148024c58653810d10d100b77c60",
             "locator": {
               "kind": "symbol",
@@ -266,7 +284,7 @@
         },
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:41f3be6fc8e9528f91e1b7cdaadf3f5dbc46c84defd0449d944ea15033d51997",
             "locator": {
               "kind": "symbol",
@@ -277,7 +295,7 @@
         },
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:40be1707438a8d7738149e59c8f36c75ecbfbe11e1cb71c4fd9ba722ff01c2d0",
             "locator": {
               "kind": "symbol",
@@ -288,7 +306,7 @@
         },
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:7d9237ddab421f35805cbf53cff4af0e77ded977f230ee9cac15707d4a608dd2",
             "locator": {
               "kind": "symbol",
@@ -299,7 +317,7 @@
         },
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:e5f645ae6691dec3e4d6f0d3e89e1fb71920071b6bf92ecdcc47d9c7f23d2150",
             "locator": {
               "kind": "symbol",
@@ -311,12 +329,12 @@
       ]
     },
     "2": {
-      "note": "Every row of the owner's file, as problems.",
+      "note": "Every row of the owner's file, as problems carrying explicit `where_section=\"history\"` and `target_id=row.subject`.",
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+            "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
             "locator": {
               "kind": "symbol",
               "name": "owner_history_problems"
@@ -331,7 +349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:176790b52a5b7eb210d2ecabe6220efb35094650651cf1d86c6499658136e6a4",
             "locator": {
               "kind": "symbol",
@@ -343,12 +361,12 @@
       ]
     },
     "4": {
-      "note": "A contradicted row refuses until it is named again; a base-closed file is frozen, while a hand-closed file gains the reopen step with the re-authoring remedy.",
+      "note": "A contradicted row refuses with `where_section=\"history\"` and `target_id=row.subject` until it is named again; a base-closed file is frozen, while a hand-closed file gains the reopen step with the re-authoring remedy.",
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
-            "content": "sha256:613bb42384efd2c4a15bc9e52b41570586a9caca4c73e4faafe627f73c030ddb",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
+            "content": "sha256:bee733216bdf1953cd68980261a8756c1354cdf38bb53f1bdeaf4eb62c2cd561",
             "locator": {
               "kind": "symbol",
               "name": "owner_history_problems"
@@ -363,7 +381,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:a3d28fc52505d21b8e41965767c5da4a5b3291441398c20b5b0187640ec2595a",
             "locator": {
               "kind": "symbol",
@@ -379,7 +397,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:de44e03ca872897b86a4888c162830f5fb7c3e202f6cfec5883a03a3f5901c1f",
             "locator": {
               "kind": "symbol",
@@ -395,7 +413,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:3cd222aedb40c187c6d3bd4813d007c090ed727bf40f4b65fa695ee893f8d186",
             "locator": {
               "kind": "symbol",
@@ -427,7 +445,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d24741f2404cec4f6f2b243f78d4f672ed6dde8",
+            "blob": "60f70b914733da4c26e93da25c83e8d0edb046f9",
             "content": "sha256:176790b52a5b7eb210d2ecabe6220efb35094650651cf1d86c6499658136e6a4",
             "locator": {
               "kind": "symbol",

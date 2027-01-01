@@ -13,7 +13,8 @@
     "targetId": "INV-PR8226",
     "targetRevision": 1,
     "uncoveredClauses": [
-      "Extraction of earlier frozen attempts and same-owner base history in history_check.py::_base_own_retired_dependent and non-mutation of pre-write state.files (ASM a1, a3)."
+      "Extraction of earlier frozen attempts and same-owner base history in history_check.py::_base_own_retired_dependent and non-mutation of pre-write state.files (ASM a1, a3).",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
     ]
   },
   "declarationDigest": "sha256:6e396ce5079c0a635d1476d7a9eabd7f508f11132c8fc23901e661231675c0b2",
@@ -29,18 +30,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 4: same-owner base history grounds follow-up & re-author",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:29:33+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "26123122-0003-4000-8000-261112000117",
     "task": "261112-BUG"
   }
 }

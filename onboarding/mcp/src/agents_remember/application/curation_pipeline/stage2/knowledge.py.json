@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+        "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+        "content": "sha256:81db1da2e25b826b62fdac897394bd6e089063a086c099543e8a1e950976ce6a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_same_file"
+        }
+      },
+      "id": "RLZ-5NM4VC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Merges same-file live invariant owned entry IDs into Stage2Result.owned_entry_ids_by_inv.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
         "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,44 @@
     },
     {
       "anchor": {
-        "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
-        "content": "sha256:78b209068a3a2793819054afcaf019cb2d3925a464a8b8a2d31ec64d5f649ec7",
+        "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+        "content": "sha256:c359aed72dccba4a08459c3af9da2dc47f454f2a1774427dd3bf0704c058945d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_invariant_rows"
+        }
+      },
+      "id": "RLZ-B4SF43",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Populates per-subject owned_entry_ids_by_inv and required_cover_ids_by_inv on Stage2Result during Stage 2A invariant collection.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+        "content": "sha256:e43d196d364b292dbf8007fb8060c8336c56949602f1c1b49de78f817a275cba",
+        "locator": {
+          "kind": "symbol",
+          "name": "Stage2Result"
+        }
+      },
+      "id": "RLZ-Z4B19K",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-ckpt",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Carries compact owned_entry_ids_by_inv and required_cover_ids_by_inv maps populated during Stage 2 invariant and same-file collection.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+        "content": "sha256:2feb463fdbb2ac6fd7b16e912df489fb0c52d1876f0d4ec287e2b7329324e23f",
         "locator": {
           "kind": "symbol",
           "name": "validate_invariant_reply"
@@ -40,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage (with exact `max_items_per_batch`, `record_brief_telemetry`, and `check_non_changed_invariant_edits`/`check_required_covers`) and hand off to `run_stage2b`.",
+      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage (persisting `owned_entry_ids_by_inv` and `required_cover_ids_by_inv` on `Stage2Result`, enforcing exact `max_items_per_batch`, `record_brief_telemetry`, and `check_non_changed_invariant_edits`/`check_required_covers`) and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
-            "content": "sha256:3b9681b02291658e471299df33c1f5c7cf1c6359b32e95b986e89e7ba3f27482",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+            "content": "sha256:e43d196d364b292dbf8007fb8060c8336c56949602f1c1b49de78f817a275cba",
             "locator": {
               "kind": "symbol",
               "name": "Stage2Result"
@@ -55,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:df542602605892c3c47801a4399a4b1285605315c6215d2ec1e7076555e1131f",
             "locator": {
               "kind": "symbol",
@@ -66,7 +120,7 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:a5c63c7628a4d25af7788dbff4ed99400b19a41840ea2a1195dce2dd6b89dfde",
             "locator": {
               "kind": "symbol",
@@ -77,8 +131,8 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
-            "content": "sha256:78b209068a3a2793819054afcaf019cb2d3925a464a8b8a2d31ec64d5f649ec7",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+            "content": "sha256:2feb463fdbb2ac6fd7b16e912df489fb0c52d1876f0d4ec287e2b7329324e23f",
             "locator": {
               "kind": "symbol",
               "name": "validate_invariant_reply"
@@ -88,7 +142,7 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:de35af376f2749d43f9e4ec31a3e2b6d31b388851d65afd3a16e338ff57e7d75",
             "locator": {
               "kind": "symbol",
@@ -99,8 +153,8 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
-            "content": "sha256:ccfcf44b68956dc06ea6b64e9714932ea63cdf440cea4a5bd4ef7f0bfe21899a",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+            "content": "sha256:81db1da2e25b826b62fdac897394bd6e089063a086c099543e8a1e950976ce6a",
             "locator": {
               "kind": "symbol",
               "name": "_run_same_file"
@@ -110,7 +164,7 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:c44363c766b6ba271a461e32ca7cc56ae9266067f3cef6c02ee471226b878d90",
             "locator": {
               "kind": "symbol",
@@ -122,11 +176,11 @@
       ]
     },
     "2": {
-      "note": "`_validate_unexplained`, `load_same_file_live_invariants`, `_attach_entries_grounded`, and `_run_unexplained` validate unexplained replies, verify per-target path and quote grounding on `attach` (using `_raw_diff`), downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
+      "note": "`_validate_unexplained`, `_attach_entries_grounded`, and `_run_unexplained` (using `candidate_briefs.load_same_file_live_invariants`) validate unexplained replies, verify per-target path and quote grounding on `attach` (using `_raw_diff`), downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
       "targets": [
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:600fdd4facda54c0c4ed7faf855d3a7c0d9a1976398c4509c14df18dbb807cf5",
             "locator": {
               "kind": "symbol",
@@ -137,18 +191,7 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
-            "content": "sha256:0f37052adea20b91a7a168877e449aa03b4a3aff6389b553a154f3bb86873bc3",
-            "locator": {
-              "kind": "symbol",
-              "name": "load_same_file_live_invariants"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
             "locator": {
               "kind": "symbol",
@@ -159,12 +202,24 @@
         },
         {
           "anchor": {
-            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
             "content": "sha256:99687c323dd92e700963439cc932ba2775193191ae7ae1b628dc6ac605b4f20a",
             "locator": {
               "kind": "symbol",
               "name": "_run_unexplained"
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+            "content": "sha256:b9271eaefffdf4e8e4eaf9912eee7d9fdfef1cab8a5a2b4e2ef993118755623c",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_same_file_live_invariants"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
           },
           "kind": "code"
         }

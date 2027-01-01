@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/report.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "27ea7f140d784d46860520edc8cd83d2a9381716",
+        "content": "sha256:437e450c95821d4fe49b6aca36bdf6e16040e1810e993b7c16812ae7d45a1932",
+        "locator": {
+          "kind": "symbol",
+          "name": "Violation"
+        }
+      },
+      "id": "RLZ-67E4M5",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §1",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Preserves optional non-comparing subject metadata on Violation without adding a wire key to to_document() or breaking order=True sorting.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
-      "note": "One violation and its rendering.",
+      "note": "One violation (with optional non-comparing `subject` metadata) and its rendering.",
       "targets": [
         {
           "anchor": {
-            "blob": "e4e2de52f7e2911dd614db8f8181e8a498cd4a19",
-            "content": "sha256:9c5a57e0afee9943dd47f6917e0471847bcecb442f78501872f937e74cbec9e6",
+            "blob": "27ea7f140d784d46860520edc8cd83d2a9381716",
+            "content": "sha256:437e450c95821d4fe49b6aca36bdf6e16040e1810e993b7c16812ae7d45a1932",
             "locator": {
               "kind": "symbol",
               "name": "Violation"
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e4e2de52f7e2911dd614db8f8181e8a498cd4a19",
+            "blob": "27ea7f140d784d46860520edc8cd83d2a9381716",
             "content": "sha256:390f72c18b8f796fcddeddf3993b415704a001232a5a4e8a0e7e621bf5b9200b",
             "locator": {
               "kind": "symbol",
@@ -39,7 +58,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e4e2de52f7e2911dd614db8f8181e8a498cd4a19",
+            "blob": "27ea7f140d784d46860520edc8cd83d2a9381716",
             "content": "sha256:99155802740038c36213dde4bc92738f5b150f9b6125464ef9afaedc2922a651",
             "locator": {
               "kind": "symbol",

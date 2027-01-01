@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+        "blob": "c346ef948f4fd7f695040acc84d4012100934638",
+        "content": "sha256:b9271eaefffdf4e8e4eaf9912eee7d9fdfef1cab8a5a2b4e2ef993118755623c",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_same_file_live_invariants"
+        }
+      },
+      "id": "RLZ-PRPCEC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Loads non-retired live invariant records and onboarding sidecar realizations for non-test changed files to feed Stage 2A same-file triage.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "c346ef948f4fd7f695040acc84d4012100934638",
         "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
         "locator": {
           "kind": "symbol",
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:9daf85e9059383277a8fa3021fa47076dd5627fec4f93f07ce13ccd00eb37233",
             "locator": {
               "kind": "symbol",
@@ -37,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:ad64ebcd23dacc4252ae69852cef3283ab1c4d553d7a0486b96ebde2bc930b71",
             "locator": {
               "kind": "symbol",
@@ -53,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:3b6110c6268bcad0f20f8632b1fe493d4a839bda47c55dfb6b107a9c73716f27",
             "locator": {
               "kind": "symbol",
@@ -64,7 +82,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:cb4b4a8261cc8932f37e128984d6de49262375c16ff26016a37f4b63d155c481",
             "locator": {
               "kind": "symbol",
@@ -75,7 +93,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
             "locator": {
               "kind": "symbol",
@@ -91,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:bbf4e3895adbbe7ab54cf2af32998bc2de0c9cc5d45e64a11724455706cf2103",
             "locator": {
               "kind": "symbol",
@@ -107,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:530084ab2d5be70f9dd267186dd6b01542af47032a3d748870d2e4ddea915259",
             "locator": {
               "kind": "symbol",
@@ -118,7 +136,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:c9ac317a29f07fcee4a30fb415462381017ec1160a6ea23ed1c4e57a4e393431",
             "locator": {
               "kind": "symbol",
@@ -129,7 +147,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "c346ef948f4fd7f695040acc84d4012100934638",
             "content": "sha256:df5afe926e841aef55687a2c82da0c16ec01630c24c5ee1c050d16c43b4f0670",
             "locator": {
               "kind": "symbol",
