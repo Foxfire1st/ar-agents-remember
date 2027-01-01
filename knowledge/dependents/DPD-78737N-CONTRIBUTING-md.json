@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "1cda3ce0cf1f5b8807a564d252a4018ca8b485e1",
-    "commit": "d3eb931928fc2b9792e1ed9d544d8084a07131e3",
+    "codeTree": "ef2897d94a18a9961cc939c7c6c3c4d3ad22225b",
+    "commit": "0a1932ca545f11257396c00113612a820891b5e4",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate after merging 261112-BUG-L115 (which registered mcp/tests/test_dpd_removal_policy.py and mcp/tests/test_dpd_removal_end_to_end_integration.py in mcp/tests/test-evidence-lanes.toml and refreshed mcp/certification-profile-v1.json digests) and 260715-CFGUI-L1 (which appended test_settings_catalog_and_repo_edges.py, test_settings_dirfd_writer.py, and test_settings_kernel_policy.py to unit-regression and test_settings_http_api.py to integration in mcp/tests/test-evidence-lanes.toml), leaving the seven-lane registry structure, commit-check, and certification rules unchanged.",
-    "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
-    "uncommitted": false
+    "statement": "Confirmed CONTRIBUTING.md against candidate tree ef2897d94a18a9961cc939c7c6c3c4d3ad22225b: line 15 now lists shipped package_data/citations/ and verification/, lines 74-96 now document all four steps of scripts/bootstrap-mcp-venv.sh (including post-transaction languages warm) plus --ensure alongside --replace, resolving DFR-6CA6KK, and L3's v3.9.0 mcp/certification-profile-v1.json digest refresh leaves the seven-lane registry, commit-check, and certification rules unchanged.",
+    "task": "260715-CFGUI-L4",
+    "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "CONTRIBUTING.md",
-        "note": "Update CONTRIBUTING.md line 15 to list package_data/{citations,verification} and lines 74-91 to document --ensure and the 4th languages warm step in scripts/bootstrap-mcp-venv.sh."
-      },
-      "createdAt": "2027-01-01T00:49:19.601103Z",
-      "createdByLeaf": "260715-CFGUI-L3",
-      "fileBlob": "659868fe7447b91bc47ac8418cc5004816f2e317",
-      "id": "DFR-6CA6KK",
-      "owner": "260715-CFGUI",
-      "passage": "CONTRIBUTING.md line 15 (package_data/ directory listing omitting citations/ and verification/) and lines 74, 91 (scripts/bootstrap-mcp-venv.sh 'does three things' omitting --ensure and the 4th languages warm step at line 188)",
-      "reason": "Unedited pre-base passages omit shipped package_data/{citations,verification} and scripts/bootstrap-mcp-venv.sh --ensure / languages warm (line 188); CONTRIBUTING.md is outside CFGUI-R03@v1 scope, so pre-base confirmation is retained and these passages are explicitly deferred."
-    }
-  ],
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 85,
+  "revision": 86,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -91,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -227,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:49:15+01:00",
+    "at": "2027-01-01T03:21:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "260715-CFGUI-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
+    "seat": "26071504-cf04-4000-8000-260715000403",
     "task": "260715-CFGUI"
   }
 }

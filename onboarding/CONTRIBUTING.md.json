@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+        "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
         "content": "sha256:084b90168db2b972f36243663cf5fd8fa09d72657b4f9995c8cdc32a4395036a",
         "locator": {
-          "end": 394,
+          "end": 399,
           "kind": "line_range",
-          "start": 341
+          "start": 346
         }
       },
       "id": "RLZ-3NCW5Y",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
-        "content": "sha256:92132786f0d87e567307fb3a0b5428ee36a207e747b2719cd29d4dad8fdfa8af",
+        "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+        "content": "sha256:0cfce803f3c055e73d925860e8423f8ac2c9835206837fec20e809a7016863e1",
         "locator": {
           "kind": "file"
         }
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
             "content": "sha256:49c587175eb3af01b25586010f9a6e86e0d2096249787600788e9adc42d2bf2d",
             "locator": {
               "end": 5,
@@ -61,12 +61,41 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
             "content": "sha256:3c6f993e91969cd65f58ce5a31ba6a17afafb60e306350833ef178f6c83f146d",
             "locator": {
-              "end": 135,
+              "end": 140,
               "kind": "line_range",
-              "start": 129
+              "start": 134
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The package-data table lists `citations/` and `verification/`, and the development-environment section documents all four steps of `scripts/bootstrap-mcp-venv.sh` (including post-transaction `agents-remember languages warm --repo`) plus `--replace` and `--ensure`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:c7101793cb58e06785d60311c609817e384133410557a43fa99030eb5ff4d5ca",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 15
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:c78975efcd585136d3de4525a1b0628a8ba9d3f1af224f7ab8ab6c2ad359cd65",
+            "locator": {
+              "end": 96,
+              "kind": "line_range",
+              "start": 74
             }
           },
           "kind": "code"

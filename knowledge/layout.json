@@ -546,6 +546,9 @@
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
+    "file:mcp/src/agents_remember/application/settings/dirfd_writer.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
+    ],
     "file:mcp/src/agents_remember/application/skill_resources/catalog.py": [
       "knowledge/dependents/DPD-ZQB4YZ-docs-reference-skills-md.json"
     ],
@@ -1051,6 +1054,7 @@
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
     ],
     "file:mcp/src/agents_remember/cli/settings/routes.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
       "knowledge/dependents/DPD-Q4APMS-mcp-readme-md.json"
     ],
     "file:mcp/src/agents_remember/cli/shared_held_store_reconciliation.py": [

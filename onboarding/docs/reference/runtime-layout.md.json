@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
-        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+        "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+        "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
-        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+        "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+        "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
         "locator": {
           "kind": "file"
         }
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+        "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
         "content": "sha256:35d3c706696fea1f6081c522065b3652bc1d21024fcbffdb485e9213a6df76e2",
         "locator": {
           "end": 193,
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
-        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+        "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+        "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
         "locator": {
           "kind": "file"
         }
@@ -73,7 +73,7 @@
     },
     {
       "anchor": {
-        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+        "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
         "content": "sha256:60220a1d2848b8aa69bd65ff647101a07b06fc03265180c23243593cc8329f1c",
         "locator": {
           "end": 107,
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
             "content": "sha256:bd9cc49920f8fd7df553506585078036e6e66277139f51844f9ff1daa979f346",
             "locator": {
               "end": 55,
@@ -110,14 +110,16 @@
       ]
     },
     "3": {
-      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), `~/.cache/agents-remember/verification/` (`AR_VERIFICATION_CACHE`), and handover-locator paths.",
+      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.config/agents-remember/settings.json` dual writers (`user_settings_init` create-only and live dashboard Settings tab `POST /api/settings/user` under `444`/`555` dirfd protection and host-offline lock), `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), `~/.cache/agents-remember/verification/` (`AR_VERIFICATION_CACHE`), and handover-locator paths.",
       "targets": [
         {
           "anchor": {
-            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
-            "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+            "content": "sha256:a9e87e66857ce68e6001266d42504d8642dabee8099aa579e1583d858eb4f53b",
             "locator": {
-              "kind": "file"
+              "end": 238,
+              "kind": "line_range",
+              "start": 198
             }
           },
           "kind": "code"
@@ -129,7 +131,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
             "content": "sha256:94406831926ad00d3a94b238e5fe25715d365cb6a190e1b91add0c034ed0e810",
             "locator": {
               "end": 197,
