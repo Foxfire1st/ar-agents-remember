@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage3_mqc_scoped_diffs.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`Stage3MqcScopedDiffsTests` proves Stage 3 pre-coherence KIC gate execution, typed `validationProblems` extraction, native scoped-directive `ROW-*` binding preservation, and structured scoped diff linkage.\n\nAnchor: `Stage3MqcScopedDiffsTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8a8cfa551be8a993c6b5ac4fccd343726efe5da7",
+            "content": "sha256:fbe78234c18c5d89c8ea3afdb3e740857892374d2c1102581a48c98effd1c545",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

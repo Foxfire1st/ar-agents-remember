@@ -160,6 +160,7 @@ The module has **393 physical lines** and **nine source test definitions**. Its 
 
 
 
-- Twelve exact artifact consumer lists in the lifecycle catalog name this module; the dependency-ownership reader consumes that catalog for selection. [28]
 
+
+- Twelve exact artifact consumer lists in the lifecycle catalog name this module; the dependency-ownership reader consumes that catalog for selection. [28]
 

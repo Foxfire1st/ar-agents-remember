@@ -3,7 +3,115 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:a4bd6e2df5a8f2884e0a824672192c752021867f89d1903b10d9f65dff4be4e6",
+        "locator": {
+          "kind": "symbol",
+          "name": "downgrade_incompatibility_reason"
+        }
+      },
+      "id": "RLZ-38GB9E",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Verifies every required cover individually against added/retired entry-set changes, candidate-memory presence, reanchor membership or own resolvable non-removing path cover, and at least one real reanchor before permitting moved downgrade.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:083ef6022743e7fc9ffcbcbb1f17435f0177befc44a1cf95165573b201f812fb",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_family_candidate_briefs"
+        }
+      },
+      "id": "RLZ-7290MT",
+      "invariant": "INV-3KXGK9",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.4",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Expands touched_routes via directory route prefixes and root route matching so families covering touched files stay Tier 1.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:768e42ee645921f752361ad8454628da0ad11174eabf8b994527c5a1c8b7f22d",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_invariant_source_rows"
+        }
+      },
+      "id": "RLZ-F1PN33",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Merges all open linkedItems and worklist rows per INV-* (including simultaneous stale_invariant and touched_invariant rows), unioning anchors, owned_entry_ids, per-row required_cover_ids, hunks, and knowledgeChanges paths.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:792a500fd8fc4725df9473e16f7a1a0251b3db08aea20f2848a8158d0a428561",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_into_bucket"
+        }
+      },
+      "id": "RLZ-HPYVH9",
+      "invariant": "INV-CKRWRM",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.2",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Upgrades merged invariant buckets to stale_invariant precedence when any source row for the invariant is stale_invariant.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_same_file_live_invariants"
+        }
+      },
+      "id": "RLZ-NGH0DC",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.3",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Reads onboarding sidecars through load_confined_onboarding_sidecar_json before indexing realizations into per-file briefs and owned_entry_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_same_file_live_invariants"
+        }
+      },
+      "id": "RLZ-PRPCEC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Loads non-retired live invariant records and onboarding sidecar realizations for non-test changed files to feed Stage 2A same-file triage.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
         "locator": {
           "kind": "symbol",
@@ -26,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:9daf85e9059383277a8fa3021fa47076dd5627fec4f93f07ce13ccd00eb37233",
             "locator": {
               "kind": "symbol",
@@ -37,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:ad64ebcd23dacc4252ae69852cef3283ab1c4d553d7a0486b96ebde2bc930b71",
             "locator": {
               "kind": "symbol",
@@ -53,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:3b6110c6268bcad0f20f8632b1fe493d4a839bda47c55dfb6b107a9c73716f27",
             "locator": {
               "kind": "symbol",
@@ -64,7 +172,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:cb4b4a8261cc8932f37e128984d6de49262375c16ff26016a37f4b63d155c481",
             "locator": {
               "kind": "symbol",
@@ -75,7 +183,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
             "locator": {
               "kind": "symbol",
@@ -87,15 +195,14 @@
       ]
     },
     "3": {
-      "note": "`build_family_candidate_briefs` promotes families with active invariant members or touched routes to Tier 1 with full guarantees and trims Tier-2 guarantees.",
+      "note": "`build_family_candidate_briefs` expands `touched_routes` via `_route_prefixes` (plus root route `\".\"`) to promote families with active invariant members or touched routes to Tier 1 with full guarantees and trims Tier-2 guarantees.",
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
-            "content": "sha256:bbf4e3895adbbe7ab54cf2af32998bc2de0c9cc5d45e64a11724455706cf2103",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+            "content": "sha256:f22269dd9ffeb0a3bd0225f3183d8fd244cd8f253f79b71b4d961327b08e2981",
             "locator": {
-              "kind": "symbol",
-              "name": "build_family_candidate_briefs"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -107,7 +214,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:530084ab2d5be70f9dd267186dd6b01542af47032a3d748870d2e4ddea915259",
             "locator": {
               "kind": "symbol",
@@ -118,7 +225,7 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:c9ac317a29f07fcee4a30fb415462381017ec1160a6ea23ed1c4e57a4e393431",
             "locator": {
               "kind": "symbol",
@@ -129,11 +236,26 @@
         },
         {
           "anchor": {
-            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:df5afe926e841aef55687a2c82da0c16ec01630c24c5ee1c050d16c43b4f0670",
             "locator": {
               "kind": "symbol",
               "name": "brief_chars_for_prompt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`load_same_file_live_invariants`, `strip_stage2_internal`, `build_same_file_items`, `merge_invariant_source_rows`, `DowngradeGuard`, `downgrade_incompatibility_reason`, and `clean_downgraded_covers` merge duplicate invariant rows preserving `stale_invariant` precedence and verify every required cover individually (reanchor or own resolvable non-removing `path` cover under `code_root`, plus `>= 1` real reanchor) before permitting ungrounded `moved` downgrades.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+            "content": "sha256:f22269dd9ffeb0a3bd0225f3183d8fd244cd8f253f79b71b4d961327b08e2981",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

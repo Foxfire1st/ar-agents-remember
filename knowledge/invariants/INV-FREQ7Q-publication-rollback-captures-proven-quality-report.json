@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans memory_quality/curator_checklist.py and publication_gates.py and is guarded by failure-injection tests preventing CAS rollback from clobbering concurrent peer quality reports or missing post-replace fsync writes."
+  },
+  "applicability": "Every live MQC checklist/attestation write and publication rollback across memory_quality/curator_checklist.py and curation_pipeline/publication_gates.py.",
+  "conditions": [
+    "quality_pair_lock places its exclusive lock sibling outside reports/ at resolved.parent.parent / f'.{resolved.parent.name}-{resolved.name}' (with a root-dir tempfile.gettempdir() fallback) so reports/ preserves the KS-R16 two-file directory invariant.",
+    "write_quality_pair_files serializes writes under quality_pair_lock and caller SIGTERM shield, refuses leaf symlinks via O_NOFOLLOW (with write_curator_checklist resolving parent-only), and records ChecklistWriteReceipt in finally whenever live bytes changed including post-replace fsync OSError.",
+    "owned_quality_writes_from_receipts and restore_owned_quality_pair_cas roll back strictly proven own writes under quality_pair_lock via CAS and fail closed on non-regular or I/O snapshot errors."
+  ],
+  "exclusions": [
+    "Unscoped standalone checklist writes outside transactional curation promotion."
+  ],
+  "id": "INV-FREQ7Q",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)",
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py (tree b39569fe706df2b0a02fd27708d767e7082749d6)",
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py::test_quality_pair_cas_rollback_protects_peer_on_initial_cas_and_late_failure"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §1.2a",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Publication rollback captures proven quality report and attestation writes directly at the locked, SIGTERM-shielded write boundary (including post-replace directory fsync failures), places the quality-pair lock outside reports/ so the KS-R16 two-file directory invariant holds, enforces leaf-symlink O_NOFOLLOW end-to-end in write_curator_checklist, fails closed on non-regular/I/O snapshot errors, and restores proven own writes strictly via locked compare-and-swap.",
+  "supersedes": [],
+  "title": "Write-boundary quality-pair receipts and locked CAS rollback",
+  "writer": {
+    "at": "2027-01-01T17:57:33+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

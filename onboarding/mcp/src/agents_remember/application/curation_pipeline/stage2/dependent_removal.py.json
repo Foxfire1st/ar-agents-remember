@@ -1,0 +1,254 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:98c260cf0cfa0cd3095eb47c8d91011eb0cade6f4aba68b23346dc5cff0c0b9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_blocking_deferral_reply"
+        }
+      },
+      "id": "RLZ-3ZAQC9",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Rejects confirmation fields on action='redefer', refuses skip_deferred_unedited and unedited live confirm on blocking due deferrals, and verifies fields.redefer/fields.lift target every ID in blocking_deferral_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:88a6cbc8a6a5b87d66f308cf5a1398dcba6d55bd5e57882bd2feca4e5b956cfb",
+        "locator": {
+          "kind": "symbol",
+          "name": "dependent_handoff_handles"
+        }
+      },
+      "id": "RLZ-573R1F",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Tracks key-only kind=='dependent' handles so retired/retire history rows targeting handoff:<key> cannot bypass dependent removal bounds while preserving unrelated record kinds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cc04dd18e99db4e65d3962c9f55491b1e14bf2b34a21cb2d3db324c8567cd6ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "effective_dependent_handoff_aliases"
+        }
+      },
+      "id": "RLZ-7WEVAH",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Merges stored same-owner DPD-* handoff aliases with bound draft/patch records while letting non-dependent in-handoff bindings shadow stored DPD aliases.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:6036469c6611d9513d966ad0d813f218994e7b5ebcd1d4c7cdfa069bc11bd1de",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_outgoing_draft_dependent_removals"
+        }
+      },
+      "id": "RLZ-E6MQ38",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Validates every outgoing Stage 3 draft record and DPD-* retired history row against live DependentRemovalBounds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
+        "locator": {
+          "kind": "symbol",
+          "name": "canonical_dependent_removal"
+        }
+      },
+      "id": "RLZ-FCGSCX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Constructs deterministic canonical dependent removal records {id, key, kind:'dependent', remove:True, fields:{}} with zero confirmed injection.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_canonical_dependent_removal"
+        }
+      },
+      "id": "RLZ-H6VG6D",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Enforces exact canonical removal shape (exact id and key == dependent_id, remove=True, empty fields, no extra/keep keys).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:8465eaf3b882b51565116513d366cce68941b8d19c6db0bf528d22b5ee508149",
+        "locator": {
+          "kind": "symbol",
+          "name": "parse_dpd_filename_id"
+        }
+      },
+      "id": "RLZ-JCNPFW",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Parses DPD-*.json record IDs strictly through canonical split_record_filename so corrupt arbitrary filenames trigger unreadable_unknown fail-closed protection.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:65363e831e41bcbdea23d655cfaea6808540b19ebd3c9e5c98a2575a373605c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "allowed_deferral_dispositions"
+        }
+      },
+      "id": "RLZ-JK87JB",
+      "invariant": "INV-N0WQ0D",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.7",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Enforces early Stage 2B disposition parity with knowledge_writer.deferrals by rejecting deferred on pure fields.redefer and re_deferred on pure fields.defer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:5a50f6a6ddacf79428cf385ab8518485f44fb4f0c0f14805e83b49b78bb480fe",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_obligation_deferrals"
+        }
+      },
+      "id": "RLZ-K9NGPW",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Joins obligations.deferrals.blocking entries by DPD-* recordId into Stage 2B dependent candidates while keeping obligations.deferrals.warnings non-blocking.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "decide_dependent_action"
+        }
+      },
+      "id": "RLZ-RJZFZW",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Implements the total 80-state pure finite Stage 2B dependent action decision table (Bend2 proof target) admitting retire exclusively for deleted documents.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cc04dd18e99db4e65d3962c9f55491b1e14bf2b34a21cb2d3db324c8567cd6ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "effective_dependent_handoff_aliases"
+        }
+      },
+      "id": "RLZ-VFN6SY",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Evicts any stored alias whenever a current draft or patch record binds that normalized key without a canonical DPD-* id, including key-only kind=='dependent' records.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cf9f53ad5297065faca9e75dba4c64b4cd4d02e0e26a972990b979fade884f83",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_ambiguous_unreadable_handoff_subject"
+        }
+      },
+      "id": "RLZ-Z8XHVA",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Fails closed on retiring handoff handles not owned by the current draft whenever stored dependent alias scanning was unreadable.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`DocumentState`, `DependentAction`, `RequiredDisposition`, `DependentActionObs`, `DependentActionDecision`, and `decide_dependent_action` implement the total 80-state pure Stage 2B dependent removal decision table formally modeled 1:1 in `stage2_dependent_removal_policy/PROOF.bend`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+            "content": "sha256:1169fc6fa276ecc9360f1f6cd98ff1f80173fae4dccf9cd2eee2125142711421",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`canonical_dependent_removal`, `effective_dependent_handoff_aliases`, `dependent_handoff_handles`, `is_ambiguous_unreadable_handoff_subject`, `parse_dpd_filename_id`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce canonical removal shape, key-only alias shadowing, `aliases_unreadable` fail-closed retirement bounds, strict `split_record_filename` parsing, and blocking due-deferral guards.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+            "content": "sha256:1169fc6fa276ecc9360f1f6cd98ff1f80173fae4dccf9cd2eee2125142711421",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

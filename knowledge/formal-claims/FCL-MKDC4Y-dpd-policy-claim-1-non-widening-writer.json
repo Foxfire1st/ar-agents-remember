@@ -13,7 +13,9 @@
     "targetRevision": 1,
     "uncoveredClauses": [
       "Projection of MemoryState, Owner, and pre-write history bytes into WriterRetiredSubjectObs booleans (covered by ASM a1 and Python unit/integration tests).",
-      "String prefix matching in is_dependent_id and RECORD_PREFIXES lookup in Python."
+      "String prefix matching in is_dependent_id and RECORD_PREFIXES lookup in Python.",
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof).",
+      "Stage 2B/worklist/gate deleted-document DPD-* discovery, changed_document_open refusal while stored, and Stage 2B action='retire' policy added alongside INV-78GNBA r4 in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this absent-subject validator/writer policy proof)."
     ]
   },
   "declarationDigest": "sha256:c36c5b9577d180d57a445015b6d497d9c94c7e0f5c7c13584d2c64f5308fe4d1",
@@ -29,18 +31,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 1,
+  "revision": 3,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 1: writer never widens to non-DPD or non-RecordRow",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T04:43:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

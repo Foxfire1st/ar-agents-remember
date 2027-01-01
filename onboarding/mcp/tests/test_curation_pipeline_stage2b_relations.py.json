@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "48ea0af0a7ccee14fa6769f5a5c203d67231624b",
+        "blob": "ec5d242ec4b252114cd9f1673a40f11666fb196d",
         "content": "sha256:fd0cc8ca647801a7b15a393244f8576d8aab86cdda05085ff18fe1e7fc2e3f79",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, and uncoerced dependent confirmation effects.",
+      "note": "Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, deferral-only `redefer` hygiene, refusal of `retire` on non-deleted documents, and uncoerced dependent confirmation effects.",
       "targets": [
         {
           "anchor": {
-            "blob": "48ea0af0a7ccee14fa6769f5a5c203d67231624b",
-            "content": "sha256:3adb50f6fb606261f663b533afa6dcab4cf075e5f883c0e9fd3d480843f19752",
+            "blob": "ec5d242ec4b252114cd9f1673a40f11666fb196d",
+            "content": "sha256:bea8270ed53b52cb5a8387ce98fdebb6b5ef293fef0707deb2cb4d95f8407b92",
             "locator": {
               "kind": "file"
             }

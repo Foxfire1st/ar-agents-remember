@@ -27,7 +27,9 @@ The leaf route establishes the contract's recorded memory base before passing it
   base (`_leaf_memory_base`), on-demand leaf worklist resolution (`leaf_worklist_resolver.py::resolve_leaf_worklist`, which reuses a persisted `knowledge-worklist.json` only when current against live sides and task inputs — with fail-closed `K_B`-only fallback via `_only_missing_memory_base` / `_matches_without_memory_base` — and otherwise recomputes in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, forwarding pre-parsed models into `write_knowledge`) and, when a `raise` row needs one, an optional `questions: OpenQuestions | None = None` port (defaulting to `LeafQuestions(contract, config=config, command=command)`, so scratch curation injects `StagingOpenQuestions` while ordinary callers keep `LeafQuestions`).
 - `LeafQuestions` publishes a raised question through `task_doc` with the settings the **caller** supplies —
   the command line's discovered settings or the mounted server's own — so a `raise` is never left without a
-  task-document authority; without usable settings it is refused.
+  task-document authority; without usable settings it is refused. It also forwards ownership and compensation
+  metadata (`tracks_ownership`, `written_paths`, `last_owned_changes`, `last_written_digests`, and
+  `revert_owned`) from the resolved port for transactional rollback compensation.
 - `crossing_write_report` locates the open sync for the named crossing and appends rows to its open history file. It can resolve or reconfirm existing records. The writer refuses new records, handoff entries and rulings on this route. The settled code commit supplies both the snapshot and the writer's code base. A missing sync, a different crossing, an unfinished code side or a moved code branch refuses the write.
 - `wave_write_report(target, submission)` runs the taskless wave write.
 - Leaf, crossing and wave writes pass the resolved owner and one caller stamp to the writer. The stamp uses the runtime binding and launch receipt. Unresolved identity or a missing coordination root yields an unknown stamp with the reason.

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans bundle_gate.py, stage2/candidate_briefs.py, stage3/rejudge_context.py, and stage3/rejudge.py and is proven by test_sidecar_confinement_whitespace_and_stage3_malformed_json_abort."
+  },
+  "applicability": "Every Stage 2 candidate-brief and Stage 3 rejudgment/context onboarding sidecar JSON read in application/curation_pipeline/.",
+  "conditions": [
+    "Relative source paths are validated without whitespace stripping ahead of inspecting onboarding/, rejecting traversal, absolute paths, backslashes, NUL bytes, and whitespace aliasing even when onboarding/ is absent.",
+    "In bundle_gate.load_confined_onboarding_sidecar_json and validate_candidate_sidecars, genuinely absent sidecars return None while symlinked onboarding/ roots, symlink escapes, decode errors, and malformed/non-object JSON abort SCHEMA_OR_REGISTRY_DRIFT.",
+    "stage3/sidecar_index.py (CommittedSidecarIndex.scan_all, refresh_from_write_reply, validate_candidate_sidecars, scan_owned_entries_by_invariant, load_affected_sidecar_entries, _norm_sidecar_src, _scan_onboarding_sidecars) caches one confined onboarding scan per Stage 3 round on Stage3Inputs.get_sidecar_index() across rejudgments, patch validation, and MQC batches and refreshes touched sidecars incrementally on commit (while post_mqc_checkpoint.build_post_mqc_checkpoint -> merge_checkpoint_cover_maps passes sidecar_index=None and performs one confined scan per checkpoint build), strips .json/.md only when an onboarding/ prefix is present while keeping candidate_paths literal, treats a symlinked onboarding/ root as absent during whole-onboarding scans (returning [] / an empty complete index) while aborting SCHEMA_OR_REGISTRY_DRIFT on any non-ENOENT OSError, and is proven by hardening tests for scan_calls == 1 on the cached rejudgment/MQC-gate path only."
+  ],
+  "exclusions": [
+    "AR's own citation_fix and knowledge_validator sidecar readers outside application/curation_pipeline/."
+  ],
+  "id": "INV-E2F20H",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py::test_sidecar_confinement_whitespace_and_stage3_malformed_json_abort"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §3.3",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 2 candidate briefs and Stage 3 rejudgment/MQC/context sidecar readers share symlink-safe confined onboarding sidecar JSON loading (bundle_gate.load_confined_onboarding_sidecar_json and stage3/sidecar_index.py::CommittedSidecarIndex) that validates relative paths before inspecting onboarding/, rejects leading/trailing whitespace aliasing, skips genuinely absent sidecars, shares one cached confined onboarding scan per Stage 3 round via Stage3Inputs.get_sidecar_index() (with incremental refresh_from_write_reply after committed writes; checkpoint builds in post_mqc_checkpoint.build_post_mqc_checkpoint call merge_checkpoint_cover_maps with sidecar_index=None and run one confined scan per checkpoint build), normalizes onboarding/ sidecar paths idempotently while keeping candidate_paths literal, aborts fail-closed (SCHEMA_OR_REGISTRY_DRIFT) on symlinked onboarding roots or unsafe candidate paths in bundle_gate.load_confined_onboarding_sidecar_json and validate_candidate_sidecars (while whole-onboarding scans in _scan_onboarding_sidecars / CommittedSidecarIndex.scan_all treat a symlinked onboarding/ root as absent and skip symlinks), and aborts SCHEMA_OR_REGISTRY_DRIFT on non-ENOENT OSError failures or malformed/non-object/bad-UTF-8 sidecar JSON.",
+  "supersedes": [],
+  "title": "Stages 2-3 share symlink-confined strict onboarding sidecar JSON loading",
+  "writer": {
+    "at": "2027-01-01T21:49:33+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L123",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010117-0003-4000-8000-261112000123",
+    "task": "261112-BUG"
+  }
+}

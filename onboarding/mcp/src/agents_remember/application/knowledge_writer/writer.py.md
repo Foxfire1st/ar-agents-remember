@@ -164,7 +164,7 @@ The operation and its stages.
 
 - The memory tree and its base, or why the writer cannot write it. [17]
 
-- A crossing owner authors no entry, ruling or new record. [18]
+- A crossing owner authors no entry, ruling or new record (`_crossing_problems` attaches `where_section="records"` and `target_id=record.key` on new-record refusals). [18]
 
 - The writer compares an unconverted HEAD through its converted base. [19]
 - A master line's crossing records its rows through the writer. [33]

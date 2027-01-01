@@ -3,8 +3,80 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-        "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:4f5059c1e9e690a16a3ee5a73c9b977d164889f2a0a7525738018fd2339b9153",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_family_reply"
+        }
+      },
+      "id": "RLZ-1PKC1Q",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Refuses downgrading a FAM-* item with an unlanded governing changed row to no_impact, assigned, or rerouted.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_family_row"
+        }
+      },
+      "id": "RLZ-21W5H7",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Verifies examined[] covers pre-reply required_members plus any stored INV-* members proposed in matching FAM-* records[].fields.members.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:99e4c5d88615d5a4686edcdbae26d3b12125c784b364ce5a4030ca590d76dbcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_active_family_briefs"
+        }
+      },
+      "id": "RLZ-FEVYGQ",
+      "invariant": "INV-3KXGK9",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.4",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Passes inp.stage0.changed_files into build_family_candidate_briefs as touched_routes for Stage 2B family prompts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:838eea643a703bf71d7165f73c8ca9f87093dc5694214739a5154740ce8e130a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_dependents"
+        }
+      },
+      "id": "RLZ-KMB92K",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Re-verifies live deletion authority and emits canonical_dependent_removal(did) directly on emit_remove, bypassing sanitize_dependent_record.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:8a7435b8b864b5560aba71f8d22b6e3e09f8811848c98bbf9dd9bd6c4e4f56d9",
         "locator": {
           "kind": "symbol",
           "name": "_validate_dependent_reply"
@@ -18,63 +90,54 @@
       },
       "rationale": "Validates Stage 2B dependent confirmation and deferral replies against AR stands_on_patch and handoff schemas.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:cdbc316bdc6985347273efd87424682a55a7c6da9745034d4599ea54ddb6823c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_family_items"
+        }
+      },
+      "id": "RLZ-NRE8GP",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Attaches public prior_leaf_changed_row, base-union-candidate required_members, and stored_revision metadata onto Stage 2B family triage items from scratch memory and real bundles.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_family_row"
+        }
+      },
+      "id": "RLZ-Q1MBN1",
+      "invariant": "INV-63X5B2",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.4",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Enforces exact replacement membership (rejecting stale extra transient members via extra_family_examined) when replacement fields.members is supplied.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, and `_validate_family_reply` reconcile reached families, spillover families (including reached retired families whose members were touched), newly authored entries, and unassigned invariant memberships using bounded family briefs.",
+      "note": "`run_stage2b`, `_run_families`, `_active_family_briefs`, `_collect_family_items`, `_disk_spillover_families`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, pass `stage0.changed_files` as `touched_routes` to keep route-matched families Tier 1, propagate authoritative `familyCatalog` `base_members`, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, and enforce exact `base U proposed` `examined[]` on replacement `fields.members`.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:fb6a4e9c968913d13a7cd60b3520190874138a095006ad1c2396b00fc6284d64",
+            "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+            "content": "sha256:406361f3e07fa63fca4b6f92d25abe051b407e6e6e3be5086e22a5d5696de3c7",
             "locator": {
-              "kind": "symbol",
-              "name": "_validate_family_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:4878caf22b4091d30979247b04bca3fb879694747f221d4b26af1d7d8952660b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_disk_spillover_families"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:365a0eb78d920d455baa30cf5c15d6cd5e7b1915ac8287bb5d8e99eee80c01e5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_collect_family_items"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:35df31ded6bfb95d89da605b9a08cb2968fe2665fcf122d29c673a6385689661",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_families"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:7abe68e066b1cf6f2f381221c9f5c60e223ddb8582f4fbdc18e882ecaae6c530",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_stage2b"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -82,59 +145,14 @@
       ]
     },
     "2": {
-      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` reconcile changed-document and touched-stale dependents (forbidding `redefer` on edited documents) plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_check_dependent_row`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action`, `validate_blocking_deferral_reply`, `allowed_deferral_dispositions` (early `redefer`/`defer`/`lift` parity), and live deletion-authority re-verification (persisting `deleted_dependent_docs_by_id`) for canonical `action='retire'` removals, reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+            "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+            "content": "sha256:406361f3e07fa63fca4b6f92d25abe051b407e6e6e3be5086e22a5d5696de3c7",
             "locator": {
-              "kind": "symbol",
-              "name": "_validate_dependent_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:66ee485d3fc4f2a90db5fbf7e18723d375b55befb43adfbac5753bd5e940d5e4",
-            "locator": {
-              "kind": "symbol",
-              "name": "_validate_generic_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:b86ca2625f13b459e12d784c064ec65949383a9253174cef3d98795ac1672b73",
-            "locator": {
-              "kind": "symbol",
-              "name": "_collect_dependent_items"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:c271487271a920c0e5fdb6407bf9c49ee38e84bcb823e32e5b5a87673e649084",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_dependents"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
-            "content": "sha256:425e9d8ddead992c23e9560a164d96c353fae8d797c1cec504450977cfcc08f6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_generic"
+              "kind": "file"
             }
           },
           "kind": "code"

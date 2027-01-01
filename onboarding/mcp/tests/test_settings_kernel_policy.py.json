@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
-            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+            "content": "sha256:092dd8a46a739f25846974ce07eb8566d7a30f3dbff1ad4261ae5022f8da0948",
             "locator": {
               "kind": "file"
             },
@@ -210,12 +210,12 @@
       ]
     },
     "2": {
-      "note": "The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection.",
+      "note": "The lifecycle catalog declares this module as an exact consumer on two artifact rows; the dependency-ownership reader consumes that catalog for selection.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
-            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+            "content": "sha256:fd88df8488e729e9d3b879c1f05e25d37c871ad10120788e8460827e1ab05705",
             "locator": {
               "kind": "file"
             },
@@ -326,8 +326,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
-            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:7141c043c4765964428a9e1198f25e96a4c9881c9e9e3b7c0faf5248db934c9c",
             "locator": {
               "kind": "file"
             },

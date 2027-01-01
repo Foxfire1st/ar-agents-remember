@@ -1,13 +1,104 @@
 {
   "path": "mcp/src/agents_remember/models/curation_pipeline/records.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:d4c0e4c86ecc80768a61b73d7494d04a2f20dfee1e869e6d7af61cc348c7337b",
+        "locator": {
+          "kind": "symbol",
+          "name": "should_short_circuit_deleted_uncarded"
+        }
+      },
+      "id": "RLZ-43R519",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Defines the pure total 14-guard short-circuit predicate over Stage1TargetObs.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:903af203a735f3e22671d8b951e5b76e77494e3e1689106c1bdddb613fbccb94",
+        "locator": {
+          "kind": "symbol",
+          "name": "derive_allowed_actions"
+        }
+      },
+      "id": "RLZ-5RNE65",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Computes non-empty per-target Stage 1 allowed_actions preserving normal overview delete and forbidding create on orphan sidecars or deleted/missing leaves.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:0c95abb352e2735a52d425d1193b976265fa589a2be518ee7f68cb9997bf8491",
+        "locator": {
+          "kind": "symbol",
+          "name": "deterministic_provenance_exempt"
+        }
+      },
+      "id": "RLZ-BYKAFP",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "l116-inv-0gbwn7-provenance-strictness",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Defines the narrow allowlist exempting only stage1_deleted_uncarded_no_impact.v1 onboarding:* no_impact history rows without source_call_id from logged LLM calls.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:b09a5d30f3b2c06702efa7522c7cabe03a815e4e581d617b190ad1bbf40a7459",
+        "locator": {
+          "kind": "symbol",
+          "name": "provenance_item_admitted"
+        }
+      },
+      "id": "RLZ-FHG4BC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "l116-inv-0gbwn7-provenance-strictness",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Defines the total provenance-admission predicate enforcing strict coverage even when logged_call_ids is empty and rejecting hybrid deterministic+call items.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+        "content": "sha256:987b3d0dfa3ce6f5dc89685b6db3e4ef8b74e3636d20c703703fae0d16847b7b",
+        "locator": {
+          "kind": "symbol",
+          "name": "DeterministicOrigin"
+        }
+      },
+      "id": "RLZ-WHAFKG",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "l116-inv-k478w9-deterministic-origin-checkpoint",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Serializes and parses typed deterministicOrigin metadata on ProvenanceItem across post-MQC checkpoints with None fallback for legacy checkpoints.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
       "note": "`DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` declare the immutable run-telemetry and degradation records.",
       "targets": [
         {
           "anchor": {
-            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
             "content": "sha256:6123bdaab723bfa75e5b7aaa16f697902fe8a07e4285aeecf458c2f7c0a73dca",
             "locator": {
               "kind": "symbol",
@@ -18,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
             "content": "sha256:a7a6066b424792177a5ce00a09d5e43b16b2e7ef07da76bcd17ebc57fd0b8519",
             "locator": {
               "kind": "symbol",
@@ -29,7 +120,7 @@
         },
         {
           "anchor": {
-            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
             "content": "sha256:3467a47e75a655cd2f158e83efd398f73b919bb2506423e98896938a90e7dfc4",
             "locator": {
               "kind": "symbol",
@@ -40,11 +131,115 @@
         },
         {
           "anchor": {
-            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
             "content": "sha256:2d4aee0862624e9b7654839a51684b914e5ba9a1811e648a59a1289e2329a593",
             "locator": {
               "kind": "symbol",
               "name": "PipelineRunSummary"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`Stage1TargetObs`, `should_short_circuit_deleted_uncarded`, `derive_allowed_actions`, `DeterministicOrigin`, `ProvenanceItem`, `ProvenanceAdmissionObs`, `deterministic_provenance_exempt`, `provenance_item_admitted`, and `build_provenance_admission_obs` define the pure finite Stage 1 target/action and zero-call provenance-admission policy tables mirrored 1-to-1 by the Bend2 proof package.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:12e5c9131b7fade451be4e55d0731a82afdf2a667841af776c2aff2df985c59b",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage1TargetObs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:d4c0e4c86ecc80768a61b73d7494d04a2f20dfee1e869e6d7af61cc348c7337b",
+            "locator": {
+              "kind": "symbol",
+              "name": "should_short_circuit_deleted_uncarded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:903af203a735f3e22671d8b951e5b76e77494e3e1689106c1bdddb613fbccb94",
+            "locator": {
+              "kind": "symbol",
+              "name": "derive_allowed_actions"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:987b3d0dfa3ce6f5dc89685b6db3e4ef8b74e3636d20c703703fae0d16847b7b",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeterministicOrigin"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:599bf823657d1d674d16bfac0f15a0e44c4854fd0ff0819b08d2e46433556f82",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenanceItem"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:20770dae6a190d5647187c31f757f42025cba4d1e62abaa7a6d74b6488376768",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenanceAdmissionObs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:0c95abb352e2735a52d425d1193b976265fa589a2be518ee7f68cb9997bf8491",
+            "locator": {
+              "kind": "symbol",
+              "name": "deterministic_provenance_exempt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:b09a5d30f3b2c06702efa7522c7cabe03a815e4e581d617b190ad1bbf40a7459",
+            "locator": {
+              "kind": "symbol",
+              "name": "provenance_item_admitted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e6e48fbe329a9204740aae3c24bb73757920683f",
+            "content": "sha256:352d424b2239d13fdf4b0b9016e9cdd7e143c753c67c4ff769bde177e8979883",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_provenance_admission_obs"
             }
           },
           "kind": "code"

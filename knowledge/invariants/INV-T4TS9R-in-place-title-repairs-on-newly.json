@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/handles.py, stage2/dtos.py, and draft_patches.py and is guarded by regression tests verifying Stage 2A handle isolation versus Stage 3 in-place title repair."
+  },
+  "applicability": "Every entry handle allocation and patch owner-conflict check in stage2/handles.py, stage2/dtos.py, draft_patches.py, and stage3/mqc.py.",
+  "conditions": [
+    "LocalHandleAllocator._bind_entries defaults allow_new_entry_title_update=False so Stage 2A distinct titles mint fresh handles rather than clobbering prior entries.",
+    "Stage 3 _bind_patch_payload opts into allow_new_entry_title_update=True, and _check_patch_owner_conflicts/_draft_owner_conflicts allow new-to-new title updates via entry_owners_compatible while refusing INV-to-new, cross-INV, and record collisions."
+  ],
+  "exclusions": [
+    "Entries bound to an existing stored INV-* identifier, whose owner identity stays strictly keyed by invariant_id."
+  ],
+  "id": "INV-T4TS9R",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §1.3",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "In-place title repairs on newly authored entries must keep the existing handle only in explicit Stage 3 patch binding (allow_new_entry_title_update=True) while Stage 2A authoring preserves exact owner matching to prevent silent clobbers and all INV/record collision guards remain intact.",
+  "supersedes": [],
+  "title": "In-place new-entry title repair is gated strictly to Stage 3 patch binding",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

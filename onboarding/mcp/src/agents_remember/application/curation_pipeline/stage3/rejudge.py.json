@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5edec1415a4318fa5555628119911e5c47630069",
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:9302128ceb82fd3e3fb240c31bd9a545105e40434d673307b2feca793ed2cc2e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_call_rejudge_validated"
+        }
+      },
+      "id": "RLZ-04MTCP",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Rejects duplicate matching rejudgment reply items and validates against authoritative SubjectCoverEvidence required_cover_ids, owned_entry_ids, and existing_handoff_handles.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:94fab03806289a579e784f9498c726103d4ad5ffca8e553a11f377494db9e9c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_rejudgment_diffs_for_ctx"
+        }
+      },
+      "id": "RLZ-28MH65",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-dtos",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Unions retained draft entry target and proof paths with bundle and stored-base paths when scoping rejudgment diffs so newly created target files remain visible alongside existing linked diffs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
         "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
         "locator": {
           "kind": "symbol",
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "5edec1415a4318fa5555628119911e5c47630069",
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
         "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
         "locator": {
           "kind": "symbol",
@@ -39,8 +75,26 @@
     },
     {
       "anchor": {
-        "blob": "5edec1415a4318fa5555628119911e5c47630069",
-        "content": "sha256:96f1ecb37cb94424c20da2b126ec599da4b28758b1fa9d25b3dc0b31240b13c6",
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:4d9176a05e84aa6e834b77cec432eedba2f05aa822e44fc85c773d0d1992bc62",
+        "locator": {
+          "kind": "symbol",
+          "name": "Stage3Inputs.get_sidecar_index"
+        }
+      },
+      "id": "RLZ-CAV39F",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Lazily builds and caches one complete CommittedSidecarIndex per Stage 3 round on Stage3Inputs.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:5b3c29170c3c3b0823a9915e69d235c5b68d5163183c37c1759be151dd163dc9",
         "locator": {
           "kind": "symbol",
           "name": "_execute_rejudgments"
@@ -57,7 +111,43 @@
     },
     {
       "anchor": {
-        "blob": "5edec1415a4318fa5555628119911e5c47630069",
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:08228a04a0f195f201e83fc9af0c9292846a5e7d20b8808c1ad0e54bc7523a03",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_packed_batches"
+        }
+      },
+      "id": "RLZ-HK4W55",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Delegates Stage 3 packed batch execution to stage3/rejudge_context.run_packed_batches_impl accepting PackedBatchSpec.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:a6b3be73ee5ddedaaea1c8355013f8570f53e01e0ad93d8d9d22dcc857a7cc25",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rejudge_one_invariant"
+        }
+      },
+      "id": "RLZ-HR7JYB",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Passes identical sorted owned_entry_ids, required_cover_ids, and existing_handoff_handles to prompt and validator, sets has_owned=bool(owned or ex_ho), and falls back to load_stored_record.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
         "content": "sha256:7a64a28b5896d1809cf79d6441f4851cc8f1862b7c852e24da46f16b221a09c6",
         "locator": {
           "kind": "symbol",
@@ -75,8 +165,62 @@
     },
     {
       "anchor": {
-        "blob": "5edec1415a4318fa5555628119911e5c47630069",
-        "content": "sha256:d10a2276ff53f85bbaa53c472b2daefb33ea170c99e16879eaa5987087abb86d",
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:ca30d254bb3202fd74ebd97a0ac52002c0e12c1679ce9197e0d72a5b21193fde",
+        "locator": {
+          "kind": "symbol",
+          "name": "_add_draft_and_sidecar_paths"
+        }
+      },
+      "id": "RLZ-JXVDJA",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.3",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Uses load_confined_onboarding_sidecar_json when scanning Stage 0 diff sidecars for Stage 3 rejudgment scoping.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:a6b3be73ee5ddedaaea1c8355013f8570f53e01e0ad93d8d9d22dcc857a7cc25",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rejudge_one_invariant"
+        }
+      },
+      "id": "RLZ-NB2E81",
+      "invariant": "INV-1D7XBW",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.1",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Passes cev.required_cover_ids into InvariantPrepContext so Stage 3 rejudgment uses the same required-cover downgrade contract.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:e2ca879da5adea0dc24cec0e1bc2721093c5dd0e075fe2a7e67cc65206fa1bc5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_rejudge_covers"
+        }
+      },
+      "id": "RLZ-W1HRPF",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Filters carried ex.covers via _cover_key so only authoritative owned_entry_ids and admissible existing_handoff_handles survive rejudgment cover merging.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
         "locator": {
           "kind": "symbol",
           "name": "_extract_reply_problems"
@@ -90,63 +234,36 @@
       },
       "rationale": "Carries typed ValidationProblem records alongside unmatched problems and violations into repair requests.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+        "content": "sha256:4159510adcf7b9b88858f3f905b3021cd3a5e26d16191b9ab3a80f488ccd9ff4",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_draft_with_align"
+        }
+      },
+      "id": "RLZ-ZZXDA9",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Invokes guard_outgoing_draft_dependent_removals before every commit attempt across publish, MQC repair, and scoped rejudgments.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`Stage3Result`, `Stage3Inputs`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, packed batch halving, fail-closed route-index refresh, and moved-alignment commits.",
+      "note": "`Stage3Result`, `Stage3Inputs` (with lazy `get_sidecar_index()` O(1)-per-round `CommittedSidecarIndex` caching), `PackedBatchSpec`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` (incrementally calling `refresh_from_write_reply` after committed writes) define Stage 3 shared state, `logged_ids` filtering, packed batch halving, fail-closed route-index refresh, outgoing-draft dependent-removal guarded commits, and confined fail-closed sidecar/prior-pass-anchor diff linkage.",
       "targets": [
         {
           "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:e83e753801ef5f608d9a9c05cb1a1ad711d0359e0fcc8d3f777484ba1600e8d8",
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:d8bdd94ddb4f2199726cef3ddea7ae7537b74d037e812de0620a861dd73ff335",
             "locator": {
-              "kind": "symbol",
-              "name": "Stage3Result"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:1fff5b8a8759809974544533d78f1ae2451afbc7b738a2422d83bb94a6641a04",
-            "locator": {
-              "kind": "symbol",
-              "name": "Stage3Inputs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:f8227c3d9c1438582803ca6a0c63688d92cf1de6c9192a749cacdf0de64cf81a",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_packed_batches"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:242764fb7d6396844a807f850211c871e542d525e983c35385a7ed66395963f0",
-            "locator": {
-              "kind": "symbol",
-              "name": "_refresh_route_index"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:71f3b2e95f0e39ca62150b90c9f0a82e76deaf5a1f1e571a7c0237eef61a2aed",
-            "locator": {
-              "kind": "symbol",
-              "name": "commit_draft_with_align"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -154,141 +271,66 @@
       ]
     },
     "2": {
-      "note": "`_parse_legacy_where`, `_prob_dedup_keys`, and `_extract_reply_problems` filter `reportOnly` findings and collect and deduplicate typed `validationProblems` alongside `problems` and `violations`.",
+      "note": "`_extract_reply_problems` delegates to `stage3/rejudge_context.extract_reply_problems` (`_parse_legacy_where`, `_prob_dedup_keys`) to filter `reportOnly` findings and deduplicate typed `validationProblems`, `problems`, and `violations`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:25082e161dd0fceb5901cd77ddd64ea339f1c5ddac1e612813b38972ca7f8e02",
-            "locator": {
-              "kind": "symbol",
-              "name": "_parse_legacy_where"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
-            "locator": {
-              "kind": "symbol",
-              "name": "_prob_dedup_keys"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:d10a2276ff53f85bbaa53c472b2daefb33ea170c99e16879eaa5987087abb86d",
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
             "locator": {
               "kind": "symbol",
               "name": "_extract_reply_problems"
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:c3ba354946acf982308426d933021c90c3475a4c2fa3017d50b7d9f2a30eba1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_legacy_where"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prob_dedup_keys"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_reply_problems"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "kind": "code"
         }
       ]
     },
     "3": {
-      "note": "`_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `collect_structured_scoped_linkage`, `compact_scoped_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` select diffs via structured linkage (including `DecisionRecord.links[].target`) and chunk and ground fresh single-invariant Stage 3 rejudgments, sibling-preserving withdrawals, and provenance flips.",
+      "note": "`_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `build_rejudgment_diffs_for_ctx`, `collect_structured_scoped_linkage`, `compact_scoped_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` scope diffs including retained draft target/proof paths, thread `cev.required_cover_ids`, `memory_root`, and `code_root` into `InvariantPrepContext`, enforce authoritative `SubjectCoverEvidence` and duplicate-item rejection, filter carried covers, admit scratch-stored `INV-*` rejudgments, and record sibling-preserving withdrawals and provenance flips.",
       "targets": [
         {
           "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:4bed5b79c480c47ed06d45bd67e1a330b13181f3c12a65926bb1dd92f9b3d7c2",
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:d8bdd94ddb4f2199726cef3ddea7ae7537b74d037e812de0620a861dd73ff335",
             "locator": {
-              "kind": "symbol",
-              "name": "_MAX_REJUDGMENTS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_scoped_rejudgment_diffs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:4f6a26f931462727aa5ba9db8745234e0a4f3d5f82c05be10f9a928439179024",
-            "locator": {
-              "kind": "symbol",
-              "name": "collect_structured_scoped_linkage"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:b7da885262c7072a2e4a8b5aaf7a8b5bca2560ed5289fb848cd3c585b91b9246",
-            "locator": {
-              "kind": "symbol",
-              "name": "compact_scoped_diffs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
-            "locator": {
-              "kind": "symbol",
-              "name": "apply_non_destructive_withdrawal"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:b84d3c811fc2c5925d7b36076d8aee6f320d86d6371fa9162bae72a319184589",
-            "locator": {
-              "kind": "symbol",
-              "name": "_call_rejudge_validated"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:42b312437da96a10abfed223af2ba65e1b2ef5399a39a7aa87567b83df5dcb18",
-            "locator": {
-              "kind": "symbol",
-              "name": "_merge_rejudge_covers"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:ef5149f047320ff68e1dbd2cb5761f7d313187b2411eba6df9ed1714bf3958ba",
-            "locator": {
-              "kind": "symbol",
-              "name": "_rejudge_one_invariant"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5edec1415a4318fa5555628119911e5c47630069",
-            "content": "sha256:96f1ecb37cb94424c20da2b126ec599da4b28758b1fa9d25b3dc0b31240b13c6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_execute_rejudgments"
+              "kind": "file"
             }
           },
           "kind": "code"

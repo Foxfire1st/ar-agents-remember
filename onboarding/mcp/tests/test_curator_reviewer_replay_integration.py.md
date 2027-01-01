@@ -10,7 +10,7 @@ End-to-end integration replay suite exercising multi-round Curator-Reviewer work
 
 ## Code Commentary
 
-Registered in `integration` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer on `_user_settings_guard.py`, `curation_pipeline_repair_fixtures.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Covers four end-to-end multi-round replay scenarios:
+Registered in `integration` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer on `_user_settings_guard.py`, `curation_pipeline_repair_fixtures.py`, `curator_reviewer_replay_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Shared replay fixtures and `_RoutingReplayBackend` live in `mcp/tests/curator_reviewer_replay_support.py` to keep both modules below the 1,200-line file-size hard limit. Covers four end-to-end multi-round replay scenarios:
 
 - `test_replay_mixed_directive_multi_round_to_pass`: Replays Round-1 candidate publication followed by a canonical Round-1 `BLOCK` carrying mixed `edit_card` + `revise_note` directives (including high-numbered reference `[27]`), pure note-only revision, sibling card edit, and `ROW-*` history update; proves Round-2 restores `shared_prefix` (`sharedPrefixUsed: true`), avoids synthesizing `required_stale_refs` for `revise_note`, protects non-note fields on disk via `card_authoring.protected_note_refs` and `revise_reference_note`, publishes cleanly, and reaches Round-2 `PASS`.
 - `test_replay_last_configured_round_block_not_refused_by_pipeline`: Replays a canonical Reviewer `BLOCK` on the last configured loop round (`round == limit`) and proves `cli/pipeline/repair.py::verify_memory_block_trigger` admits the repair without `review-budget-exhausted`, leaving round-budget authority to `worktrees/review_history.py`.
@@ -19,7 +19,7 @@ Registered in `integration` (`mcp/tests/test-evidence-lanes.toml`) and declared 
 
 ## Relationships
 
-Tests `application/curation_pipeline/{apply,config,draft,orchestrator,post_mqc_checkpoint,prompts,publisher,worktree_tx}.py`, `repair/scoped_repair.py`, `stage1/{cards,renderer}.py`, `stage3/{coherence,mqc,publish}.py`, `cli/pipeline/{curate_outcome,delivery_handoff,delivery_ledger,intake,repair}.py`, and `memory/conversion/card_authoring.py` using `curation_pipeline_repair_fixtures.py`.
+Tests `application/curation_pipeline/{apply,config,draft,orchestrator,post_mqc_checkpoint,prompts,publisher,worktree_tx}.py`, `repair/scoped_repair.py`, `stage1/{cards,renderer}.py`, `stage3/{coherence,mqc,publish}.py`, `cli/pipeline/{curate_outcome,delivery_handoff,delivery_ledger,intake,repair}.py`, and `memory/conversion/card_authoring.py` using `curation_pipeline_repair_fixtures.py` and `curator_reviewer_replay_support.py`.
 
 ## Evidence
 

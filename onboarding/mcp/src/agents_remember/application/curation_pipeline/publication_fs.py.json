@@ -1,0 +1,120 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/publication_fs.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+        "content": "sha256:405bfedf4960bd3d48acf276364e499e63acd965b55dd123424b440e4ce572d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_exchange_existing_checked"
+        }
+      },
+      "id": "RLZ-B5MW3P",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Performs atomic RENAME_EXCHANGE using unique mkstemp temp files, preserves both candidate and displaced bytes on unreadable EIO or reversal conflict, and names the unresolved path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+        "content": "sha256:40120967f97ec987f6f584b1b5bef91d0fdab030a78c424c2df496cb8adc89b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_regular_file_bytes"
+        }
+      },
+      "id": "RLZ-CNB1A5",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Reads each candidate or live target once via O_RDONLY|O_NOFOLLOW with single-owner fdopen lifecycle and distinguishes FileNotFoundError/non-regular errors from unreadable OSError/EIO.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_TreeEntry`, `_read_tree_manifest`, `_read_regular_file_bytes`, and `_verify_live_matches_pre` verify regular Git modes and perform single-owner `O_NOFOLLOW` reads distinguishing absent/non-regular paths from unreadable `EIO` errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:bb2bccad50fd338c650f744b9823777d88f0cedc2400bec4fcf03bd34f8ddccd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TreeEntry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:40120967f97ec987f6f584b1b5bef91d0fdab030a78c424c2df496cb8adc89b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_regular_file_bytes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:8c33153df506517d1ca35310a1a6ca18235ce9d173ebc4db6771f300829717ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_live_matches_pre"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_install_new_checked`, `_reverse_displaced_exchange`, `_exchange_existing_checked`, `_delete_existing_checked`, `write_atomic_bytes`, and `_restore_bytes_checked` perform unique-temp CAS installation, peer-preserving exchange reversal, and `EIO`-safe path preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:46c4a522fb1889df40c1d6430c9224f713465ae717514e5f833a91593ab6b45d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_install_new_checked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:405bfedf4960bd3d48acf276364e499e63acd965b55dd123424b440e4ce572d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_exchange_existing_checked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a2d08b79a8bf746a2550fe46425d87c480394fa",
+            "content": "sha256:3cebccc7264bff041ebc50ded95be9e4caacd29bc9e6245c45859161f14d7ea3",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_atomic_bytes"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

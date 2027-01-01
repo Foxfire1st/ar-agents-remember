@@ -121,12 +121,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:60d20ae02f06dfcb8d5ac2d168cd459b2680bc40bd667edaf4effa47e4c0c7db",
             "locator": {
-              "end": 307,
+              "end": 311,
               "kind": "line_range",
-              "start": 307
+              "start": 311
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -134,12 +134,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:5610e49d8b7983b6d483140ffd4eb8471d1dbf28c37d0169e8649481f3d4af3e",
             "locator": {
-              "end": 320,
+              "end": 324,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -224,12 +224,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:60d20ae02f06dfcb8d5ac2d168cd459b2680bc40bd667edaf4effa47e4c0c7db",
             "locator": {
-              "end": 307,
+              "end": 311,
               "kind": "line_range",
-              "start": 307
+              "start": 311
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -237,12 +237,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:5610e49d8b7983b6d483140ffd4eb8471d1dbf28c37d0169e8649481f3d4af3e",
             "locator": {
-              "end": 320,
+              "end": 324,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -315,12 +315,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:60d20ae02f06dfcb8d5ac2d168cd459b2680bc40bd667edaf4effa47e4c0c7db",
             "locator": {
-              "end": 307,
+              "end": 311,
               "kind": "line_range",
-              "start": 307
+              "start": 311
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -328,12 +328,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:5610e49d8b7983b6d483140ffd4eb8471d1dbf28c37d0169e8649481f3d4af3e",
             "locator": {
-              "end": 320,
+              "end": 324,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -457,12 +457,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:60d20ae02f06dfcb8d5ac2d168cd459b2680bc40bd667edaf4effa47e4c0c7db",
             "locator": {
-              "end": 307,
+              "end": 311,
               "kind": "line_range",
-              "start": 307
+              "start": 311
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -470,12 +470,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:5610e49d8b7983b6d483140ffd4eb8471d1dbf28c37d0169e8649481f3d4af3e",
             "locator": {
-              "end": 320,
+              "end": 324,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -656,12 +656,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:60d20ae02f06dfcb8d5ac2d168cd459b2680bc40bd667edaf4effa47e4c0c7db",
             "locator": {
-              "end": 307,
+              "end": 311,
               "kind": "line_range",
-              "start": 307
+              "start": 311
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },
@@ -669,12 +669,12 @@
         },
         {
           "anchor": {
-            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
+            "blob": "54ebccd253acc5109d161a5ed5a3a910e875b77b",
             "content": "sha256:5610e49d8b7983b6d483140ffd4eb8471d1dbf28c37d0169e8649481f3d4af3e",
             "locator": {
-              "end": 320,
+              "end": 324,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/registry.py"
           },

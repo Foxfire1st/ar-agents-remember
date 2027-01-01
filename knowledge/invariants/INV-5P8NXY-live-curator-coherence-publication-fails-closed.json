@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans coherence_binding.py, publication_gates.py, and ar_bridge.py and is guarded by two tests preventing live coherence from publishing against drifted task intent, topology, or predecessor authority."
+  },
+  "applicability": "Every scratch and live curator-coherence prepare and publish flow across coherence_binding.py, publication_gates.py, and ar_bridge.py.",
+  "conditions": [
+    "verify_pre_promote_coherence_binding rejects None semantic prepare bindings before apply_delta_checked mutates live memory whenever live coherence publication is bound.",
+    "verify_live_coherence_prepare enforces strict non-null string equality on all five expected prepare bindings (including taskIntent digest, taskTopologyFingerprint, and predecessorAuthorityDigest) without coercing None to empty string."
+  ],
+  "exclusions": [
+    "Promotion calls invoked with publish_live_coherence=None."
+  ],
+  "id": "INV-5P8NXY",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_checkpoint_and_outcome.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §2.2a",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Live curator-coherence publication fails closed before live writes if semantic prepare bindings are missing and fails closed on live prepare if task intent, task topology fingerprint, or predecessor authority digest is missing, non-string, or drifted.",
+  "supersedes": [],
+  "title": "Live coherence verifies semantic prepare bindings pre-promote and on prepare",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

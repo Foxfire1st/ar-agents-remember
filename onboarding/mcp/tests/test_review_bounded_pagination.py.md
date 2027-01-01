@@ -85,5 +85,7 @@ No Domain Documentation source is configured for this slice.
 
 
 
+
+
 - The unit-regression lane selects mcp/tests/test_review_bounded_pagination.py, and the lifecycle catalog lists the module as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/diff_scope_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_review_fact_test_support.py, mcp/tests/knowledge_row_codec_test_support.py, mcp/tests/knowledge_rows_test_support.py and mcp/tests/read_scope_test_support.py. The consumer row text now occurs several times in the catalog, so the membership is cited against the whole catalog file rather than one ambiguous line. [42]
 

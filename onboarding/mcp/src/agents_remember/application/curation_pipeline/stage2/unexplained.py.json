@@ -1,0 +1,167 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+        "content": "sha256:23edd702db292252e4856ad0ef76bbc5be54c9aa28d6bbb12cc838f7a9052c30",
+        "locator": {
+          "kind": "symbol",
+          "name": "_allowed_unexplained_decisions"
+        }
+      },
+      "id": "RLZ-4WVCSX",
+      "invariant": "INV-08811C",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.3",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Derives the exact permitted decision set from deleteOnly and admits metadata matching knowledge_worklist.unexplained.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+        "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
+        "locator": {
+          "kind": "symbol",
+          "name": "_attach_entries_grounded"
+        }
+      },
+      "id": "RLZ-6JFMDF",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Checks every target path of an unexplained attach entry against the cited hunk path and invariant quote corpus.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+        "content": "sha256:90167f0e36df1821d9565b32820f9b43b85e4b4a8a1ee77bb630fecb1ca4b8a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_unexplained_items"
+        }
+      },
+      "id": "RLZ-RDYJN6",
+      "invariant": "INV-5T9178",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Routes unexplained-hunk diff resolution through resolve_stage2_hunk_diff and removes clamped diffText from prompt facts so triage and quote verification stay hunk-scoped on full diff evidence.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+        "content": "sha256:5706f785db9fb4eee3730c5f81704a85e791fe1aa43b6173cf6284d848be2d1a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_unexplained"
+        }
+      },
+      "id": "RLZ-RX6ZE5",
+      "invariant": "INV-08811C",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.3",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Refuses author and attach decisions on covered delete-only or no_invariant-only unexplained hunks during Stage 2A validation.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`quote_corpus`, `_norm_keep`, `_grounded`, `_allowed_unexplained_decisions`, and `_validate_unexplained` enforce normalized quote grounding, inject default `keep: [\"statement\"]` on attach entries, restrict covered delete-only unexplained hunks strictly to `no_invariant`, and reject unadmitted decisions or spoofed `remove` keys.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:e1a1e12c8680a4c829b0c7edde5dbee861301c36c74aa47ea86d78da87de884d",
+            "locator": {
+              "kind": "symbol",
+              "name": "quote_corpus"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:cfa5d50c8d886bb67f1465756d80acb05f48becb9078b62ca461b280577f6ff9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_norm_keep"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:c7621fa948cccb14be51820ced008e73aa5fdbd37119915fd1d0744764f39472",
+            "locator": {
+              "kind": "symbol",
+              "name": "_grounded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:23edd702db292252e4856ad0ef76bbc5be54c9aa28d6bbb12cc838f7a9052c30",
+            "locator": {
+              "kind": "symbol",
+              "name": "_allowed_unexplained_decisions"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:5706f785db9fb4eee3730c5f81704a85e791fe1aa43b6173cf6284d848be2d1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_unexplained"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_collect_unexplained_items` and `_attach_entries_grounded` deduplicate covered unexplained hunks across `identicalGroupId` groups, resolve clamped diffs via `bundle_gate.resolve_stage2_hunk_diff` while preserving `deleteOnly`/`admits`, and verify per-target path and hunk-scoped quote grounding for `attach` entries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:90167f0e36df1821d9565b32820f9b43b85e4b4a8a1ee77bb630fecb1ca4b8a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_unexplained_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_entries_grounded"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

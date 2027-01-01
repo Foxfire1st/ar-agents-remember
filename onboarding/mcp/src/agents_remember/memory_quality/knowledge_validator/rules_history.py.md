@@ -77,7 +77,7 @@ that entry's anchor in the candidate (`reanchor_mismatches` over `sidecar_entry_
   `_unlanded_judgments` lists the invariant and family rows of every history file that no comparison base holds
   closed, each owner's attempts in order. `_hidden_changes` yields a latest row that is neither `changed` nor a
   retiring row (`keeps_change_visible`) when an earlier row about the same subject is a `changed` row.
-  `check_history_rows` refuses it under `R09-history-rows`; the message names the row it replaces, with its
+  `check_history_rows` refuses it under `R09-history-rows` with `subject=row.subject`; the message names the row it replaces, with its
   revision and effect for an invariant, and says to name that changed row again through the writer. The rule
   needs no converted base, so it also runs at a leaf's recorded landing. Two limits: a change that has landed on
   the parent line is no longer covered, and a master's landing is not judged by it.
@@ -191,11 +191,8 @@ No cross-repo boundary is crossed by this file.
 - The history-row registrations: `R09-history-rows` carries `writer_reports=True` while `R09-history-rows-merged` carries `merge_reports=True`, not plain report-only. [7]
 
 - Current source delta inspected statically: Extend subject resolution and bounded merge reporting; keep R52 leaf refusal, frozen-attempt scope, independent retention and gate-owned currentness. [20]
-
 - Leaf publication refuses every merged-row mismatch, while the `merge_reports` finding defers only at a non-publication sync merge and names the next refusing publication or landing. [19]
-
 - Item tokens are judged only in the files the re-anchor check reads; a closed file outside that population is not item-judged here. [21]
-
-- The refusing check rejects all mismatches at a leaf publication and only unmoved mismatches at a non-publication merge. [5]
+- The refusing check rejects all mismatches at a leaf publication and only unmoved mismatches at a non-publication merge (propagating `subject=row.subject` on hidden-change findings). [5]
 
 - `_grounded_retired_dpd_ids` and `_absent_subject_findings` enforce exact `DPD-` Case 1a / Case 1b absent-subject admission via `validator_retiring_row_grounds_removal` and `validator_absent_subject_admitted`. [22]

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+        "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
         "content": "sha256:017648096db290143771fb685a9295f4f6d8d17b5036a13d70b6d11040073c86",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+        "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
         "content": "sha256:ad52385cc63a8ac7346c240737f54a386a73b3810f70539c799819b8aa2c6294",
         "locator": {
           "kind": "symbol",
@@ -36,24 +36,6 @@
       },
       "rationale": "Evaluates full isolated scratch MQC parity with zero live writes.",
       "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-        "content": "sha256:0fe8781f58d5c9f69b7f3ef5c3fa1620ab391a77d415b7ba446d99dd75eb62ba",
-        "locator": {
-          "kind": "symbol",
-          "name": "validate_scratch_coherence_binding"
-        }
-      },
-      "id": "RLZ-VEH8NZ",
-      "invariant": "INV-7SXCCJ",
-      "origin": {
-        "handoffEntry": "BUG-R108-isolated-tx",
-        "leaf": "261112-BUG-L108"
-      },
-      "rationale": "Re-verifies staged coherence trees and judgment-time evidence SHA-256 digests: called with check_memory_evidence=False pre-install in publisher.py:458-464 (skipping memory: refs) and check_memory_evidence=True post-install in ar_bridge.py:412-414 (InProcessARBridge.publish_coherence_live) before canonical publication.",
-      "role": "enforcement"
     }
   ],
   "references": {
@@ -62,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+            "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
             "content": "sha256:ad52385cc63a8ac7346c240737f54a386a73b3810f70539c799819b8aa2c6294",
             "locator": {
               "kind": "symbol",
@@ -74,48 +56,62 @@
       ]
     },
     "2": {
-      "note": "`canonical_candidates_digest`, `prepare_scratch_coherence`, `check_expected_evidence_digests`, and `stage_scratch_coherence_publish` prepare scratch coherence bindings and validate judgment schemas, candidate coverage, tree identity, and evidence SHA-256 digests before staging.",
+      "note": "`canonical_candidates_digest`, `observe_semantic_prepare_bindings`, `prepare_scratch_coherence`, `check_expected_evidence_digests`, and `stage_scratch_coherence_publish` (implemented in `coherence_binding.py` and re-exported by `scratch_routes.py`) prepare scratch coherence bindings and validate judgment schemas, candidate coverage, tree identity, semantic prepare fields, and evidence SHA-256 digests before staging.",
       "targets": [
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
             "content": "sha256:24f76e3730baa711d637d69cdd0e299cb692d7d4511dfceda9741fb297d87a76",
             "locator": {
               "kind": "symbol",
               "name": "canonical_candidates_digest"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:89eb8e36258581100a4076c8e6f555dbd14b857557b2b0b500b27fb1c698cd05",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:050e1224f3d3e4340d208a76b63c3355cc16abfc569456f31149ed12bb2468b0",
             "locator": {
               "kind": "symbol",
               "name": "prepare_scratch_coherence"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
             "content": "sha256:9b6f521ee2a09e08e8697175f5e1b6af6048b185f5357c08faa95382a91fe5e6",
             "locator": {
               "kind": "symbol",
               "name": "check_expected_evidence_digests"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:bf3ba8c84518d23079172382001d9cf7e36b108ab2b6b2cf2f5d2c819f4f4ffb",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:c52927e8a0eff843e94240908140f676ff8b71fd7c51181f7b35d141497b0c67",
             "locator": {
               "kind": "symbol",
               "name": "stage_scratch_coherence_publish"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
+            "content": "sha256:1e9ffbaecfd9bbab458f24a10229d18a66998a1b53577653aa1a9ca9ebd16195",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -123,26 +119,50 @@
       ]
     },
     "3": {
-      "note": "`validate_scratch_coherence_binding` and `verify_live_coherence_candidates` re-verify judged trees, cited evidence bytes, and live coherence candidate-list digest parity across promotion.",
+      "note": "`validate_scratch_coherence_binding`, `verify_live_coherence_prepare`, `verify_live_coherence_candidates`, and `build_live_coherence_publish_payload` (implemented in `coherence_binding.py` and re-exported by `scratch_routes.py`) re-verify judged trees, cited evidence bytes, candidate-list digests, and non-null semantic prepare bindings across promotion.",
       "targets": [
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:0fe8781f58d5c9f69b7f3ef5c3fa1620ab391a77d415b7ba446d99dd75eb62ba",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:ec0a02693aef8fed0a9f27fcc14125d724fbb272659ac05f56dde35ce0b3f4dd",
             "locator": {
               "kind": "symbol",
               "name": "validate_scratch_coherence_binding"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:52d22726d75e25934629032f301860393f7352f98150ab34413c3e53e6204a3e",
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:74df8b3c4bd6fd3ab61848d76869f43950de8e602318fc985ee9c48d10ec5a36",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_live_coherence_prepare"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:9616cebab9d03cebe9841b2dd5b6c17561437183b8451afd9afd9b27f2a53958",
             "locator": {
               "kind": "symbol",
               "name": "verify_live_coherence_candidates"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
+            "content": "sha256:1e9ffbaecfd9bbab458f24a10229d18a66998a1b53577653aa1a9ca9ebd16195",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -150,59 +170,62 @@
       ]
     },
     "4": {
-      "note": "`StagingOpenQuestions`, `OpenQuestionFlushResult`, `publish_staged_open_questions`, `refresh_evidence_digests_for_written`, and `flush_staged_questions_for_coherence` buffer scratch `raise` openQuestions with `staged_only=True`, flush them via `task_doc` after live MQC and before live coherence, and refresh self-mutated `task:` evidence digests on the staged coherence binding.",
+      "note": "`StagingOpenQuestions`, `OpenQuestionFlushResult`, `publish_staged_open_questions`, `refresh_evidence_digests_for_written`, `flush_staged_questions_for_coherence`, and `compensate_flushed_open_questions` (implemented in `publication_gates.py` and re-exported by `scratch_routes.py`) buffer scratch `raise` openQuestions, shield live flush and ownership registration, enforce locked preimage digest equality, and compensate strictly owned edits on rollback.",
       "targets": [
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
             "content": "sha256:75c2af51518f66e70da9c9275151f9c74d1b8b7783001331f09084d9ac080dcb",
             "locator": {
               "kind": "symbol",
               "name": "StagingOpenQuestions"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/publication_gates.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:1b4e778ad4a173014faf50ef5eb94365689fa8026285ae337f1176cec2de5b82",
-            "locator": {
-              "kind": "symbol",
-              "name": "OpenQuestionFlushResult"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:aabf3fa70d3e788ec00d61fd636f4e7230300617fe5c3f2b33bbbb011239bedf",
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:af4b8860da6a2baba1519cde6cb1d3e51ef40bc2695317dcab5036673d32de66",
             "locator": {
               "kind": "symbol",
               "name": "publish_staged_open_questions"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/publication_gates.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:92c4edd9ab288f6872972d35d777f57700bd4c8d3b93aa91b84e2b10e69c9230",
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:2c593f6dffc6236451543e072ce9a3a7285a22a3c66012ded1226ecb5045785d",
             "locator": {
               "kind": "symbol",
               "name": "refresh_evidence_digests_for_written"
-            }
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/publication_gates.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "32a9a875c9fcb543e97446a36229662c392cbb2d",
-            "content": "sha256:156e0b54e4298be43f5e78c73a65671d75591b8484a187bf7787321b91204541",
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:eb6193e9b42b379051ce005ef2216a4d999b1054a636d1ef923f2f06bacc0fbf",
             "locator": {
               "kind": "symbol",
               "name": "flush_staged_questions_for_coherence"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/publication_gates.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eb0c54ea926dbfec6166389e774f0e229a41c1b8",
+            "content": "sha256:1e9ffbaecfd9bbab458f24a10229d18a66998a1b53577653aa1a9ca9ebd16195",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

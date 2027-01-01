@@ -12,7 +12,7 @@
 
 ### Logic
 
-- `Violation(path, field, rule, message, report_only)` is ordered, so a report sorts deterministically. `render()` gives `path: field: [rule] message`, with `(report-only)` after the rule when it applies and `-` for an empty field; `to_document()` gives the JSON form.
+- `Violation(path, field, rule, message, report_only, subject=None)` is ordered, so a report sorts deterministically (`subject` is `compare=False` and omitted from `to_document()` so ordering, equality, and wire format stay unchanged while downstream `ValidationProblem.target_id` can consume `v.subject`). `render()` gives `path: field: [rule] message`, with `(report-only)` after the rule when it applies and `-` for an empty field; `to_document()` gives the JSON form.
 - `ValidationReport(candidate, violations, inherited_open_history=())` exposes `refusals`, `reports` and `ok` (no refusals), plus `render()` and `to_document()` (with `refusalCount`, `reportCount`, and conditional `inheritedOpenHistory` when base-unchanged open history files are carried forward from `bases[0]`).
 - `KnowledgeValidationError(report)` is a `ValueError` whose message is "the knowledge validator (MIK-R22) refuses this memory commit: N violation(s) in <candidate>" followed by one rendered line per refusing violation.
 
@@ -45,7 +45,7 @@ No configured live documentation source was available for this pass.
 
 The three result types.
 
-- One violation and its rendering. [1]
+- One violation (with optional non-comparing `subject` metadata) and its rendering. [1]
 
 - The report and its refusing/report-only split. [2]
 

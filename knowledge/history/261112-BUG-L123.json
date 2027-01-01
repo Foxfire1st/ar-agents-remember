@@ -1,0 +1,3834 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L123",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fa85efaf360a5ad1da5d337ae6a678ee9bdae71e9244146eba27bd039b4beff0",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/27010117-0002-4000-8000-261112000123/261112-BUG-L123-memory-round3-rebind-verdict.md"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J1Z84Y",
+          "packageRevision": 6,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:38b97a131bed783ee803419efa8f2496c1e10c73fcf669e1c40360446472329d"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:0c2b6752b6b3b91c451789da69034f7f15a43d57496c2d1516346228165063e8",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/27010117-0002-4000-8000-261112000123/261112-BUG-L123-memory-round3-rebind-verdict.md"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J74STG",
+          "packageRevision": 8,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:524922c516aafcdd69c4a32cf4b1aff1de8fe1f5d5e501d90315981221dff230"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2027-01-01T22:19:33+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L123",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "27010117-0003-4000-8000-261112000123",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2027-01-01T22:19:33+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L123",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "27010117-0002-4000-8000-261112000123",
+      "task": "261112-BUG"
+    },
+    "round": 3,
+    "tree": "70a028e3a6e5c5e4e40e3dae73e165eb38d1fa12",
+    "verdictRef": "notes/reports/reviewer/27010117-0002-4000-8000-261112000123/261112-BUG-L123-memory-round3-rebind-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-0X9FP3",
+      "items": [
+        "sha256:e6421fdd43101b0ba2edd2fc79cadf1534e89f4cf1a4e7f8a43ac585a3651fc6"
+      ],
+      "reason": "Updated commentary and reference [1] to document sanitize_extra_body_for_fingerprint redaction in OpenAICompatBackend.profile_fingerprint().",
+      "sources": [
+        {
+          "blob": "21224b95236f4dd059774c3d31ce219e8fc0ef4f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0YQRGC",
+      "items": [
+        "sha256:59f27c0c4fd699435730dfff86fba7cada75cb1b68d32904c6283717e69241fe",
+        "sha256:94c3dae41b41b0493daf2ffaacdcb5a06dcb531e0a87bd4f19cef3d5ae18d5e4"
+      ],
+      "reason": "Created onboarding card and sidecar for new permanent shared-support module curation_pipeline_hardened_e2e_support.py.",
+      "sources": [
+        {
+          "blob": "0b9731d3461923b0e64f681a8a4fe9f1b1a519ec",
+          "path": "mcp/tests/curation_pipeline_hardened_e2e_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curation_pipeline_hardened_e2e_support.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0ZTK41",
+      "items": [
+        "sha256:6c23b2b19a868a63791c0452c8d82e8508c0a215a721ad80cfc17a261433eb03"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:6c23b2b19a868a63791c0452c8d82e8508c0a215a721ad80cfc17a261433eb03"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-111W2D",
+      "items": [
+        "sha256:9ad4de007b0281566465eda4b03db80a6ca02dcc7cc6757ddc5a2268a6edc5e1"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:9ad4de007b0281566465eda4b03db80a6ca02dcc7cc6757ddc5a2268a6edc5e1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1A7JBZ",
+      "items": [
+        "sha256:7ca8eb7adeda59a9d4fa25633584342f812159009e9356228ee333ae298c9a1e"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:7ca8eb7adeda59a9d4fa25633584342f812159009e9356228ee333ae298c9a1e"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1XXMS4",
+      "items": [
+        "sha256:8360e2ff5f4a96bf502bf72237ad32375c8b24349860d28cdbe90089da392d66",
+        "sha256:e22fa2808bf79a40640c8a5ff139fe3cdb24292d49cc8100984d573a92715fd4"
+      ],
+      "reason": "Confirmed README.md line 187 version update to 3.9.2 and re-deferred untouched pre-base deferral DFR-JF41HM (lines 80-82) onto the candidate blob with owner 261112-BUG unchanged.",
+      "revision": 47,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-216Y63",
+      "items": [
+        "sha256:d2590ba80b7decda2c595c6063c7fb36a2f43392ee18c74dc81e72fa9bd1b4c1"
+      ],
+      "reason": "Updated commentary and references [1] and [4] to document unresolved/malformed/duplicate ROW-* REPAIR_TARGET_VIOLATION fast-fail and round_num=rn MQC gate threading.",
+      "sources": [
+        {
+          "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-21WGZW",
+      "items": [
+        "sha256:a8b67fcbfd38d8b9feb60fb9b8cb35c78a2cbb3141654f90b77000a242afde51",
+        "sha256:b4c21df3660038524f5b721b26e19d63b182efda500380c5cd5919899954bb3c"
+      ],
+      "reason": "Created onboarding card and sidecar for split Stage 3 pre-coherence KIC and scoped-diffs unit suite.",
+      "sources": [
+        {
+          "blob": "8a8cfa551be8a993c6b5ac4fccd343726efe5da7",
+          "path": "mcp/tests/test_curation_pipeline_stage3_mqc_scoped_diffs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage3_mqc_scoped_diffs.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+            "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-CY5W60"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-29TPBC",
+      "items": [
+        "sha256:4ff5b4f8ca502233c6137b374e51d9ac8fcdccea698b871587a51b8550a8fbc0"
+      ],
+      "reason": "Wrapped backend.profile_fingerprint() with sanitize_profile_fingerprint() in orchestrator._finalize_run; in-process Stages 0-3 execution and isolated finalization contract is unchanged.",
+      "revision": 7,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2H4G0A",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated fallback release version from 3.9.1 to 3.9.2 in prose and reference [2] and re-authored references [1] and [2].",
+      "sources": [
+        {
+          "blob": "41d59c0324cd834993cbe8f02317be810e9687c4",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2YXC6T",
+      "items": [
+        "sha256:a4b659a2e69ab028a83c3c06512a7fa18c6281643ff96135e6a61c5b88458603"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:a4b659a2e69ab028a83c3c06512a7fa18c6281643ff96135e6a61c5b88458603"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3E3HCX",
+      "items": [
+        "sha256:7bdb28b108ef4f2e7a19a20d31c2742a3afced9a2fbc40e2230d550f628b3a51"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:7bdb28b108ef4f2e7a19a20d31c2742a3afced9a2fbc40e2230d550f628b3a51"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-44D5DZ",
+      "items": [
+        "sha256:1e0123a6130097743a4134b26391feb43867ecade55cb2eb5ff9ec8378d7e997"
+      ],
+      "reason": "Updated commentary and added reference [2] for build_mqc_repair_payload, refusal_overhead_tokens, typed_record_ids, render_stage3_repair_prompt_fitted, and sidecar_index re-exports.",
+      "sources": [
+        {
+          "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4JNQDP",
+      "items": [
+        "sha256:b11b7b459024e7b98f1768b401c67b12ef241f4b292302254e18463468449e90"
+      ],
+      "reason": "Updated commentary and reference [1] to document build_post_mqc_checkpoint passing memory_root to merge_checkpoint_cover_maps.",
+      "sources": [
+        {
+          "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4W8V9Y",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated lane count reference [938] for 36 unit-regression plus integration and architecture-fitness curation_pipeline suites and re-authored all 7 stale references.",
+      "sources": [
+        {
+          "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-539GHS",
+      "items": [
+        "sha256:07de5208ae547dd0bdab81f583b737f71b069f5f1fb02928cfc5b3a5ccf90771",
+        "sha256:2c6fd0f0d75fa0169d63b96d912b362ab98acd3e8af5349944d94da99e82f306",
+        "sha256:2fa0dd558f14eaa4262b8164fe0521e7db72b67e6df6c019b147d40df6045413",
+        "sha256:302489ee077ea5dbe0575f7f59e36538596e88ae59ce53059634158d72bbf4bd",
+        "sha256:3038e8733a72d52f77c772f23e0c4256f799fad0d733992f5ec7cf03d200fbc3",
+        "sha256:30995f146a7fd78541401a9096df3bfcdcf38333120bf4acb308570be4be082c",
+        "sha256:50ac919968a552e438fd1a911005dc48f793a75693ade46b6b92319788ec7fbe",
+        "sha256:59a94922d13f3cb3f3ae94a047090c5503bcd41f1831a95b4a400527529cc988",
+        "sha256:6597dcd1f7381a772bd31b1dfc42b425e9dbc7061711ccf288e359bf4bcb57b9",
+        "sha256:9a85215a7d1bfaffafca13c457f91421100c8995e74ce57c302db8ebd8934b48",
+        "sha256:a88b3bcc05b1ebdc739337fd73850aacd2ca8226227975640982d77911d4eac4",
+        "sha256:b58b61bd86206e4f32a769d6eebef8ec14ae70f7a0438351f4d517d4a31d4db5",
+        "sha256:ccd4ebf804c9af6b04f2bdc15df824f04be5ea51698c6edffdcca4b184316b80",
+        "sha256:ea575fe5edff264a053629a6660dd132024437e3f801de85ef205b3c294c48b3"
+      ],
+      "reason": "Updated commentary and reference [1] to reflect module split into stage3_coherence_contracts and stage3_mqc_scoped_diffs.",
+      "sources": [
+        {
+          "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+          "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:3902c1d62cc3c4de7aa7647508292c9591acc0fb437664f3982519145e63ad88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:5e9a31b163f50d3be81ae373a8d36484b31b9b245be793a63446dec6cc8f8b82",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5A1DN6",
+      "items": [
+        "sha256:1dde3b5fe679047d14b99f1c29476c6a88baa6d78a05e7228a2f55556e2f9795"
+      ],
+      "reason": "Refreshed v3.9.2 lockDigest and profileDigest in mcp/certification-profile-v1.json only; Python 3.14 / uv 0.13 runtime verification is unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:f60b9a958482f70ffdb7dddb352b55fb044817d30dddfb2bc32d357c4ba30234",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:c650d038aef10fa1bc78e853cfb8ad39bc41c50fa2c6c242c7a5c21bad2d5b5f",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5CMK1R",
+      "items": [
+        "sha256:617dcc219df86913733b6b9b87e59758c918bc2b2c28d917fe123e9a35d8a2e8"
+      ],
+      "reason": "Refreshed canonical profileDigest in mcp/certification-profile-v1.json after v3.9.2 lockDigest renewal; declared consumers and selector configurationDigest are unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5Z8YZ8",
+      "items": [
+        "sha256:dc3ce41ee1008ae1f222fb7be0714d0e8d656f730daf8156279b6db9ea8a705a"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:dc3ce41ee1008ae1f222fb7be0714d0e8d656f730daf8156279b6db9ea8a705a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:45fec24ae624d06cc65036b2834a87410e2e6ea7c5b9ea406e92fe818f852861",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_batch_client_budget_redaction_and_unspoofable_extra_body"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-DTCDZY"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:373b255de421262c52dd2f6aa894295fb7cdf9e41ca35a6026b66d592d443c3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_extra_body_fingerprint_redaction_in_backend_overflow_and_provenance"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-HCT61J"
+        },
+        {
+          "after": {
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
+            "content": "sha256:ee7cadfc1d86c520aa45238665d07a3d0900b51e488cb7822a4d51604872d3b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchModelClient._check_prompt_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+          },
+          "before": "absent",
+          "id": "RLZ-17A4Q1"
+        },
+        {
+          "after": {
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:7d861a8da50665f65884a9e79426f20c3b1e2d7e27b0ee6d7e68477b2487fab4",
+            "locator": {
+              "kind": "symbol",
+              "name": "profile_fingerprint_with_digest"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1J6HDK"
+        },
+        {
+          "after": {
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:c8e91f7f9d98831e29b38012d67c0dc8a8edd03fbd99dd8cfb59b1af1fbda17a",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_request_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": {
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:3029832e0a510abce93005bdc0c078bd5d800c74865a2df748090a0ffa676a79",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_request_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "id": "RLZ-8WPBZ3"
+        },
+        {
+          "after": {
+            "blob": "21224b95236f4dd059774c3d31ce219e8fc0ef4f",
+            "content": "sha256:e50588183332f38aa2a128ce56d2813e0b5cc542e179d9eb0bef20891f26b79b",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatBackend.profile_fingerprint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+          },
+          "before": "absent",
+          "id": "RLZ-A5PNBW"
+        },
+        {
+          "after": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": "absent",
+          "id": "RLZ-BRR66K"
+        },
+        {
+          "after": {
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:c912bb6b80d919d814065b05fd0d556363099cf3904e788653b563e6fc24b2b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_profile_fingerprint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-BW9062"
+        },
+        {
+          "after": {
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:b0add1e748882d73fa63bd833971cfb6ac120f99de95792fb88af0c63a573dd6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_RedactedExtraBody"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-NTTJ15"
+        },
+        {
+          "after": {
+            "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+            "content": "sha256:3462b208dd9bd60189606004b8d2e1515863afa35b55798a1865a347e5921a1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_extra_body_for_fingerprint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Z8MB3V"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-62KEYP",
+      "items": [
+        "sha256:1be0be7c4b9fd1adaa1d2b43897563834305117207507515e133a1be48f81c9d"
+      ],
+      "reason": "Redacted raw extraBody/extra_body values in profile fingerprints to sorted key names plus canonical SHA-256 digest via unspoofable _RedactedExtraBody across token_gate.py, openai_compat.py, batching.py::_check_prompt_budget, and orchestrator.py::_finalize_run (BUG-R123@v1 §2). Evidence (BUG-R123-extrabody-redaction): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_extra_body_fingerprint_redaction_in_backend_overflow_and_provenance; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_batch_client_budget_redaction_and_unspoofable_extra_body",
+      "revision": 5,
+      "subject": "INV-BP59VR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-69ASW3",
+      "items": [
+        "sha256:8905a0e3186d760ae6330ec43df7f345d5ca787332b1b080dbc67bd06431c153"
+      ],
+      "reason": "Created onboarding card and sidecar for Freeze #2 Stage 3 hardening unit suite.",
+      "sources": [
+        {
+          "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+          "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage3_hardening.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+            "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-K4G9A6"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6Q02FZ",
+      "items": [
+        "sha256:d33dac7e0afe21fb99e1dedae1d17508491b02cb71e65b0b131deaf2de5ce113"
+      ],
+      "reason": "Sanitized backend.profile_fingerprint() in orchestrator._finalize_run; int-safe survivingWork and late-SIGTERM terminal evidence retention are unchanged.",
+      "revision": 1,
+      "subject": "INV-QH7T2G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6SZC3E",
+      "items": [
+        "sha256:1eefe1df703a56560cf7d26826c4affcbb563b9541fd9a06a6f5262fc9e1d783"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:1eefe1df703a56560cf7d26826c4affcbb563b9541fd9a06a6f5262fc9e1d783"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6Y9BSF",
+      "items": [
+        "sha256:3087d2a7c8f7f41fe80017fc36c6b40e710208d4b43271bd2499d9b9f2ef3ed5"
+      ],
+      "reason": "Updated commentary and reference [2] to document _guard_depth nesting refcount, outermost uninstall state reset, and active-guard sigterm_received() check.",
+      "sources": [
+        {
+          "blob": "166f1096f9414e362ec2c750b73da009aa351a63",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/lease.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7ABZDX",
+      "items": [
+        "sha256:b49f13f8821dd2b00bd1e1b4867582aad16e0f0e37e51faba598e9d7e4d5feba"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:b49f13f8821dd2b00bd1e1b4867582aad16e0f0e37e51faba598e9d7e4d5feba"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1d44991925cae3d8036f5295125644457249903b",
+            "content": "sha256:6ab807942e7a8165f7b4a4858c341175af39592b0801f1641a0fbbd15c3ce602",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+            "content": "sha256:0dbbc3c9f8e27768c0c1fa0946f2e344de72a11c1bb2bfedc00707345cbf1ff0",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+            "content": "sha256:aeccefbe08f94adbf6d336b1e715dc764382dfa8b74616f64fce4da3c749cc9e",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8bc94764e6610610397d6af2185d485607d70284",
+            "content": "sha256:7f1f0372b74e85216b1ac395a1e6029782f2814045d703a32a1cb12a9f8724bd",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "41d59c0324cd834993cbe8f02317be810e9687c4",
+            "content": "sha256:7228b8db60ce479b38b4261dfda4a357a2a71e854c2f586500f782e5d36e7232",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "9a22fab8e87ce7fa730bc2adbb1b38dc98619156",
+            "content": "sha256:163afe6e9a4d68e79a136b93a7256ef75972b6e55271fe568b23674c2ad642a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7J57PJ",
+      "items": [
+        "sha256:fbf434d0319e05dd2db0c30ead5ebfe7c6b372f71667223b359476949ea78afa"
+      ],
+      "reason": "Synchronized all three package identity carriers (mcp/pyproject.toml, mcp/uv.lock, version.py) to 3.9.2 per D1167; invariant meaning holds unchanged.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7WHBBG",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Reviewed mcp/overview.md; conceptual package overview prose remains current after v3.9.2 version bump and mechanical citation anchor refresh.",
+      "sources": [
+        {
+          "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "1d44991925cae3d8036f5295125644457249903b",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8AJQZ3",
+      "items": [
+        "sha256:c7d42a457b91807cba500fdbc83cc48eb7138c162360427852b7b27257afd89f"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:c7d42a457b91807cba500fdbc83cc48eb7138c162360427852b7b27257afd89f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8B18NE",
+      "items": [
+        "sha256:00ae3d19d9dd97b001a9a7185c675d7a84d118543d2aa435c8ce7efbc37094fa",
+        "sha256:2f73e33dedc2a37b3a29b566bdb72b151020201f935cdee0739e551f63164a62",
+        "sha256:c03dfbcf80ecc6c8a402edaa0d0e15a7873ff79c6faac26cad0ca7deaa7dc0f8",
+        "sha256:e7845b3d1f7c37f8fdb95061fd6d1fa7a18242d4357610182452edac53ffb8b9",
+        "sha256:ea4571cde609247b00d68dcfc7a6b09c54b227be2c8ca4e40eccf62f7d1d09f3"
+      ],
+      "reason": "Updated commentary and reference [1] to document round_num=rn MQC gate threading coverage.",
+      "sources": [
+        {
+          "blob": "3947c9c72658b6bda9bad3d1e1e7e3ced303a352",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_scoped_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8BNNHH",
+      "items": [
+        "sha256:57993a875fb5788b7424894c05a4d9fbcdffd9774126b53bcb78aff81c49663d"
+      ],
+      "reason": "Created onboarding card and sidecar for new Stage 3 module stage3/sidecar_index.py.",
+      "sources": [
+        {
+          "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8ZXCFP",
+      "items": [
+        "sha256:766f9711840da4bc115eb7d4a2fc9119d5be2361b6be5d305da877484cca5f43"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:766f9711840da4bc115eb7d4a2fc9119d5be2361b6be5d305da877484cca5f43"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-92V46S",
+      "items": [
+        "sha256:f87390cf633e9a69e81b478e4dd3300d2e12694642e4967c27d3684af50b711f"
+      ],
+      "reason": "Updated commentary and reference [1] to document 1-based enumerate(..., 1) judgment numbering in stage_scratch_coherence_publish.",
+      "sources": [
+        {
+          "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-982ED8",
+      "items": [
+        "sha256:99833293c6d241a2b86c6730e65dfd5f11e3c9f159bffc214045332a113b1704"
+      ],
+      "reason": "Created onboarding card and sidecar for new 7-scenario isolated hardened E2E integration suite.",
+      "sources": [
+        {
+          "blob": "9a42516012487f651985ab84cf00743d96c86255",
+          "path": "mcp/tests/test_curation_pipeline_hardened_e2e_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_hardened_e2e_integration.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+            "content": "sha256:068a6e37dc6434a6f145b71a316962f1c53d6dc472820d6d34f5e45df2fc826c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8bc94764e6610610397d6af2185d485607d70284",
+            "content": "sha256:db1fee7ac50f970b0dcb041ec1db19189894fdda5310f64c02d831809cf3e894",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "1d44991925cae3d8036f5295125644457249903b",
+            "content": "sha256:967bf72ecf2066a7feea99ff0256aa0c03ae793e55999eb89368d26570ed41ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+            "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "1d44991925cae3d8036f5295125644457249903b",
+            "content": "sha256:967bf72ecf2066a7feea99ff0256aa0c03ae793e55999eb89368d26570ed41ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+            "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-989XHM",
+      "items": [
+        "sha256:84f792fad88edb4f4016e61df51ba5a8c36198389c9fbbdf9ae690944f4a8664"
+      ],
+      "reason": "Bumped package version to 3.9.2 only; declared mcp>=2.3.0,<3 floor and resolved 2.x lock entry are unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9975NR",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed kernel/primitives/overview.md; conceptual version-helper summary remains accurate after 3.9.2 bump and mechanical anchor refresh.",
+      "sources": [
+        {
+          "blob": "41d59c0324cd834993cbe8f02317be810e9687c4",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9G5D4T",
+      "items": [
+        "sha256:8f91a95de0477d0d6c3a2af6eb681f85aa2b530ceb14de6dfb1f1737e6d0a577"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:8f91a95de0477d0d6c3a2af6eb681f85aa2b530ceb14de6dfb1f1737e6d0a577"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9TYYKC",
+      "items": [
+        "sha256:ec6d83e1e3bcd6deedd07acd2f8b815903d3674eca11bd593f36a87d3881db2c"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:ec6d83e1e3bcd6deedd07acd2f8b815903d3674eca11bd593f36a87d3881db2c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9VNFZ5",
+      "items": [
+        "sha256:ef394c5448d4bd34bd6dc9e45dfaf56c033ea78aa50cb178ffce23a95a1a6db1"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:ef394c5448d4bd34bd6dc9e45dfaf56c033ea78aa50cb178ffce23a95a1a6db1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AAHZKE",
+      "items": [
+        "sha256:f5d3b481fe6d29b9f7ac7935fda07bfc18d208266a2c9cde4f369440930a9329"
+      ],
+      "reason": "Delete-only removal hunk in mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py (replaced by extracted helper/index in BUG-R123@v1).",
+      "subject": "hunk:sha256:f5d3b481fe6d29b9f7ac7935fda07bfc18d208266a2c9cde4f369440930a9329"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AAMX62",
+      "items": [
+        "sha256:cf048329479aa26a35fdae64c883eb5d5b7ffdcd2c006ca5e63659c50d365be5"
+      ],
+      "reason": "Updated guided curation pipeline summary for stage3/sidecar_index.py, extraBody redaction, and BUG-R123@v1 Stage 3 hardening, and re-authored references [550]-[552].",
+      "sources": [
+        {
+          "blob": "21224b95236f4dd059774c3d31ce219e8fc0ef4f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+        },
+        {
+          "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+        },
+        {
+          "blob": "162f53e777c08610aead76b4618e594a9e493c67",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        },
+        {
+          "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+        },
+        {
+          "blob": "166f1096f9414e362ec2c750b73da009aa351a63",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+        },
+        {
+          "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        },
+        {
+          "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        },
+        {
+          "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+        },
+        {
+          "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+        },
+        {
+          "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        },
+        {
+          "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+        },
+        {
+          "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        },
+        {
+          "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+        },
+        {
+          "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ACBCAM",
+      "items": [
+        "sha256:d33e99cba36727d000c0aef0a2dff311c6b2ff14b226240b72e4930fcf53a0bb"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:d33e99cba36727d000c0aef0a2dff311c6b2ff14b226240b72e4930fcf53a0bb"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ATN000",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed mcp/certification-profile-v1.json.md; conceptual certification-profile card prose remains accurate after v3.9.2 lockDigest and profileDigest renewal and mechanical reference anchor refresh.",
+      "sources": [
+        {
+          "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:f60b9a958482f70ffdb7dddb352b55fb044817d30dddfb2bc32d357c4ba30234",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:c650d038aef10fa1bc78e853cfb8ad39bc41c50fa2c6c242c7a5c21bad2d5b5f",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:caf5c6a0dcb6f0f062a3c5e740d3625cb53f7ac3275ef640a438a86f929824b8",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:b812c09583a81bdaf41022734f352709834c4cb29207b24b06b54b2bdbc56760",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-B8WJCN",
+      "items": [
+        "sha256:2a4dd7435855eccc7ba6aba7bbab9b53de1388d2d38606f2457a6f6aee5f2093"
+      ],
+      "reason": "Regenerated all 28 rail lockDigest values and canonical profileDigest over both runtime locks after updating mcp/uv.lock to 3.9.2.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BSJ5NX",
+      "items": [
+        "sha256:c586bbf5d082fc88c011f04d1d8c1afb48b650d8a83a0e121597b9616a64c16e"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:c586bbf5d082fc88c011f04d1d8c1afb48b650d8a83a0e121597b9616a64c16e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C7WWWE",
+      "items": [
+        "sha256:ee82f3ef15469d71e3d5c7c44e8ec19daf7e96f79911b6bee1d460169853dea5"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:ee82f3ef15469d71e3d5c7c44e8ec19daf7e96f79911b6bee1d460169853dea5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:d82fe35f3a5de3030d116c354f25dadfb244c879ab5c6d57809bbd1dfc1c521b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_canonical_knowledge_paths_and_entry_where_selection"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-1XDPV6"
+        },
+        {
+          "after": {
+            "blob": "9a42516012487f651985ab84cf00743d96c86255",
+            "content": "sha256:e57b1f746d28dbfa96fd40926cb62e162deebb5bbc5d445a5b71c31176cb85bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_hardened_e2e_s7_coherence_1based_redaction_mqc_r2_and_row_fast_fail"
+            },
+            "path": "mcp/tests/test_curation_pipeline_hardened_e2e_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-524J6T"
+        },
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:cde2a31bef2229dd9021c8a7262a3a1e8c1debe53e58742cf20591f963a82beb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dynamic_repack_every_iteration_and_attempt2_feedback_fitting"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-8EQ65W"
+        },
+        {
+          "after": {
+            "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+            "content": "sha256:2b381706b7f960a7b7a17301a8e0bace671e376e4f40ad672bb96dab7a1f7d3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+          },
+          "before": {
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+            "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+          },
+          "id": "PRF-FN7P4R"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:b1e6e99e224049405a109d0ae191efa17c45359f768a61daddde3f1cd099a3db",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_packed_batches_budget_coherence_ground_truth_and_mqc_affected_and_refusals"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-M24WNY"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:15acdd7709771185f02078b28f16a9d43ca6d5e7d1cbf170d06f64734eab22a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_mqc_dynamic_repacking_accounts_for_growing_previous_write_refusals"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-N8K430"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:4c2d2e0b3e7c9efa91fd12dd1052ccb90470b5ad1afb5e6327a9439a3c00b6e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "entry_id_from_where"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-03FYY4"
+        },
+        {
+          "after": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:a142ca6e8391d715df2f4595b2e4604dd4975aa5c3aad40f35e199d32dec42eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "refusal_overhead_tokens"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-044C8E"
+        },
+        {
+          "after": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:05c3cfd39b8dfe1bf6434de2dfe95179c1b2b6bd261a2c6ee9f969d8defcd3df",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_mqc_repair_payload"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2RA1NM"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:1de87b02f3588abf9a7a4b2bc305bdbe6bf1db8caf559991ac5b95d7b4ce31d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scoped_directive_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": "absent",
+          "id": "RLZ-3Q7EF8"
+        },
+        {
+          "after": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:b3320221a5b877eb8f6461d9a916c7d31dfc5727091a239ed8d68db8753fd95b",
+            "locator": {
+              "kind": "symbol",
+              "name": "typed_record_ids"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-65NKGT"
+        },
+        {
+          "after": {
+            "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+            "content": "sha256:e9972d6d2cb2aeb5989f79e8a6d4cf5b99667b1f7ee3c7250ef7b07451a58223",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judge_coherence_batches"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "before": {
+            "blob": "20bc062c820f00886db48b441269541e67094357",
+            "content": "sha256:6f20287237eaa2502d3ce7670e8aea0072fbbdf3160ab9f16831ba060eae25f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judge_coherence_batches"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "id": "RLZ-7XX87W"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:c9624dc8faa997fe3ba4293d0cdb60f055e2b648764bc39b0d9a1942bec59905",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_and_commit_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+            "content": "sha256:28328d7cc1aa16b6cc41d3394b92e788b933af9275ca174aecaf310f051523a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_and_commit_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-C2F5K0"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:1f819dc920735929c34a13b7ea55050c89eb457afb64944f3d7009fdc6fed8d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stage_and_commit_mqc_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+            "content": "sha256:d2cfb47100ec4c26140a8fe132725acc5fdda1cb53791610a3b74065c9c4d48d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stage_and_commit_mqc_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-C4RW4X"
+        },
+        {
+          "after": {
+            "blob": "bf27793b08c8565f381c5483cc17e20ce0db0d8e",
+            "content": "sha256:0b06b1dfe5b916d4d26580b057aa1cb28f0e9d4891a7f23bd907d1ab9ca8fb4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_stage3_repair_prompt_fitted"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-EFS65T"
+        },
+        {
+          "after": {
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:08228a04a0f195f201e83fc9af0c9292846a5e7d20b8808c1ad0e54bc7523a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_packed_batches"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HK4W55"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:6c21d4e2684c35876f5971dcdc0c9ee9de2d883dc909fe6ec1a61d994daa6520",
+            "locator": {
+              "kind": "symbol",
+              "name": "PackedBatchSpec"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HK6XEF"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:f3a0623a11568eccf61c07f6bf19b510f558e4705042e5a908a78fb4f2d5da08",
+            "locator": {
+              "kind": "symbol",
+              "name": "fit_feedback_list_to_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KPW9P3"
+        },
+        {
+          "after": {
+            "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+            "content": "sha256:7034316bd90e8fb531bbf2388729ae58c1c4a4a73eb81c7adfc806e2851955e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retry_missing"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-N7G6HR"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:e0258e0530ee8f80a9782a43d64d5cd415fae734ed3a024fb955ea926fa11750",
+            "locator": {
+              "kind": "symbol",
+              "name": "_select_affected_committed"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": "absent",
+          "id": "RLZ-RYSKWE"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:5f620126abdc98ab6384a4a8887d93b0f95fe98a1a4340443c9b15455b3b8728",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_mqc_gate"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+            "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_mqc_gate"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-SGG0M5"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:9b6e6a5b91153e363cd14605702ed6172dfd76ada07603a000a887bf75f373f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_packed_batches_impl"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-V07SVN"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:a04ff0f603ca91a9e552025b5461e455d046c51a5b9c57452bda6b1e6712ee88",
+            "locator": {
+              "kind": "symbol",
+              "name": "pack_exact_batches"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-X3B081"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:d5377478546819ce23362dfe23a1c374a0f9b65ef20b4db99f5d011b180676d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_stage3_owned_map"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": {
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+            "content": "sha256:180d747f336263e18da665405eef3c75fa8fcdd63bd173678635efe4c250237f",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_stage3_owned_map"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "id": "RLZ-XBQY7R"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:0753816d518be2fa5ab1e2944ba918a1828a291e8d47eee83da234946cc50d0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_unmatched_inv_problem"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": "absent",
+          "id": "RLZ-XC7EDQ"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:d95a8b67e585dd44782e0d35bbe349fae6cf01589597b45abe17ae0791ceebb7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_select_affected"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+            "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_select_affected"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-XP0064"
+        },
+        {
+          "after": {
+            "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+            "content": "sha256:980c2b2f41a3596fa9dd4c018458510127d5c0c4da71b3fcc2ae547f5997f952",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_one_mqc_batch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": "absent",
+          "id": "RLZ-XVVANJ"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:5fb5a20b0382bd67ea4ecd72f10a8a60c2e2af32c5b80271f32befc924608279",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_owned_entry_ids"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": {
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+            "content": "sha256:946eba6bcfaec2ed0976a8b6af93eb968e98199eb64db95993c69e4ab1729c5e",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_owned_entry_ids"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "id": "RLZ-YDEAHH"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:70ab49a6da36f8fad5f8ac7f546830b889d74b35fe5364fe7d3a88f4cd483db4",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_id_from_knowledge_path"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Z1QQ4V"
+        },
+        {
+          "after": {
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:4159510adcf7b9b88858f3f905b3021cd3a5e26d16191b9ab3a80f488ccd9ff4",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_draft_with_align"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "before": {
+            "blob": "234d88e3af0979ff35e47faffc3fcc1dedf91542",
+            "content": "sha256:bbb92095c01be34be257d03bab4dae346a20d968506ef1332db9d40f86c277fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_draft_with_align"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "id": "RLZ-ZZXDA9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-CQGV40",
+      "items": [
+        "sha256:d879a7f277d528daa56725b62ddcb8c35d470033b567c9d20c51728ac17de2a9"
+      ],
+      "reason": "Strengthened Stage 3 MQC/coherence/rejudgment contract with committed affected sidecar entry loading, canonical slugged knowledge-path and entry.<field> parsing, PackedBatchSpec per-iteration dynamic repacking and attempt-2 feedback fitting, and rn > 1 handoff-mqc-r{rn}.json preservation (BUG-R123@v1). Evidence (BUG-R123-stage3-packing-mqc-entries): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_packed_batches_budget_coherence_ground_truth_and_mqc_affected_and_refusals; mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_mqc_dynamic_repacking_accounts_for_growing_previous_write_refusals; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_dynamic_repack_every_iteration_and_attempt2_feedback_fitting; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_canonical_knowledge_paths_and_entry_where_selection; mcp/tests/test_curation_pipeline_hardened_e2e_integration.py::test_hardened_e2e_s7_coherence_1based_redaction_mqc_r2_and_row_fast_fail",
+      "revision": 13,
+      "subject": "INV-0GBWN7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CXQXQT",
+      "items": [
+        "sha256:0630a775f825f179c7f0460709ed6063a218b7099cccf13766b356785e3a3d7f"
+      ],
+      "reason": "Delete-only removal hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py (replaced by extracted helper/index in BUG-R123@v1).",
+      "subject": "hunk:sha256:0630a775f825f179c7f0460709ed6063a218b7099cccf13766b356785e3a3d7f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:3902c1d62cc3c4de7aa7647508292c9591acc0fb437664f3982519145e63ad88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:5e9a31b163f50d3be81ae373a8d36484b31b9b245be793a63446dec6cc8f8b82",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CZXJ24",
+      "items": [
+        "sha256:221fb7a5fff4c45b4cc5413277098260f864edba5f0af6d085e95ac48997ee97"
+      ],
+      "reason": "Refreshed lockDigest and profileDigest in mcp/certification-profile-v1.json for v3.9.2 uv.lock; python-typecheck rail still executes Pyrefly.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DD5RK5",
+      "items": [
+        "sha256:5bd959f77ac8ec577967dbfb0308564dd6c086a45569bd85a413f35488c46829"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:5bd959f77ac8ec577967dbfb0308564dd6c086a45569bd85a413f35488c46829"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E896HR",
+      "items": [
+        "sha256:f379ae0fb443f41f3e69119bb222fdfc5a126d4e38950be5c3b415ec2ff5feec"
+      ],
+      "reason": "Updated commentary and reference [1] to document sanitize_profile_fingerprint redaction in BatchModelClient._check_prompt_budget.",
+      "sources": [
+        {
+          "blob": "162f53e777c08610aead76b4618e594a9e493c67",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/batching.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FJQGDK",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md remains current after canonical L123 test-catalog updates.",
+      "revision": 83,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GAMRTH",
+      "items": [
+        "sha256:078d06f976919f510041ba89a9d41dcd9ccbce30c81419536d616dc4505ec89b"
+      ],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md remains current after v3.9.2 lockDigest and profileDigest renewal.",
+      "revision": 43,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GR3H8N",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated catalog artifact count from 139 to 140 (including curation_pipeline_hardened_e2e_support.py) and re-authored all 62 stale file references.",
+      "sources": [
+        {
+          "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HK1BJK",
+      "items": [
+        "sha256:657d3758954751daa737817b5dcda902e80779caf65749d960c33f88ed444d92"
+      ],
+      "reason": "Updated commentary and references [1]-[3] to document committed sidecar entry loading, entry_id_from_where before short-circuiting, record_id_from_knowledge_path, render_stage3_repair_prompt_fitted, and round_num=rn threading.",
+      "sources": [
+        {
+          "blob": "eb6017500a22de1db89624e75a29495a499321b6",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HPSQJ4",
+      "items": [
+        "sha256:f618b6a59e4fa5e7a842dbe19216f5fb8de67d4777b75f18b5611664e4f54101"
+      ],
+      "reason": "Updated commentary and reference [1] to document sanitize_profile_fingerprint wrapping in _finalize_run.",
+      "sources": [
+        {
+          "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HV24E3",
+      "items": [],
+      "reason": "Updated README.md card prose and reference [4] for package version 3.9.2 and re-authored stale references [3] and [4].",
+      "sources": [
+        {
+          "blob": "bade39b4b21a31ea42e243b35bfabdd244d60195",
+          "path": "README.md"
+        }
+      ],
+      "subject": "onboarding:README.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bade39b4b21a31ea42e243b35bfabdd244d60195",
+            "content": "sha256:799d70c44fb664208966637338d87938e40bcb296894b6c161cdd5a0e57ec4d9",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "e9c9f7f0e306342614b55522746a6a204fd53482",
+            "content": "sha256:ebfb0fc02e0ba316a91dd81782e14bdcc2745bb77848a00b4b482287fe1929cf",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HWR0E0",
+      "items": [
+        "sha256:f339beaa24b0be3643e1b0338a6451e3c05f73ad8509bced492fdacb8a388e99"
+      ],
+      "reason": "Updated README.md Status version sentence from 3.9.1 to 3.9.2 matching mcp/pyproject.toml; invariant holds unchanged.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:365cb7f1d3d015fae402e9bb06aebc8fe37bca79c754a955a6d34b4b72e50a5d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sidecar_normalization_literal_paths_and_non_enoent_fail_closed"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-JR1KE3"
+        },
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:46e51f273e7aa20aef140fa4f891c6f0e334a203aed59ddc97f13f5c2323f54b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sidecar_index_single_scan_across_rejudgments_and_mqc_batches"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-ND74RE"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:cc621e3e39a896bd1fefcc2c663e0a01b8c2c153a226d59b2f3828a5baec420d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_select_affected_committed_loads_stored_sidecar_entries_and_confines_symlinks"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-SXE1G8"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:e075516a36a536708e453b9a8a6b64265bc161d9fb8738c06af9a4fd50c1d023",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_affected_sidecar_entries"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-70KTVT"
+        },
+        {
+          "after": {
+            "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+            "content": "sha256:4d9176a05e84aa6e834b77cec432eedba2f05aa822e44fc85c773d0d1992bc62",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3Inputs.get_sidecar_index"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CAV39F"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:a9226d673dc048fabf8cec5b936cb18f6780f3bd59bb30fb3caf5e96a70029d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_scan_onboarding_sidecars"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HJFDFX"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:7cec96fd595b75597f0fde91dba2f1061dc325b00d6ea6681d9e31d0dcde0330",
+            "locator": {
+              "kind": "symbol",
+              "name": "CommittedSidecarIndex"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JD4648"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:fbc82e9e1f4048b502204372fb6a8f8795530c010f47724204ddb211621793fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_owned_entries_by_invariant"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JD795B"
+        },
+        {
+          "after": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:4c9d744bc853b2b49fa549000f5b62d88c0cc9fa5364faa0e68499da3a654b3a",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_candidate_sidecars"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py"
+          },
+          "before": "absent",
+          "id": "RLZ-PJXMFY"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+            "content": "sha256:719ee962caa63a264a16e9ccea60f54e3248e3a381acab0383118e072452f33d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_scan_sidecars_by_invariant"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "id": "RLZ-QPRYNA"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-JQ1C6H",
+      "items": [
+        "sha256:09334376a8792875afc4c685b3bd22b36a6f514099db901bec1acde8d3acc298"
+      ],
+      "reason": "Replaced removed rejudge_context._scan_sidecars_by_invariant (RLZ-QPRYNA) with stage3/sidecar_index.py CommittedSidecarIndex cached per Stage 3 round on Stage3Inputs.get_sidecar_index() (plus one confined scan per checkpoint build via merge_checkpoint_cover_maps), incremental refresh_from_write_reply, idempotent onboarding/-guarded path normalization, literal candidate_paths, symlink-root skip in scan_all vs fail-closed abort in validate_candidate_sidecars/bundle_gate, and fail-closed non-ENOENT OSError aborts (BUG-R123@v1). Evidence (BUG-R123-sidecar-index): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_select_affected_committed_loads_stored_sidecar_entries_and_confines_symlinks; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_sidecar_index_single_scan_across_rejudgments_and_mqc_batches; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_sidecar_normalization_literal_paths_and_non_enoent_fail_closed",
+      "revision": 2,
+      "subject": "INV-E2F20H"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+            "content": "sha256:fd88df8488e729e9d3b879c1f05e25d37c871ad10120788e8460827e1ab05705",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "11fc25b3fd9e6769b0d5e8cb7128e478ec9dbe17",
+            "content": "sha256:40f4295f7a2bef6a4c18dc62b2078412719f8cbb0877376bbbafaae6885f3e7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+            "content": "sha256:092dd8a46a739f25846974ce07eb8566d7a30f3dbff1ad4261ae5022f8da0948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+            "content": "sha256:6cc77a50ce1bc4c7e1992485743825601479067fc4afc397e6d72d21cdea73e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-K33D6V",
+      "items": [
+        "sha256:f31bfdaa9a8ae6be208d555d01a377dd1785e1bd6a8dd0326a517a2031564d87"
+      ],
+      "reason": "Registered L123 curation-pipeline test suites and permanent shared support curation_pipeline_hardened_e2e_support.py in canonical form without duplicate identity.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KJ4W47",
+      "items": [
+        "sha256:93b65f79850711b4ae5d8a5df1f440c1a05e452025905b684ba9bc30d3a00cec"
+      ],
+      "reason": "Updated commentary and references [1] and [3] for Stage3Inputs.get_sidecar_index(), incremental refresh_from_write_reply, and PackedBatchSpec delegation.",
+      "sources": [
+        {
+          "blob": "6b1d371c2d1e79f35b001c82f6b5b362cabb4954",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:3902c1d62cc3c4de7aa7647508292c9591acc0fb437664f3982519145e63ad88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:5e9a31b163f50d3be81ae373a8d36484b31b9b245be793a63446dec6cc8f8b82",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KWZN4M",
+      "items": [
+        "sha256:d7e5396d153a2798f8d429d3a362ff685916764666bbb73506ff491914f52858"
+      ],
+      "reason": "Recomputed all 28 lockDigest entries and profileDigest in mcp/certification-profile-v1.json for updated mcp/uv.lock bytes; Playwright image tag is unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M7FGF0",
+      "items": [
+        "sha256:56e2b1fa1717b78458295ac70d8ab43797757b8741b61e9379dd72b7faac0e73"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:56e2b1fa1717b78458295ac70d8ab43797757b8741b61e9379dd72b7faac0e73"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1d44991925cae3d8036f5295125644457249903b",
+            "content": "sha256:967bf72ecf2066a7feea99ff0256aa0c03ae793e55999eb89368d26570ed41ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b27774f52edc5d6c22b9fcaed2df62a55d4167ec",
+            "content": "sha256:c41284e2116f17c267c838e04f584f5c8ed39ddabc5c8d4b647d5dcd87b84bc5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+            "content": "sha256:068a6e37dc6434a6f145b71a316962f1c53d6dc472820d6d34f5e45df2fc826c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8bc94764e6610610397d6af2185d485607d70284",
+            "content": "sha256:db1fee7ac50f970b0dcb041ec1db19189894fdda5310f64c02d831809cf3e894",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M9MYSC",
+      "items": [
+        "sha256:74c239095ef956955cb866aa6829362d0b85f8b2a265aef77810253ac6178433"
+      ],
+      "reason": "Bumped package version 3.9.1 -> 3.9.2 in mcp/pyproject.toml and mcp/uv.lock; declared dependency range constraints are unchanged.",
+      "revision": 2,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+            "content": "sha256:092dd8a46a739f25846974ce07eb8566d7a30f3dbff1ad4261ae5022f8da0948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+            "content": "sha256:6cc77a50ce1bc4c7e1992485743825601479067fc4afc397e6d72d21cdea73e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+            "content": "sha256:fd88df8488e729e9d3b879c1f05e25d37c871ad10120788e8460827e1ab05705",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "11fc25b3fd9e6769b0d5e8cb7128e478ec9dbe17",
+            "content": "sha256:40f4295f7a2bef6a4c18dc62b2078412719f8cbb0877376bbbafaae6885f3e7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MQV1DD",
+      "items": [
+        "sha256:ec3a32ee942ee62589ddac1045e85b7515665f16811a1d345cb6504b8e50cbc4"
+      ],
+      "reason": "Added L123 curation-pipeline test registrations to evidence catalogs only; outside-scratch generation ownership is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9a42516012487f651985ab84cf00743d96c86255",
+            "content": "sha256:205cb255f8a055f1d159594b23e328b89bcb7c25fd2737c77d9ba8ee85ff82a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_hardened_e2e_s2_dirty_fam_stage3_context_and_rejudge_ownership"
+            },
+            "path": "mcp/tests/test_curation_pipeline_hardened_e2e_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-Q4YMKS"
+        },
+        {
+          "after": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+            "content": "sha256:b9413f94298bdc96974dea6e1ca671e22b0b57db1b15f8452cda42d9966941c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-EDES0A"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:ed9e8bb1f456d0070db80f7295d7cb6541ad1370487ba136b50539606b7e1c84",
+            "locator": {
+              "kind": "symbol",
+              "name": "_merge_inv_str_map"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-QXEQXN"
+        },
+        {
+          "after": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:c31cb9b022580c030426d195888a3d405a173436371a9dbe082e0d3f0524d386",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_checkpoint_cover_maps"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "before": {
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+            "content": "sha256:575e859a8b83584254ffb9c5b4d87ded0ccfd06431257b322f1847d4e1dd9d2f",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_checkpoint_cover_maps"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+          },
+          "id": "RLZ-XWWMJP"
+        },
+        {
+          "after": {
+            "blob": "2aa84ae3f67febc34503dddcbd6fdafd5bf0d6ff",
+            "content": "sha256:3e6c077ef89318953cc82d46013dba49b77d92c2c72b026330e510c95065d144",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "42e533727526fa5c082cae9f1d2f85f81187d190",
+            "content": "sha256:9017f6032385ceb5d098c59a8d170fb82bf1b2446628677d2690295c94ecbeb2",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-Y95EJV"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-N12F05",
+      "items": [
+        "sha256:95a17b20e54a058849e0951ffb45b1137025cfcf21177b683a4b969d30b59978"
+      ],
+      "reason": "Threaded memory_root into merge_checkpoint_cover_maps and unioned invariant_outcomes with stored_base_by_id subjects so post-MQC checkpoints persist untouched onboarding sibling realizations in ownedEntryIdsByInv (BUG-R123@v1 §1.6). Evidence (BUG-R123-checkpoint-cover-union): mcp/tests/test_curation_pipeline_hardened_e2e_integration.py::test_hardened_e2e_s2_dirty_fam_stage3_context_and_rejudge_ownership",
+      "revision": 10,
+      "subject": "INV-K478W9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-P5XK4A",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Re-examined all 4 members; reached solely via INV-Y2SXDZ no_impact lockDigest/profileDigest refresh in mcp/certification-profile-v1.json, and the one-Python-runtime guarantee holds unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PNP418",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated version references [19], [20], and [21] from 3.9.1 to 3.9.2 and re-authored references [9] and [10].",
+      "sources": [
+        {
+          "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q259FZ",
+      "items": [
+        "sha256:0d89176851f0620125894fc25386cf76d80d96a10470406a3a2596d5d9506b7c"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:0d89176851f0620125894fc25386cf76d80d96a10470406a3a2596d5d9506b7c"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 4
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 5
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 3
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 4
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-K78K4Z",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-QYD9HN",
+      "items": [
+        "sha256:04afc9765526e548bf01069bf1fe4fac16b7bb88da3eda8c2382fe87a592f5cf"
+      ],
+      "reason": "Re-examined all 7 members after BUG-R123@v1 strengthened INV-BP59VR; updated family guarantee to cover unspoofable extraBody/extra_body fingerprint redaction across token_gate, openai_compat, batching, and orchestrator.",
+      "revision": 7,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:638ac80a96c044f14b5210bbc5521fbd8e589c6478fa912df59c640aa40ae59e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sigterm_guard_uninstall_clears_sigterm_received_state"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-S33A6H"
+        },
+        {
+          "after": {
+            "blob": "166f1096f9414e362ec2c750b73da009aa351a63",
+            "content": "sha256:83748e4d9970da7f4ee95fb981f7d7c41679ce37978e0c6e508d606f1ec5ab0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "sigterm_received"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ADHB47"
+        },
+        {
+          "after": {
+            "blob": "166f1096f9414e362ec2c750b73da009aa351a63",
+            "content": "sha256:993073f44ef21c01271387532dc1074052834c16b718d08794c90a51a846361b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SigtermState"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+          },
+          "before": "absent",
+          "id": "RLZ-T1YD4A"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-S51GRW",
+      "items": [],
+      "reason": "Added _guard_depth nesting refcounting and outermost uninstall state cleanup to _SigtermState and required _SIGTERM_STATE.installed in sigterm_received() (BUG-R123@v1 §1.7). Evidence (BUG-R123-sigterm-guard-nesting): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_sigterm_guard_uninstall_clears_sigterm_received_state",
+      "revision": 2,
+      "subject": "INV-2QVQQV"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SF7QA9",
+      "items": [
+        "sha256:ee8def1cdba6dcc6ddbf18b3c6e54cd30d398bfe1e9daeaba1588867a4bd3c35"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md remains current after L123 evidence-lane registrations and v3.9.2 certification-profile digest refresh.",
+      "revision": 94,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SR25ZF",
+      "items": [
+        "sha256:ecbade2874424f82f2070841aee40259ddbec8532a3fdacf26790e97b938b83d"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:ecbade2874424f82f2070841aee40259ddbec8532a3fdacf26790e97b938b83d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-STB12Z",
+      "items": [
+        "sha256:09f3a252361c3437f9060566ce73f257f2b6df62c5e650ae3f00513f8fc59208"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:09f3a252361c3437f9060566ce73f257f2b6df62c5e650ae3f00513f8fc59208"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TCSH7P",
+      "items": [
+        "sha256:29c5378196ec250f898e0a1dbf4466a8a890d498e5529f155683f8323f1f521b"
+      ],
+      "reason": "Updated commentary and reference [2] for PackedBatchSpec, pack_exact_batches, run_packed_batches_impl, fit_feedback_list_to_budget, sidecar_index delegation, and checkpoint cover-map subject unioning.",
+      "sources": [
+        {
+          "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TFF5J0",
+      "items": [
+        "sha256:9394d06878ff1f902800969ec8f3b1efd9fb13ec07aea9357460369c98957256"
+      ],
+      "reason": "Delete-only removal hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py (replaced by extracted helper/index in BUG-R123@v1).",
+      "subject": "hunk:sha256:9394d06878ff1f902800969ec8f3b1efd9fb13ec07aea9357460369c98957256"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TGSPJ8",
+      "items": [],
+      "reason": "Updated editable package version reference [2] from 3.9.1 to 3.9.2.",
+      "sources": [
+        {
+          "blob": "1d44991925cae3d8036f5295125644457249903b",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/uv.lock"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V2E6KJ",
+      "items": [
+        "sha256:8b518d8808dcb498cf5cf8d6f412fa533553044c5329ea6d511f86db0214220b"
+      ],
+      "reason": "Updated commentary and reference [1] to document _RedactedExtraBody, sanitize_extra_body_for_fingerprint, sanitize_profile_fingerprint, and redacted check_request_budget diagnostics.",
+      "sources": [
+        {
+          "blob": "414440ec1412c5e4ff6e657b32e4c9bea5bebcfc",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-08811C",
+          "revision": 1
+        },
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 3
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 13
+        },
+        {
+          "id": "INV-19MXS9",
+          "revision": 1
+        },
+        {
+          "id": "INV-1D7XBW",
+          "revision": 2
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2QVQQV",
+          "revision": 2
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3KXGK9",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4706Q5",
+          "revision": 2
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 7
+        },
+        {
+          "id": "INV-525TCQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-5BJJV7",
+          "revision": 1
+        },
+        {
+          "id": "INV-5P8NXY",
+          "revision": 1
+        },
+        {
+          "id": "INV-5T9178",
+          "revision": 1
+        },
+        {
+          "id": "INV-63X5B2",
+          "revision": 1
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 6
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-9N8A1W",
+          "revision": 1
+        },
+        {
+          "id": "INV-9WD3D5",
+          "revision": 2
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 9
+        },
+        {
+          "id": "INV-B2MCDT",
+          "revision": 1
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-CKRWRM",
+          "revision": 1
+        },
+        {
+          "id": "INV-CXTDCX",
+          "revision": 2
+        },
+        {
+          "id": "INV-DBAYB4",
+          "revision": 1
+        },
+        {
+          "id": "INV-E2F20H",
+          "revision": 2
+        },
+        {
+          "id": "INV-F7YP79",
+          "revision": 1
+        },
+        {
+          "id": "INV-FJEF7N",
+          "revision": 1
+        },
+        {
+          "id": "INV-FREQ7Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-JKPXDF",
+          "revision": 2
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 10
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-MJZ6V8",
+          "revision": 1
+        },
+        {
+          "id": "INV-MKDH5Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-N0WQ0D",
+          "revision": 1
+        },
+        {
+          "id": "INV-P5AWNZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-QH7T2G",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 10
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-T4TS9R",
+          "revision": 1
+        },
+        {
+          "id": "INV-TC2R90",
+          "revision": 1
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-XVNJNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 8
+        },
+        {
+          "id": "INV-YSWVNV",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-V6KBG2",
+      "items": [
+        "sha256:f3ff93e3bb77871033f2a11db4d1e8e8c0eb58915d1b235e3ba59a282406ff01"
+      ],
+      "reason": "Re-examined all 59 members after BUG-R123@v1 strengthened INV-0GBWN7, INV-E2F20H, INV-SXH9ZM, INV-AJHPRF, INV-K478W9, and INV-2QVQQV; the recorded joint guarantee already holds across all Stage 0-3, scoped-repair, checkpoint, and SIGTERM boundaries with no contradiction, membership change, or route change (detailed BUG-R123@v1 rules live in the strengthened member invariants).",
+      "revision": 19,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+            "content": "sha256:092dd8a46a739f25846974ce07eb8566d7a30f3dbff1ad4261ae5022f8da0948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+            "content": "sha256:6cc77a50ce1bc4c7e1992485743825601479067fc4afc397e6d72d21cdea73e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+            "content": "sha256:fd88df8488e729e9d3b879c1f05e25d37c871ad10120788e8460827e1ab05705",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "11fc25b3fd9e6769b0d5e8cb7128e478ec9dbe17",
+            "content": "sha256:40f4295f7a2bef6a4c18dc62b2078412719f8cbb0877376bbbafaae6885f3e7a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VW63NK",
+      "items": [
+        "sha256:29dcc9a3b43a28b5c6deb8ed9bc6b7b98ee3549de7ed27bf2f3437e6f8cf5dcb"
+      ],
+      "reason": "Added L123 curation-pipeline test registrations to evidence catalogs only; silent role-agent turn-end notification and wake policy is unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VXPKZV",
+      "items": [
+        "sha256:2b313135857505faf4faf5805e7c90a7007c586e755c80c88e3627bbd9196916"
+      ],
+      "reason": "Updated curation_pipeline suite counts (36 unit-regression, 1 integration, 1 architecture-fitness) and shared-support consumer counts, and re-authored all 10 stale references.",
+      "sources": [
+        {
+          "blob": "0b9731d3461923b0e64f681a8a4fe9f1b1a519ec",
+          "path": "mcp/tests/curation_pipeline_hardened_e2e_support.py"
+        },
+        {
+          "blob": "db257a57893c6920af1c252f8cd40fb29767bbc8",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "9a42516012487f651985ab84cf00743d96c86255",
+          "path": "mcp/tests/test_curation_pipeline_hardened_e2e_integration.py"
+        },
+        {
+          "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+          "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+        },
+        {
+          "blob": "3947c9c72658b6bda9bad3d1e1e7e3ced303a352",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        },
+        {
+          "blob": "083c787f0e43255a234f31db344b926f3209c2c4",
+          "path": "mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py"
+        },
+        {
+          "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+          "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+        },
+        {
+          "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+          "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+        },
+        {
+          "blob": "8a8cfa551be8a993c6b5ac4fccd343726efe5da7",
+          "path": "mcp/tests/test_curation_pipeline_stage3_mqc_scoped_diffs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:3902c1d62cc3c4de7aa7647508292c9591acc0fb437664f3982519145e63ad88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:5e9a31b163f50d3be81ae373a8d36484b31b9b245be793a63446dec6cc8f8b82",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WCGA7D",
+      "items": [
+        "sha256:8cc711d26f5a0eacfaec89a1a6093010da8a1fb96553268fa98b0946e4583384"
+      ],
+      "reason": "Regenerated lockDigest and profileDigest in mcp/certification-profile-v1.json for the v3.9.2 mcp/uv.lock bump per INV-JFXH4G; curator ingestion doctrine and test_l2_it2_coherence.py registration are untouched.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WG3Z40",
+      "items": [
+        "sha256:7b7302766a96547957d57917aaae7881594011287270a6832fe5a32245a538fb"
+      ],
+      "reason": "Created onboarding card and sidecar for split Stage 3 coherence contracts unit suite.",
+      "sources": [
+        {
+          "blob": "083c787f0e43255a234f31db344b926f3209c2c4",
+          "path": "mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X4AKH2",
+      "items": [
+        "sha256:df879fc4cd6d542ebba5d0be2de226816f9db8a9d7e3f704174a4432bd8675c2"
+      ],
+      "reason": "Created onboarding card and sidecar for new BUG-R123@v1 Stage 3 and extraBody redaction unit suite.",
+      "sources": [
+        {
+          "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+          "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7595b48091eebeb7c94067f15bedce571643e952",
+            "content": "sha256:3902c1d62cc3c4de7aa7647508292c9591acc0fb437664f3982519145e63ad88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+            "content": "sha256:5e9a31b163f50d3be81ae373a8d36484b31b9b245be793a63446dec6cc8f8b82",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+            "content": "sha256:092dd8a46a739f25846974ce07eb8566d7a30f3dbff1ad4261ae5022f8da0948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
+            "content": "sha256:6cc77a50ce1bc4c7e1992485743825601479067fc4afc397e6d72d21cdea73e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XER5FB",
+      "items": [
+        "sha256:eecff632966fb3db17b8292800d0b4fca1f6e3a9fbce1881448f33fbdcbab128"
+      ],
+      "reason": "Renewed certification-profile digests and registered existing L123 test modules in test-evidence-lanes.toml; surviving operations and rail declarations are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XG6388",
+      "items": [
+        "sha256:498707e366c35a5c13f647bc32cd1d69f486bab5e8bbc3e1b1b054285292e404"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:498707e366c35a5c13f647bc32cd1d69f486bab5e8bbc3e1b1b054285292e404"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "083c787f0e43255a234f31db344b926f3209c2c4",
+            "content": "sha256:fe990328179f53435b91b61b6d137ded005be98c9b34c792e346c27c7fb0b669",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceContractsTests.test_one_based_index_coherence_repair_and_patch_ownership"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py"
+          },
+          "before": "absent",
+          "id": "PRF-62D87C"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:da9df68968636904ee20478fca9085d7e39053fb1dea2724e8b029683dd707e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_coherence_one_based_judgment_index_structured_legacy_and_scratch_binding"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-KGZECB"
+        },
+        {
+          "after": {
+            "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+            "content": "sha256:2b381706b7f960a7b7a17301a8e0bace671e376e4f40ad672bb96dab7a1f7d3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+          },
+          "before": {
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+            "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py"
+          },
+          "id": "PRF-W4M8J3"
+        },
+        {
+          "after": {
+            "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+            "content": "sha256:4272ecf05c764796fde22f047ace7cbb96092a1ff9b9919ecaa3acc59cad9d06",
+            "locator": {
+              "kind": "symbol",
+              "name": "_offending_candidates"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "before": {
+            "blob": "20bc062c820f00886db48b441269541e67094357",
+            "content": "sha256:b6774707fa86c66ea2a63474e647e87ffb32f09bdc291b6f0d96665e143afea0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_offending_candidates"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "id": "RLZ-1HF4D2"
+        },
+        {
+          "after": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:c52927e8a0eff843e94240908140f676ff8b71fd7c51181f7b35d141497b0c67",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_scratch_coherence_publish"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py"
+          },
+          "before": "absent",
+          "id": "RLZ-B8R990"
+        },
+        {
+          "after": {
+            "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+            "content": "sha256:2469643bae3cbc1ff13a31a3a3a94e2c6cc2a2387cb0218230a00ee76805a3e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judgment_index_from_problem"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-BV2G9S"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-Y6WXJW",
+      "items": [
+        "sha256:d28f3a4de4fffbe3275fd41e74c0ffa546e2422cae17434f07beaa12e3221264"
+      ],
+      "reason": "Aligned Stage 3 coherence refusal localization (_judgment_index_from_problem, _offending_candidates) and scratch publish validation (coherence_binding.stage_scratch_coherence_publish) on 1-based 1..len(judgments) indexing via resolve_one_based_index with bounded <=10-digit legacy parsing (BUG-R123@v1 §1.1). Evidence (BUG-R123-coherence-one-based): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_coherence_one_based_judgment_index_structured_legacy_and_scratch_binding; mcp/tests/test_curation_pipeline_stage3_coherence_contracts.py::Stage3CoherenceContractsTests::test_one_based_index_coherence_repair_and_patch_ownership",
+      "revision": 10,
+      "subject": "INV-SXH9ZM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z04HZ3",
+      "items": [
+        "sha256:3a47064af3b6648f45bf9c4134bc7b5701cd324ecda35b36b11ae6d9d86d7b85"
+      ],
+      "reason": "Updated commentary and references [1] and [3] to document PackedBatchSpec enriched budgeting, fit_feedback_list_to_budget in _retry_missing, and 1-based resolve_one_based_index with bounded legacy parsing.",
+      "sources": [
+        {
+          "blob": "98965e3095019d298f1a7288e9909db7cf0e87e4",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z3DWVP",
+      "items": [
+        "sha256:3c745dc55a59897ffa7f4f2a71e482372f9a04a6564f2a09e7560200af48f834"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:3c745dc55a59897ffa7f4f2a71e482372f9a04a6564f2a09e7560200af48f834"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z88JZ9",
+      "items": [
+        "sha256:f279feb9ccec5a9f221afa7555ce3989f216bdba217fa31103d8b024b716ee4c"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:f279feb9ccec5a9f221afa7555ce3989f216bdba217fa31103d8b024b716ee4c"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZBDCJF",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md remains current after L123 lane registrations.",
+      "revision": 94,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:a09e31dda1280371aef187b8eae0bd5d8c7954c985eec556e79de836a24d41b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_repair_body"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": {
+            "blob": "36ff5b3f3dcd9d0932b609ae153e513ed915070f",
+            "content": "sha256:b076cb6bc5c0bfb000c64b02f29f31cce8e3533bcba32da803a713e26f13ade8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_repair_body"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "id": "RLZ-VH3MQJ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZNQS2Z",
+      "items": [
+        "sha256:c7297d8f1e6b56e1e55b96d5fa2462b1ff7af8889cb3d25dfdf2db3c2fc3b2ad"
+      ],
+      "reason": "Threaded round_num=rn into _mqc._run_mqc_gate in scoped_repair._execute_repair_body; 0o600 AR state-root journal and PipelineEventSink contract is unchanged.",
+      "revision": 5,
+      "subject": "INV-T15CA9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4d0bb8df90ace7d6c33ed98a3210da3881065d7",
+            "content": "sha256:422b8ab6c748995b70051bac2b0620bf40b3a53ef4c2c9eb9f8cec98e60d273c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_scoped_repair_row_validation_sigterm_nesting_cover_union_and_import"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage3_hardening.py"
+          },
+          "before": "absent",
+          "id": "PRF-FSAB64"
+        },
+        {
+          "after": {
+            "blob": "a1eef7aee8f956b696c97e830c68cdbab1036519",
+            "content": "sha256:6916874dd3a50650e1dd675f34aec4efeb0125a928ed4e980fd128c6db46cd2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_scoped_repair_plan_fast_fails_on_unresolved_row_ids"
+            },
+            "path": "mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py"
+          },
+          "before": "absent",
+          "id": "PRF-NHA1N0"
+        },
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:32582f10ca3f889916724c487676a36d7ff7ace1d1781fde699d18eae814376b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_resolved_history_rows"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": "absent",
+          "id": "RLZ-4EP3HJ"
+        },
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:429c2a931453f1c841da2036a8d48479fefd7a236d2d4b090fd2546ea5bed940",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_row_ids"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": "absent",
+          "id": "RLZ-7TEFJV"
+        },
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:649c8a107e28e4ed9d802eaa267f5daeeb16b157bfc8b00c7bc03f4b8593e673",
+            "locator": {
+              "kind": "symbol",
+              "name": "plan_scoped_repair"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": {
+            "blob": "36ff5b3f3dcd9d0932b609ae153e513ed915070f",
+            "content": "sha256:60f55d787d16ae8decea3cf42db3a113d1a3d6040fd463611126ab4529ce40a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "plan_scoped_repair"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "id": "RLZ-F65SCX"
+        },
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:a09e31dda1280371aef187b8eae0bd5d8c7954c985eec556e79de836a24d41b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_repair_body"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KAVT7X"
+        },
+        {
+          "after": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:ccf428a8aaf1bf005a63cd281c5c3fcb62e029093d7a81fd7ca0a08c8dfaa2c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_directives_in_tx"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "before": "absent",
+          "id": "RLZ-T7YBWK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-ZSKFEW",
+      "items": [
+        "sha256:7cbd99bfbb742ed1ce3e4b32dd26c1447984e70a3b142854a726fc801571a6df"
+      ],
+      "reason": "Added fail-closed StopReason.REPAIR_TARGET_VIOLATION fast-fail on unresolved ROW-* targets, malformed rows lists, non-string subjects, and conflicting duplicate ROW-* IDs in scoped_repair.py, and threaded active round_num=rn into _mqc._run_mqc_gate (BUG-R123@v1 §1.4-§1.5). Evidence (BUG-R123-scoped-repair-row-fast-fail): mcp/tests/test_curation_pipeline_l123_stage3_and_redaction.py::test_scoped_repair_plan_fast_fails_on_unresolved_row_ids; mcp/tests/test_curation_pipeline_stage3_hardening.py::test_scoped_repair_row_validation_sigterm_nesting_cover_union_and_import",
+      "revision": 9,
+      "subject": "INV-AJHPRF"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZT7ZBY",
+      "items": [
+        "sha256:ed80eded124581bb92097ba31e110d379ef5e004d6a3d814a544b33c52eef8dd"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:ed80eded124581bb92097ba31e110d379ef5e004d6a3d814a544b33c52eef8dd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZZ54Y6",
+      "items": [
+        "sha256:25647a5f94a6575eef6578cf1fab121124195a85b92965b134dbc8f17bd3608c"
+      ],
+      "reason": "Module import, export, dataclass field, or mechanical glue hunk in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py supporting BUG-R123@v1 realizations without defining a standalone invariant.",
+      "subject": "hunk:sha256:25647a5f94a6575eef6578cf1fab121124195a85b92965b134dbc8f17bd3608c"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ed73252b0f7c1b1042a1294c6b9cd308c3015a0ef2af530e51539b3da1899e5d",
+      "record": "DPD-78737N",
+      "revision": 93,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fd62eaa61801a0481af7e86939c11b76302140517c1a89d374c6dbb2c5a4dcd9",
+      "record": "DPD-78737N",
+      "revision": 94,
+      "writer": {
+        "at": "2027-01-01T22:11:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:af27978aba252f73fa505d0b686a791364980ebf52b2f875c0804c0a544ed845",
+      "record": "DPD-CZBR1Q",
+      "revision": 46,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:27267b53a54964a0cbb243973d4fc2c83938bed73c1ccb7dbfaba774e3b34e3c",
+      "record": "DPD-CZBR1Q",
+      "revision": 47,
+      "writer": {
+        "at": "2027-01-01T22:11:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e01acadef1aafe3f32f5cdae7f9bbab0af49869453830ef87c27ef8e9320ef5a",
+      "record": "DPD-FR0VZP",
+      "revision": 42,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:83b6852953c00d59e883a457327e618379426d10959d4fd59afdb9508e837639",
+      "record": "DPD-FR0VZP",
+      "revision": 43,
+      "writer": {
+        "at": "2027-01-01T22:11:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:944b51a9a8648312e8315e027704a41300b55add815bc6f16d29c14d30deb34e",
+      "record": "DPD-ZMQ523",
+      "revision": 83,
+      "writer": {
+        "at": "2027-01-01T22:11:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8d41fb1245bc2518baeca6d1d8071a75aacdd31eb4d92a99ab795105315cfeb5",
+      "record": "DPD-ZT8YY7",
+      "revision": 94,
+      "writer": {
+        "at": "2027-01-01T22:11:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b70448b136da5296f34d4dd61cd8e30bc7d337288ac789bc85b0046ec8e81a1d",
+      "record": "FAM-KF97NV",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:39e49e173af778ecb0e92f8f0909b4e16b55043bed7693fba12a38073ce707fd",
+      "record": "FCL-0HYCJK",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a5db4ab5066d0524914e710801e552cd7fd6c6240d2309499411aba4bad87170",
+      "record": "FCL-0WNVHE",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:52c1b63c4fe9d2d1c7acc36a0b3b255b7f61cf405e89e25b1cfcc5efefedbda9",
+      "record": "FCL-147BR8",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:29c160084869df9eb5fb510d829c0c98833fecb05003409b1cada7e5c552b92e",
+      "record": "FCL-1EF2MY",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:aab127edfbaee7affa8d0cfb06317ee7733e62972d6a9875be3f91da338c76d2",
+      "record": "FCL-1XSH1W",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:50b8d487a9f87932214fe929d5083bab5e45c6422fd87da3e48a5bda601bc26a",
+      "record": "FCL-23Q775",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:349bfb34fb038ee644eef37570fede1a86f6a1b73d073b8b43a34a87fa66a765",
+      "record": "FCL-52DQ0F",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d4fa66f312a92e0617ac902ab4f0548c04ec95431f045e8e86e776a296b90b77",
+      "record": "FCL-594054",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2e7ba3445e73f0102c6efd37df196e0f82bd1e00e217449849c2ac936fd50278",
+      "record": "FCL-6Z6CBZ",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:711fbc71a222a358943f4a962e44b4aea0807db0c7692be195af145e1b71836c",
+      "record": "FCL-77SYA3",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:df399c9d6b606f932a7b3e677ac2f83f226768833bb46a5917104bb5976ca1d7",
+      "record": "FCL-B31Y0Z",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:15aa6aec258f7b066cb71ff07b89d284c16784921c0f3be48299849b2911beaf",
+      "record": "FCL-BBN5J2",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9711ed4b012c7cdd6c16fa1e8f33a8b5860150df7e35219c17d18052d54a7456",
+      "record": "FCL-C8VNBG",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:86793cd7e171092ea68764239cab74cc949f2a8699dd2d9f804a884c3beaad53",
+      "record": "FCL-ET7YG8",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9dfa749ce08a204be6a120d82d76e8e4c5412cbba71bb7309e502454a2ef7adc",
+      "record": "FCL-ETP9QR",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f15f993ac0bfb4c0c1c297d83b21113430084b0d629c50e954d507aeb4aa9150",
+      "record": "FCL-N2RR54",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:db15efa013a6e85a2a0f95996f23d256044469bab1645b32f18367664c051e8d",
+      "record": "FCL-NXXVNM",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:510710b23514cdca83d311fe51cd335997bff44bed303fc841a6d996d822366c",
+      "record": "FCL-V62AM8",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:694b3b2a8b89595512c8f3e4e9c4199a4e1709b98f6b8f117381c614b1ccffa1",
+      "record": "FCL-WNCK4N",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:674279e4690acec95804d6436f6b19642b165a22a212369f762466dfcc8d3f64",
+      "record": "FCL-Y8D1D0",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e6d18daa716c28a6164c872c38c4d77a98f4a4b152b6a0790ad8941eb87d442a",
+      "record": "FCL-YC1J8S",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:69d3b046a0959357f57eddda4cfb7086cab5941ce9cb51fe6fdbea644ef347d2",
+      "record": "FCL-YYJJTF",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f284a05dd2ad79da258397cb7663aba7cc10df9e1327f1f332c4b6112d67175d",
+      "record": "INV-0GBWN7",
+      "revision": 13,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:884041ddcbe7815a838170851e34d690c8164b49aeabdd58efd0738189a5d2f6",
+      "record": "INV-2QVQQV",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8f96ca136f3f6640d8d1f06c160828b0f3d3357bb7e18df1682b9a84b83e5e20",
+      "record": "INV-AJHPRF",
+      "revision": 9,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:08b55ba9861112629d8d6487cd40025abdcdc62c61eb3d82c54f1724abc32022",
+      "record": "INV-BP59VR",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2ea21e72752a4a052df769b11bf5c49881f3a0bd04665ffefb55382305b5fb1d",
+      "record": "INV-E2F20H",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T21:49:33+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:82c7e2bbcbe6c6a11bf5a368b18fc2c33578aca68236e590862c4571036f6ce0",
+      "record": "INV-K478W9",
+      "revision": 10,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1d3971fa9088ddd3c3fd9c9e28fff622be16d15d1c49b62cd511f9fdaaa9864d",
+      "record": "INV-SXH9ZM",
+      "revision": 10,
+      "writer": {
+        "at": "2027-01-01T21:03:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8dba16acffc561cee7bc71e8b7899ffb00c3ec44b178e84774e52fc832d4a9dd",
+      "record": "PPK-J1Z84Y",
+      "revision": 6,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:30ce8df043477b1dbadc13f2d2b4929df0e0f4d8b54390cca1ace2d330bb2cde",
+      "record": "PPK-J74STG",
+      "revision": 8,
+      "writer": {
+        "at": "2027-01-01T21:26:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L123",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010117-0003-4000-8000-261112000123",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

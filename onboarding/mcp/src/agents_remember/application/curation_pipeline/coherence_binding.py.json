@@ -1,0 +1,156 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/coherence_binding.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+        "content": "sha256:e81356e4d44597a5491b240362ee7ff2d9d7523bbab002ded3c60cb791d6a4dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "observe_semantic_prepare_bindings"
+        }
+      },
+      "id": "RLZ-6W4FD5",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Captures canonical taskIntent digest, taskTopologyFingerprint, and predecessorAuthorityDigest during scratch prepare so live publish can detect semantic drift.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+        "content": "sha256:c52927e8a0eff843e94240908140f676ff8b71fd7c51181f7b35d141497b0c67",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage_scratch_coherence_publish"
+        }
+      },
+      "id": "RLZ-B8R990",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R123-coherence-one-based",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Enumerates judgments 1-based when validating scratch coherence payloads so publish-stage problem locations align with resolve_one_based_index.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+        "content": "sha256:74df8b3c4bd6fd3ab61848d76869f43950de8e602318fc985ee9c48d10ec5a36",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_live_coherence_prepare"
+        }
+      },
+      "id": "RLZ-J27DD3",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Verifies both the live candidate-set digest and strict non-null string equality on all five semantic expected prepare bindings (never coercing None/missing predecessorAuthorityDigest to empty string).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+        "content": "sha256:ec0a02693aef8fed0a9f27fcc14125d724fbb272659ac05f56dde35ce0b3f4dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_scratch_coherence_binding"
+        }
+      },
+      "id": "RLZ-VEH8NZ",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Re-verifies staged coherence trees and judgment-time evidence SHA-256 digests: called with check_memory_evidence=False pre-install in publisher.py:458-464 (skipping memory: refs) and check_memory_evidence=True post-install in ar_bridge.py:412-414 (InProcessARBridge.publish_coherence_live) before canonical publication.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`observe_semantic_prepare_bindings`, `prepare_scratch_coherence`, `stage_scratch_coherence_publish` (with 1-based `judgments[N]` validation numbering), and `check_expected_evidence_digests` capture and bind canonical semantic prepare metadata, candidate-set digests, and judgment-time evidence digests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:e81356e4d44597a5491b240362ee7ff2d9d7523bbab002ded3c60cb791d6a4dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "observe_semantic_prepare_bindings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:050e1224f3d3e4340d208a76b63c3355cc16abfc569456f31149ed12bb2468b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_scratch_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:c52927e8a0eff843e94240908140f676ff8b71fd7c51181f7b35d141497b0c67",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_scratch_coherence_publish"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`validate_scratch_coherence_binding`, `verify_live_coherence_prepare`, and `build_live_coherence_publish_payload` enforce strict non-null string equality on all five expected prepare bindings and emit explicit expected semantic headers on live coherence publish.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:ec0a02693aef8fed0a9f27fcc14125d724fbb272659ac05f56dde35ce0b3f4dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_scratch_coherence_binding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:74df8b3c4bd6fd3ab61848d76869f43950de8e602318fc985ee9c48d10ec5a36",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_live_coherence_prepare"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd12ece04a4d55ab30773539e6ff053f8acc8f40",
+            "content": "sha256:35b480cd7c4bdfbf758bbc4dab2cbe3d72c2d52bfdfaa601e96ea25049bb2e3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_live_coherence_publish_payload"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

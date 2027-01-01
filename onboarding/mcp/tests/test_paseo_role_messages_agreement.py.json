@@ -1,0 +1,127 @@
+{
+  "path": "mcp/tests/test_paseo_role_messages_agreement.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:3544cac98cba4226cfb2c5fce7da8e706adb2ac037dbe83a0cfa4caef4a5e7b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_matching_agent_id_and_role_disambiguates_multiple_live_taskless_agents"
+        }
+      },
+      "facet": "Matching agent_id + role uniquely delivers to one of two live taskless architect seats without triggering recipient-ambiguous.",
+      "id": "PRF-4KPXZ6",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:e8fe2682a0856843fcbb839e5181379a242c6c6bda011d52181d4e846664d24a",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_matching_agent_id_and_role_holds_and_locates_store_for_busy_recipients"
+        }
+      },
+      "facet": "Busy worker, busy manager with task_document_ref, and unfinished worker starts addressed with agent_id + role locate the recipient store by agent_id and drain held work cleanly.",
+      "id": "PRF-5WY1EX",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:b48c22c8e239586ad20aac8c24e228f6cade6f4eb7185940bd2beca949870cb8",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_contradicting_or_missing_addresses_fail_closed_with_zero_delivery"
+        }
+      },
+      "facet": "A non-UUID agent_id paired with role='worker' refuses without leaking recentTerminal readback from the worker's receipt.",
+      "id": "PRF-JH589A",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:59b198852a19d0bc893d81119d43f482a67eba423e4a9e1e73dc8a6f2b835c33",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_document_bound_investigator_matches_master_ref_and_refuses_task_ref"
+        }
+      },
+      "facet": "A master-bound investigator accepts agreeing master_document_ref (including system-specialist alias) and refuses task_document_ref fail-closed.",
+      "id": "PRF-NEPH3T",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:ae51fd0c012b88beb453c494f3ac1b1d50e50739da7daae8978defb4b3165cad",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_matching_agent_id_with_role_and_document_refs_delivers_cleanly"
+        }
+      },
+      "facet": "Matching agent_id paired with agreeing role, task/master/full document refs, Manager task_document_ref -> masterDocumentRef, and system-specialist alias deliver cleanly.",
+      "id": "PRF-NTNBXS",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+        "content": "sha256:b48c22c8e239586ad20aac8c24e228f6cade6f4eb7185940bd2beca949870cb8",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRecipientAgreementTests.test_contradicting_or_missing_addresses_fail_closed_with_zero_delivery"
+        }
+      },
+      "facet": "Contradicting role/refs, absent selection slots, cross-repo mismatches, non-UUID/unknown agent_id, missing address, bare refs, and self-send refuse fail-closed with zero host delivery.",
+      "id": "PRF-Q8J3BM",
+      "invariant": "INV-R9S24S",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §1",
+        "leaf": "261112-BUG-L119"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`RoleMessageRecipientAgreementTests` asserts agreeing `agent_id` + `role`/document-ref delivery, multi-agent taskless disambiguation, `agent_id`-first held-store lookup, document-bound investigator bounds, and fail-closed zero-delivery refusals on contradictions and missing addresses.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0e1f9f58f9448c2d9790ac0aa5d2e2c20730e1b5",
+            "content": "sha256:4b9bc775c8ba629757ca1ff6a261a7ed0fc2faa7dcb67b3ee5a936f82bceabe4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageRecipientAgreementTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

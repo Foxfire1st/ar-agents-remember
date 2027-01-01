@@ -1,0 +1,259 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:3bf03bb6114088dee50f7a472db658e78182e9eb7bea55aacb7c309e5e2a8a91",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_bundle_cover_maps"
+        }
+      },
+      "id": "RLZ-ENWE4V",
+      "invariant": "INV-B2MCDT",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Projects prior-pass added/retired/reanchored IDs into Stage 3 rejudgment ownership and required cover maps so required entries are never falsely rejected as foreign.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:6c21d4e2684c35876f5971dcdc0c9ee9de2d883dc909fe6ec1a61d994daa6520",
+        "locator": {
+          "kind": "symbol",
+          "name": "PackedBatchSpec"
+        }
+      },
+      "id": "RLZ-HK6XEF",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Declares per-item, per-batch, and dynamic-overhead render callbacks so Stage 3 callers supply true rendered prompt sizes.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_reply_problems"
+        }
+      },
+      "id": "RLZ-HRBNK0",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-dtos",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Centralizes zero-regex ASCII-digit reportOnly-aware deduplication of typed validationProblems, problems, and violations.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:f3a0623a11568eccf61c07f6bf19b510f558e4705042e5a908a78fb4f2d5da08",
+        "locator": {
+          "kind": "symbol",
+          "name": "fit_feedback_list_to_budget"
+        }
+      },
+      "id": "RLZ-KPW9P3",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Fits optional retry feedback lists inside client.prompt_budget and aborts SLICE_OVERFLOW if irreducible.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:ed9e8bb1f456d0070db80f7295d7cb6541ad1370487ba136b50539606b7e1c84",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_inv_str_map"
+        }
+      },
+      "id": "RLZ-QXEQXN",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R123-checkpoint-cover-union",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Normalizes and merges per-invariant string sets when unioning Stage 2 outcomes, stored bases, and sidecar realizations.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:9b6e6a5b91153e363cd14605702ed6172dfd76ada07603a000a887bf75f373f5",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_packed_batches_impl"
+        }
+      },
+      "id": "RLZ-V07SVN",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Checks rendered batch tokens against prompt_budget on every loop iteration and repacks remaining items when overhead grows.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:a04ff0f603ca91a9e552025b5461e455d046c51a5b9c57452bda6b1e6712ee88",
+        "locator": {
+          "kind": "symbol",
+          "name": "pack_exact_batches"
+        }
+      },
+      "id": "RLZ-X3B081",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Packs Stage 3 batches against measured rendered prompt sizes including dynamic overhead.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:d5377478546819ce23362dfe23a1c374a0f9b65ef20b4db99f5d011b180676d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "collect_stage3_owned_map"
+        }
+      },
+      "id": "RLZ-XBQY7R",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Builds the shared post-Stage-1 per-subject ownership map with a load_stored_record fallback and single-pass confined sidecar scan for Stage 3 writer-repair and MQC patch validation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:c31cb9b022580c030426d195888a3d405a173436371a9dbe082e0d3f0524d386",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_checkpoint_cover_maps"
+        }
+      },
+      "id": "RLZ-XWWMJP",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-ckpt",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Combines Stage 2 cover maps with live bundle cover maps into deterministic sorted checkpoint payloads.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:5fb5a20b0382bd67ea4ecd72f10a8a60c2e2af32c5b80271f32befc924608279",
+        "locator": {
+          "kind": "symbol",
+          "name": "sidecar_owned_entry_ids"
+        }
+      },
+      "id": "RLZ-YDEAHH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Reads scratch sidecars under memory_root/onboarding with symlink-safe path confinement rejecting traversal, absolute paths, NUL bytes, and symlink escapes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+        "content": "sha256:060838e38c45bb8c8750a2dddecbd5f407dd03e29adbcf49627c4bb8f957bed6",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_subject_cover_evidence"
+        }
+      },
+      "id": "RLZ-ZACY99",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Resolves authoritative owned_entry_ids, COVERING_CLASSES required_cover_ids, and require_sidecar=True existing_handoff_handles strictly from post-Stage-1 bundle, checkpoint maps, and confined scratch sidecars with zero mutable ex.covers fallback.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_parse_legacy_where`, `_prob_dedup_keys`, and `extract_reply_problems` filter `reportOnly` findings and deduplicate typed `validationProblems`, `problems`, and `violations` with zero regexes and ASCII-digit index parsing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:c3ba354946acf982308426d933021c90c3475a4c2fa3017d50b7d9f2a30eba1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_legacy_where"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prob_dedup_keys"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_reply_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`extract_bundle_cover_maps`, `merge_checkpoint_cover_maps`, `draft_entry_paths_for_subject`, `sidecar_owned_entry_ids`, `resolve_subject_cover_evidence`, `collect_stage3_owned_map`, `PackedBatchSpec`, `pack_exact_batches`, `run_packed_batches_impl`, and `fit_feedback_list_to_budget` derive authoritative Stage 3 cover ownership via `stage3/sidecar_index.py` (unioning `invariant_outcomes` and `stored_base_by_id` in checkpoints), pack batches against measured rendered prompts with unconditional per-iteration repacking, and fit attempt-2 retry feedback to `prompt_budget`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29146562273d195d85a72e4e6ce83034eb99fc1a",
+            "content": "sha256:3722212c2975834ccbdc75472c052e7972864ebcd53761e104a50a1b25198d96",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

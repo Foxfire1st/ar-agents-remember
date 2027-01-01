@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
         "content": "sha256:ee35f230df6bcff292d91cc73b0753414c797ac851a7f20c17fa23c4a91b18a6",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
         "content": "sha256:63e7a8d09f394d61a8f8beaa9977997cd67282b0e84d354cfbbed2e883b619a1",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
         "content": "sha256:bc3bfde4bea9be6492910e9a45a010b1eaf398ca5f625179dcfab7221d95df7f",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
-        "content": "sha256:969bd4a686f7e38eec60434272938ae56b5980dc11ba1fd40d480a9b48c582e7",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:1f7b338355b970ffbfa08174c50c2f664b21ecd531e8f6c614093962c26ef108",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scoped_card_directives"
+        }
+      },
+      "id": "RLZ-B1NW9Y",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Derives scoped repair allowed_actions through observe_scoped_card_target and derive_allowed_actions.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:d2c8c1e2122e2d605a17c2234f47d71eb40839d57ec3b9e05666621616b07b82",
         "locator": {
           "kind": "symbol",
           "name": "_verify_pass2_citations"
@@ -75,7 +93,43 @@
     },
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:453c4c3ed2e3087324c6921548324f5f8d107f37479b83c782c72d15b3a68ec2",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_stage1"
+        }
+      },
+      "id": "RLZ-DJQ66K",
+      "invariant": "INV-FJEF7N",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Enforces require_complete_bundle on the post-Stage-1 bundle rebuild before Stage 2 consumes it.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:34e589382e128f271de7a5668f6082e0f9fe97cd1c2c05e3bb0a7def52232a00",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_card_work"
+        }
+      },
+      "id": "RLZ-NT8QZJ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Derives per-card allowed_actions from Stage1TargetObs and numeric judgment_refs for Stage 1 execution.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
         "content": "sha256:639f14ed9f583eac3715867080738ffb7ac1adc1d25c17c3c99db35a0f681786",
         "locator": {
           "kind": "symbol",
@@ -93,7 +147,61 @@
     },
     {
       "anchor": {
-        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:0a95b3d25b6afa294316c3a2cd898a303b750aa89d02f6d55c81d72103d6f59a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_chunk_work"
+        }
+      },
+      "id": "RLZ-QHJT2H",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Recomputes allowed_actions per large-card chunk so clean chunks retain unchanged while stale-ref chunks suppress unchanged.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:453c4c3ed2e3087324c6921548324f5f8d107f37479b83c782c72d15b3a68ec2",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_stage1"
+        }
+      },
+      "id": "RLZ-WQR0JQ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "Invokes classify_stage1_targets before diff fitting, skips card authoring scope when only short-circuited targets exist, and emits reconfirmed deleted-uncarded traces after bundle rebuild.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+        "content": "sha256:d2c8c1e2122e2d605a17c2234f47d71eb40839d57ec3b9e05666621616b07b82",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_pass2_citations"
+        }
+      },
+      "id": "RLZ-ZF07X7",
+      "invariant": "INV-TC2R90",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §3.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Passes canonical onboarding/... card paths to bridge.citation_fix so ar_bridge strips the onboarding/ prefix once instead of double-stripping nested paths.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
         "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
         "locator": {
           "kind": "symbol",
@@ -112,22 +220,11 @@
   ],
   "references": {
     "1": {
-      "note": "`run_stage1`, `collect_stage1_targets`, `_resolve_anchors`, and `_fit_card_diffs` collect Stage 1 targets, fetch untruncated judgment anchors, order large non-shared cards ahead of small shared-prefix cards to keep the KV-cache prefix warm into Stage 2A, and iteratively summarize the longest attached diff in provenance when a card's full Stage 1 prompt exceeds `prompt_budget` (stopping when the longest summary repeats, without guaranteeing fit).",
+      "note": "`run_stage1`, `_build_card_work`, `_chunk_work`, `_resolve_anchors`, and `_fit_card_diffs` classify Stage 1 targets via `stage1/targets.py` (separating 0-LLM deleted-uncarded short-circuit targets and deriving per-card and per-chunk `allowed_actions`), fetch untruncated judgment anchors, order large non-shared cards ahead of small shared-prefix cards, enforce `bundle_gate.require_complete_bundle` on the post-Stage-1 bundle rebuild, and emit reconfirmed deleted-uncarded traces after rebuild.",
       "targets": [
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
-            "content": "sha256:875d7300f19413b79e53185977aa1f8523829bcafabf6035d4eebeca0691988a",
-            "locator": {
-              "kind": "symbol",
-              "name": "collect_stage1_targets"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:4190923633a50abf0786ae4fcc7922dc42ac0b9f91d55bf7907fe9cc2bb91c7d",
             "locator": {
               "kind": "symbol",
@@ -138,7 +235,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:639f14ed9f583eac3715867080738ffb7ac1adc1d25c17c3c99db35a0f681786",
             "locator": {
               "kind": "symbol",
@@ -149,8 +246,30 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
-            "content": "sha256:f3644675771572b6648c60d53966aea45bed60d23c821d8aaeeb66dafd82a2df",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+            "content": "sha256:0a95b3d25b6afa294316c3a2cd898a303b750aa89d02f6d55c81d72103d6f59a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_chunk_work"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+            "content": "sha256:34e589382e128f271de7a5668f6082e0f9fe97cd1c2c05e3bb0a7def52232a00",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_card_work"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+            "content": "sha256:453c4c3ed2e3087324c6921548324f5f8d107f37479b83c782c72d15b3a68ec2",
             "locator": {
               "kind": "symbol",
               "name": "run_stage1"
@@ -165,7 +284,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:5531534803c7c2d5dae1c88b58398bd19fd34265b940b7c58b355a3a19200ad0",
             "locator": {
               "kind": "symbol",
@@ -176,7 +295,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:78c803d9fcbcf13f6948a80112603c1d76c370a7df354dc4909f8b162a0f5256",
             "locator": {
               "kind": "symbol",
@@ -187,7 +306,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:c37e0e60b6847bbb1a900890cb953c618af43654b40f9c0f10199ca3871bd1a2",
             "locator": {
               "kind": "symbol",
@@ -198,7 +317,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:bc3bfde4bea9be6492910e9a45a010b1eaf398ca5f625179dcfab7221d95df7f",
             "locator": {
               "kind": "symbol",
@@ -209,7 +328,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
             "locator": {
               "kind": "symbol",
@@ -221,11 +340,11 @@
       ]
     },
     "3": {
-      "note": "`citation_fix_clean`, `_emit_onboarding_traces`, `_verify_pass2_citations`, and `run_scoped_card_directives` enforce single-pass Pass-2 `citation_fix` verification (`GATE_FAILED` if unclean), onboarding trace emission with uncounted-edit downgrade (`apply.is_counted_card_change`), unconditional `_load_sidecar_refs` on mixed/note-only cards, per-card `_apply_scoped_deletes`, and confined scoped review-repair card directives.",
+      "note": "`citation_fix_clean`, `_emit_onboarding_traces`, `_verify_pass2_citations`, and `run_scoped_card_directives` enforce nested-prefix-safe single-pass Pass-2 `citation_fix` verification (`GATE_FAILED` if unclean, using `bundle_gate.pass2_bad_card_rel`), onboarding trace emission with uncounted-edit downgrade (`apply.is_counted_card_change`), unconditional `_load_sidecar_refs` on mixed/note-only cards, per-card `_apply_scoped_deletes`, and scoped repair `allowed_actions` via `observe_scoped_card_target`.",
       "targets": [
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:7e5350511b1f6c58cfabd30cc3cc27891a370880f913513e4591b31357384f3c",
             "locator": {
               "kind": "symbol",
@@ -236,7 +355,7 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
             "content": "sha256:72a0ecfbaf182372bfbf546f17f637d7a68f08fc0813fcab0548977824a44682",
             "locator": {
               "kind": "symbol",
@@ -247,8 +366,8 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
-            "content": "sha256:969bd4a686f7e38eec60434272938ae56b5980dc11ba1fd40d480a9b48c582e7",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+            "content": "sha256:d2c8c1e2122e2d605a17c2234f47d71eb40839d57ec3b9e05666621616b07b82",
             "locator": {
               "kind": "symbol",
               "name": "_verify_pass2_citations"
@@ -258,8 +377,8 @@
         },
         {
           "anchor": {
-            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
-            "content": "sha256:4a03207bfc3e4f124eb9a038e71616bfbc407cfd48075506baad727d0b9cfa63",
+            "blob": "5746ef238299c6acf40d75ab34ef2788d774ef09",
+            "content": "sha256:1f7b338355b970ffbfa08174c50c2f664b21ecd531e8f6c614093962c26ef108",
             "locator": {
               "kind": "symbol",
               "name": "run_scoped_card_directives"

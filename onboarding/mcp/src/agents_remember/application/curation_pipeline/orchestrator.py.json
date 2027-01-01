@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:fbf27d9fc97efc932b069b27333ca0561f54d4b5738429d7a5b014028b470b08",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
         "locator": {
           "kind": "symbol",
           "name": "_execute_stages"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-BRR66K",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Sanitizes backend profile fingerprints defensively before persisting run_provenance.json.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:67c9885d421bb8449db04ba4de465f0618be3bd6171da3c9ea1ad415d601a089",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:d4de2d0f148053e1cd21eca12be631fb62281e09b776ac9887b2692ed3348fcf",
         "locator": {
           "kind": "symbol",
           "name": "_run_managed_curation"
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,25 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-K4G9A6",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Catches TerminationRequested across the entire finalization boundary including round_finished sink emission, attaching CurationRunResult with preserved publication, checkpoint_path, computation_ok, evidence_flushed, and inner_seats_archived.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:1642030677a23167f32b3f78293a7d1d80b8466518e784f2f5df5cb034caaa94",
         "locator": {
           "kind": "symbol",
@@ -129,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
         "locator": {
           "kind": "symbol",
           "name": "promote_repair_transaction"
@@ -147,8 +183,8 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-        "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
         "locator": {
           "kind": "symbol",
           "name": "promote_repair_transaction"
@@ -165,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
         "content": "sha256:26c378f0c21e9e0d62540233f66f4e5dc0f1ae832a138ba5046e13602e692fc5",
         "locator": {
           "kind": "symbol",
@@ -180,59 +216,33 @@
       },
       "rationale": "Builds run_provenance.json pinning profileFingerprint, contractSha256, bridgeStats, briefsManifest, and conditional hostSeat telemetry while omitting handoffDelivered.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+        "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_stages"
+        }
+      },
+      "id": "RLZ-ZN8S5W",
+      "invariant": "INV-2QVQQV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.1",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Pre-verifies stageable Round-1 checkpoint material before live writes, persists the checkpoint inside after_finalize under SIGTERM deferral, and restores prior checkpoint artifacts if promotion rolls back.",
+      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline`, `_run_managed_curation`, `_execute_stages`, `_timed_env`, `promote_repair_transaction`, `_build_provenance_doc`, and `_finalize_run` execute Stages 0–3 and scoped repair inside isolated scratch transactions with `Publisher` promotion and rollback, emit lifecycle telemetry via `cfg.event_sink`, and in `finally` isolate backend close and `handoff.json` write errors from provenance flushing.",
+      "note": "`run_curation_pipeline`, `_run_managed_curation`, `_execute_stages`, `promote_repair_transaction`, and `_finalize_run` pre-verify and persist Round-1 and repair checkpoints inside `after_finalize` under nested SIGTERM deferral/shielding, unwind prior artifacts whenever `tx.last_publication is None`, keep `stage1_cards` as path lists, sanitize `backend.profile_fingerprint()` before persisting `run_provenance.json`, and preserve publication, checkpoint, and completed dimensions across errors and late `TerminationRequested` including at the `round_finished` sink.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:3d13b3b3829ab71201991084e4f9f27ab8be96365fe9195218cfeb49fde927fe",
-            "locator": {
-              "kind": "symbol",
-              "name": "_timed_env"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
-            "locator": {
-              "kind": "symbol",
-              "name": "promote_repair_transaction"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:fbf27d9fc97efc932b069b27333ca0561f54d4b5738429d7a5b014028b470b08",
-            "locator": {
-              "kind": "symbol",
-              "name": "_execute_stages"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:67c9885d421bb8449db04ba4de465f0618be3bd6171da3c9ea1ad415d601a089",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_managed_curation"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
             "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
             "locator": {
               "kind": "symbol",
@@ -243,19 +253,41 @@
         },
         {
           "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:26c378f0c21e9e0d62540233f66f4e5dc0f1ae832a138ba5046e13602e692fc5",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:d4de2d0f148053e1cd21eca12be631fb62281e09b776ac9887b2692ed3348fcf",
             "locator": {
               "kind": "symbol",
-              "name": "_build_provenance_doc"
+              "name": "_run_managed_curation"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:f487fa9bdeb41d7ce196af01ad88b65884a22a9d369b04a05d0ce65afe9dbfe5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:ec0ace946dbea402f89872974799488e22bc9a6fc9448eb96c0a7b54d3274fe7",
+            "locator": {
+              "kind": "symbol",
+              "name": "promote_repair_transaction"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7cd74db2ac1fccbca2a34b3f4f064c2baa492cb0",
+            "content": "sha256:4f517b062889ece25980748fb6e0bf0cf41247ddfbe6f0d271a3ee3393a924c4",
             "locator": {
               "kind": "symbol",
               "name": "_finalize_run"

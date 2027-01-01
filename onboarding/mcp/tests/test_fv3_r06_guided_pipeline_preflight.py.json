@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
-        "content": "sha256:534d3d0702a30cdde4f539abdfb3228ea2f0d77d9804a996aa2bb44cdad40645",
+        "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
+        "content": "sha256:06d9e8f131af069acf1f127cc6dab37e7ead08afbca87d27809f2fba5cdc8be4",
         "locator": {
           "kind": "symbol",
           "name": "test_held_wake_and_detached_repair_verdict_refuse_before_mutation"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
         "content": "sha256:04fcaeb6216e50f28ea6ab58248b38da2018915cd747888f7be966aa4c2dae31",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
         "content": "sha256:002342686e6d52a505e46ea0a9817135cfb363550e405fd88aa0641ff7f8d798",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
         "content": "sha256:2b737d7ccfc1b9a6eb8d31d56c3361af818ffce3c42c3184f76feb30d2a669d0",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
         "content": "sha256:0d1179ca97faa1d8ce6d33a690bbc16d8d9ef29f993b0db8b529f12bb2284948",
         "locator": {
           "kind": "symbol",
@@ -90,12 +90,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Proves read-only formal preflight refusal on all three triggers across CLI, direct start, held wake, held open, detached execute, and memory BLOCK repair with zero memory mutation.\n\nAnchor: `test_trigger1_proof_required_targets_refuses_all_entry_points_read_only`; `test_trigger2_tree_formal_graph_view_covers_added_touched_removed_stale_and_clean`; `test_trigger3_memory_block_formal_directive_and_held_wake_route_via_delivery_intents`; `test_held_wake_and_detached_repair_verdict_refuse_before_mutation`; `test_open_held_pipeline_seat_refuses_formal_before_spawn`",
+      "note": "Proves read-only formal preflight refusal on all three triggers across CLI, direct start, held wake, held open, detached SHA-verified execute, and memory BLOCK repair with zero memory mutation.",
       "targets": [
         {
           "anchor": {
-            "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
-            "content": "sha256:ab068efc971e48a07fa48b2eb6ce453c3c9da01cfd6afac7b45c2d5ac2f83fc1",
+            "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
+            "content": "sha256:c857333020c15225a71d3c0206909657ed5b7abc2f0835603c0be4cf891edf3b",
             "locator": {
               "kind": "file"
             }

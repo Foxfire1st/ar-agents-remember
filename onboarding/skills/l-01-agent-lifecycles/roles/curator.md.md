@@ -184,4 +184,5 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
+
 - The role directs opening available saved briefs before its source work; compact rows can give applicable card status and a brief pointer with saved freshness, fuller replies can include rule text, and `knowledge_read` supplies `curation_bundle`/`search`/`records` and batches up to 25 `recordIds` in `records`. [30]

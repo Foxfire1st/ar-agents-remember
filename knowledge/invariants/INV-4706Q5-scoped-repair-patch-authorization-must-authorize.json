@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans draft_patches.py and stage3/mqc.py and is guarded by regression tests blocking scope escalation, pre-bind ghost handle minting, and circular imports."
+  },
+  "applicability": "Every scoped Stage 3 MQC or reviewer repair patch processed by draft_patches.py and stage3/mqc.py.",
+  "conditions": [
+    "_new_entry_id_authorized checks eid in scope.allowed_entry_ids exclusively when allowed_entry_ids is not None (never falling through to allowed_history_subjects or allowed_record_ids), and checks only handoff:<eid> in allowed_history_subjects when allowed_entry_ids is None.",
+    "_bind_scoped_patch validates raw omitted-invariant_id entry IDs before handle allocation and requires exact identity preservation after binding while build_repair_patch_scope delegates to _entry_allowed_in_repair_scope deriving omitted-invariant_id and handoff:-linked entry authority strictly from allowed_hist (never record-only allowed_recs) while retaining canonical INV-* permissions from allowed_recs."
+  ],
+  "exclusions": [
+    "Unscoped apply_repair_patch calls invoked with patch_scope=None."
+  ],
+  "id": "INV-4706Q5",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §1.2",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "Scoped repair patch authorization must authorize newly authored upsert_entries omitting invariant_id strictly against allowed_entry_ids when explicit (or handoff:<id> in allowed_history_subjects only when allowed_entry_ids is None, never allowed_record_ids), validate raw new-entry IDs before handle binding, and preserve identity after binding.",
+  "supersedes": [],
+  "title": "Scoped repair patches authorize new entries strictly pre-bind and post-bind",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

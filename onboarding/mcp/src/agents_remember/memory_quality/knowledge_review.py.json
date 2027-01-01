@@ -158,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:e629ba85386b7d83694b262a4e7ce90f3029d34e03bf00c630d087fa7d2aceee",
             "locator": {
               "kind": "symbol",
@@ -170,8 +170,8 @@
         },
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
-            "content": "sha256:6dbcf251d408a618134a169d6f40eaaf18df630d72508e8c1f3db12c40dd5c57",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+            "content": "sha256:32cd7225a59cc67fa6ff7f2eae88fc4b2addb2dd107b4498a39882e43707c156",
             "locator": {
               "kind": "symbol",
               "name": "write_curator_checklist"
@@ -182,12 +182,12 @@
         },
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:5140e76668c8f39105c0b8b0c71b51728cec94180c3679d54dc6f6214844adc3",
             "locator": {
-              "end": 62,
+              "end": 182,
               "kind": "line_range",
-              "start": 62
+              "start": 182
             },
             "path": "mcp/src/agents_remember/memory_quality/curator_checklist.py"
           },

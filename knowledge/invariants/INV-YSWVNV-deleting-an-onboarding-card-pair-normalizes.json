@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by failure-injection testing and prevents torn card/sidecar pairs on partial unlink OSError or mid-unlink SIGTERM interruption."
+  },
+  "applicability": "Every onboarding card-pair deletion executed through apply.py::delete_card_pair and _apply_delete_plan.",
+  "conditions": [
+    "delete_card_pair normalizes card paths, confines both .md and .json without following symlinks, and snapshots both regular files via O_NOFOLLOW before unlinking under shield_sigterm().",
+    "Any BaseException during unlinking restores already-unlinked halves atomically, and authorized transaction effects are recorded only after full deletion succeeds."
+  ],
+  "exclusions": [
+    "Create and update card writes governed by restore_card_pair_bytes."
+  ],
+  "id": "INV-YSWVNV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §1.3",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Deleting an onboarding card pair normalizes the card path, confines both markdown and sidecar paths without following symlinks, snapshots both files before unlinking under SIGTERM shielding, restores any unlinked half on BaseException, and records authorized effects only after full deletion succeeds.",
+  "supersedes": [],
+  "title": "Atomic card-pair deletion snapshots, shields SIGTERM, and rolls back",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

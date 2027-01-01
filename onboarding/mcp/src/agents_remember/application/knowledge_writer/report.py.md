@@ -17,7 +17,7 @@
 - `carried` lists entries re-recorded at C (`carry.carry_entries`) because their anchored content stayed identical while the file blob moved, and `carried_history_subjects` (`carriedHistorySubjects` in JSON) lists the open history subjects updated by carry-forward.
 - `EndpointOutcome` records each touched record's requirement link (`record`, `field`, `relation`, `endpoint`, `state`, `code`, `detail`, plus `changed` and `archived` in JSON), rendered via `_endpoint_line`. Unchanged inherited unresolved endpoints are reported without refusal; newly introduced or changed unresolved endpoints with a coordination root supplied refuse the write before memory publication.
 - **Refused reports and durable external questions (`report.py:124-140, 201-202`).** A refused report records `plannedBeforeRefusal`, clears committed-looking record, entry, row, carry, `carried_history_subjects`, evidence, ruling, and `questions_staged` collections, and states that those outcomes were planned before refusal and no memory file was written. Already-published task questions remain durable external effects on `questionsPublished` and `writeManifest.external_written` even when a subsequent memory write is refused, while scratch-buffered questions appear separately on `questionsStaged`.
-- **Uniform `write_manifest` and `validation_problems`.** `WriteReport` exposes `write_manifest` (combining written/removed memory and brief paths plus external published task questions across both success and refusal) and `validation_problems` (projecting handoff `Problem` items and validator `Violation` items into `ValidationProblem`, with `_violation_problem` mapping violation locations) in `to_document()` while preserving legacy refusal wording and collections.
+- **Uniform `write_manifest` and `validation_problems`.** `WriteReport` exposes `write_manifest` (combining written/removed memory and brief paths plus external published task questions across both success and refusal) and `validation_problems` (projecting handoff `Problem` items and validator `Violation` items into `ValidationProblem`, with `_violation_problem` mapping `target_id` to `v.subject or v.path or None`) in `to_document()` while preserving legacy refusal wording and collections.
 
 ## Evidence
 
@@ -37,4 +37,4 @@
 - The report's requirement endpoints and their JSON key. [7]
 - The text line per endpoint comes from `_endpoint_line`, keeping `render` compact. [8]
 
-- `WriteReport.write_manifest`, `validation_problems`, `_violation_problem`, and `to_document` surface uniform manifests, `carriedHistorySubjects`, `questionsStaged`, and structured problems alongside existing refusal fields. [11]
+- `WriteReport.write_manifest`, `validation_problems`, `_violation_problem` (propagating `v.subject or v.path or None` into `target_id`), and `to_document` surface uniform manifests, `carriedHistorySubjects`, `questionsStaged`, and structured problems alongside existing refusal fields. [11]

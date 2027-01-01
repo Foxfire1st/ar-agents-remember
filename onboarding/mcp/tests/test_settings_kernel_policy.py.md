@@ -8,7 +8,7 @@ overview.md
 
 `test_settings_kernel_policy.py` (260715-CFGUI-L1) pins the pure settings policy layer: the editable allowlist and effective role levels match the identity registry, path operations are refused outside the allowlist, the patcher preserves untouched keys verbatim and never writes null, and candidate validation reports structured conflicts instead of dropping data.
 
-The cases are unit-regression lane members (`mcp/tests/test-evidence-lanes.toml`). The lifecycle catalog declares this module as an exact consumer on three artifact rows. Lane membership and dependency ownership are selection metadata, not execution evidence; this card records source inspection, not a test run.
+The cases are unit-regression lane members (`mcp/tests/test-evidence-lanes.toml`). The lifecycle catalog declares this module as an exact consumer on two artifact rows. Lane membership and dependency ownership are selection metadata, not execution evidence; this card records source inspection, not a test run.
 
 ## Code Commentary
 
@@ -44,10 +44,22 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 ## Evidence
 
 
+
+
 - The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation. [1]
 
 
-- The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
+
+
+
+
+
+- The lifecycle catalog declares this module as an exact consumer on two artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
+
+
+
 
 - The editable role vocabulary and the effective per-level role map the registry case compares against. [3]
 - The batch admission checks that refuse duplicate, overlapping, null-valued, and non-allowlisted path operations. [4]
@@ -55,7 +67,9 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 - The in-memory global and repo-local layer merge the validation cases drive without re-reading disk. [6]
 - The candidate validation seam reporting deferred extraArgs conflicts, curator profile references, and launch-time invariants. [7]
 - The single-owned fail-closed prompt budget formula and its two constants. [8]
+
 - The backend gate now delegates to the kernel formula and re-exports the same constants. [9]
+
 - The strict request DTOs that forbid extra fields, whole documents, null sets, and values on remove. [10]
 - The editable-role and effective-level assertions against the identity registry. [11]
 - The allowlist refusals for duplicates, overlaps, unknowns, and nulls. [12]

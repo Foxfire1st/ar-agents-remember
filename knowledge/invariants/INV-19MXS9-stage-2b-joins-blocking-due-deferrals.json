@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/dependent_removal.py, stage2/closure.py, and prompts.py and is proven by real write_knowledge E2E and target/confirmation guard tests."
+  },
+  "applicability": "Every Stage 2B dependent candidate collection, reply validation, dependent record sanitization, and Stage 2B prompt build in application/curation_pipeline/.",
+  "conditions": [
+    "obligations.deferrals.blocking joins into Stage 2B dependent candidates independently of document edits or stale links while obligations.deferrals.warnings remains non-blocking.",
+    "Blocking due deferrals refuse skip_deferred_unedited, unedited live confirm, confirmation fields on action='redefer', and missing blocking_deferral_ids targets, while deferral-only writes omit document, confirmed, and stands_on_patch."
+  ],
+  "exclusions": [
+    "Non-blocking deferral warnings from untouched pre-base watched files and formally verified 80-state decide_dependent_action deletion rules."
+  ],
+  "id": "INV-19MXS9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_anchors_and_deferrals.py::test_due_task_blocking_deferrals_redefer_and_lift_end_to_end"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §2.2",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 2B joins blocking due deferrals from obligations.deferrals.blocking independently of document edits or stale links, keeps warning-only deferrals non-blocking, refuses silent skip, unedited confirmation, confirmation fields on redefer, and wrong deferral targetId coverage, omits confirmation keys and stands_on_patch on deferral-only writes, and documents deferral rules in Stage 2B prompts.",
+  "supersedes": [],
+  "title": "Stage 2B joins blocking due deferrals and enforces deferral-only hygiene",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

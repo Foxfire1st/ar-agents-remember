@@ -1,0 +1,255 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_scope_and_evidence_hardening.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:12a29336bb3234785109e211c25132bd421db2a06e5390aa70d7eebf04409c3d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dependent_evidence_scandir_chmod_post_lstat_and_alias_scan_fail_closed"
+        }
+      },
+      "facet": "Proves chmod 0o000 scandir PermissionError and post-lstat FileNotFoundError fail closed as unreadable_unknown and aliases_unreadable.",
+      "id": "PRF-1EQYQX",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:30b5ce0a3a1edaf2af5789f4ab51c4de84ed397e5d25cbf76e6ebdae4daef8ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dependent_evidence_contract_precedence_and_ctx_contract"
+        }
+      },
+      "facet": "Proves contract_error and explicit contract_path take precedence over cached gitMeta and non-WorktreeContract bridge values fail closed.",
+      "id": "PRF-6038QG",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:ba7983318d59534fd245f97d19039e2be99b93ebc73e215925b98c8ff5e75904",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_mixed_covers_with_live_path_and_deleted_remove_refuse_downgrade_and_real_writer"
+        }
+      },
+      "facet": "Proves mixed replies with a live path cover on one ID and remove:true on a deleted ID are refused in validate and prepare, corroborated against real write_knowledge.",
+      "id": "PRF-659B1X",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:817439aec1100a7d43e978c9ee06c0aef31d86b050d567e0b556dc03bf7b6b82",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_merge_history_rows_forbids_path_plus_remove_and_honors_winning_disposition"
+        }
+      },
+      "facet": "Proves merge_history_rows never merges moving path and remove:true covers into invalid {id, path, remove: true} and honors the winning disposition.",
+      "id": "PRF-75DKCX",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:b43e3caad728d819e605b57aa75e75d93de9ba7f53ef0025a43d0ec009513bf7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_build_repair_patch_scope_derives_omitted_invariant_strictly_from_allowed_hist"
+        }
+      },
+      "facet": "Proves build_repair_patch_scope with record-only handoff:s2-0001 grants zero entry authority while allowed_hist grants exact entry authority and INV-* links stay authorized via allowed_recs.",
+      "id": "PRF-9P24SV",
+      "invariant": "INV-F7YP79",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:256b38b87a20c35cb65ea53935c13958ae0219d98a7341a370fcab647f2adbce",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_ungrounded_downgrade_refuses_retired_and_non_reanchored_covers"
+        }
+      },
+      "facet": "Proves ungrounded downgrades refuse retired and non-reanchored required covers fail-closed.",
+      "id": "PRF-CEBVEJ",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:24afecace6b7ed5616ba380ff35334bcce43ff3702c78f05550eb50e9a52b15c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_key_only_dependent_record_shadows_stored_authorized_dpd_alias"
+        }
+      },
+      "facet": "Proves a current key-only kind=='dependent' record shadows a stored authorized DPD-* alias on the same key.",
+      "id": "PRF-CEKTDZ",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:1162da62ff80d73fa66e07cf0ee92f1e0d231e0fd0251ce02a2d3210f1972fa3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_family_history_merges_trigger_parents_across_opposite_and_existing_both_kinds"
+        }
+      },
+      "facet": "Proves top-level entry.path fallback triggers route widening and _record_synthesized_family_prov merges trigger parent_call_ids across opposite-kind and existing both-kinds family provenance.",
+      "id": "PRF-FW6J8P",
+      "invariant": "INV-P5AWNZ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.5",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:12a29336bb3234785109e211c25132bd421db2a06e5390aa70d7eebf04409c3d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dependent_evidence_scandir_chmod_post_lstat_and_alias_scan_fail_closed"
+        }
+      },
+      "facet": "Proves unreadable knowledge/dependents propagates aliases_unreadable=True and fails closed on ambiguous handoff retirements.",
+      "id": "PRF-GJ9EVC",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+        "content": "sha256:b61744711fcff7063a05844067e7e0c5b2be8455e16df68b44b55e2edf1a997c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_ungrounded_downgrade_reanchored_entry_passes_real_writer_and_refuses_absent"
+        }
+      },
+      "facet": "Proves valid reanchored downgrades pass real write_knowledge planning while absent candidate-memory covers are refused.",
+      "id": "PRF-WS6FVK",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Scope and cover-merge tests verify `build_repair_patch_scope` `allowed_hist` bounds, `_merge_cover_items` refusal of `path`+`remove`, and per-required-cover ungrounded downgrade validation corroborated against real `write_knowledge`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:b43e3caad728d819e605b57aa75e75d93de9ba7f53ef0025a43d0ec009513bf7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_build_repair_patch_scope_derives_omitted_invariant_strictly_from_allowed_hist"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:817439aec1100a7d43e978c9ee06c0aef31d86b050d567e0b556dc03bf7b6b82",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_merge_history_rows_forbids_path_plus_remove_and_honors_winning_disposition"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:ba7983318d59534fd245f97d19039e2be99b93ebc73e215925b98c8ff5e75904",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_mixed_covers_with_live_path_and_deleted_remove_refuse_downgrade_and_real_writer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Dependent-evidence and family-provenance tests verify key-only alias shadowing, fail-closed `os.lstat`/`os.scandir` and contract precedence, and trigger `parent_call_ids` merging across opposite-kind and existing both-kinds family provenance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:24afecace6b7ed5616ba380ff35334bcce43ff3702c78f05550eb50e9a52b15c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_key_only_dependent_record_shadows_stored_authorized_dpd_alias"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:12a29336bb3234785109e211c25132bd421db2a06e5390aa70d7eebf04409c3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependent_evidence_scandir_chmod_post_lstat_and_alias_scan_fail_closed"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "18368411571d62b332fb9b5d8935f2f29843685f",
+            "content": "sha256:1162da62ff80d73fa66e07cf0ee92f1e0d231e0fd0251ce02a2d3210f1972fa3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_family_history_merges_trigger_parents_across_opposite_and_existing_both_kinds"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,178 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+        "content": "sha256:56609753293eff9e6d019c589c80daeda847fd73f447550a0b13824045fa16ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_patch_scope"
+        }
+      },
+      "id": "RLZ-F4V3ZC",
+      "invariant": "INV-4706Q5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.2",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Authorizes newly authored upsert_entries without invariant_id via _new_entry_id_authorized without falling through past explicit allowed_entry_ids or escalating via allowed_record_ids, while keeping draft_patches standalone-importable without cycles.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+        "content": "sha256:dfe0535da509b9e7cf97009748ea13e350a6c6e62903b067cbcba83fbd1be2ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_patch_core"
+        }
+      },
+      "id": "RLZ-N50EGN",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Atomically validates entry/record removal permissions, handle owner conflicts, and baseline disposition flip/removal bans on a staged copy before mutating draft state.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+        "content": "sha256:6adcac56a4708dc479f7bd62d479d3b2fa3e82e05a9813420500837442393bb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_draft_owner_conflicts"
+        }
+      },
+      "id": "RLZ-X32M95",
+      "invariant": "INV-T4TS9R",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.3",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Checks entry ownership by invariant_id rather than title so in-place title edits apply cleanly without weakening INV or record collision guards.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+        "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_repair_patch"
+        }
+      },
+      "id": "RLZ-YDBSDH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Enforces baseline_dispositions flip-ban (blocking unauthorized history flips and removals unless in authorized_flip_subjects) and forbids all remove_record_keys and remove_entry_ids removals during guarded repair patch application (no PatchScope).",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_draft_mod`, `_new_entry_id_authorized`, and `_check_patch_scope` avoid circular imports with `draft.py` and strictly authorize omitted-`invariant_id` `upsert_entries` against explicit `allowed_entry_ids` (or `handoff:<eid>` in `allowed_history_subjects` only when `allowed_entry_ids is None`, never `allowed_record_ids`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:af36e719b7170a9b066b69cab755170e3686a9d00e8db95ee95ca210c14aa6b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_draft_mod"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:79cf36d78fad74f2aa7467811c3f7572f3c3f1d1e32586ecb0258d1e59a4d719",
+            "locator": {
+              "kind": "symbol",
+              "name": "_new_entry_id_authorized"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:56609753293eff9e6d019c589c80daeda847fd73f447550a0b13824045fa16ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_stage_patch`, `_draft_owner_conflicts`, `_apply_patch_core`, `apply_scoped_repair_patch`, and `apply_repair_patch` allow in-place title edits on newly authored entries while keeping `INV-*`/record collision guards, log `DispositionFlipRecord` telemetry, purge removed provenance keys, and apply patches atomically on a staged deep copy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:57909461ad6041dcc287aa25a42aff92692cc92177234ac4eadc44e4b34501d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stage_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:6adcac56a4708dc479f7bd62d479d3b2fa3e82e05a9813420500837442393bb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_draft_owner_conflicts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:dfe0535da509b9e7cf97009748ea13e350a6c6e62903b067cbcba83fbd1be2ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_patch_core"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:3b78256a430331e17dff5a16fb392f85e1ab5e13b43952f9162b533a43a2e7b2",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_scoped_repair_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_repair_patch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

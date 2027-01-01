@@ -44,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ebf97fc181eaf5fc2bd56e089e04bb1d669eee53",
+            "blob": "102e3291d88efe667f09b102bb03a75f68872c5c",
             "content": "sha256:1ac096cfc3ccd6f6ca2f5409814735fc18ca431b1af5ee91d6b481f8457b4933",
             "locator": {
-              "end": 454,
+              "end": 471,
               "kind": "line_range",
-              "start": 433
+              "start": 450
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring.py"
           },

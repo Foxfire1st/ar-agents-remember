@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1407e3b6354b2f2ec2eb7adbb90af476bebdfb20",
+            "blob": "d36df02ea5239a4f7ab1477a7abe35b2bf66041c",
             "content": "sha256:d79caa88b58cbc3aac95c197293cf22dc36a0d006246e30a8fa98c5ab3de9f57",
             "locator": {
               "kind": "symbol",
@@ -23,7 +23,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1407e3b6354b2f2ec2eb7adbb90af476bebdfb20",
+            "blob": "d36df02ea5239a4f7ab1477a7abe35b2bf66041c",
             "content": "sha256:ce04603c40d66d81730951a27da822ea47ad2713d8644f75c325982e055e127e",
             "locator": {
               "kind": "symbol",
@@ -34,33 +34,11 @@
         },
         {
           "anchor": {
-            "blob": "1407e3b6354b2f2ec2eb7adbb90af476bebdfb20",
-            "content": "sha256:7373b00e0a94de327c6cdcab26b08c415e9867c40be96c00422a9c7fb39fa519",
+            "blob": "d36df02ea5239a4f7ab1477a7abe35b2bf66041c",
+            "content": "sha256:7176a140a2ea110f7431d56ebb4193c6d5232ca0b1fcdf6ffc62b0dd18188dd0",
             "locator": {
               "kind": "symbol",
               "name": "write_curator_attestation"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "1407e3b6354b2f2ec2eb7adbb90af476bebdfb20",
-            "content": "sha256:cb960a30d25e8ee6ea43af710ad1da09625a59b34641e3dea70131a1b04b9517",
-            "locator": {
-              "kind": "symbol",
-              "name": "read_prepared_candidate_set"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "1407e3b6354b2f2ec2eb7adbb90af476bebdfb20",
-            "content": "sha256:b9a46816ebcf5b15831c32f7dcc0525612092a01326b159f116ce11aecb68363",
-            "locator": {
-              "kind": "symbol",
-              "name": "prepared_publish_inputs"
             }
           },
           "kind": "test"

@@ -7,7 +7,9 @@ See [`mcp/overview.md`](../../../../overview.md).
 ## Purpose
 
 The prompt budget formula and its two constants used to live inside the curation backend token gate. They are now owned here in the kernel so candidate settings validation can check a Curator profile before save without importing the curation pipeline. The token gate keeps its public names and delegates the arithmetic, so existing callers see the same behavior.
+
 - The curation backend token gate re-exports the constants and delegates the arithmetic to the kernel owner. [3]
+
 
 ## Key guarantees
 

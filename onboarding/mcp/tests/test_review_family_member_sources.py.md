@@ -134,5 +134,7 @@ No meaningful cross-repo references found.
 
 
 
+
+
 - The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_rows_test_support.py` and `mcp/tests/read_scope_test_support.py`. The catalog repeats this consumer block at several identical line ranges, so the membership is cited against the whole file rather than one line. [35]
 

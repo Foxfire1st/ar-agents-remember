@@ -1,0 +1,223 @@
+{
+  "closed": true,
+  "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-28J13R",
+      "items": [],
+      "reason": "Resolved crossing-12 conflict on DPD-78737N (CONTRIBUTING.md) preserving both mcp-v3.9.0 (260715-CFGUI) and 261112-BUG-L116/L117 changes and refreshing stands_on blobs against the settled merged code commit.",
+      "revision": 87,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 3
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 8
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 6
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 6
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 7
+        }
+      ],
+      "id": "ROW-2ANZ03",
+      "items": [],
+      "reason": "Resolved crossing-12 revision conflict on FAM-Q20PAQ preserving the auto-merged strengthened guarantee, 28 members, and 11 routes from both mcp-v3.9.0 (260715-CFGUI) and 261112-BUG-L116/L117 at revision 15.",
+      "revision": 15,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BY9996",
+      "items": [],
+      "reason": "Resolved crossing-12 conflict on DPD-ZMQ523 (docs/design/python-evidence-system.md) preserving both mcp-v3.9.0 (260715-CFGUI) and 261112-BUG-L116/L117 registrations and refreshing stands_on blobs against the settled merged code commit.",
+      "revision": 77,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VGFAEF",
+      "items": [],
+      "reason": "Resolved crossing-12 conflict on DPD-ZT8YY7 (docs/design/python-pytest-bootstrap.md) preserving both mcp-v3.9.0 (260715-CFGUI) and 261112-BUG-L116/L117 registrations, refreshing stands_on blobs, and updating the stress-durability anchor to mcp/tests/test-evidence-lanes.toml:981-983.",
+      "revision": 88,
+      "subject": "DPD-ZT8YY7"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:17f7d5fec08b7f579a7a1107fff675d583cd5974493efd422b6dc43cc2bd0e9e",
+      "record": "DPD-78737N",
+      "revision": 87,
+      "writer": {
+        "at": "2027-01-01T05:12:28+01:00",
+        "by": "agent",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bc11ab35a4b1323f6ca32d47c17382e8e7447d4385d1164f8f662b65d1b01d32",
+      "record": "DPD-ZMQ523",
+      "revision": 77,
+      "writer": {
+        "at": "2027-01-01T05:12:28+01:00",
+        "by": "agent",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a3a0dbd1029f7da3be3c52f4827bda65ec59f1f30f3b385490d0cdf77ef680c3",
+      "record": "DPD-ZT8YY7",
+      "revision": 88,
+      "writer": {
+        "at": "2027-01-01T05:12:28+01:00",
+        "by": "agent",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:655329aca1d2306b05d27cc8a58e6a1f19403ab1b43dd168e33249fe0fc5ea2f",
+      "record": "FAM-Q20PAQ",
+      "revision": 15,
+      "writer": {
+        "at": "2027-01-01T05:12:28+01:00",
+        "by": "agent",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

@@ -342,12 +342,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4116826939c9d827b0790781ceef3c928e418bd4",
+            "blob": "8156888d8496a8754a8e2c306a8dc550627f7026",
             "content": "sha256:5de0c82ede22912e641fd734f65b4e233a9e069a31c0c8a2c42804066325559d",
             "locator": {
-              "end": 512,
+              "end": 558,
               "kind": "line_range",
-              "start": 487
+              "start": 533
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
           },
@@ -355,7 +355,7 @@
         },
         {
           "anchor": {
-            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
+            "blob": "79608efe8080ee4dd2f1a0883ad1ebb90609da13",
             "content": "sha256:dff651e64d4537885c4fe66e83aca2ff376c327f42f7ce800f3335ef28a2c407",
             "locator": {
               "end": 255,

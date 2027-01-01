@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:2621c731daac550b71f428886f6c8fe349dc056ac0bb3a0e4f387b99190c1986",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:e8e7f45bb79d62397080e1431a2720d28274496a14c69a2664c809695cfea3c0",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,25 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
+        "content": "sha256:5d2c29fa9f4ea71450580e73241d6a94f88c636fddf7dc54935304e4f6dff160",
+        "locator": {
+          "kind": "symbol",
+          "name": "_refusal_receipt_path"
+        }
+      },
+      "id": "RLZ-3A5R0K",
+      "invariant": "INV-TD9ZJP",
+      "origin": {
+        "handoffEntry": "BUG-R119@v1 §2",
+        "leaf": "261112-BUG-L119"
+      },
+      "rationale": "Reads refusal terminal history by recipientAgentId via _receipt_path_by_agent_id and returns None when call.agent_id is set without recipientAgentId so non-UUID or self-send refusals never misroute through call.role.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
         "locator": {
           "kind": "symbol",
@@ -58,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
-        "content": "sha256:5446c6aef4cde0a94661c87169e59795b045d3bbde6d0a52c030d7ddb680c9ea",
+        "blob": "015181790760a712220883576c63b6106395c5da",
+        "content": "sha256:70d0671f85d8e439768a74bfaaa7d7477be9b5723e6be6a24496be0120cf4521",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:2472cefe0f77a03045a4b389e5f8e1102c885b522d539b95d6a9ff74107686da",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:f4e438d5a39873e6c0ad9cf50895176fdfdeddcd9fce9eb95084d3c4700556e2",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:a45df700b4c6bd3c179aadddadd363c377698044c02c21d08901c0ea15f5c454",
         "locator": {
           "kind": "symbol",
@@ -147,12 +165,12 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:d9c486831df4838ded9e6993733bcfb0961a4c32142f7e6bdfd15c0491c35cfe",
         "locator": {
-          "end": 935,
+          "end": 929,
           "kind": "line_range",
-          "start": 897
+          "start": 891
         }
       },
       "id": "RLZ-BVTKAZ",
@@ -166,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:ed2e57eeff81d23c30ba31c1e34c3d776351164c3ff0bfbd25ea1f73b6522771",
         "locator": {
           "kind": "symbol",
@@ -184,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:7091f164e8a80474cd1ff08c45fd12d0c6c95e2907037dfed4406e193a891d75",
         "locator": {
           "kind": "symbol",
@@ -202,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:4da243e498ffe93f8bf0e4cd2466b5da0d94d6a5d1f9f6bd243f977e812ac7ed",
         "locator": {
           "kind": "symbol",
@@ -220,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
         "locator": {
           "kind": "symbol",
@@ -238,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:f4e438d5a39873e6c0ad9cf50895176fdfdeddcd9fce9eb95084d3c4700556e2",
         "locator": {
           "kind": "symbol",
@@ -256,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:f4e438d5a39873e6c0ad9cf50895176fdfdeddcd9fce9eb95084d3c4700556e2",
         "locator": {
           "kind": "symbol",
@@ -274,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
         "locator": {
           "kind": "symbol",
@@ -292,7 +310,7 @@
     },
     {
       "anchor": {
-        "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+        "blob": "015181790760a712220883576c63b6106395c5da",
         "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
         "locator": {
           "kind": "symbol",
@@ -332,12 +350,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+            "blob": "015181790760a712220883576c63b6106395c5da",
             "content": "sha256:694e9bf81ae3b2dcdcb9e69f5f6790f6ba06cbed892d1baa993d5b54efcf83f5",
             "locator": {
-              "end": 823,
+              "end": 817,
               "kind": "line_range",
-              "start": 806
+              "start": 800
             }
           },
           "kind": "code"
@@ -349,7 +367,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+            "blob": "015181790760a712220883576c63b6106395c5da",
             "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
             "locator": {
               "kind": "symbol",
@@ -365,8 +383,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
-            "content": "sha256:5446c6aef4cde0a94661c87169e59795b045d3bbde6d0a52c030d7ddb680c9ea",
+            "blob": "015181790760a712220883576c63b6106395c5da",
+            "content": "sha256:70d0671f85d8e439768a74bfaaa7d7477be9b5723e6be6a24496be0120cf4521",
             "locator": {
               "kind": "file"
             }
@@ -558,12 +576,12 @@
       ]
     },
     "3": {
-      "note": "Frozen implementation of _resolve_recipient supporting the stated file behavior.",
+      "note": "Implementation of `_resolve_recipient` supporting receipt-bound recipient resolution and fail-closed agreement checks.",
       "targets": [
         {
           "anchor": {
-            "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
-            "content": "sha256:26441e862ece572f667deb48174ae19e888bf3b89657956797cd358eee27f0a4",
+            "blob": "a521e9e558043403f93905054a2d810c979ad4bd",
+            "content": "sha256:7b1a92b40eaa9a77c6e4459da31b335064b631dd4cdc89c5f70d2668fd5666c8",
             "locator": {
               "kind": "symbol",
               "name": "_resolve_recipient"
@@ -609,16 +627,15 @@
       ]
     },
     "6": {
-      "note": "Checks foreign IDs and self-addresses are refused.\n\nAnchor: `RoleMessageTests.test_only_an_agent_id_of_this_lines_receipts_is_a_recipient`",
+      "note": "Checks foreign IDs, contradicting `agent_id`/`role` pairs, missing addresses, and self-addresses are refused.",
       "targets": [
         {
           "anchor": {
-            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
-            "content": "sha256:872f8246b3ac6e79da7a84eebfbbd16c2af919f5af3d5c1b992c93704c138be3",
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
+            "content": "sha256:7a51d13bcb2ace031c3170878c53600ecd872398f7956cc5a2fe6e8fe6d4bb4b",
             "locator": {
-              "end": 560,
-              "kind": "line_range",
-              "start": 513
+              "kind": "symbol",
+              "name": "test_only_an_agent_id_of_this_lines_receipts_is_a_recipient"
             },
             "path": "mcp/tests/test_paseo_role_messages.py"
           },
@@ -631,7 +648,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
             "content": "sha256:b80d60e687c8d38b602def038f3001b0f0ddc61fdd2d58b37f1e835776bde360",
             "locator": {
               "end": 327,
@@ -649,7 +666,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "93927e5a6df31ae742d560634d930fab0cafd39c",
+            "blob": "8c8bfa3258f07c21af9edaf14847f6a0a7dcc2e7",
             "content": "sha256:6cb683f725caad5644be0c2e7c2f6754c2fa8d167d14f70837d9fbe1bdc7c28d",
             "locator": {
               "end": 468,

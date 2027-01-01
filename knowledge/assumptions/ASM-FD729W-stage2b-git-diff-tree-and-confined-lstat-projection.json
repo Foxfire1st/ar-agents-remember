@@ -1,0 +1,76 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:d89fe3b9579ab981aa510de366d8509f66b6b5bb1a43dd6b3cf11f716fe07298",
+      "reason": "Refreshed proposition matches the R2 code: sanitized kernel.git_command.run_git diff-tree, S/s sparse and normalized dir prefixes, timeouts/SubprocessError fail closed to git_unreadable/empty bounds, no non-Git deletion fallback, DELETED only for checked Git regular-mode pure D + non-sparse + confined lstat ABSENT; candidate DPD current-document binding enforced in _hydrate_stored_dependent_facts/verify_dependent_removal_authority/authorized_deleted_dependent_ids. Verified by tests and independent inspection.",
+      "ref": {
+        "kind": "report",
+        "locator": "Refreshed workerAssumptions assessment (code lane)",
+        "path": "role-reports/reviewer/27010101-0002-4000-8000-261112000118/role-launch/261112-BUG-L118-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:d89fe3b9579ab981aa510de366d8509f66b6b5bb1a43dd6b3cf11f716fe07298",
+      "candidateRef": "code-tree:dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "ref": {
+        "kind": "code",
+        "locator": "classify_dependent_document",
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+      },
+      "role": "worker",
+      "summary": "Imperative deletion verification (scan_code_deletion_evidence, classify_dependent_document, verify_dependent_removal_authority, authorized_deleted_dependent_ids) projects sanitized kernel.git_command.run_git diff-tree --raw --find-renames -",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "basis": "Verified by real-Git and filesystem tests in test_curation_pipeline_stage2b_dependent_removal.py and test_curation_pipeline_stage2b_dependent_removal_e2e.py covering committed/uncommitted deletions, renames, symlinks, broken symlinks, deleted tracked symlinks (mode 120000), deleted submodules (mode 160000), directories, parent-symlink escapes, uppercase/lowercase sparse --skip-worktree (S/s and dir prefixes), Git timeouts, ambient GIT_DIR decoy isolation, non-Git absent fail-closed, unreadable parent directories (chmod 0o000), candidate DPD-* current-document binding without Git rename, post-MQC checkpoint memoryBaseCommit restoration, last-DPD missing knowledge/dependents/ dir, and pre-emission authority re-check aborts; left outside the pure Bend2 decision-table proof.",
+  "id": "ASM-FD729W",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-78GNBA"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:git-diff-tree-and-confined-lstat-projection",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "proposition": "Imperative deletion verification (scan_code_deletion_evidence, classify_dependent_document, verify_dependent_removal_authority, authorized_deleted_dependent_ids) projects sanitized kernel.git_command.run_git diff-tree --raw --find-renames --find-copies, ls-files -v uppercase/lowercase sparse skip-worktree state (S/s and dir prefixes), candidate DPD-*.json current-document binding, and symlink-safe confined os.lstat faithfully into DocumentState (live|edited|renamed|deleted|unknown), failing closed to UNKNOWN on all timeouts/errors/missing Git evidence and classifying deleted strictly and solely when base mode is regular (100644/100755), checked Git diff reports pure deletion D, the path is not sparse-skipped, candidate DPD-* still tracks that document, and confined lstat observes ABSENT.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

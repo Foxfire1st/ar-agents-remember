@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
         "content": "sha256:82035aa3e33adfceb9d9d53df20dfdaeac280a0edb58203552b21af62970051e",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-        "content": "sha256:60f55d787d16ae8decea3cf42db3a113d1a3d6040fd463611126ab4529ce40a6",
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:32582f10ca3f889916724c487676a36d7ff7ace1d1781fde699d18eae814376b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_require_resolved_history_rows"
+        }
+      },
+      "id": "RLZ-4EP3HJ",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R123-scoped-repair-row-fast-fail",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Enforces defense-in-depth inside transaction execution so no unresolved ROW-* target is silently omitted.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:429c2a931453f1c841da2036a8d48479fefd7a236d2d4b090fd2546ea5bed940",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_row_ids"
+        }
+      },
+      "id": "RLZ-7TEFJV",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R123-scoped-repair-row-fast-fail",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Scans all leaf history files and aborts REPAIR_TARGET_VIOLATION on malformed rows lists, non-string subjects, or conflicting duplicate ROW-* IDs.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:649c8a107e28e4ed9d802eaa267f5daeeb16b157bfc8b00c7bc03f4b8593e673",
         "locator": {
           "kind": "symbol",
           "name": "plan_scoped_repair"
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
         "content": "sha256:c728f8a0e5977d974d4897b3743d16cdb7e029d1f95f7cdf1db7f22d370ff821",
         "locator": {
           "kind": "symbol",
@@ -57,7 +93,61 @@
     },
     {
       "anchor": {
-        "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:a09e31dda1280371aef187b8eae0bd5d8c7954c985eec556e79de836a24d41b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_repair_body"
+        }
+      },
+      "id": "RLZ-KAVT7X",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R123-scoped-repair-row-fast-fail",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Threads active repair round rn into _mqc._run_mqc_gate(..., round_num=rn) so rn > 1 preserves earlier handoff-mqc-r*.json artifacts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:601f5ebce3f1c7536321b1c4110012be82a49125d415932bd32d6f54c42978dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "parse_repair_verdict_bytes"
+        }
+      },
+      "id": "RLZ-QJPA1A",
+      "invariant": "INV-MKDH5Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Parses SHA-verified repair_verdict.json bytes, requiring non-empty leafId, contractPath, complete receipt identity pair, and valid round numbers, while _execute_repair_body reuses verified_repair_verdict without re-reading disk.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:ccf428a8aaf1bf005a63cd281c5c3fcb62e029093d7a81fd7ca0a08c8dfaa2c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_directives_in_tx"
+        }
+      },
+      "id": "RLZ-T7YBWK",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R123-scoped-repair-row-fast-fail",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Requires resolved ROW-* bindings via _require_resolved_history_rows before dispatching run_scoped_directive_patch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
         "content": "sha256:4dbdb8a71ba7d765084199d41a153a97a91b802c3fe1c7ebf86e403d300be33f",
         "locator": {
           "kind": "symbol",
@@ -75,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-        "content": "sha256:002622787c1b8896a17d66630a8c010e4472afc181c0e87b16740d6d6fc8020e",
+        "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+        "content": "sha256:a09e31dda1280371aef187b8eae0bd5d8c7954c985eec556e79de836a24d41b6",
         "locator": {
           "kind": "symbol",
           "name": "_execute_repair_body"
@@ -94,23 +184,34 @@
   ],
   "references": {
     "1": {
-      "note": "`load_repair_verdict_spec` and `plan_scoped_repair` parse canonical `RepairDirective`s into a prose-invariant `ScopedWorkPlan` (carrying resolved `row_id_to_subject` bindings for persisted `ROW-*` targets) and fail closed with `StopReason.UNSTRUCTURED_REVIEW_DIRECTIVES` when any remaining finding lacks typed directives.",
+      "note": "`parse_repair_verdict_bytes`, `load_verified_repair_verdict`, `load_repair_verdict_spec`, `_resolve_row_ids`, and `plan_scoped_repair` parse SHA-verified `RepairVerdictSpec` payloads into a prose-invariant `ScopedWorkPlan`, fail closed with `StopReason.UNSTRUCTURED_REVIEW_DIRECTIVES` when any remaining finding lacks typed directives, and fail closed with `StopReason.REPAIR_TARGET_VIOLATION` on unresolved `ROW-*` targets, malformed history `rows`, non-string subjects, or conflicting duplicate `ROW-*` IDs.",
       "targets": [
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:86abac59c65721d272341b0c144d763ff571a767771c3ea67ab08d8bfe4d46e4",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:601f5ebce3f1c7536321b1c4110012be82a49125d415932bd32d6f54c42978dd",
             "locator": {
               "kind": "symbol",
-              "name": "ScopedWorkPlan"
+              "name": "parse_repair_verdict_bytes"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:02ded3c6c4d37da8cc6cba35945cb8a3637d2776a950c2a54c5bf0dd2da9d1f1",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:b0855a26c3d8abb8c8a35394e65ff7bbb49a819597f7f2b5cad5c0401f50c6cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_verified_repair_verdict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:cb68f0a4467289492d164fa694fb392fb02f0bab0e8905e9c9f61be432e68c5d",
             "locator": {
               "kind": "symbol",
               "name": "load_repair_verdict_spec"
@@ -120,8 +221,19 @@
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:60f55d787d16ae8decea3cf42db3a113d1a3d6040fd463611126ab4529ce40a6",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:429c2a931453f1c841da2036a8d48479fefd7a236d2d4b090fd2546ea5bed940",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_row_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:649c8a107e28e4ed9d802eaa267f5daeeb16b157bfc8b00c7bc03f4b8593e673",
             "locator": {
               "kind": "symbol",
               "name": "plan_scoped_repair"
@@ -136,7 +248,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
             "content": "sha256:82035aa3e33adfceb9d9d53df20dfdaeac280a0edb58203552b21af62970051e",
             "locator": {
               "kind": "symbol",
@@ -152,7 +264,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
             "content": "sha256:1a54f86fabcf3465c4ad89db9ae270495afb51c28f66e26a0c029b8a86403666",
             "locator": {
               "kind": "symbol",
@@ -164,12 +276,23 @@
       ]
     },
     "4": {
-      "note": "`_apply_directives_in_tx`, `_verify_tx_confinement`, `_execute_repair_body`, and `run_scoped_review_repair` restore `shared_prefix`, execute directive patches (forwarding `row_id_to_subject` bindings) inside `enter_scratch_transaction`, emit `round_started`, renew scoped MQC/coherence/KIC delta, re-verify confinement, and promote via `orchestrator.promote_repair_transaction`.",
+      "note": "`_require_resolved_history_rows`, `_apply_directives_in_tx`, `_verify_tx_confinement`, `_verify_verdict_and_checkpoint_identity`, `_execute_repair_body`, and `run_scoped_review_repair` reuse `cfg.verified_repair_verdict`, enforce verdict/checkpoint identity, resolved `ROW-*` bindings, and exact prior round, restore `shared_prefix`, execute directive patches inside `enter_scratch_transaction`, renew scoped MQC with `round_num=rn`, coherence, and KIC delta, re-verify confinement, and promote via `orchestrator.promote_repair_transaction`.",
       "targets": [
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:1333db7969d6657b87243d3de5f22528c4fdf707a040b32de75d2e5763ff05f6",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:32582f10ca3f889916724c487676a36d7ff7ace1d1781fde699d18eae814376b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_resolved_history_rows"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:ccf428a8aaf1bf005a63cd281c5c3fcb62e029093d7a81fd7ca0a08c8dfaa2c5",
             "locator": {
               "kind": "symbol",
               "name": "_apply_directives_in_tx"
@@ -179,7 +302,7 @@
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
             "content": "sha256:4dbdb8a71ba7d765084199d41a153a97a91b802c3fe1c7ebf86e403d300be33f",
             "locator": {
               "kind": "symbol",
@@ -190,8 +313,19 @@
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:002622787c1b8896a17d66630a8c010e4472afc181c0e87b16740d6d6fc8020e",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:b76cf64af0fb77be6a9ad3ac9afa8d777adc55d9328a7ae246b8501bf7641404",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_verdict_and_checkpoint_identity"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
+            "content": "sha256:a09e31dda1280371aef187b8eae0bd5d8c7954c985eec556e79de836a24d41b6",
             "locator": {
               "kind": "symbol",
               "name": "_execute_repair_body"
@@ -201,7 +335,7 @@
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
+            "blob": "dd4faa01ccfb87891a7767d362a7c74f4f6d5851",
             "content": "sha256:c728f8a0e5977d974d4897b3743d16cdb7e029d1f95f7cdf1db7f22d370ff821",
             "locator": {
               "kind": "symbol",

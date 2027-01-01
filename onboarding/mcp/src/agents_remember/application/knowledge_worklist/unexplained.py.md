@@ -221,5 +221,6 @@ The generated-copy declaration is an equality test against the candidate, not a 
 - Current onboarding row selection consumes the complete source blob map, never a counted edit alone. [29]
 
 - Step 7 of the run: the items join the one sorted list. [20]
+
 - Per-change linkage belongs to linkage._Linkage._change; linkage._classify_hunk symmetrically requires changed lines on the side supplying coverage: delete-only B, insertion-only C. [21]
 - leaf_completion settles uncovered items after worklist_onboarding and recomputes their digest and unnecessary-row projection. [22]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "770eb957e02718be5b392211403128c8e1f6fd62",
-    "commit": "3ea889102443a2e2c6b1061df4e0e9b682807835",
+    "codeTree": "c668d2677684bfc60bd6b19a6e039f9bf6172f89",
+    "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate without prose edits after 270101-SETUI-L1's mechanical v3.9.1 lockDigest/profileDigest refresh in mcp/certification-profile-v1.json; Dagger v0.21.12, four certification gates, quality adapter, lanes, and contributor rules remain unchanged.",
-    "task": "270101-SETUI-L2",
+    "statement": "Confirmed CONTRIBUTING.md remains accurate after registering L123 curation-pipeline test suites in test-evidence-lanes.toml and refreshing v3.9.2 lock/profile digests in certification-profile-v1.json.",
+    "task": "261112-BUG-L123",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 87,
+  "revision": 94,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+      "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "54fd9d41c7d87ba4b65cb60ce4e1c6f635ee44ea",
+      "blob": "7595b48091eebeb7c94067f15bedce571643e952",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T16:27:42+01:00",
+    "at": "2027-01-01T22:11:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "270101-SETUI-L2",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-f7b0-4000-8600-270101000002",
-    "task": "270101-SETUI"
+    "seat": "27010117-0003-4000-8000-261112000123",
+    "task": "261112-BUG"
   }
 }

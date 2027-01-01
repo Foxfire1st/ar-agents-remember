@@ -866,6 +866,9 @@
     "file:mcp/src/agents_remember/cli/paseo_role_caller.py": [
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/paseo_role_recipients.py": [
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "file:mcp/src/agents_remember/cli/paseo_role_registry.py": [
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
@@ -2591,6 +2594,9 @@
     "record:INV-QR6DSA": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "record:INV-R9S24S": [
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ]
   },
   "schema": "ar-memory-layout/v2"

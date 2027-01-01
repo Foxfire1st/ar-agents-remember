@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
+        "blob": "e2ab81c2a9af9113be9bfc5057951f49180eb934",
         "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
+        "blob": "e2ab81c2a9af9113be9bfc5057951f49180eb934",
         "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
         "locator": {
           "kind": "symbol",
@@ -39,12 +39,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds, prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior.",
+      "note": "Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds (including canonical deleted-doc dependent removal and live-doc `retire` refusal), prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior.",
       "targets": [
         {
           "anchor": {
-            "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
-            "content": "sha256:a509b9cd13b2e7411e60fbd64d489068d064442b7dc062f30afd2fc9eb0ab4fc",
+            "blob": "e2ab81c2a9af9113be9bfc5057951f49180eb934",
+            "content": "sha256:d2e8591399880531838f4e329e9600a4552026c271790966e137f0813d0d40e0",
             "locator": {
               "kind": "file"
             }

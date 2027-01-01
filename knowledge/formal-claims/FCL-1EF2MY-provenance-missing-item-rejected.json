@@ -1,0 +1,50 @@
+{
+  "assumptions": [
+    "ASM-7RTDGJ"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/models/curation_pipeline/records.py",
+    "mcp/src/agents_remember/application/curation_pipeline/draft.py",
+    "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that provenance_item_admitted returns False whenever hasProvenanceItem is False.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 13,
+    "uncoveredClauses": [
+      "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
+      "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof).",
+      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), hardened draft.py, runner.py, post_mqc_checkpoint.py, and Stage 2/3 publication/scope/coherence paths without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, ProvenanceAdmissionObs, deterministic_provenance_exempt, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L123 (BUG-R123@v1) added Stage 3 committed MQC sidecar indexing, rendered-prompt batch repacking, round-indexed handoff-mqc-r{rn}.json persistence, and post_mqc_checkpoint.py SIGTERM deferral / receipt-identity / addedFindings verification without modifying Stage1TargetObs, ProvenanceAdmissionObs, provenance_item_admitted, DeterministicOrigin checkpoint round-tripping, or Stage 1 deleted-uncarded short-circuiting (verified by pytest outside this proof)."
+    ]
+  },
+  "declarationDigest": "sha256:2439b04af734c46bb35c7e98667fab358ed4482376bd192ea92c4d4f9fefde94",
+  "declarationName": "missing_provenance_rejected",
+  "dependsOnClaims": [],
+  "id": "FCL-1EF2MY",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L116-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-missing-provenance-rejected",
+    "leaf": "261112-BUG-L116",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J74STG",
+  "revision": 7,
+  "schema": "ar-formal-claim/v1",
+  "title": "Missing provenance item is always rejected regardless of call logs",
+  "writer": {
+    "at": "2027-01-01T21:26:06+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L123",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010117-0003-4000-8000-261112000123",
+    "task": "261112-BUG"
+  }
+}

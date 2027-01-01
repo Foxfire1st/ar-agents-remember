@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
         "content": "sha256:3fb033e4be3a95c380831965a8cf852d5ef26bb8317b156af3e1bf028b408234",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
         "content": "sha256:248f34902c549e19b75a2ca42eade73b8c5553c147d82fe06b6730e342bedd12",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
         "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
         "content": "sha256:e23a368f9c05ebb5a3930bedfefde018f3ca94124590e4989ae6fc214fb4b35d",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
+        "content": "sha256:5cdbbb6fc196ffc435de20d7eda87fcce1ba9934f21dfeeb7ff8b37a202e37a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_worklist_change_sets"
+        }
+      },
+      "id": "RLZ-D9SWF5",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-4JD2MT",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Tracks deleted_doc_subjects across changed_document worklist items to emit additive documentDeleted=true on touchedStaleDependents and retire action cue.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
         "content": "sha256:bcb16370c170cba68cdcef0e22212c2d59841ce987eed2b26aeb13d51c773558",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+            "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
             "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
             "locator": {
               "kind": "symbol",
@@ -114,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+            "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
             "content": "sha256:076503f1d38ff37dbc13768500b70aeef6700f2ab2ff46e8741853adefb1a967",
             "locator": {
               "kind": "symbol",
@@ -130,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+            "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
             "content": "sha256:bf057b63df3a826b801ab70c1f690de639553e44d8e9d386ffa678dd7b561eac",
             "locator": {
               "kind": "symbol",
@@ -146,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+            "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
             "content": "sha256:59b27181a02d2037c0aedde347d4c988f04197cfc7373bc57b1f16b1c531e145",
             "locator": {
               "kind": "symbol",

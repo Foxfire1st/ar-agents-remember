@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-        "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
+        "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+        "content": "sha256:2b381706b7f960a7b7a17301a8e0bace671e376e4f40ad672bb96dab7a1f7d3d",
         "locator": {
           "kind": "symbol",
           "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+        "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
         "content": "sha256:7c5463ac7c9ec2aa2336635e4efae53b12b7dce4b93edadc6eb7374ec1b8f61a",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-        "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
+        "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+        "content": "sha256:2b381706b7f960a7b7a17301a8e0bace671e376e4f40ad672bb96dab7a1f7d3d",
         "locator": {
           "kind": "symbol",
           "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
@@ -56,45 +56,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 3 MQC and coherence tests prove incremental repair, transactional MQC draft commits, dual-bound MQC batching, coherence `evidenceRef` and `coherence_truth` ground-truth checks, recursive coherence and MQC repair halving, and typed `validationProblems` extraction.",
+      "note": "Stage 3 MQC and coherence tests prove incremental repair, transactional MQC draft commits, dual-bound MQC batching, `coherence_truth` ground-truth and deleted-pair fallback checks, recursive coherence and MQC repair halving, and Stage 3 `logged_ids`/`strip_roots` logging.",
       "targets": [
         {
           "anchor": {
-            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-            "content": "sha256:ee156d9ad3c45da4247f0ec1d8feb16918cc548fdb728bc3e66b799396a4d7a1",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_stage3_mqc_incremental_repair_and_coherence_publish_repair"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-            "content": "sha256:7c5463ac7c9ec2aa2336635e4efae53b12b7dce4b93edadc6eb7374ec1b8f61a",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-            "content": "sha256:6d5470636c039011c4c84e289cf8a94e65567b6f39b660d855243224d26c2255",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_mqc_dedup_by_gate_ids_and_dual_bound_batching_330_findings"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
-            "content": "sha256:f4bf12bab46aec9218cd8d8c7a27db148a2100404921d9197806afb6743e969e",
+            "blob": "8e95e7694f76708fbb932f61fb7d079e9606897d",
+            "content": "sha256:21f96733cc6d80acf2bed81c018d0aae47ac340c807e9994411568ae4d6068a3",
             "locator": {
               "kind": "symbol",
               "name": "Stage3CoherenceAndMqcHalvingTests"

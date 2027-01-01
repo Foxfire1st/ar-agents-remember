@@ -30,7 +30,9 @@ architect ruling F1).** After all edits, `owner_history_problems` checks every r
   while recovering its required `revision >= 1`.
 - On the writable history target, when the base does not hold that file closed,
   `invalid_history_items` also checks every row's `items` for `sha256:<64 hex>` spelling. Each
-  malformed token gets a row-specific problem carrying the applicable re-authoring remedy.
+  malformed token and every row-level consistency refusal from `_row_messages` emits a `Problem`
+  carrying explicit `where_section="history"` and `target_id=row.subject` alongside the applicable
+  re-authoring remedy.
   This additional token check is skipped for base-frozen history, not for an open-base file
   merely hand-marked closed; the existing row-consistency checks still run.
 - `reanchor_mismatches`: each covered entry's `after` equals its anchor in the candidate (`absent` when
@@ -119,11 +121,11 @@ The check and its per-row messages.
 
 
 
-- Every row of the owner's file, as problems. [2]
+- Every row of the owner's file, as problems carrying explicit `where_section="history"` and `target_id=row.subject`. [2]
 
 - Invariant and family row checks. [3]
 
-- A contradicted row refuses until it is named again; a base-closed file is frozen, while a hand-closed file gains the reopen step with the re-authoring remedy. [4]
+- A contradicted row refuses with `where_section="history"` and `target_id=row.subject` until it is named again; a base-closed file is frozen, while a hand-closed file gains the reopen step with the re-authoring remedy. [4]
 
 
 
@@ -137,7 +139,7 @@ The check and its per-row messages.
 
 
 
-- Every non-base-frozen history row reports invalid item tokens with the row identity and current re-authoring remedy; base-frozen rows skip this added token check. [10]
+- Every non-base-frozen history row reports invalid item tokens with `where_section="history"`, `target_id=row.subject`, the row identity, and current re-authoring remedy; base-frozen rows skip this added token check. [10]
 
 - `_base_holds_dependent_record`, `_base_own_retired_dependent`, `_owner_absent_subject_admitted`, `prewrite_retired_dependent_row`, and `retired_dpd_revision` ground absent `DPD-*` retirement rows and immutable pre-write re-authoring via the shared finite writer policy. [11]
 

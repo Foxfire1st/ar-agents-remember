@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans publication_fs.py, publisher.py, and worktree_tx.py and is guarded by six failure-injection tests preventing TOCTOU double-read corruption, EBADF double-close, peer clobbering, and silent EIO rollback loss."
+  },
+  "applicability": "Every transactional memory promotion and rollback across publication_fs.py, publisher.py, and worktree_tx.py.",
+  "conditions": [
+    "_read_regular_file_bytes opens each candidate or target once via O_RDONLY|O_NOFOLLOW with single-owner fdopen lifecycle and distinguishes FileNotFoundError/non-regular errors from unreadable OSError/EIO.",
+    "apply_delta_checked rejects non-regular Git tree modes before mutating live memory, writes verified in-memory buffers through _write_candidate_bytes, allocates unique temp files, preserves displaced and peer bytes on exchange reversal or EIO, and isolates per-path rollback reporting exact unresolved paths."
+  ],
+  "exclusions": [
+    "Unit-test stub bridges running without a live Git-backed MemoryTransaction."
+  ],
+  "id": "INV-XVNJNJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §1.1",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Transactional memory promotion reads candidate bytes once with symlink refusal and safe FD ownership, verifies their Git blob hash and regular file mode before atomic write with unique temp names and peer-preserving exchange reversal, distinguishes absent files from unreadable EIO errors so rollback and exchange report exact unresolved paths, and rolls back committed writes under isolated rollback.",
+  "supersedes": [],
+  "title": "Single-buffer verified promote, EIO distinction, and isolated rollback",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

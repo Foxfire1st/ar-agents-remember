@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:3dde493bc3c693e5d6e94fd3aabcb1561c1332c24e9b3c1fbfa5e480c1bdf374",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:4ee89332a5cf2564163c04707120657c541093dee4a3a5b0828b1de122376a5f",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
+        "content": "sha256:ee7cadfc1d86c520aa45238665d07a3d0900b51e488cb7822a4d51604872d3b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "BatchModelClient._check_prompt_budget"
+        }
+      },
+      "id": "RLZ-17A4Q1",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R123-extrabody-redaction",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Sanitizes backend.profile_fingerprint() via sanitize_profile_fingerprint and canonical JSON before raising SLICE_OVERFLOW.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:40df29c5562d6ea9d768d77b1ea2229243b5dc15869af1d02d92e9582f982b08",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:9142e8d841f980d28b18c16d326b7f29b35ee99602c47eeb0ccb64339915ec55",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:8158eacd5bda03ac698443293ea9363aa84ca05fe6da851e1e264da0ef242988",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:56a5f77f9174c20c2ae2064993156de86e2422cebb10d7edf1935f50d0bf880e",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:4a4bd160dbf0fcadbcb666a2db51e835a6a2f24ca085664fec43dfc1ff17f1b4",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
         "locator": {
           "kind": "symbol",
@@ -147,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "blob": "162f53e777c08610aead76b4618e594a9e493c67",
         "content": "sha256:34e8bd27ed00984f46c9a152222584f87239e85f5f7bbad824ae026ed826f3e0",
         "locator": {
           "kind": "symbol",
@@ -166,11 +184,11 @@
   ],
   "references": {
     "1": {
-      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `stage_response_schema` attachment, `brief_chars_scope` telemetry, typed overflow classification, in-memory `CallRecord` logging of returned replies, and `call_started`/`call_completed` events), `run_halving_batches`, `execute_batched_items`, and `_index_reply_items` enforce exact dual-bound coarse batching (exact `max_items_per_batch` and minimum-1 output cap), recursive overflow halving (with `batch_halved` emitted by `execute_batched_items`), hunk-bounded normalized quote grounding, duplicate reply ID rejection, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.",
+      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including sanitized `profile_fingerprint` on `_check_prompt_budget` overflow, `stage_response_schema` attachment, `brief_chars_scope` telemetry, typed overflow classification, in-memory `CallRecord` logging of returned replies, and `call_started`/`call_completed` events), `run_halving_batches`, `execute_batched_items`, and `_index_reply_items` enforce exact dual-bound coarse batching (exact `max_items_per_batch` and minimum-1 output cap), recursive overflow halving (with `batch_halved` emitted by `execute_batched_items`), hunk-bounded normalized quote grounding, duplicate reply ID rejection, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.",
       "targets": [
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:56a5f77f9174c20c2ae2064993156de86e2422cebb10d7edf1935f50d0bf880e",
             "locator": {
               "kind": "symbol",
@@ -181,7 +199,7 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:0837647d83678bd119a051ec2cc98e908d2abe27878e54b11d4d0a3ca18bfe44",
             "locator": {
               "kind": "symbol",
@@ -192,7 +210,7 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
             "locator": {
               "kind": "symbol",
@@ -203,8 +221,8 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
-            "content": "sha256:68abce8db4b66153c0eb200a0bff5695da88f64f5eab38f433fd595820d52930",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
+            "content": "sha256:9ad332c27207eb9f9d735efd54ffbaf059994dab103e1a50f861f231b8fd8c3e",
             "locator": {
               "kind": "symbol",
               "name": "BatchModelClient"
@@ -214,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:8158eacd5bda03ac698443293ea9363aa84ca05fe6da851e1e264da0ef242988",
             "locator": {
               "kind": "symbol",
@@ -225,7 +243,7 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:3dde493bc3c693e5d6e94fd3aabcb1561c1332c24e9b3c1fbfa5e480c1bdf374",
             "locator": {
               "kind": "symbol",
@@ -236,7 +254,7 @@
         },
         {
           "anchor": {
-            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "blob": "162f53e777c08610aead76b4618e594a9e493c67",
             "content": "sha256:6a6cbe09d19993b4722351a0eb6210ff0418f81129c5db7b7d0aa9aefc6f272d",
             "locator": {
               "kind": "symbol",

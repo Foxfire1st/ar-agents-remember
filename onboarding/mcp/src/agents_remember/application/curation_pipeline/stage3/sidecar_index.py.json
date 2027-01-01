@@ -1,0 +1,164 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/sidecar_index.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:4c2d2e0b3e7c9efa91fd12dd1052ccb90470b5ad1afb5e6327a9439a3c00b6e2",
+        "locator": {
+          "kind": "symbol",
+          "name": "entry_id_from_where"
+        }
+      },
+      "id": "RLZ-03FYY4",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Parses zero-regex 'entry <id>[.<field>]' refusal locations including .keep and optional handoff: handles.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:e075516a36a536708e453b9a8a6b64265bc161d9fb8738c06af9a4fd50c1d023",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_affected_sidecar_entries"
+        }
+      },
+      "id": "RLZ-70KTVT",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Resolves affected committed sidecar entries for failing MQC/scoped-directive findings with candidate confinement validation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:a9226d673dc048fabf8cec5b936cb18f6780f3bd59bb30fb3caf5e96a70029d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scan_onboarding_sidecars"
+        }
+      },
+      "id": "RLZ-HJFDFX",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Walks confined onboarding sidecars treating a symlinked onboarding root as absent and skipping symlinks/ENOENT while aborting SCHEMA_OR_REGISTRY_DRIFT on non-ENOENT OSError.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:7cec96fd595b75597f0fde91dba2f1061dc325b00d6ea6681d9e31d0dcde0330",
+        "locator": {
+          "kind": "symbol",
+          "name": "CommittedSidecarIndex"
+        }
+      },
+      "id": "RLZ-JD4648",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Caches one confined onboarding sidecar scan per Stage 3 round on Stage3Inputs.get_sidecar_index() with O(1) lookup and incremental post-write refresh (checkpoint cover-map builds scan once per build with sidecar_index=None; scan_all skips symlinks including a symlinked onboarding root).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:fbc82e9e1f4048b502204372fb6a8f8795530c010f47724204ddb211621793fe",
+        "locator": {
+          "kind": "symbol",
+          "name": "scan_owned_entries_by_invariant"
+        }
+      },
+      "id": "RLZ-JD795B",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Reads stored realization IDs per invariant from a shared complete CommittedSidecarIndex in O(1) or one confined scan with literal candidate_paths.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:4c9d744bc853b2b49fa549000f5b62d88c0cc9fa5364faa0e68499da3a654b3a",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_candidate_sidecars"
+        }
+      },
+      "id": "RLZ-PJXMFY",
+      "invariant": "INV-E2F20H",
+      "origin": {
+        "handoffEntry": "BUG-R123-sidecar-index",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Verifies explicitly referenced candidate sidecar paths stay confined inside onboarding/, aborting SCHEMA_OR_REGISTRY_DRIFT on symlinked onboarding roots or unsafe/symlinked candidate paths.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+        "content": "sha256:70ab49a6da36f8fad5f8ac7f546830b889d74b35fe5364fe7d3a88f4cd483db4",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_id_from_knowledge_path"
+        }
+      },
+      "id": "RLZ-Z1QQ4V",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R123-stage3-packing-mqc-entries",
+        "leaf": "261112-BUG-L123"
+      },
+      "rationale": "Extracts canonical record identifiers from slugged knowledge/<subdir>/<id>-<slug>.json paths via split_record_filename.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`CommittedSidecarIndex`, `scan_owned_entries_by_invariant`, `validate_candidate_sidecars`, `build_committed_sidecar_index`, and `load_affected_sidecar_entries` cache one confined onboarding scan per Stage 3 round on `Stage3Inputs.get_sidecar_index()` (with incremental post-write refresh, while uncached checkpoint cover-map builds scan once per build), skip symlinks including a symlinked `onboarding/` root during whole-directory scans while aborting `SCHEMA_OR_REGISTRY_DRIFT` in `validate_candidate_sidecars` / `bundle_gate.load_confined_onboarding_sidecar_json` and on non-ENOENT `OSError`, and keep `candidate_paths` literal.\n\nAnchor: `CommittedSidecarIndex`; `scan_owned_entries_by_invariant`; `load_affected_sidecar_entries`; `validate_candidate_sidecars`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:45d6a0e691a9dd86611b11801b4e58cd985376f49f3d506716cd7d8a5f7d15a1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`record_id_from_knowledge_path`, `entry_id_from_where`, and `_norm_sidecar_src` extract canonical slugged record IDs via `split_record_filename`, parse `\"entry <id>[.<field>]\"` refusal locations without regexes, and normalize `onboarding/` sidecar paths idempotently.\n\nAnchor: `record_id_from_knowledge_path`; `entry_id_from_where`; `_norm_sidecar_src`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9fac5f98aa08594ae18548b2d1583c27ac6521c4",
+            "content": "sha256:45d6a0e691a9dd86611b11801b4e58cd985376f49f3d506716cd7d8a5f7d15a1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

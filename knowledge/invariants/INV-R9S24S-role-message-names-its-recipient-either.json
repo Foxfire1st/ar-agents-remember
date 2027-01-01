@@ -6,7 +6,10 @@
     "justification": "Receipt identity and explicit ambiguity prevent role messages reaching an unrelated or arbitrarily selected live agent."
   },
   "applicability": "role_message recipient lookup through current-line receipts.",
-  "conditions": [],
+  "conditions": [
+    "When agent_id is supplied alongside role and/or document references, _recipient_by_id resolves first and _verify_recipient_agreement verifies normalized role (mapping system-specialist to investigator) and every supplied document reference against the receipt selection, admitting Manager task_document_ref matching masterDocumentRef only when taskDocumentRef is unset.",
+    "When agent_id is omitted, _recipient_by_selection preserves exact role-selection resolution, caller exclusion, multi-live ambiguity refusal with candidate ids, and the 24-candidate taskless cut bound."
+  ],
   "exclusions": [
     "An archived or vanished agent is not a live leaf-seat occupant."
   ],
@@ -22,27 +25,20 @@
     "leaf": "260928-MIK-L90",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "`role_message` names its recipient either by an agent id that a receipt of this line records, or by a role plus task references, which resolves through the selection's receipts to its one live agent; several live agents are refused with their ids and never chosen among, and of a taskless role at most 24 executions that are not already stopped or rejected are asked about, a longer list being refused as ambiguous with the statement that it was cut.",
+  "statement": "`role_message` resolves its recipient by a minted `agent_id` recorded on this line, by `role` plus required task references (resolving through the selection's receipts to its one live agent, refusing several live agents with their ids and asking at most 24 non-stopped/non-rejected executions of a taskless role before refusing cut ambiguity), or by `agent_id` together with agreeing `role` and/or document references (including Manager `task_document_ref` matching `masterDocumentRef` when `taskDocumentRef` is unset); missing or contradicting addresses refuse fail-closed with `recipient-not-found` and zero host delivery while preserving self-send refusal.",
   "supersedes": [],
+  "title": "role_message recipient resolution, agreement checks, and ambiguity bounds",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L100",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2027-01-01T06:38:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L119",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010104-0003-4000-8000-261112000119",
+    "task": "261112-BUG"
   }
 }

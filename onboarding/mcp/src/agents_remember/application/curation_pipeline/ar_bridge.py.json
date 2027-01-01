@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+        "content": "sha256:2e54a5fa6e5d9f7847d9206407bb135c68828ec1aac2a83f6776ec5682189271",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge.publish_coherence_live"
+        }
+      },
+      "id": "RLZ-0TAPPB",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Calls verify_live_coherence_prepare and sends explicit expected semantic headers alongside expected_prepared_binding_digest on live coherence publication.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
         "content": "sha256:5262770be0d333383587f7bb02c57bb7486bc6f6b20db43f0184d0e01e890880",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
-        "content": "sha256:6a373a41d8036304235a9f16ca1bc985af36f9f325cc18b10dadaf7f89996818",
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+        "content": "sha256:712c3832f60d54942dbe762bcef7b7072a027f8fe3cb4279799cd6ccd31afb0c",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge"
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
         "content": "sha256:10598587705fb9fec53f450100713ed22ff3b0e7f58d325e02e978ef451822aa",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
-        "content": "sha256:f52718a4b5100db9b22df07030a30f9a57a60656dbd07603ed5c2bfe42d8b520",
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+        "content": "sha256:2e54a5fa6e5d9f7847d9206407bb135c68828ec1aac2a83f6776ec5682189271",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge.publish_coherence_live"
@@ -72,16 +90,34 @@
       },
       "rationale": "Validates staged coherence bindings with check_memory_evidence=True and live candidate parity post-install and forwards expected_evidence_digests into canonical coherence publication.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+        "content": "sha256:df06cb2c213aa0d570fbda5cc15a1e477d2460d9d44dfdab94297db0d8100fd3",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge.build_bundle"
+        }
+      },
+      "id": "RLZ-W8KABN",
+      "invariant": "INV-FJEF7N",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §1.1",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Invokes require_complete_bundle on every real build_for_request result before writing the canonical scratch bundle path so incomplete bundles fail closed without writing.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`InProcessARBridge` delegates curation bundle, citation fix, structured reference authoring, reference note revision, route refresh, leaf write (with `StagingOpenQuestions` scratch buffering and `carriedHistorySubjects` effect authorization), deterministic `materialize_assumptions`, memory quality, integrity check (`LeafCommit(frozen=closed_out_memory(contract))`), and coherence (with scratch-transaction isolation, live zero-LLM `publish_coherence_live`, and lowercase `'curator'` caller) directly in-process while tracking and merging `BridgeStats`.",
+      "note": "`InProcessARBridge` delegates curation bundle (enforcing `bundle_gate.require_complete_bundle` before writing `knowledge-curation-bundle.json`), citation fix, structured reference authoring, reference note revision, route refresh, leaf write (with `StagingOpenQuestions` scratch buffering and `carriedHistorySubjects` effect authorization), deterministic `materialize_assumptions`, memory quality, integrity check (`LeafCommit(frozen=closed_out_memory(contract))`), and coherence (with scratch-transaction isolation, live zero-LLM `publish_coherence_live` verifying semantic prepare bindings via `verify_live_coherence_prepare` and `build_live_coherence_publish_payload`, and lowercase `'curator'` caller) directly in-process while tracking and merging `BridgeStats`.",
       "targets": [
         {
           "anchor": {
-            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
-            "content": "sha256:6a373a41d8036304235a9f16ca1bc985af36f9f325cc18b10dadaf7f89996818",
+            "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+            "content": "sha256:712c3832f60d54942dbe762bcef7b7072a027f8fe3cb4279799cd6ccd31afb0c",
             "locator": {
               "kind": "symbol",
               "name": "InProcessARBridge"
@@ -96,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+            "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
             "content": "sha256:607eb711cd9fa1da9e3dfdc262296a2793c3e345d473b0ef83b784b8b100c711",
             "locator": {
               "kind": "symbol",
@@ -107,7 +143,7 @@
         },
         {
           "anchor": {
-            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+            "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
             "content": "sha256:f1b4fe647e3a406f67cfdcc27b253280005d39dfbd66d7ab2765cb3f9bed521b",
             "locator": {
               "kind": "symbol",

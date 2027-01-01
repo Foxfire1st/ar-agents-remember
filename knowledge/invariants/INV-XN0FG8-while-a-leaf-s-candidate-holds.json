@@ -11,7 +11,8 @@
   "conditions": [
     "The invariant's revision, or the family's guarantee, in the candidate differs from the parent line's.",
     "At a commit that publishes a leaf, the validator judges the history files no comparison base holds closed; the gate judges the current governing row against its comparison facts.",
-    "The writer's additional same-run check consumes the persisted leaf worklist and applies the shared changed-record or changed-family predicate to every matching item."
+    "The writer's additional same-run check consumes the persisted leaf worklist and applies the shared changed-record or changed-family predicate to every matching item.",
+    "Validator rules_history.check_history_rows populates Finding.subject=row.subject on _hidden_changes refusals and writer worklist_checks._judgment_problems emits where_section='history' and target_id=subject so automated repair targets the exact hidden-change INV-* or FAM-* subject."
   ],
   "exclusions": [
     "A change that has landed on the leaf's parent line: a leaf reopened after its integration may answer the record with a row of any disposition.",
@@ -32,27 +33,20 @@
     "leaf": "260928-MIK-L37",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "While a leaf's candidate holds another revision of an invariant, or another guarantee of a family, than the leaf's parent line, the leaf's governing row about that record -- its latest across its attempt files -- is the changed row of that change, or the row that retires the record. A later no_impact, moved or extended row about such an invariant, or a no_impact, assigned or rerouted row about such a family, leaves the item open at the gate and is refused by the validator at a commit that publishes the leaf. The writer accepts a changed row at an unchanged revision only as a restatement of the leaf's own changed row of that revision in an earlier attempt. The writer also enforces this governing-row rule before writing: for an ordinary leaf with a persisted worklist, every matching touched_invariant or stale_invariant item with a different recorded base revision, and every reached_family item flagged guarantee-changed, is checked by the same rule in the same run. A preceding item with no base revision does not waive a later matching changed-record item.",
+  "statement": "While a leaf's candidate holds another revision of an invariant, or another guarantee of a family, than the leaf's parent line, the leaf's governing row about that record -- its latest across its attempt files -- is the changed row of that change, or the row that retires the record. A later no_impact, moved or extended row about such an invariant, or a no_impact, assigned or rerouted row about such a family, leaves the item open at the gate and is refused by the validator at a commit that publishes the leaf. The writer accepts a changed row at an unchanged revision only as a restatement of the leaf's own changed row of that revision in an earlier attempt. The writer also enforces this governing-row rule before writing: for an ordinary leaf with a persisted worklist, every matching touched_invariant or stale_invariant item with a different recorded base revision, and every reached_family item flagged guarantee-changed, is checked by the same rule in the same run. A preceding item with no base revision does not waive a later matching changed-record item Validator hidden-change findings propagate subject=row.subject into Violation.subject and ValidationProblem.target_id, and writer worklist_checks._judgment_problems emits structured where_section='history' and target_id=subject on hidden-change refusals so downstream curation repair can preserve unlanded governing changed rows without downgrading.",
   "supersedes": [],
+  "title": "Unlanded changed invariant or family row governs leaf history",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2027-01-01T01:23:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L117",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123122-0003-4000-8000-261112000117",
+    "task": "261112-BUG"
   }
 }

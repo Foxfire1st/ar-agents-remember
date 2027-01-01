@@ -1,13 +1,68 @@
 {
   "path": "mcp/src/agents_remember/memory_quality/curator_checklist.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+        "content": "sha256:32cd7225a59cc67fa6ff7f2eae88fc4b2addb2dd107b4498a39882e43707c156",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_curator_checklist"
+        }
+      },
+      "id": "RLZ-7STN22",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Resolves only the parent directory of checklist.report_path so leaf symlinks are never dereferenced before O_NOFOLLOW enforcement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+        "content": "sha256:20aac0492a72fc094704078211e86e40f1c8998f46c13e1b89e46a5b36687f81",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_quality_pair_files"
+        }
+      },
+      "id": "RLZ-TJ63QQ",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Serializes quality report and attestation writes under quality_pair_lock and caller SIGTERM shield, fails closed on leaf symlinks via O_NOFOLLOW, and records ChecklistWriteReceipt in finally whenever live bytes changed (even on post-replace fsync OSError).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+        "content": "sha256:c3f706e6116f7fb5bd2f6e6c4cd39adbcfbf3b6dc179af3d63f7a5ce95f5763d",
+        "locator": {
+          "kind": "symbol",
+          "name": "quality_pair_lock"
+        }
+      },
+      "id": "RLZ-V1K328",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a quality_pair_lock",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Acquires the per-enclosure exclusive quality-pair lock outside reports/ (at resolved.parent.parent with root-dir tempdir fallback) so reports/ retains only its two shipped files.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The defaulted input and its rows.",
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:5d341d40ac56e2a1f9868f4df55ac06a980ff74bc62cfd004a8ca7f3cc8c83a7",
             "locator": {
               "kind": "symbol",
@@ -18,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:0a28de839a68793db013b6144092b73f9b481b53ce7e64aef0649aca96b56909",
             "locator": {
               "kind": "symbol",
@@ -51,7 +106,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:4b8539cd759156b4b275249cb1d061d3b7f534626781e779deef285c568ec406",
             "locator": {
               "kind": "symbol",
@@ -62,7 +117,7 @@
         },
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:9d64cf4ef6fbf61872da9ecbad420c5066f97ee0b024b83a5f3c78d5b6d106ef",
             "locator": {
               "kind": "symbol",
@@ -78,6 +133,17 @@
       "targets": [
         {
           "anchor": {
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+            "content": "sha256:32cd7225a59cc67fa6ff7f2eae88fc4b2addb2dd107b4498a39882e43707c156",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_curator_checklist"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
             "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
             "content": "sha256:cc162acf98173fc3468f60f2cdc618d85d01b5ecd4304bf633a08ad91e6766cd",
             "locator": {
@@ -88,18 +154,6 @@
             "path": "mcp/tests/test_knowledge_proofs.py"
           },
           "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
-            "content": "sha256:6dbcf251d408a618134a169d6f40eaaf18df630d72508e8c1f3db12c40dd5c57",
-            "locator": {
-              "end": 229,
-              "kind": "line_range",
-              "start": 134
-            }
-          },
-          "kind": "code"
         }
       ]
     },
@@ -108,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:73647c6be89bab95f610a9645de985a46cc0e1a37f13bd995f97f3104ffafc12",
             "locator": {
               "kind": "symbol",
@@ -119,7 +173,7 @@
         },
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:89f3f0eca8b92c18875ce78fd071bb13a539700e8fcb95183a327462c7c7d83f",
             "locator": {
               "kind": "symbol",
@@ -135,7 +189,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
             "content": "sha256:4b8539cd759156b4b275249cb1d061d3b7f534626781e779deef285c568ec406",
             "locator": {
               "kind": "symbol",
@@ -198,12 +252,12 @@
       ]
     },
     "9": {
-      "note": "The checklist writer owns the enclosure report projection; deleted regression fixtures do not supply a current pass.",
+      "note": "The checklist writer owns the enclosure report projection, locked SIGTERM-shielded write-boundary receipt recording (`write_quality_pair_files`, `record_checklist_writes`, `quality_pair_lock` outside `reports/`), and parent-only resolve preserving leaf-symlink `O_NOFOLLOW` refusal; deleted regression fixtures do not supply a current pass.",
       "targets": [
         {
           "anchor": {
-            "blob": "debdb3129deb37132e8c2ec46eed5b3cb5becbfa",
-            "content": "sha256:dbd3b502034909aa3f103d5d9e1813a5551f7414c0b53cd408d174e74580486f",
+            "blob": "28943adc9618c28c7b6cef920205cf531b1d1b05",
+            "content": "sha256:2c32bc9ba9a4cd52d846d7b5ec2e42e6f0cea017f936d7cd21a862ed611593dd",
             "locator": {
               "kind": "file"
             }

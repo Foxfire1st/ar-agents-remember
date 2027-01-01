@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans builder.py, bundle_gate.py, stage2/candidate_briefs.py, stage2/knowledge.py, and stage3/rejudge_context.py and is proven by two anchor-parity tests."
+  },
+  "applicability": "Every curation bundle linkedItems projection, Stage 2A invariant row merge, and Stage 3 rejudgment/repair cover map in knowledge_curation_bundle/ and curation_pipeline/.",
+  "conditions": [
+    "builder.py::_project_knowledge_change_anchors projects worklist added, retired, and reanchored entries onto linkedItems anchors and knowledgeChanges before linking hunks.",
+    "Stage 2A merge_invariant_source_rows merges duplicate stale_invariant and touched_invariant rows per INV-* and Stage 2/3 required_cover_ids match knowledge_gate.predicates.required_covers 1:1."
+  ],
+  "exclusions": [
+    "Clean base-only leaves with no prior-pass knowledgeChanges in candidate memory."
+  ],
+  "id": "INV-B2MCDT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_anchors_and_deferrals.py::test_prior_pass_added_retired_reanchored_anchors_match_gate_predicates"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §2.1",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Curation bundles project canonical prior-pass added, retired, and reanchored anchors from worklist facts into linkedItems anchors, linked hunks, Stage 2A merged per-invariant ownership and required covers (including duplicate stale + touched rows), and Stage 3 cover maps in 1:1 parity with knowledge_gate.predicates.required_covers.",
+  "supersedes": [],
+  "title": "Bundles and Stages 2-3 project prior-pass anchors matching gate covers 1:1",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

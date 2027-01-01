@@ -1,0 +1,87 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage3_rejudge_ownership.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+        "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint"
+        }
+      },
+      "facet": "Proves actionable [foreign_cover_id]/[unknown_handoff_cover] diagnostics, retained draft target file diff inclusion via build_rejudgment_diffs_for_ctx, and duplicate-item rejection.",
+      "id": "PRF-6JY5G1",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-dtos",
+        "leaf": "261112-BUG-L117"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+        "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint"
+        }
+      },
+      "facet": "Proves Stage 3 rejudgment cover-evidence resolution, prewrite target/proofs + require_sidecar=True cover sync, symlink-safe single-pass sidecar confinement, scratch-stored INV-* rejudgment admission, and publish/mqc ownership map parity.",
+      "id": "PRF-BBFGKQ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+        "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint"
+        }
+      },
+      "facet": "Proves detached post_mqc_checkpoint write/load/restore round-trips ownedEntryIdsByInv and requiredCoverIdsByInv for Round 2+ rejudgment and MQC validation.",
+      "id": "PRF-CFA3YS",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §4-ckpt",
+        "leaf": "261112-BUG-L117"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint` proves authoritative `SubjectCoverEvidence` resolution, retained draft target diff inclusion, cover filtering across rejudge and prewrite sync, actionable diagnostics, fail-closed symlink/traversal sidecar confinement, scratch-stored rejudgment reachability, and detached checkpoint restore round-trip.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+            "content": "sha256:ab24adaa0cb5ed150af1c859e793fcc3a64280b61233851ffc009b02c9e81ab2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage3_rejudgment_inv_002a1g_ownership_diffs_diagnostics_and_checkpoint"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "299d58af230988be0dcef3a25d6151e4cbbe27ca",
+            "content": "sha256:28034fc840ceee84ea2920195a9398ea31cbf2eddbc430e4192f7291c15a3fe8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_c04_and_c06_guards"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

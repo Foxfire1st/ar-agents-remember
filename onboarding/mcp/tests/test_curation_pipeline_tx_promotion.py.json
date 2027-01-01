@@ -1,0 +1,53 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_tx_promotion.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "dc30afa5427069bade4394d175b56cda26451dfd",
+        "content": "sha256:a73d6c6b68cab49efee7ab3f699b5ccdc74995baba76aa419d79a9b1cafa6fd3",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMemoryTransactionPromotion.test_transaction_parity_id_preservation_cas_pruning_and_guards"
+        }
+      },
+      "facet": "Proves dirty/untracked worktree parity, randomized ID preservation, CAS external-edit preservation, dead-PID pruning, renameat2 race & ENOSYS fail-closed protection, SIGTERM deferral, and dirty onboarding live route-index refresh/rollback.",
+      "id": "PRF-7CTN8K",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`TestMemoryTransactionPromotion.test_transaction_parity_id_preservation_cas_pruning_and_guards` verifies `MemoryTransaction` parity, CAS pruning, staged raise flush/rollback, busy-lease exclusion, `renameat2` races, SIGTERM deferral, and live route-index refresh/rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc30afa5427069bade4394d175b56cda26451dfd",
+            "content": "sha256:cefb9454aa784e788ed51ad9e08d90ce5e77b7e59a21ed5644b0e50fbf98ae63",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMemoryTransactionPromotion"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "dc30afa5427069bade4394d175b56cda26451dfd",
+            "content": "sha256:a73d6c6b68cab49efee7ab3f699b5ccdc74995baba76aa419d79a9b1cafa6fd3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_transaction_parity_id_preservation_cas_pruning_and_guards"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

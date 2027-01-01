@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
-        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:94a4e7d3643e98511db84a7d89da71caa89546a31ae9cd469634680e9a2832e4",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
-        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:92eda9fd04a56167b5651a261cb112a8981985729cab93a40d244ce5f51baa05",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage2b_prompt"
+        }
+      },
+      "id": "RLZ-6PDMPM",
+      "invariant": "INV-19MXS9",
+      "origin": {
+        "handoffEntry": "BUG-R120@v1 §2.2",
+        "leaf": "261112-BUG-L120"
+      },
+      "rationale": "Documents has_blocking_deferral=false for skip_deferred_unedited, blocking_deferral_ids target requirements, deferral-only redefer fields, and deferral_lifted disposition.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:92eda9fd04a56167b5651a261cb112a8981985729cab93a40d244ce5f51baa05",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage2b_prompt"
+        }
+      },
+      "id": "RLZ-HBA9VK",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Documents prior_leaf_changed_row preservation and restatement semantics in the static Stage 2B family prompt rules.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:94a4e7d3643e98511db84a7d89da71caa89546a31ae9cd469634680e9a2832e4",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -39,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:6bb1e3f12a3d35d78e28d5abbf6f1aea10ec5a56fc54b923514508953b4e7444",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage2a_knowledge_prompt"
+        }
+      },
+      "id": "RLZ-Q49TM4",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R117@v2 §2-§4",
+        "leaf": "261112-BUG-L117"
+      },
+      "rationale": "Instructs Stage 2A and rejudgment calls to use {\"id\":\"<id>\"} strictly for owned_entry_ids and {\"handoff\":\"<handle>\"} strictly for existing_handoff_handles or reply entries[].",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
         "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
         "locator": {
           "kind": "symbol",
@@ -54,6 +108,24 @@
       },
       "rationale": "Preserves verbatim source evidence keys (including diffs and source_diffs) while normalizing volatile metadata with zero regexes.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+        "content": "sha256:b660ed90eb336504ce17d3e445f368d84c069231a8f32bca8969696cf3175314",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage1_cards_prompt"
+        }
+      },
+      "id": "RLZ-ZN5KTS",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "l116-inv-yawcr1-stage1-targets",
+        "leaf": "261112-BUG-L116"
+      },
+      "rationale": "States static-first allowed_actions and exists=false rules in the KV-cacheable Stage 1 prompt header without regexes.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -62,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
             "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
@@ -73,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
             "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
             "locator": {
               "kind": "symbol",
@@ -84,7 +156,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
             "content": "sha256:42ab33d9f13207635cfeb0c6494deb8753836e71ea2abaa6929696666bb193bb",
             "locator": {
               "kind": "symbol",
@@ -95,7 +167,7 @@
         },
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
             "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
@@ -107,15 +179,14 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair (including `ASM-id` / `assumption` guidance and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
+      "note": "Structured prompt builders render Stage 1 typed cards (including static-first `allowed_actions` and `exists=false` guidance in `build_stage1_cards_prompt`), Stage 2A knowledge (`owned_entry_ids`/`existing_handoff_handles` cover guidance), Stage 2B relations/dependents (with static-first lifted family briefs, `prior_leaf_changed_row` and exact `base_members U replacement fields.members` rules, `document_deleted` / `action='retire'` rules, and `has_blocking_deferral`/`blocking_deferral_ids`/deferral-only `redefer`/`deferral_lifted` rules), Stage 3 repair (`context.stored_families`/`context.prior_leaf_changed_rows`, `ASM-id`/`assumption` guidance, and `invariant`/`family`-only `keep`), and Stage 3 coherence prompts grounded in structured truth fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
-            "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
+            "blob": "4bbc7a6177a72ab2975838713bef8e5e478137e8",
+            "content": "sha256:43f4f6a243a2f7236b45004ffa76cf85b0df7ee3e1da26a917407bc2dad44e40",
             "locator": {
-              "kind": "symbol",
-              "name": "build_stage3_repair_prompt"
+              "kind": "file"
             }
           },
           "kind": "code"

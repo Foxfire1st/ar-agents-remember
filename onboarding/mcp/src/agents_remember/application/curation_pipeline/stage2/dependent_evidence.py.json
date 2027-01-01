@@ -1,0 +1,236 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:9c00d7e23975a3fbc06f401d064aab76fcc46f06c468fd4edd81fa4b9767b7dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_memory_base_ref"
+        }
+      },
+      "id": "RLZ-1CF8W4",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Evaluates contract_error and explicit contract_path via _load_ws_contract before falling back to cached gitMeta memoryBase references.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:be946ebd736abfdc282896df3b96710fa94e7e5de3de0bbd206036c079ecaf54",
+        "locator": {
+          "kind": "symbol",
+          "name": "classify_dependent_document"
+        }
+      },
+      "id": "RLZ-5C3Z0J",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Projects checked Git regular-file deletion evidence and symlink-safe confined lstat fail-closed into the five-state DocumentState enum.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:91db299d8c0a238553945be04a7e881a160204875b465e265224cad7d51078c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage3_dep_removal_bounds"
+        }
+      },
+      "id": "RLZ-5PKYP7",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Computes live authorized and already_removed deleted DPD-* sets for Stage 3 repair using canonical memoryBaseCommit/contract base and knowledge/ presence.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:7ac665d8b80b11d189e3335b7a66e5a20880253e368755d785bfae7d5c86610f",
+        "locator": {
+          "kind": "symbol",
+          "name": "guard_outgoing_draft_dependent_removals"
+        }
+      },
+      "id": "RLZ-699GF0",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Aborts StopReason.GATE_FAILED before dry-run or commit if any outgoing draft record or history row violates live dependent removal bounds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:91db299d8c0a238553945be04a7e881a160204875b465e265224cad7d51078c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage3_dep_removal_bounds"
+        }
+      },
+      "id": "RLZ-8SGN3C",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Computes fail-closed dependent removal bounds honoring unreadable_unknown, directory scan OSError, bridge.contract failures, persisted reverse-retarget bindings, and stored same-owner DPD-* aliases.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:29860149881dee62bfdb646407e9005a060b33ae844e3c623b4866c88cfe4eb1",
+        "locator": {
+          "kind": "symbol",
+          "name": "collect_dependent_candidates"
+        }
+      },
+      "id": "RLZ-A97WZY",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Surfaces fresh-link deleted candidate DPD-* records, binds classification to stored current documents, and omits already-removed deleted DPD-* records.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:4d02bfe2f4edbcf5525d7ca22a0010256e07d2910351468f4693e612e32bd10c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ctx_contract"
+        }
+      },
+      "id": "RLZ-B5Y24V",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Returns a contract error whenever a present bridge exposes a non-WorktreeContract value instead of falling open.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:848b4564afe2f5c33e6deb7a6eb430e4b528d6d380f7e9b30243a168cd9209d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scan_dpd_json_paths"
+        }
+      },
+      "id": "RLZ-FMQS3B",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Distinguishes genuinely absent knowledge/dependents from non-directory entries, post-lstat FileNotFoundError races, and scandir PermissionError or OSError so unreadable directories fail closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:9c00d7e23975a3fbc06f401d064aab76fcc46f06c468fd4edd81fa4b9767b7dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_memory_base_ref"
+        }
+      },
+      "id": "RLZ-RM07GN",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Fails closed whenever an explicit contract_path is missing/unreadable, bridge.contract raises, or recorded_memory_base verification fails.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:13fd83da18959f0bf3834e5b7308714dacc4871e7c237cdbe98158a62ba4aa6d",
+        "locator": {
+          "kind": "symbol",
+          "name": "scan_code_deletion_evidence"
+        }
+      },
+      "id": "RLZ-SPE6PV",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Runs sanitized single-pass Git diff-tree --raw --find-renames --find-copies and uppercase/lowercase sparse skip-worktree scans failing closed on errors/timeouts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:7bcbce6fb7c7a4b90accf16ba6c1254401b872bf7f200720eaa141c42b07d121",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_dependent_removal_authority"
+        }
+      },
+      "id": "RLZ-XKZ2FH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Re-verifies live regular-file deletion evidence and stored candidate DPD-* current document binding immediately before emitting canonical removal.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`scan_code_deletion_evidence` and `classify_dependent_document` project sanitized `run_git` diff-tree, uppercase/lowercase sparse skip-worktree, and confined `inspect_confined_lstat` fail-closed into `DocumentState`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+            "content": "sha256:299e764386d634d4b4c4b7213dd8ee463a64f16658b46dc98486e9f2948e57bd",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_scan_dpd_json_paths`, `_resolve_memory_base_ref`, `_ctx_contract`, `collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` enumerate `knowledge/dependents` via split `os.lstat`/`os.scandir` fail-closed, check `contract_error`/explicit `contract_path`/non-`WorktreeContract` before cached `gitMeta`, propagate `aliases_unreadable`, and guard Stage 3 dry-run/commit drafts fail-closed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+            "content": "sha256:299e764386d634d4b4c4b7213dd8ee463a64f16658b46dc98486e9f2948e57bd",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

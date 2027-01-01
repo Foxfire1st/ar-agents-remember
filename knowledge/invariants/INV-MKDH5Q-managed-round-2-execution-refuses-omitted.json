@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans five modules across application/curation_pipeline and cli/pipeline and is guarded by tests preventing managed round-2+ bypasses, TOCTOU verdict swaps, and cross-leaf or wrong-round checkpoint consumption."
+  },
+  "applicability": "Every managed round-2+ repair receipt dispatch, formal preflight check, verdict parse, and checkpoint restore across post_mqc_checkpoint.py, scoped_repair.py, formal_routing.py, curate_execution.py, and repair.py.",
+  "conditions": [
+    "_validate_repair_mode_binding refuses managed round-2+ receipts launched without --repair-verdict, and load_and_verify_bound_repair_verdict reads, SHA-verifies, parses, and receipt-binds repair_verdict.json once before formal preflight and passes that exact spec via cfg.verified_repair_verdict.",
+    "verify_checkpoint_identity enforces exact leaf_id, resolved contract_path, task_doc_rel, complete receipt identity pair, and exact prior round before scoped_repair consumes a checkpoint."
+  ],
+  "exclusions": [
+    "Round-1 initial guided curation runs that consume no prior checkpoint or repair verdict."
+  ],
+  "id": "INV-MKDH5Q",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_checkpoint_and_outcome.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §2.2b",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Managed round-2+ execution refuses omitted repair-verdict dispatch, verifies verdict SHA-256 and identity bindings from a single read before formal preflight and passes that exact verified spec into repair execution, and verifies checkpoint leaf ID, resolved contract path, task document ref, receipt identity pair, and exact prior round before consuming a checkpoint.",
+  "supersedes": [],
+  "title": "Single-read SHA-verified repair verdicts and strict checkpoint identity checks",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

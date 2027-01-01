@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across bundle_gate.py and stage2/knowledge.py and proven by two dedicated diff-truncation and hunk-scoped grounding tests."
+  },
+  "applicability": "Every Stage 2A invariant and unexplained-hunk diff resolution and quote-grounding step in application/curation_pipeline/.",
+  "conditions": [
+    "is_diff_clamped flags only diffTruncated=True, standalone trailing [diff clamped], or unflagged empty text under diff_text_clamped without false-matching source literals.",
+    "Every clamped hunk requires non-blank stage0.file_diffs, strips clamped diffText from prompt facts, grounds unexplained-hunk quotes strictly against the extracted unified hunk block, and aborts fail-closed when full hunk evidence is absent."
+  ],
+  "exclusions": [
+    "Unclamped bundle hunks whose full diffText already fits within the bundle byte budget."
+  ],
+  "id": "INV-5T9178",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_bundle_gate_and_diffs.py::test_diff_truncation_uses_full_stage0_diffs_and_hunk_scoped_grounding"
+      ],
+      "path": "261112-BUG-L120-curator-handoff"
+    },
+    "handoffEntry": "BUG-R120@v1 §1.2",
+    "leaf": "261112-BUG-L120",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 2 invariant and unexplained-hunk collection detects only genuine clamped diffText (standalone trailing [diff clamped], diffTruncated=True, or unflagged empty text under diff_text_clamped), requires non-blank full stage0.file_diffs for every clamped hunk, strips clamped diffText from prompt facts, and grounds unexplained-hunk quotes strictly against the identified unified diff hunk block.",
+  "supersedes": [],
+  "title": "Stage 2 detects genuine clamped diffText and uses hunk-scoped full diffs",
+  "writer": {
+    "at": "2027-01-01T09:32:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L120",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
+  }
+}

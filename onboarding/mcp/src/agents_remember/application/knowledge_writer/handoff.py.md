@@ -188,9 +188,9 @@ read_handoff_shapes uses the same entry, record and history decoders as full wri
 - Shared producer shape decoding is separated from full Curator intake, without weakening full-writer scope/admission checks.
 
 
-### Structured `Problem` Diagnostics Without String Reparsing
+### Structured `Problem` Diagnostics And Zero-Regex Legacy Location Parsing
 
-`Problem` (`:102-121`) carries exact `where_section`, `where_index`, `where_field`, `target_id`, `expected_kind`, and `observed_kind` directly from `_Site` and delegated validators (`row_items`, `row_tests`, `record_keep`, `stands_on_patch`, `rule_titles`) and projects to `ValidationProblem` via `to_validation_problem()` without reparsing display locations. `read_handoff` (`:340-343`), `_read_document` (`:356-389`), and `read_producer_entry` (`:592-625`) share these decoders.
+`ProblemLocation` and `Problem` (`:130-167`) carry exact `where_section`, `where_index`, `where_field`, `target_id`, `expected_kind`, and `observed_kind` directly from `_Site` and delegated validators (`row_items`, `row_tests`, `record_keep`, `stands_on_patch`, `rule_titles`) and project to `ValidationProblem` via `to_validation_problem()`. When a legacy caller omits `where_section`, `to_validation_problem()` invokes zero-regex `_parse_where_location` (`:108-126`) to extract 1-based ASCII-digit `entries[N]`/`records[N]`/`history[N]` section, index, optional target, and field suffix without failing on non-ASCII digits. `read_handoff`, `_read_document`, and `read_producer_entry` share these decoders.
 
 ## Evidence
 
@@ -217,7 +217,7 @@ The document's sections and their readers.
 
 - The template's `incidental` is written as `support`. [8]
 
-- One refusal reason: where, and what. [9]
+- One refusal reason: where, what, and optional structured location metadata. [9]
 
 - A ruling no record names is refused, and so are proofs on it. [13]
 - Locators in the file form: symbol, line range, whole file. [14]
@@ -279,4 +279,4 @@ Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 - The entry reader validates replace_evidence as a boolean before constructing the request, and only literal true sets its flag. [27]
 - The shared producer entry decoder serves producer shape checks. Full writer entry intake applies scope, admission, title and ruling-attachment checks. [31]
 
-- `Problem` and `_Site` capture structured section, index, field, target ID, and declared input kinds directly at validation sites. [38]
+- `ProblemLocation`, `Problem`, `_parse_where_location`, and `_Site` capture structured section, index, field, target ID, and declared input kinds directly at validation sites, with zero-regex ASCII-digit `entries[N]`/`records[N]`/`history[N]` fallback parsing when `where_section` is omitted. [38]

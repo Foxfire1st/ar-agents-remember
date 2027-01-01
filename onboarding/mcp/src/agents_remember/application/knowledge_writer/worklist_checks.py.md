@@ -51,11 +51,11 @@ No Domain Documentation entries are configured in `system/sources.md`. These are
 
 - Item scalar types, actual integer base revisions and consumed collection shapes are checked without claiming full-schema validation. [2]
 
-- Own-origin records and repair-pass `still_rejected`/`planned:`/`hunk:` rows need a worklist subject for a genuinely new judgment; hoisted trusted pre-operation same-owner history (`_prior_own_subjects`) permits existing-row renewal (including superseded `reconsider:*` rows) without authorizing candidate-created or foreign rows. [3]
+- Own-origin records and repair-pass `still_rejected`/`planned:`/`hunk:` rows need a worklist subject for a genuinely new judgment (refusals carry explicit `where_section="history"` and `target_id=subject`, plus `where_index` on unmatched requests); hoisted trusted pre-operation same-owner history (`_prior_own_subjects`) permits existing-row renewal (including superseded `reconsider:*` rows) without authorizing candidate-created or foreign rows. [3]
 
 - Renewal eligibility comes from parseable pre-authoring own-leaf history bytes; current-operation rows, foreign history and unreadable documents grant none. [10]
 
-- Only newly authored history rows are passed through the same-run governing-row check. [4]
+- Only newly authored history rows are passed through the same-run governing-row check (`_judgment_problems` attaches `where_section="history"` and `target_id=subject` on hidden-change refusals). [4]
 - Every matching stale/touched/family item is examined until a genuine shared-predicate violation is found. [5]
 - The retained CLI fixture orders both stale/touched items and then reverses them; each refused disposition preserves both current memory bytes and the closed attempt. [7]
 - The family fixture requires refusal of no_impact and assigned judgments over a changed guarantee. [8]

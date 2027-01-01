@@ -10,7 +10,7 @@ Unit-regression suite proving deterministic read-only formal-verification prefli
 
 ## Code Commentary
 
-Tests Trigger 1 (`proofRequiredTargets`) across `evaluate_formal_preflight`, direct start (`determine_direct_start_intake` HTTP 409), CLI `curate.run` (exit 2 without `build_backend`), and detached `execute_pipeline_receipt` (exit 1, settled failed + delivery drain, identical candidate memory tree SHA); Trigger 2 (`TreeFormalGraphView`) across clean untouched formal records (no refusal) vs touched `codeScope` `FCL-*`, added standalone `PPK-*`, removed `FCL-*`, and stale `PPK-*`; and Trigger 3 (`PPK-*`/`FCL-*` `RepairDirective` on memory BLOCK) across `handle_pipeline_role_message`, `compose_failure_notice`, held-wake `preflight_held_pipeline_intake`, detached `repair_verdict.json`, and `open_held_pipeline_seat` (`cannot-open`, claim released, `spawn_pipeline_worker` never called).
+Tests Trigger 1 (`proofRequiredTargets`) across `evaluate_formal_preflight`, direct start (`determine_direct_start_intake` HTTP 409), CLI `curate.run` (exit 2 without `build_backend`), and detached `execute_pipeline_receipt` (exit 1, settled failed + delivery drain, identical candidate memory tree SHA); Trigger 2 (`TreeFormalGraphView`) across clean untouched formal records (no refusal) vs touched `codeScope` `FCL-*`, added standalone `PPK-*`, removed `FCL-*`, and stale `PPK-*`; and Trigger 3 (`PPK-*`/`FCL-*` `RepairDirective` on memory BLOCK) across `handle_pipeline_role_message`, `compose_failure_notice`, held-wake `preflight_held_pipeline_intake`, detached SHA-verified `repair_verdict.json` (constructed via `_write_detached_formal_verdict` with strict identity/SHA bindings), and `open_held_pipeline_seat` (`cannot-open`, claim released, `spawn_pipeline_worker` never called).
 
 ## Relationships
 
@@ -18,4 +18,4 @@ Tests Trigger 1 (`proofRequiredTargets`) across `evaluate_formal_preflight`, dir
 
 ## Evidence
 
-- Proves read-only formal preflight refusal on all three triggers across CLI, direct start, held wake, held open, detached execute, and memory BLOCK repair with zero memory mutation. [1]
+- Proves read-only formal preflight refusal on all three triggers across CLI, direct start, held wake, held open, detached SHA-verified execute, and memory BLOCK repair with zero memory mutation. [1]

@@ -22,9 +22,9 @@ The existing role_start registrar accepts optional step_up and passes it unchang
 
 ## Current source contract
 
-The role_message description distinguishes host acceptance from AR acceptance: a waited consuming turn ending is not AR acceptance. Held means queued for delivery when the recipient can take it, and the caller must never resend held; hold-store capacity stays with the delivery/reference owners rather than inline in the shortened docstring. Input shape, host delivery ownership and permission boundaries remain unchanged.
+The role_message description states that recipients are addressed by `agent_id`, `role`+refs, or matching both (mismatch refuses), and distinguishes host acceptance from AR acceptance: a waited consuming turn ending is not AR acceptance. Held means queued for delivery when the recipient can take it, and the caller must never resend held; hold-store capacity stays with the delivery/reference owners rather than inline in the shortened docstring. Input shape, host delivery ownership and permission boundaries remain unchanged.
 
-- Message docstring clarifies host-only acceptance, queued held delivery and no resend. [10]
+- Message docstring states addressing by `agent_id`, `role`+refs, or matching both (mismatch refuses), host-only acceptance, queued held delivery and no resend. [10]
 
 ## Evidence
 
@@ -42,18 +42,9 @@ The role_message description distinguishes host acceptance from AR acceptance: a
 - The caller harness name comes from MCP initialization. Role start forwards `step_up` into `RoleStartCall` and delegates launch through the shared request thread. [6]
 
 
-- The registrar declares typed start/set/message inputs and delegates to their payload owners. The current `role_message` description distinguishes host acceptance from AR acceptance and says held is queued and must never be resent. [1]
-
-
-
+- The registrar declares typed start/set/message inputs and delegates to their payload owners. The current `role_message` description states addressing by `agent_id`, `role`+refs, or matching both (mismatch refuses), distinguishes host acceptance from AR acceptance, and says held is queued and must never be resent. [1]
 - The typed role start, role start set and role message declarations expose the public inputs and compact descriptions. The payload owners retain launch, message and receipt policy. [3]
-
-
-
 - The registration that mounts the role tools and the settings initializer. [8]
-
-
-
 - The role registrars build typed calls and delegate to their payload owners. Both start handlers use the shared request-thread helper, which drains blocking work before propagating cancellation. [9]
 
 

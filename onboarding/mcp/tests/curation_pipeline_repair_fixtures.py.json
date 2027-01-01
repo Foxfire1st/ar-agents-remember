@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`build_leaf_world`, `sample_checkpoint`, `setup_block_auth_world`, `build_paseo_impact_fixture`, `make_repair_receipt_fixture`, `TxWorld`, `build_tx_world`, `SingleBatchBackend`, `patch_bridge`, and `run_tx_probe` supply hermetic fixtures for review-repair, scoped-repair, isolated transaction/publisher, and Paseo impact tests.",
+      "note": "`build_leaf_world`, `sample_checkpoint`, `write_repair_verdict_fixture`, `setup_block_auth_world`, `build_paseo_impact_fixture`, `make_repair_receipt_fixture`, `TxWorld`, `build_tx_world`, `SingleBatchBackend`, `patch_bridge`, and `run_tx_probe` supply hermetic fixtures (including strict verdict/checkpoint identity fields) for review-repair, scoped-repair, publication-atomicity, checkpoint/outcome, isolated transaction/publisher, and Paseo impact tests.",
       "targets": [
         {
           "anchor": {
-            "blob": "a6553dd2549c983cc5b95ba738b08eac2b8d918b",
-            "content": "sha256:9666a40ae0852162a7cbea78c2c862bc336731f413e0f088b04f3e8ebed1879a",
+            "blob": "263dcd2a87fbaf97342c7362db19c8a492c3127e",
+            "content": "sha256:a1a8f9b03f2b6204047714f3fb022ff245c748c8ade1178c32441f501c84582a",
             "locator": {
               "kind": "file"
             }

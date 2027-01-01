@@ -1,0 +1,3280 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L118",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fa85efaf360a5ad1da5d337ae6a678ee9bdae71e9244146eba27bd039b4beff0",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J1Z84Y",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:38b97a131bed783ee803419efa8f2496c1e10c73fcf669e1c40360446472329d"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:0c2b6752b6b3b91c451789da69034f7f15a43d57496c2d1516346228165063e8",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J74STG",
+          "packageRevision": 3,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:524922c516aafcdd69c4a32cf4b1aff1de8fe1f5d5e501d90315981221dff230"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fb01f9c5e724efe6a0c5e157132f56016968889d00fb1b5073fe186f0e927585",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-0APAHP",
+          "packageRevision": 3,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:4baa101bc79b68bbc75c1da4cabfd910548b0ea2f476a8fecd879ac10b71626c"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2027-01-01T05:33:11+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L118",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "27010101-0003-4000-8000-261112000118",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2027-01-01T05:33:11+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L118",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "27010101-0002-4000-8000-261112000118",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "f974411526cdfddb56b3130c976063324b6e1e2f",
+    "verdictRef": "notes/reports/reviewer/27010101-0002-4000-8000-261112000118/role-launch/261112-BUG-L118-memory-review-verdict-m2-post-sync.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-07EKTD",
+      "items": [
+        "sha256:82039cb92ac85c536cd7702ac1a0facb2c8554227dcb51aeaa3760d34eb4b7c7"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:82039cb92ac85c536cd7702ac1a0facb2c8554227dcb51aeaa3760d34eb4b7c7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0CBWZB",
+      "items": [
+        "sha256:4c309d69f1258f845c4c71f3165db458c2919bb7245b86a902a9105763978274"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/knowledge_worklist/compute.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_worklist/compute.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0EZHFM",
+      "items": [
+        "sha256:3d355bca2ceeb24258fb26110fc587c7d7ee9431040c3fc79d27d4399d9d2104"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/overview card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        },
+        {
+          "blob": "e31c93d5b31d7f17b6e217137dd9bc9a26ade28a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        },
+        {
+          "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+        },
+        {
+          "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+        },
+        {
+          "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+        },
+        {
+          "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        },
+        {
+          "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+        },
+        {
+          "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+        },
+        {
+          "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        },
+        {
+          "blob": "6fdf861ee09f54456f02085107f4ffe94e842744",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+        },
+        {
+          "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        },
+        {
+          "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py"
+        },
+        {
+          "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py"
+        },
+        {
+          "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+        },
+        {
+          "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
+        },
+        {
+          "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0NWD2Z",
+      "items": [
+        "sha256:255f6abb9194f117c9398a6eae7dbf3b72502a8a4a1d534391d681e2589dbb65"
+      ],
+      "reason": "mcp/tests/test-evidence-lanes.toml only added two existing unit-regression test modules; certification profile and surviving operations are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0R5F5F",
+      "items": [
+        "sha256:2388db5752227119ca846cc58e730eb612eecac8abe802509daeff9cab3f7bc8"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:2388db5752227119ca846cc58e730eb612eecac8abe802509daeff9cab3f7bc8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0TSJ8J",
+      "items": [
+        "sha256:b59602b67d9ea448eafcb778e536be1abca8847b7f2bb5ce748e4591bc5b66fe"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:b59602b67d9ea448eafcb778e536be1abca8847b7f2bb5ce748e4591bc5b66fe"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0W17CM",
+      "items": [
+        "sha256:a50f1cc332c8c34706fd3587c7c5ea3751a8acf267ad66cc4c6cfd9577460aba"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:a50f1cc332c8c34706fd3587c7c5ea3751a8acf267ad66cc4c6cfd9577460aba"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0WT3JT",
+      "items": [
+        "sha256:cd3af185ea69101ee8ba3559c985117dd17adc4028b48100afe73664fdc946cb"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:cd3af185ea69101ee8ba3559c985117dd17adc4028b48100afe73664fdc946cb"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "content": "sha256:1de6a13d7ed05d87f33d04510bfb4e05b38d7673e1e8248866c95a4ea16995f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_rec"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+            "content": "sha256:bb7047588afc5e12ca8a2b8a3bd4653d1f2d3cbebe72f5f6d6b5060964593b40",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_rec"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-9Q42TZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1028G4",
+      "items": [
+        "sha256:373ca97cd2ae7898bdc39be1721c2c2fcb108eef8b20a6886f5d86cf526a2ac2"
+      ],
+      "reason": "stage2/dtos.py::_check_patch_rec added dependent-removal checking beside STAGE2_ALLOWED_RECORD_KINDS without changing deterministic ASM-* materialization or assumption kind admission.",
+      "revision": 1,
+      "subject": "INV-H5V43V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1154M2",
+      "items": [
+        "sha256:46f3624f4f9e9470aa8f1558bd26331f4df41127af9c0f140b642b1183136297",
+        "sha256:7451756bf5377727914dc09386de0758749a37aa53ea24b3af9982ca7af3229b"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1AAHC2",
+      "items": [
+        "sha256:397175685a24e497d7303984cd2338eb95973e85886f6ed727e20f9347dc5c58"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:397175685a24e497d7303984cd2338eb95973e85886f6ed727e20f9347dc5c58"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1JF2MS",
+      "items": [
+        "sha256:008f8fd11ecfd140d468b12427ff5d39c9e300ae3334733b757d1a58d1f8f8b5"
+      ],
+      "reason": "Re-confirmed DPD-TXRND9 (docs/reference/knowledge-system.md) against synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e over mcp-v3.9.0 base 9d75f6f24f15.",
+      "revision": 46,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1VJCJX",
+      "items": [
+        "sha256:5b816ac580565f9d5dcd9a8b09ceefefc32aa36abbb605576bd46377a1b157e9"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/knowledge_gate/predicates.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-248J3W",
+      "items": [
+        "sha256:2c03639b385a9972f70b7912853328419fee3b0a703333e1e691661ee3d7b087"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:2c03639b385a9972f70b7912853328419fee3b0a703333e1e691661ee3d7b087"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3GPE6C",
+      "items": [
+        "sha256:3175c425929d3cadca74809b4a7c546eb3dce5164e67205540dda516349fd10b"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:3175c425929d3cadca74809b4a7c546eb3dce5164e67205540dda516349fd10b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3HPEV2",
+      "items": [
+        "sha256:18a5a4f728452b06c7b1d6e3bd2078a115980ebda3091532a6b338b2b91dc921"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:18a5a4f728452b06c7b1d6e3bd2078a115980ebda3091532a6b338b2b91dc921"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3VTEFB",
+      "items": [
+        "sha256:e7c37075a7382ac4b9bbb19111f179e95113122d3887a942a7528dff6732dee7"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e7c37075a7382ac4b9bbb19111f179e95113122d3887a942a7528dff6732dee7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-416QMZ",
+      "items": [
+        "sha256:6537fc9d1fc4272583c2329031a29a7ef999564744c5f6c37ffa5a842aee6a65"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:6537fc9d1fc4272583c2329031a29a7ef999564744c5f6c37ffa5a842aee6a65"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4XB0BZ",
+      "items": [
+        "sha256:106eb9dd6d8e3396ea9bd45ea0876f495f8b1c76b57e2a49a997df710dce6cc2",
+        "sha256:3783eec8e9094f370c481424892467b4393c7f318260cbbbc5d64f3c2406eb7e",
+        "sha256:492701c171c855f032eec6711d102a69ed25a22dfa9ef7e8d1f802095861270c",
+        "sha256:825acf16137654a9e2be976f8cfdb9eac7512d99500e3e7cd78fd8564b1f0386",
+        "sha256:94d524a05f7b018c4e0484ba353597dc10ff19a11ed6453398c8e6060b45ca76",
+        "sha256:d694c8c36f5407f09834210f2c09a2f28f7d6f011d4309a9b5fd3a8c8e17b4db",
+        "sha256:e4658bc879b3bfafac0f3ee063b45cf73ef3fa4c3b9784c20c7c98b7cace4156"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test_curation_pipeline_stage2b_relations.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "e3fb4556d68bbc2a6df2315354f14b7009b70e3d",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_relations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2b_relations.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5TTJFE",
+      "items": [
+        "sha256:92c3c2d3682b98e4a50e565bd915a54202699c8250a4a304adcf2f68f061c752"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:92c3c2d3682b98e4a50e565bd915a54202699c8250a4a304adcf2f68f061c752"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6292KJ",
+      "items": [
+        "sha256:471791694c004ff55723824236c1573971556eb8c4c0a08d9c70aec3bfc2edfc"
+      ],
+      "reason": "mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml only added two new Stage 2B dependent-removal test modules; task enclosure scratch isolation is untouched.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6AXMVN",
+      "items": [
+        "sha256:6fda869f52ab98aec714dcff7300d2e85849d1a32a68c4789fb67b26f75a6cdb"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:6fda869f52ab98aec714dcff7300d2e85849d1a32a68c4789fb67b26f75a6cdb"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6RNJFK",
+      "items": [
+        "sha256:8567d3e72fff623f822768fb8b2e31815ac50cd8b2d14e6e3403b42689381328"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7PCTZ5",
+      "items": [
+        "sha256:a2883e87d97256964e53fdc02d9e9baabc4a0e6d71e157eb9b35e7371f790d83"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:a2883e87d97256964e53fdc02d9e9baabc4a0e6d71e157eb9b35e7371f790d83"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-861E4G",
+      "items": [
+        "sha256:3d4f379bc71648d8157b8da51a17914de261afc4000a7df6092b3f14d015358b",
+        "sha256:7f66b37e55ca972a1058fad46ab446831fd0ae609751d66c923d153670316c5a"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-87SP2R",
+      "items": [
+        "sha256:e046500223870293936f4fc82ef4d7a2f71928f4d0e33777d11fc38a6fd1bf95"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "6fdf861ee09f54456f02085107f4ffe94e842744",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 3
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 9
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 7
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 7
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 7
+        }
+      ],
+      "id": "ROW-8A5VGX",
+      "items": [
+        "sha256:6a977bd0e1c0268738d7e901084089b151e14e2d59c5cf30b047a7b13901f7cc"
+      ],
+      "reason": "Re-stamped strengthened FAM-Q20PAQ (r16) over synced mcp-v3.9.0 crossing-12 base (r15) preserving Stage 2B deleted-doc/retire policy, formal proof binding, and checkpoint memoryBaseCommit persistence.",
+      "revision": 16,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8X9A3Y",
+      "items": [
+        "sha256:4f2c9a3991015da752e33644821f2ccab5236d4fe88ff630fea3ad31a9fb1596"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/marks.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:4f2c9a3991015da752e33644821f2ccab5236d4fe88ff630fea3ad31a9fb1596"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8XDXFJ",
+      "items": [
+        "sha256:e7485675ea9d65d954f7532af4c8fb8155a46213d3ece495c850ad67fb4981d6"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e7485675ea9d65d954f7532af4c8fb8155a46213d3ece495c850ad67fb4981d6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-986ZM8",
+      "items": [
+        "sha256:65c578d4826e52ec4c4c291ad668aa530cb9b39f9765b8032f574f7555f55fc1"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-99GW6P",
+      "items": [
+        "sha256:f0487d6f75ae6a181c4ebceb542af3498e7b8361163d6656f5e812e47b6fe958"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:f0487d6f75ae6a181c4ebceb542af3498e7b8361163d6656f5e812e47b6fe958"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:3a6e23c8d27ef8677736b19653e6b6c110bed943502b4b69bc5a115df198e9df",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c01_patch_pre_last_write_wins_aliases_and_p2_shape_checks"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-E4DPDS"
+        },
+        {
+          "after": {
+            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "content": "sha256:3bffd467e62fd02966513855df67e4317da190ffe8bff7a1801f8c9b5494729e",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
+            "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-ASMHX4"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-9ENBHR",
+      "items": [
+        "sha256:f68ee8762598e65a345d1fe1ac6edabc369583f673cccdea6ff3e8e809309c27"
+      ],
+      "reason": "BUG-R118@v1 C-01/P2-1: added post-patch last-write-wins DependentRemovalBounds enforcement (_effective_patch_dep_bounds, _check_patch_rec_remove, _check_patch_history_row) across handoff: aliases in stage2/dtos.py::validate_patch_pre. Evidence (BUG-R118-INV-SXH9ZM): R2 code verdict PASS on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "revision": 7,
+      "subject": "INV-SXH9ZM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9HWDDR",
+      "items": [
+        "sha256:0a55331972711d8674b8b71b67a8804c1508e7223ec64cf4d55daf1ef4d3c522",
+        "sha256:229929292bb6eb0f72afaaa2c95b16cd347644c7bed1f5f2f924e6f7ce03c227",
+        "sha256:2fa63430f7c4377cb924bf911ee440c16e599b9a731c2e8ada9a49f32a9889e5",
+        "sha256:2fd1cd0940dd96ae27b91a101b432624aef7756a05d7e3da20a55f7b7723ce9f",
+        "sha256:7cd082510c2ad2015cefa8bd9cd6abea655818c36260438d5815d2fd8995eaef",
+        "sha256:b41d71e2440e5738030f547e2f961477fb77751e8e6d3c3edffc88e190942121"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test_curation_pipeline_writer_parity.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "e2ab81c2a9af9113be9bfc5057951f49180eb934",
+          "path": "mcp/tests/test_curation_pipeline_writer_parity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_writer_parity.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9XN47R",
+      "items": [
+        "sha256:56ecb18d79461b621cb85844acca3aa28bdb0473e1d47ed68b25c6e02da53f9d"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:56ecb18d79461b621cb85844acca3aa28bdb0473e1d47ed68b25c6e02da53f9d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ABB7Q9",
+      "items": [
+        "sha256:bbcc0e2343cc1dd62e91e71e8738b38a3710280ba5fd41e977fed82b2b283c70"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:bbcc0e2343cc1dd62e91e71e8738b38a3710280ba5fd41e977fed82b2b283c70"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ACMMJC",
+      "items": [
+        "sha256:e935948e36a36a837b1bdfdb59cf2e2c9d7759d293fa35e7ef5197c01f833d83"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e935948e36a36a837b1bdfdb59cf2e2c9d7759d293fa35e7ef5197c01f833d83"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-3BGCAT",
+          "revision": 5
+        },
+        {
+          "id": "INV-3FA4VG",
+          "revision": 2
+        },
+        {
+          "id": "INV-42JKF9",
+          "revision": 1
+        },
+        {
+          "id": "INV-5JEN5D",
+          "revision": 1
+        },
+        {
+          "id": "INV-6DFQ9P",
+          "revision": 3
+        },
+        {
+          "id": "INV-78GNBA",
+          "revision": 4
+        },
+        {
+          "id": "INV-9CSYZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-HAQRFD",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSJZS0",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0J963",
+          "revision": 1
+        },
+        {
+          "id": "INV-WJWSZ9",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ACSVHG",
+      "items": [
+        "sha256:3a3090daccd8428e5a54e34480e51b543defa6e5dc71fbf67d993cbac38a5bfd"
+      ],
+      "reason": "Examined all 12 members after strengthening INV-78GNBA (r3->r4) with Stage 2B/worklist/gate alignment and real-bridge E2E proof; landing pair judgment, checkpoint cutoff, and post-landing debt guarantees in FAM-NQQP2T remain accurate unchanged.",
+      "revision": 5,
+      "subject": "FAM-NQQP2T"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AKZYYC",
+      "items": [
+        "sha256:e44264395513c5abfd95eaf3f88a4545c9e82a14bd33ede82c778d75069ff9c0"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e44264395513c5abfd95eaf3f88a4545c9e82a14bd33ede82c778d75069ff9c0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B0YWPN",
+      "items": [
+        "sha256:c2e33370199875e00b9658b81d61a2e49ab3a0d5a9188b427c078dc1ad020a23"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:c2e33370199875e00b9658b81d61a2e49ab3a0d5a9188b427c078dc1ad020a23"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B2C03F",
+      "items": [
+        "sha256:143976ba5bda9cff1462079831e8fdfcf37f88c687087cee72752fb0fcbdfe5b"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B2KW03",
+      "items": [
+        "sha256:fd9e5cfed780b541a60871f69e44efd8b83d406f9a80d10eaaebf4ccf103ffc0"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:fd9e5cfed780b541a60871f69e44efd8b83d406f9a80d10eaaebf4ccf103ffc0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C3JZ91",
+      "items": [
+        "sha256:3dbb3f9094e5f8910939ef00e517c2eb0c7cc2da9088d4d53e1004bf4df1d0b6"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/prompts.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "e31c93d5b31d7f17b6e217137dd9bc9a26ade28a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CYPW66",
+      "items": [
+        "sha256:59e2b8d70f769a1ab23867cd9cad432ec001d676a46b4a5006d169241d049f91"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:59e2b8d70f769a1ab23867cd9cad432ec001d676a46b4a5006d169241d049f91"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DSD650",
+      "items": [
+        "sha256:1887f676aa93adf7f58836b82cb1ecd0252152369ff11713c43d53fa446c0792"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:1887f676aa93adf7f58836b82cb1ecd0252152369ff11713c43d53fa446c0792"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DY20JF",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Verified onboarding:mcp/tests/test-evidence-lanes.toml: only two new unit-regression Stage 2B dependent-removal test modules were registered and stale line-range citations were refreshed; existing prose remains accurate.",
+      "sources": [
+        {
+          "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E6TATA",
+      "items": [
+        "sha256:4989acebeced8850ccb42c308779f33fe12a6970d45586756da872d9b3937d3a"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:4989acebeced8850ccb42c308779f33fe12a6970d45586756da872d9b3937d3a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:f92997005b66c0d8ab1ef52515e5582217e1654a588791f511001db6bfe58a38",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-AZDWM9"
+        },
+        {
+          "after": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:9b51ac16f1636a54414f895675ed0d06ab9aab25becdde3d18879cceed17fc39",
+            "locator": {
+              "kind": "symbol",
+              "name": "PostMqcCheckpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+            "content": "sha256:c68d764f25b8e1569bc18939b8d2a3e6a75ebcadc876c165efb040d754962c10",
+            "locator": {
+              "kind": "symbol",
+              "name": "PostMqcCheckpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-37YGD5"
+        },
+        {
+          "after": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:99eb76d70100ea5cdb87bffe8149afda0ee55b673562618216cd683dc535b78f",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_stage_objects"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+            "content": "sha256:5531e1bed8f8f6625e15aaa679f7437b0b7890ef457fa6ac0278dbe1cf8acc22",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_stage_objects"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-606J5M"
+        },
+        {
+          "after": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:6c5506c0232b91b1ebd5098b6689ffe81e5c363ad7a8864ffc34995b2b58d2af",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+            "content": "sha256:07d6b7e27e9045babdbf2910e7082cf5f3a6450f7dd8bde5a997ac1171ff71c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-E554S9"
+        },
+        {
+          "after": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:8d13147ad13e2cd320fdd2c4988a6edc774757866a699880116f3ec82b0aac57",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+            "content": "sha256:0d64c1eda816966b634f89c1a778cf0a18897c16a4400f1fd689ebc952832c76",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-Y95EJV"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-E8E05D",
+      "items": [
+        "sha256:51dcd853c3123cfe9d698ef43e2235879540ba10cc9f5e7e33e0adb443636ff8"
+      ],
+      "reason": "BUG-R118@v1 C-04: persisted memory_base_commit (memoryBaseCommit) on PostMqcCheckpoint and restored gitMeta.memoryBaseCommit in restore_stage_objects so Round 2+ dependent removal bounds resolve against canonical memory base. Evidence (BUG-R118-INV-K478W9): R2 code verdict PASS on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "revision": 7,
+      "subject": "INV-K478W9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E9D160",
+      "items": [
+        "sha256:3e9c2076e208b09ef4c47a262981fb6356bfc955a7a2bb361a8873c57aaf7730"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/marks.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:3e9c2076e208b09ef4c47a262981fb6356bfc955a7a2bb361a8873c57aaf7730"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:035b7b4401bf78b81a47dcb65fa18ca7f4f512989bffe2f11a7d44ef34d51ba5",
+            "locator": {
+              "end": 651,
+              "kind": "line_range",
+              "start": 651
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
+            "content": "sha256:035b7b4401bf78b81a47dcb65fa18ca7f4f512989bffe2f11a7d44ef34d51ba5",
+            "locator": {
+              "end": 649,
+              "kind": "line_range",
+              "start": 649
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-ZTDYFT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ECNGGN",
+      "items": [],
+      "reason": "Synced mcp/tests/test-evidence-lanes.toml shifted the role-report suite line from 651 to 651 without changing its unit-regression membership or INV-0H8WBQ.",
+      "revision": 1,
+      "subject": "INV-0H8WBQ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-61S4SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-64SF86",
+          "revision": 1
+        },
+        {
+          "id": "INV-A2P54N",
+          "revision": 1
+        },
+        {
+          "id": "INV-H5V43V",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9A19X",
+          "revision": 1
+        },
+        {
+          "id": "INV-XNMKM3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ED25ZX",
+      "items": [
+        "sha256:a8d41a346fe4ea6c78b2ae575ab213464b88f90e0354c76efb0670aa1411bc22"
+      ],
+      "reason": "Examined all 6 members after touching stage2/dtos.py on INV-H5V43V (no_impact); typed producer assumption handoff, deterministic ASM-* materialization, and SQLite assumption indexing are unchanged.",
+      "revision": 1,
+      "subject": "FAM-JGJEJY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EEMARR",
+      "items": [
+        "sha256:d8050cfbabab57b97730f44ce7b469d9834079faa46e16e7a875f92dcbecc854"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EM6EAE",
+      "items": [
+        "sha256:93b65f79850711b4ae5d8a5df1f440c1a05e452025905b684ba9bc30d3a00cec"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ERCEDP",
+      "items": [
+        "sha256:f6ed11794fbe0bfec299109f508d3c0396e9468c509ee1cf4eff34dab1151df0"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:f6ed11794fbe0bfec299109f508d3c0396e9468c509ee1cf4eff34dab1151df0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EZXQZ7",
+      "items": [
+        "sha256:e8a7eb62dda043ffe8a9f501db9227fe891658fc59d4c0b1d07338900cc1dc25"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e8a7eb62dda043ffe8a9f501db9227fe891658fc59d4c0b1d07338900cc1dc25"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-F31YKY",
+      "items": [
+        "sha256:dd882ff3ed3df012159932c9ecddd5651744118bfca65d86e8f2c96d7dec10c5"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:dd882ff3ed3df012159932c9ecddd5651744118bfca65d86e8f2c96d7dec10c5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FD2VNQ",
+      "items": [
+        "sha256:e25850d224a0bc5581ff224492fab080a87a2f847f0f1ee56d393854cdef6277"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e25850d224a0bc5581ff224492fab080a87a2f847f0f1ee56d393854cdef6277"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FM0QKB",
+      "items": [
+        "sha256:2a943a9be933a7a2cb93aee94a342b46bbec8956bf1b7c735a5bae2f2b104da3"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:2a943a9be933a7a2cb93aee94a342b46bbec8956bf1b7c735a5bae2f2b104da3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FS3M0N",
+      "items": [
+        "sha256:f6a9f6c44e3a66d7c23023f5d78b809ab590c89e1d01c282bbbd1fb3a67bd2a5"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:f6a9f6c44e3a66d7c23023f5d78b809ab590c89e1d01c282bbbd1fb3a67bd2a5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G2B4HB",
+      "items": [
+        "sha256:5852158c03e0d7a6e28a7a85e8ce5749c1115bab17cca698eb9c51a223934bc8"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:5852158c03e0d7a6e28a7a85e8ce5749c1115bab17cca698eb9c51a223934bc8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GVNRDA",
+      "items": [
+        "sha256:c68fd25d14ebbb2c5eb1830ac35afa2b5b9b3e1e6ecf9ea2dc3f706085bc9aa7"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:c68fd25d14ebbb2c5eb1830ac35afa2b5b9b3e1e6ecf9ea2dc3f706085bc9aa7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GW82F6",
+      "items": [
+        "sha256:32349e2a0eaf1a78454c467b72e5fa34b48481c37875584927fef3da25e06b8d"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:32349e2a0eaf1a78454c467b72e5fa34b48481c37875584927fef3da25e06b8d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H0THK6",
+      "items": [
+        "sha256:bda2e8c6eadd84bb0aee320733f5cc119a82532c92fb197b1d4b23683d7ecdb4"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/compute.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:bda2e8c6eadd84bb0aee320733f5cc119a82532c92fb197b1d4b23683d7ecdb4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
+            "content": "sha256:abeb5c7a9952d21f416e7d966f480f38513491d3ff4e39364417118c26b2cedc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+          },
+          "before": {
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "content": "sha256:e601242265ed8646e42afc8e88559401e54f17cd8e26a42fc7bfd03e8f750424",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+          },
+          "id": "RLZ-9R6X1J"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-H1FK6Z",
+      "items": [
+        "sha256:5f6dc292972806213ca3241c297aad42d036eaaf3025da1a01bd6692dc0215bb"
+      ],
+      "reason": "Retired record with whole-file anchor on knowledge_gate/predicates.py; re-anchored at C with no meaning impact.",
+      "revision": 2,
+      "subject": "INV-MKZ0EA"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H39J38",
+      "items": [
+        "sha256:6be32329fd3c4002d391fa2e4ea253619d9797a7e5916e5633c2245abbf513e6"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:6be32329fd3c4002d391fa2e4ea253619d9797a7e5916e5633c2245abbf513e6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J294NN",
+      "items": [
+        "sha256:5ee822e35b0371c35d7c9c83c4f32590764573005f6440e00891f22ed805768c"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/marks.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:5ee822e35b0371c35d7c9c83c4f32590764573005f6440e00891f22ed805768c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JS6G9F",
+      "items": [
+        "sha256:aff74b9d3db418cb590a55ac1903869ed99139aa64e0211a74ec94c032ec0788"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/marks.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:aff74b9d3db418cb590a55ac1903869ed99139aa64e0211a74ec94c032ec0788"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JWT4N8",
+      "items": [
+        "sha256:ff3c41f1f26a5a516b3a99e863ecf6f36eff6aa6a9d29cd65562729eb35cb077"
+      ],
+      "reason": "mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml only registered two new Stage 2B dependent-removal test modules; silent role-agent turn-end policy is untouched.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KGY5YY",
+      "items": [
+        "sha256:1af204369831a4f82d173b4235a08ad608e5544ecc3717e40aeab1d97e06066a"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:1af204369831a4f82d173b4235a08ad608e5544ecc3717e40aeab1d97e06066a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KYENRN",
+      "items": [
+        "sha256:989893f877b74cfd16004318fa962a329128d73ee832540b7d4f3040f7d9eb5e"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:989893f877b74cfd16004318fa962a329128d73ee832540b7d4f3040f7d9eb5e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MDKCVW",
+      "items": [
+        "sha256:f57325e5b4998747406d795636fea5600eb747d6a8eb08f6268f850ee61218ae"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:f57325e5b4998747406d795636fea5600eb747d6a8eb08f6268f850ee61218ae"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-78GNBA",
+          "revision": 4
+        },
+        {
+          "id": "INV-E69002",
+          "revision": 1
+        },
+        {
+          "id": "INV-HW5ZB2",
+          "revision": 1
+        },
+        {
+          "id": "INV-PR8226",
+          "revision": 1
+        },
+        {
+          "id": "INV-XFKG0F",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-N0966Y",
+      "items": [],
+      "reason": "Examined all 5 members after strengthening INV-78GNBA (r3->r4) with Stage 2B/worklist/gate alignment and real-bridge E2E proof; absent-subject history admission policy and routes in FAM-G9WEBN remain accurate unchanged.",
+      "revision": 1,
+      "subject": "FAM-G9WEBN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+            "content": "sha256:c4cf37e1e5e8d5ffd74cd7c0c3f4645214a860a931e3fb8e1ada679427443ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_marks_and_gate_predicate_deleted_vs_renamed_vs_directory_shadow"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "PRF-5ZAHMG"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:4e60690d1fb6ff835b3aa380c02926b541558d56be6963392cd180180b6383cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c02_worklist_and_stage2b_agree_on_deleted_symlink_submodule_and_parent_symlink"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-PGZC6F"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:04b8aa143818205a6734f8844984a506d2d8696fc0fd5982176e2e886f13bdfe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c03_retargeted_live_dpd_never_deleted_without_git_rename"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-QSDEEE"
+        },
+        {
+          "after": {
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
+            "content": "sha256:4d9d7b35828a254e63d26f6a61aad5100983023d180b84df572cffba82134468",
+            "locator": {
+              "kind": "symbol",
+              "name": "changed_document_open"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KMD6WM"
+        },
+        {
+          "after": {
+            "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+            "content": "sha256:616f446448e68827b88a798fd42082bc4da5750fc3e0b6aa20404c0c5fbd87e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "changed_document_items"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+          },
+          "before": {
+            "blob": "d6b4995eacd7d52620ae7456cbbc8fab60d3379a",
+            "content": "sha256:7cabf440e4a53b992b6dd2755c30a6652e97badc855a47cf9b97645b977cda41",
+            "locator": {
+              "kind": "symbol",
+              "name": "changed_document_items"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+          },
+          "id": "RLZ-N5W449"
+        },
+        {
+          "after": {
+            "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+            "content": "sha256:1023ce9a2ee81e2dd5d8eaea342d3296b059176820ddea06a54fbdafd7b9818d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_candidate_tracks_same_document"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+          },
+          "before": "absent",
+          "id": "RLZ-S016CA"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-N6BT4G",
+      "items": [
+        "sha256:cebfd08338293cc7ea2d3e85ef5eb5e4d112510879b567dcc096335c432d4af4"
+      ],
+      "reason": "BUG-R118@v1 §1/C-02/C-03: extended knowledge_worklist/marks.py (DeletedDocContext, _path_or_ancestor_in, _candidate_tracks_same_document, _resolve_dependent_document, changed_document_items) to surface verified regular-file deleted tracked documents with documentDeleted=true and identity suffix 'deleted' while candidate DPD-* still tracks the same document. Evidence (BUG-R118-INV-ZHTFZ9): R2 code verdict PASS on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "revision": 3,
+      "subject": "INV-ZHTFZ9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N94Y8E",
+      "items": [
+        "sha256:e9d0f08095e4e5ea05ae75228f3957a0eeff22916502dfb60042b9d3ebb5f7ae"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NADFBN",
+      "items": [
+        "sha256:77b4f1e3f8035624affda73c5741f032803e83feae7b24c8e68f66f23323fc81"
+      ],
+      "reason": "Re-confirmed DPD-ZMQ523 (docs/design/python-evidence-system.md) against synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e over mcp-v3.9.0 base 9d75f6f24f15.",
+      "revision": 78,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NVG8ZR",
+      "items": [
+        "sha256:ef9ed6e422532978526d38fdd170e2e9b6fccdcba608f9317abadab835ad1c0b"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:ef9ed6e422532978526d38fdd170e2e9b6fccdcba608f9317abadab835ad1c0b"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NW2HQ9",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Verified onboarding:mcp/tests/evidence-lifecycle.toml: only two new unit-regression Stage 2B dependent-removal test modules were registered and stale line-range citations were refreshed; existing prose remains accurate.",
+      "sources": [
+        {
+          "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P8HRK3",
+      "items": [
+        "sha256:38870bde66ea39a999abf4b03d1bb40bd61689eac0ee346affb6409a1953a75e"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:38870bde66ea39a999abf4b03d1bb40bd61689eac0ee346affb6409a1953a75e"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PX0C7F",
+      "items": [
+        "sha256:2131f62ab97286fcaa9bae837f436867cb2d82814e20812c4cd3d34d744c5231"
+      ],
+      "reason": "Re-confirmed DPD-78737N (CONTRIBUTING.md) against synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e over mcp-v3.9.0 base 9d75f6f24f15.",
+      "revision": 88,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q10NDB",
+      "items": [
+        "sha256:201f4485a0a1a58a8c648ff1aa496323aa31c575d9d13d62fd22771f695eecf7"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:201f4485a0a1a58a8c648ff1aa496323aa31c575d9d13d62fd22771f695eecf7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q7YFKB",
+      "items": [
+        "sha256:77aab79065c0bceb3b1239714ca92bdb7b90e3cc599422fea3dbcca272c20e13"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:77aab79065c0bceb3b1239714ca92bdb7b90e3cc599422fea3dbcca272c20e13"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QG2KC0",
+      "items": [
+        "sha256:949982dfd978ff40094902e4cc01ba8e1a8290b39561eb481b597a3b2ca08718"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/knowledge_worklist/marks.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QXF8NX",
+      "items": [
+        "sha256:5bbb6c4f5c4fc9258a52f976942c3a010e5e03f7a42b90e7e462714b5c9e92bf"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R3TA4W",
+      "items": [
+        "sha256:847331ecb9740b2e1134253a5348f0d02219408126214dcef6070dbb92aecfbd"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:847331ecb9740b2e1134253a5348f0d02219408126214dcef6070dbb92aecfbd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+            "content": "sha256:c234f32b52a88a3ab5336bad984b14b5f8755654e56562fece1712e57b649e77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+            "content": "sha256:0c4aaec04c00971439b3069e6fe07689643886fd4f29a962995e86682de5e051",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RN8QBQ",
+      "items": [
+        "sha256:6c049008e5438eed73f28ec724cd8d5b343f855677a6822a8148a5927e221f5e"
+      ],
+      "reason": "mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml added exact consumer and lane registrations for the two new test modules without duplicates or missing paths.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:01b0b769127d35ec3a1b5c859936ddb2ceb8e548e0aae12052c20969133eb714",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c07_real_ar_bridge_e2e_stage2b_write_handoff_mqc_kic"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-MRJFY1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-SHVW5D",
+      "items": [],
+      "reason": "BUG-R118@v1 §1-§3: aligned worklist marks, knowledge_gate/predicates.py::changed_document_open, and stage2/dependent_evidence.py::verify_dependent_removal_authority with R27.4-record-kept so verified regular-file deleted documents refuse confirmation while stored and admit retired/retire removal once deleted. Evidence (BUG-R118-INV-78GNBA): R2 code verdict PASS on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "revision": 4,
+      "subject": "INV-78GNBA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:20f180b6d896c889be5e227a7ad58e0cdd28a91dd89ce8330fddd5cf64113154",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_p2_3_fresh_deleted_worklist_item_hydrates_in_changed_doc_and_deferrals"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-K4VNEG"
+        },
+        {
+          "after": {
+            "blob": "6589f29bfe9466283a8047fa1e49617df3269e0c",
+            "content": "sha256:5cdbbb6fc196ffc435de20d7eda87fcce1ba9934f21dfeeb7ff8b37a202e37a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_worklist_change_sets"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py"
+          },
+          "before": "absent",
+          "id": "RLZ-D9SWF5"
+        },
+        {
+          "after": {
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
+            "content": "sha256:72b54060f6b8e051b32082dbb4c837fc8519d07ebbccc7cf0720c86994852377",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Run.document"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
+          },
+          "before": {
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "content": "sha256:2e7ed1dff21b353fbd23c61d86b9ae9e08c721661301f596d979ea327456570f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Run.document"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
+          },
+          "id": "RLZ-GNV36S"
+        },
+        {
+          "after": {
+            "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
+            "content": "sha256:c33d6d834378d1eb8d83e9d1ee3eb53b54495bcbbcaf806b557be9bf9fd80e75",
+            "locator": {
+              "kind": "symbol",
+              "name": "_changed_document_snippet"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-WCFD56"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-SXFSQ0",
+      "items": [
+        "sha256:b1002acb0de44c9d6241b9c028da907b416832ad4936a757fe9e26f924920c6b"
+      ],
+      "reason": "BUG-R118@v1 §1: added DeletedDocContext regular-file deleted-doc propagation in knowledge_worklist/compute.py, additive documentDeleted=true on touchedStaleDependents and retire action cue in obligations.py, and [deleted] Markdown suffix in render_obligations_md.py. Evidence (BUG-R118-INV-4JD2MT): R2 code verdict PASS on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "revision": 6,
+      "subject": "INV-4JD2MT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T6Z0PN",
+      "items": [
+        "sha256:e3c24ec7b43c8505f61a321eca45ccd445c9eb742bb2cd843e40577a08869651"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/knowledge_worklist/marks.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:e3c24ec7b43c8505f61a321eca45ccd445c9eb742bb2cd843e40577a08869651"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TDCASM",
+      "items": [
+        "sha256:b0f60a5eb24a349d69a00462156b0e12209f1b26020d7a93eaf1faf7fdda64be"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:b0f60a5eb24a349d69a00462156b0e12209f1b26020d7a93eaf1faf7fdda64be"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TN07YH",
+      "items": [
+        "sha256:7542348035550ba8f143bfd8747d53cf58e999d143332a0d3ba2923a7eabcc9b"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:7542348035550ba8f143bfd8747d53cf58e999d143332a0d3ba2923a7eabcc9b"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TZYYXY",
+      "items": [
+        "sha256:baf6ddbab8d83bff0fe4698eb72517b1df117733e7078b923b48df8490d208c5"
+      ],
+      "reason": "Verified onboarding:mcp/tests/overview: only two new unit-regression Stage 2B dependent-removal test modules were registered and stale line-range citations were refreshed; existing prose remains accurate.",
+      "sources": [
+        {
+          "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+        },
+        {
+          "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+        },
+        {
+          "blob": "e3fb4556d68bbc2a6df2315354f14b7009b70e3d",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_relations.py"
+        },
+        {
+          "blob": "e2ab81c2a9af9113be9bfc5057951f49180eb934",
+          "path": "mcp/tests/test_curation_pipeline_writer_parity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W13TDC",
+      "items": [
+        "sha256:0bfbc36eecc8b490a107f20b92973d9075018bd2b3164de15aa112dd2dd5ee01"
+      ],
+      "reason": "Re-confirmed DPD-ZT8YY7 (docs/design/python-pytest-bootstrap.md) against synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e with updated stress-durability anchor mcp/tests/test-evidence-lanes.toml:983-985.",
+      "revision": 89,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W7CDVH",
+      "items": [
+        "sha256:7dc103e2783755db0c11a0fee7829ead29030f0af34960d45e6574e331755a9c"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:7dc103e2783755db0c11a0fee7829ead29030f0af34960d45e6574e331755a9c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W9P08G",
+      "items": [
+        "sha256:ef104b5c906389d9e1b7098a324de5cbab50a06d1f0eb29fb0b7c7ae62d21800"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:ef104b5c906389d9e1b7098a324de5cbab50a06d1f0eb29fb0b7c7ae62d21800"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WCXYSS",
+      "items": [
+        "sha256:5b17807e31421371149fccdddb0b22d726dd670ff058033acd03448cd18aa9da"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:5b17807e31421371149fccdddb0b22d726dd670ff058033acd03448cd18aa9da"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X3GSBB",
+      "items": [
+        "sha256:bcf9df401448debfcc80b3b5df038089fe2e84456c7595f7623329e9cc31b2aa",
+        "sha256:cc10272934848e08d9d044fb828c42dca695506a6fdc1ae2c10c2644af7000cf"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:25dde6bb68485c6d8a02dd876a84092c0caf8bb805e9f7b20bad5d776d208d11",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c05_stage2b_dependent_reply_validation_holes"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-301PF1"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:64999c6d1100cc309fe0ef8696dc5cf8ce34e7fd87077fbc04f4e1fd0c0efcac",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c07_real_ar_bridge_refuses_symlink_broken_symlink_and_spoofed_remove_before_mutation"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-6YV7WX"
+        },
+        {
+          "after": {
+            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+            "content": "sha256:2ed720b537b454ceaee8a0426294f1c1ac4fdb83507affba307b481ac44e1485",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_decide_dependent_action_exhaustive_80_states"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "PRF-BHFM29"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:f7ad03efa9042c763e41788693cce6d8b8b2b9c3f8b1abc04853d5b9e249e866",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c01_outgoing_draft_guard_aborts_publish_dry_run_and_commit_on_reappeared_doc"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-BSAR77"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:ff4f18a5d6e6be1e75d259d35ee79e64ef38f20defa1fd8dbc73e2071a0f8a9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c06_git_timeouts_ambient_git_dir_lowercase_sparse_and_non_git"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-FRD3ZJ"
+        },
+        {
+          "after": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:0c2442c2aa4803001011feed3b078e5a1c2ed9c9b0e54936be87485e6a2d9f48",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c01_cross_channel_remove_rejected_everywhere"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": "absent",
+          "id": "PRF-HE6QD6"
+        },
+        {
+          "after": {
+            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+            "content": "sha256:120de1af366557164cd966bcee622c420ab05434131682190ac2834342cbb17e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_canonical_removal_spoof_detection_and_state_extraction"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "PRF-STVZ1J"
+        },
+        {
+          "after": {
+            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+            "content": "sha256:6723fbaeaf2d16722dd6e8ca5ee215affbd320b9780f9feb5ad50e8ae900897a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_classify_dependent_document_deletions_live_and_rename"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "PRF-YK5G8E"
+        },
+        {
+          "after": {
+            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+            "content": "sha256:3e7360589f36f73506cff157824164f9414d88360dcd732789c0e7739c02d686",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_classify_dependent_document_symlinks_dirs_and_escapes"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "PRF-ZKKVC0"
+        },
+        {
+          "after": {
+            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+            "content": "sha256:4f5059c1e9e690a16a3ee5a73c9b977d164889f2a0a7525738018fd2339b9153",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_family_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "before": {
+            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
+            "content": "sha256:1c6db4ed477bc37802d97c8f2c6dd7358dd9bf6559c8dd90f168f70463eca43e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_family_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "id": "RLZ-1PKC1Q"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:01fde492c4eab6a0b409e9a19eb7f6a7d3551c6574c46a2d709f9fcad8c64457",
+            "locator": {
+              "kind": "symbol",
+              "name": "classify_dependent_document"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-5C3Z0J"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:e1f674b20f712d1c1a7f0a9964889120d8ba57079afd875d3b45fc1ff4f64973",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage3_dep_removal_bounds"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-5PKYP7"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:7de4b8153c466b041d99ca182c6f4be1bc1ceeada62cac8063e9a43a22d3107d",
+            "locator": {
+              "kind": "symbol",
+              "name": "guard_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-699GF0"
+        },
+        {
+          "after": {
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "content": "sha256:4304a30919e478ef8bb891f8a37afb7fe42e5e8b9f94debab6f761eb9d2a14bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_dependent_record"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "before": {
+            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "content": "sha256:0c6af53d9d38a8d1ed944277a29713670cc74e96c137882c643721c5386fff51",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_dependent_record"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "id": "RLZ-6DNCFH"
+        },
+        {
+          "after": {
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "content": "sha256:7733299691c8a06787df02c09f4c627aa89be98a4010f390328a767a85cda012",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_stored_family_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "before": {
+            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "content": "sha256:291ae38a833f6e51616fe584bed6fc295f48975a205a657ca59ab9cbf7692e08",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_stored_family_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "id": "RLZ-A7YSJC"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:772e54f4d3865cde5e0d903d45e403118f4a2835d9b2cffafd09d74d58e2f49b",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_dependent_candidates"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-A97WZY"
+        },
+        {
+          "after": {
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:28328d7cc1aa16b6cc41d3394b92e788b933af9275ca174aecaf310f051523a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_and_commit_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
+            "content": "sha256:81440376b166c1e7c05a38c08951febefb1c29c66758fd3ec1ad9fbe4a6f7dd7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_and_commit_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-C2F5K0"
+        },
+        {
+          "after": {
+            "blob": "6fdf861ee09f54456f02085107f4ffe94e842744",
+            "content": "sha256:b8c3e2b885251c82949698cd210c55d9188caf82f9836cdbe17f8c3a4311b810",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage3"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CRPZB0"
+        },
+        {
+          "after": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:466f5feaa381925ae87da0dab51aec6e50620c86682d256c1dc345e1613acc90",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "RLZ-E6MQ38"
+        },
+        {
+          "after": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
+            "locator": {
+              "kind": "symbol",
+              "name": "canonical_dependent_removal"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "RLZ-FCGSCX"
+        },
+        {
+          "after": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_canonical_dependent_removal"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "RLZ-H6VG6D"
+        },
+        {
+          "after": {
+            "blob": "e31c93d5b31d7f17b6e217137dd9bc9a26ade28a",
+            "content": "sha256:6749d911f7c37b4a88fc9576e3b15386af4881a81de3b781eed15fb0298fcaec",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2b_prompt"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+          },
+          "before": {
+            "blob": "f70e535d41e9df99959f254cf24d59c56c2194ab",
+            "content": "sha256:57482a2148683c76678bc8fad66ba84b267e16b1827f19d5a4aa56f68b37a43a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2b_prompt"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+          },
+          "id": "RLZ-HBA9VK"
+        },
+        {
+          "after": {
+            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+            "content": "sha256:654e296ede2093e241a306f407126b54faa44ea460946bcb907a5e3057cd0a62",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_dependents"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KMB92K"
+        },
+        {
+          "after": {
+            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+            "content": "sha256:2d94e2c7efb2d50f953576444e2c1bd38df4f7a7cb59dec0d7a24ef9bf4cd56b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_dependent_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "before": {
+            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
+            "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_dependent_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "id": "RLZ-NNKBDK"
+        },
+        {
+          "after": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "decide_dependent_action"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "before": "absent",
+          "id": "RLZ-RJZFZW"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:93eec347e50300a735c84069ef20e7af15c76d18794ebbf7626690b1e850c58b",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_code_deletion_evidence"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-SPE6PV"
+        },
+        {
+          "after": {
+            "blob": "8528b8c9e4d31a44933787badfb7c562ea1789e8",
+            "content": "sha256:05ef1382a65a6748954fad79914dad39914918078cd9fa9455e12a0d9d4b692b",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_dependent_removal_authority"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-XKZ2FH"
+        },
+        {
+          "after": {
+            "blob": "6fdf861ee09f54456f02085107f4ffe94e842744",
+            "content": "sha256:891ecf305ec8e7626b0483847878460a0953f900c58cc10b03f6f2827606e7d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_writer_repair_round"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+          },
+          "before": {
+            "blob": "0582a630d42c972c2ac6994014780db5c3d83c2f",
+            "content": "sha256:8a94d49ce8f41221d37ad0f77c303bfbff117effd95e50c3e93e8faa82ef97d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_writer_repair_round"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+          },
+          "id": "RLZ-YTDT9W"
+        },
+        {
+          "after": {
+            "blob": "080fc8d0a40f3c8b1a8b22fed0244bc868222512",
+            "content": "sha256:65565683e309666b86a53a42aa1524d7ce03b221c90a231a6a41148380e644b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_invariant_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "before": {
+            "blob": "e29b676ea3a01bd990a128a31aa28230b5aaf409",
+            "content": "sha256:2feb463fdbb2ac6fd7b16e912df489fb0c52d1876f0d4ec287e2b7329324e23f",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_invariant_reply"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "id": "RLZ-Z6SYRM"
+        },
+        {
+          "after": {
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
+            "content": "sha256:bbb92095c01be34be257d03bab4dae346a20d968506ef1332db9d40f86c277fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_draft_with_align"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZZXDA9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-Y20RZ8",
+      "items": [
+        "sha256:20edd84deb3d6fa8210746d7af603c162fc99aa6eeb8e5a540b479e0a3991e6c"
+      ],
+      "reason": "BUG-R118@v1 §1-§3: added Stage 2B deleted-doc DPD-* discovery (stage2/dependent_evidence.py), pure 80-state finite decide_dependent_action policy (stage2/dependent_removal.py, verified in stage2_dependent_removal_policy/PROOF.bend), canonical action='retire' removal synthesis bypassing sanitize_dependent_record, cross-channel remove prohibition, Stage 3 outgoing-draft guards (publish.py, rejudge.py) and live bounds (mqc.py), and Stage 2B prompts.py retire rules. Evidence (BUG-R118-INV-0GBWN7): 221 passed (88 subtests) on clean-copy tree dd89d49b31fadd4b26f657f830e839d2edffb68b; R2 code verdict PASS",
+      "revision": 9,
+      "subject": "INV-0GBWN7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YB1MJH",
+      "items": [
+        "sha256:60da31709019dfd0d534c5ce4115970f29f2468ac00850bff696c9c471b05878"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:60da31709019dfd0d534c5ce4115970f29f2468ac00850bff696c9c471b05878"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YDKJW6",
+      "items": [
+        "sha256:859ac4632a30af9fec089d4a82827bd8138a7371aad526f1e995e32ed605aeef"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:859ac4632a30af9fec089d4a82827bd8138a7371aad526f1e995e32ed605aeef"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YV2VW3",
+      "items": [
+        "sha256:c3269d71af6c686dbf204fe4b03be8733ce4581e8b8dc0be81bfde5dbaa6c7d6",
+        "sha256:f460f6c9a4d2d1471562b0966af324516bad8a9d266d766cd565301975bb322c"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YY0Y03",
+      "items": [
+        "sha256:657d3758954751daa737817b5dcda902e80779caf65749d960c33f88ed444d92"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZGAGA6",
+      "items": [
+        "sha256:bcf9ef3241bf3e7ee75fd4c81d45727efd6105f95980e371041d95227a244d43"
+      ],
+      "reason": "Supporting import, helper wiring, or delete-only refactor in mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py covered by the leaf's updated Stage 2B/worklist/gate invariants (INV-0GBWN7, INV-4JD2MT, INV-78GNBA, INV-K478W9, INV-SXH9ZM, INV-ZHTFZ9).",
+      "subject": "hunk:sha256:bcf9ef3241bf3e7ee75fd4c81d45727efd6105f95980e371041d95227a244d43"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZZ8PE9",
+      "items": [
+        "sha256:b11b7b459024e7b98f1768b401c67b12ef241f4b292302254e18463468449e90"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py card prose and sidecar citations to reflect BUG-R118@v1 Stage 2B deleted-document DPD-* discovery, pure removal policy, and Stage 3 guard changes.",
+      "sources": [
+        {
+          "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bb7a08b3dbe4c8724867fc53a529345e724ba2df61153b69096d120d55a833f7",
+      "record": "ASM-FD729W",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ba057f0429fd0479205252e90413c628973f641037adde9ef0fe87422706a72f",
+      "record": "ASM-W5SQ60",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:aea01abfdebeea121dd1c67eb36d218061a53b9b49d2fe6012c64a6f9d3f73f7",
+      "record": "ASM-ZQ6ZEW",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e1a7fd1f4be1b43ae95ab1fc3059bf2acf12cae0caf8c78df3c435b542f81847",
+      "record": "DPD-78737N",
+      "revision": 86,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9ebcb8f20d5721cf80fb822b0ba9a25d490ffc851763805a21609032290ff8d9",
+      "record": "DPD-78737N",
+      "revision": 88,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b03f9b3d6f86164278dd9fb8fd7de5b1ffda6c5706ac5cbc7a94c926b41d3341",
+      "record": "DPD-TXRND9",
+      "revision": 46,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8d9a9e63b3e5b490de7b8677cbd36625a1639abb54d6914be33bc7fa043890a0",
+      "record": "DPD-ZMQ523",
+      "revision": 77,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2f314ce35b7b30ac410e93bb467ac8ac46e87338dbdaa311e4630b2d85b4f304",
+      "record": "DPD-ZMQ523",
+      "revision": 78,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fc79a631406812a4b8fc966d745b1ab5e861e83475f9f71b0231ecc60dfec6e4",
+      "record": "DPD-ZT8YY7",
+      "revision": 88,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2c191cf80f9b96e6904a06201bddc421a142d0983d92098ac626d81bb2946d0b",
+      "record": "DPD-ZT8YY7",
+      "revision": 89,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6ff57b2d4ec1fd738b55ecb61892bdd682b06bd52a3b5fb62c2cbe14dbcf0649",
+      "record": "FAM-Q20PAQ",
+      "revision": 15,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3bac65419914fb2a5ca86c94fdeb14204b2f0b9d14909ab0edbe5bf023f1b547",
+      "record": "FAM-Q20PAQ",
+      "revision": 16,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8c5d37eb182050141914270226b116cf8e06820ec9c303a0b5bacb796384492b",
+      "record": "FCL-0HYCJK",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7a9b1a3bf38824c5cb41acac2ce1cc0db641f18c138d982305ed3d3eee28467d",
+      "record": "FCL-0NS85G",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:12edc72f48f1fdd06262b9f0458af4cb0d6d120a46a9fe4abac739e71b855817",
+      "record": "FCL-0WNVHE",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:df116f8ec58fa4df2e71b51632d9bc8c7d8661961ecdf375db6631771ab1a514",
+      "record": "FCL-147BR8",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1a5cfba2bf801c3e238407669c858c3b74d70770e559dabba0a853b97e9d3279",
+      "record": "FCL-1EF2MY",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5912f9c8d2b0a53d387fd54d67d303e4352503bd229df997fe384ac956aac742",
+      "record": "FCL-1XSH1W",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7232da427a5cc672c6d6174e77d6a4fe93af5706739d48fbe84adf9901219b64",
+      "record": "FCL-23Q775",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:97a831759e90ddea1d742f046f295b673613459695e4e7822fe89fadb3836f0f",
+      "record": "FCL-52DQ0F",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T05:23:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:96dc839c4b0aceaa5ad15e5a070f71ca1fe5c986a22e91a5af04c8cb46c294dc",
+      "record": "FCL-594054",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:14628e67b1528b0894865f22a13494f9ef312ff8520bd3d4ecf86b0f0dc92fa6",
+      "record": "FCL-6Z6CBZ",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a03bd183accbfbd6d27183af0eb8e97335c3e386b7fb69961c248b2df7fbacaa",
+      "record": "FCL-77SYA3",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:151830dc6d3253daf473f27424fefd0a5259f6b5b1360bc9b4d8085d4df1715e",
+      "record": "FCL-7SA12G",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d3b86a64b8f6c5016d0a127a2a0a71320a7bda21b8c380439b7db4067db2513c",
+      "record": "FCL-8KNJJQ",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0c889c3395c78c8d4ec2acd2b8e35a571633fab6c2d58adc16fa2e0c12b4aa39",
+      "record": "FCL-9AT0MD",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae3ce37c8f12b1a31734b5f1e5cf3450560d0db09b8ba67c97d9cba9879e2085",
+      "record": "FCL-B31Y0Z",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:317a4fbf0eccbbf17921a099ebea54aae2a4ce5b453844659fbe6a9b95214272",
+      "record": "FCL-BBN5J2",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:194a3ee11c50f18b4ba344d2d437352d9db9523bbb39f244474837e67a67fd00",
+      "record": "FCL-C8VNBG",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0623d1851de7e5b9fbf677fde5c4bfd22e41abeb32382c14c3b7e03777c5f9ab",
+      "record": "FCL-ET7YG8",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:88477b3ae6575980d0190a0b353888f8fbcf20bdfac779c4bf16def42ff216f0",
+      "record": "FCL-ETP9QR",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e9a05c2e742c5ec10c83184ee943e54cdd28b0efc26a41cc95ecc2d0c8425b9f",
+      "record": "FCL-FWZ4GM",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:23bbfc5ad93384423ecd64ac8645244edfd8f96230f934ad8a3e27f13e0321d9",
+      "record": "FCL-G3E5EK",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c6897783df194467106f43cc25686fb97553a9e12302ad7906710b59f8ffb520",
+      "record": "FCL-K219Z9",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c68996542aabb2982dc4dbfdd3f20471f93dfba95acf58411c58b29cdbef5b62",
+      "record": "FCL-K3QC0S",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3a05b6249c60cddc4b303107599287780feea0a47cea8883d1a69e59c82c4214",
+      "record": "FCL-MKDC4Y",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:953f350fd5bd40fab6e77a0332c06aaf9877427446508d9098172a91fa75d40a",
+      "record": "FCL-N2RR54",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d7cdd8d8901d726c21ce42b4f51273bc6211c977dfb8179e5406d3a082821195",
+      "record": "FCL-NXXVNM",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b7ab43ca6165af1a707c3d39567e7a13f177e84057698846c5d9bde4b73220c",
+      "record": "FCL-P26WHF",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7ce2a6efbdc977a4c8de76637539d96a577b3bdadf1add0a475efc97d0760599",
+      "record": "FCL-V62AM8",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:53f8723c7e61ae54900465397a4eb3934363f10f4d6630e23ebfb980bfa05ee7",
+      "record": "FCL-WNCK4N",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ad1685104b87fe34c4df3414f363fd2ded44faa7137e81343754c721b62cff3b",
+      "record": "FCL-Y8D1D0",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:535ef91c391b68db8c824a676fdfb09f038b13713c2556ceee76b062f7399fa9",
+      "record": "FCL-YC1J8S",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:05ca2cc0fd7ea088d0248da356db3b6a51d07745bdac53d3e9835d2bf66a059f",
+      "record": "FCL-YYJJTF",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:86156b3eaf5b50c8ba735c63fa15230d0166073d53d6fbf0bba02963d5539d66",
+      "record": "INV-0GBWN7",
+      "revision": 9,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:aec8ccc8ceadb7238f810ec7f10bd52ab3e137869ab4f92f2f9d12d98964eac2",
+      "record": "INV-4JD2MT",
+      "revision": 6,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b52b388ad4714d9e26e1accf411fa27ab3546e109d0c5990d416d884e56d7a9b",
+      "record": "INV-78GNBA",
+      "revision": 4,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a28518019c9e34ed7c7825cc32b615a98a5987086ec3ba66308327f2341c1e4b",
+      "record": "INV-K478W9",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a15ee98689af105c0355e5ae7dd37a04a93be61ac841e69dd39179b7433dc00e",
+      "record": "INV-SXH9ZM",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:14d1cd11ef40a38256d3b08bef5110cbc0dfe931408ca5f5f5d743a7370f89e9",
+      "record": "INV-ZHTFZ9",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:128c270bafeee24ab4d9add624eb5cd71fbd70768569e88363a4d8daf6d58e76",
+      "record": "PPK-0APAHP",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:43:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f80e8632cfb9c542958022376fd9ddd5136d9b4d1e7935ea5d37c9e3e6b3636c",
+      "record": "PPK-J1Z84Y",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e5a22df0d501e627670ca8870ebedcbb1858d0463c986f48d0b46be8edd3a577",
+      "record": "PPK-J74STG",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T04:39:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L118",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010101-0003-4000-8000-261112000118",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

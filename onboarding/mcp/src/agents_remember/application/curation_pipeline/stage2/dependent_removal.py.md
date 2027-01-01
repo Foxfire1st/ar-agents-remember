@@ -1,0 +1,22 @@
+# mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py
+
+## Governing Overview
+
+[Application overview](../../overview.md)
+
+## Purpose
+
+Pure zero-I/O, zero-regex finite decision policy (`decide_dependent_action`) and canonical `DPD-*` removal shape helpers shared across Stage 2B dependent reply validation/emission, Stage 2 cross-channel `remove` blocking, Stage 3 patch pre-validation, and outgoing-draft verification.
+
+## Code Commentary
+
+Defines closed finite enums `DocumentState` (`live`, `edited`, `renamed`, `deleted`, `unknown`), `DependentAction` (`confirm`, `skip_deferred_unedited`, `retire`, `redefer`), and `RequiredDisposition` (`none`, `changed`, `changed_or_no_impact`, `retired`, `deferred_or_re_deferred`), along with frozen dataclasses `DependentActionObs` (5 x 2 x 2 x 4 = 80 states), `DependentActionDecision`, and `DependentRemovalBounds(authorized, already_removed, handoff_aliases, dependent_handles, aliases_unreadable)`. `decide_dependent_action` implements the total 80-state decision table formally verified in `knowledge/formal-sources/stage2_dependent_removal_policy/PROOF.bend`: `deleted` admits exclusively `action="retire"` emitting `emit_remove=True`, `inject_confirmed=False`, `require_record_null=True`, `required_disposition=RETIRED`; `live`/`edited`/`renamed`/`unknown` refuse `retire`, never set `emit_remove=True`, and restrict `skip_deferred_unedited` to `live` + `deferred` and `redefer` to `live`. `canonical_dependent_removal` constructs the deterministic `{"id": did, "key": did, "kind": "dependent", "remove": True, "fields": {}}` payload with zero `confirmed` injection; `is_canonical_dependent_removal` enforces exact key/id/kind/remove/empty-fields shape; `effective_dependent_handoff_aliases` gives any current draft or patch key-only record (including key-only `kind == "dependent"` records without a canonical `DPD-*` `id`) precedence by evicting any stored alias on that normalized key so `handoff:<key>` cannot borrow an authorized `DPD-*` removal; `is_ambiguous_unreadable_handoff_subject` fails closed on retiring handoff handles not owned by the current draft whenever `aliases_unreadable=True`; `normalize_dependent_subject`, `dependent_handoff_handles`, and `is_dependent_subject` resolve handles while preserving unrelated record kinds; `has_spoofed_remove` and `check_forbidden_record_removes` block model-injected `remove` keys across all unrelated channels; `draft_touches_dependent_or_remove` and `validate_outgoing_draft_dependent_removals` verify every outgoing draft record and dependent `retired`/`retire` history row against live `DependentRemovalBounds`; and `parse_dpd_filename_id` parses `DPD-*.json` record IDs strictly through `models/knowledge_files/documents.py::split_record_filename` alongside pure Git output parsers (`diff_forbids_deletion`, `parse_diff_tree_entries`, `is_sparse_skipped`). `item_document_state`, `item_action_obs`, and `dependent_action_error_message` bridge Stage 2B work items to the pure policy table. `merge_obligation_deferrals`, `deferral_record_allows_lift`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce blocking due-deferral joining, deferral-only `redefer`/`lift` target coverage, and early writer disposition parity.
+
+## Relationships
+
+Imported by `stage2/dependent_evidence.py`, `stage2/closure.py`, `stage2/dtos.py`, `stage2/knowledge.py`, `stage2/relations.py`, and `stage3/mqc.py`. Depends only on `draft.py` and Python standard library modules (`dataclasses`, `enum`, `typing`, `collections.abc`) with zero I/O and zero regexes.
+
+## Evidence
+
+- `DocumentState`, `DependentAction`, `RequiredDisposition`, `DependentActionObs`, `DependentActionDecision`, and `decide_dependent_action` implement the total 80-state pure Stage 2B dependent removal decision table formally modeled 1:1 in `stage2_dependent_removal_policy/PROOF.bend`. [1]
+- `canonical_dependent_removal`, `effective_dependent_handoff_aliases`, `dependent_handoff_handles`, `is_ambiguous_unreadable_handoff_subject`, `parse_dpd_filename_id`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce canonical removal shape, key-only alias shadowing, `aliases_unreadable` fail-closed retirement bounds, strict `split_record_filename` parsing, and blocking due-deferral guards. [2]

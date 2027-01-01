@@ -1,0 +1,45 @@
+{
+  "path": "mcp/tests/curator_reviewer_replay_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`_RoutingReplayBackend`, `_ReplayWorld`, `_build_replay_world`, `_run_round1_real_gates`, `_record_memory_review`, and `_wake_curator_from_reviewer` provide deterministic multi-round replay fixtures over real Git worktrees and canonical review transitions.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cafc91ebfb66f21e7c36fb9fb2b5aef507bfac0d",
+            "content": "sha256:7b6dba736086cac2eabc289ce3a24b69672e5d29a4f7e8c1edbc09b856183a85",
+            "locator": {
+              "kind": "symbol",
+              "name": "_RoutingReplayBackend"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cafc91ebfb66f21e7c36fb9fb2b5aef507bfac0d",
+            "content": "sha256:5a21cb4eb8aeb2f5e385e72995c932bd08f0d05fce860cade8e3a859d852213c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_replay_world"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cafc91ebfb66f21e7c36fb9fb2b5aef507bfac0d",
+            "content": "sha256:f93e4d643cafebd831d279081a1a2509049144fff7793bf6e19f8b9de5d811f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_wake_curator_from_reviewer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "1cda3ce0cf1f5b8807a564d252a4018ca8b485e1",
-    "commit": "d3eb931928fc2b9792e1ed9d544d8084a07131e3",
+    "codeTree": "c668d2677684bfc60bd6b19a6e039f9bf6172f89",
+    "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md remains accurate after merging 261112-BUG-L115 (which registered the two DPD removal test modules in mcp/tests/test-evidence-lanes.toml) and 260715-CFGUI-L1 (which appended the four settings test modules to unit-regression and integration in mcp/tests/test-evidence-lanes.toml), with the stress-durability lane anchor updated to mcp/tests/test-evidence-lanes.toml:979-981 and the documented pytest bootstrap and coverage flow unchanged.",
-    "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
-    "uncommitted": false
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate after registering L123 unit-regression and integration suites in test-evidence-lanes.toml.",
+    "task": "261112-BUG-L123",
+    "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
   "id": "DPD-ZT8YY7",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 86,
+  "revision": 94,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+      "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
-        "content": "sha256:63d96c59ae5770af5274112060f4a728beee9e523911e9d761168b931ea55201",
+        "blob": "ec52095c3dc6bea78d7556453ddbd03f73144a59",
+        "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 981,
+          "end": 995,
           "kind": "line_range",
-          "start": 979
+          "start": 993
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T23:37:51+01:00",
+    "at": "2027-01-01T22:11:59+01:00",
     "by": "agent",
-    "crossing": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L123",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
-    "task": "260715-CFGUI"
+    "seat": "27010117-0003-4000-8000-261112000123",
+    "task": "261112-BUG"
   }
 }

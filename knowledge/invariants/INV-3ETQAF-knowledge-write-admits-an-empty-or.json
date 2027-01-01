@@ -8,7 +8,7 @@
   },
   "applicability": "Family history row validation in knowledge_writer/writer.py and knowledge_writer/family_rows.py for ordinary converted leaf writes.",
   "conditions": [
-    "The resolved leaf worklist (loaded on demand in memory by leaf_write_report via resolve_leaf_worklist or supplied explicitly to write_knowledge) contains a reached_family item whose base and candidate member lists are both empty.",
+    "The resolved leaf worklist (loaded on demand in memory by leaf_write_report via resolve_leaf_worklist or supplied explicitly to write_knowledge) contains a reached_family item for the family, the produced family record has members == [], and either reached_family facts.members is empty or _base_family_is_empty confirms the K_B family record has members == [].",
     "Non-empty reached families still require every current member ID in examined, and direct write_knowledge calls with worklist=None or an unreadable persisted file still refuse."
   ],
   "exclusions": [
@@ -27,20 +27,20 @@
     "leaf": "261112-BUG-L57",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The knowledge writer admits an empty or omitted examined list on a family row only when the resolved leaf worklist's reached_family item reports an empty family on both the base and candidate memory sides, while still refusing empty examined lists for non-empty reached families and refusing direct write_knowledge calls lacking a resolved worklist.",
+  "statement": "The knowledge writer admits an empty or omitted examined list on a family row only when the resolved leaf worklist contains a reached_family item for the family, the produced candidate family record has no members, and either the reached_family item reports an empty family on both sides or the base K_B family record has members == [] (covering transient empty->B->empty replacement cycles), while still refusing empty examined lists for non-empty reached families and refusing direct write_knowledge calls lacking a resolved worklist.",
   "supersedes": [],
   "title": "Empty examined admitted only when reached family is empty at both sides",
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2027-01-01T09:32:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L120",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "27010106-0003-4000-8000-261112000120",
+    "task": "261112-BUG"
   }
 }
