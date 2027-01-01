@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-FD729W",
+    "ASM-W5SQ60"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all deferred x stale x DependentAction inputs that StateLive, StateEdited, StateRenamed, and StateUnknown never set emitRemove=True and never require DispRetired.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 9,
+    "uncoveredClauses": [
+      "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
+      "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
+      "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
+      "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest)."
+    ]
+  },
+  "declarationDigest": "sha256:e63c22d9614cb1b43b2453447fd983d285a5d771da671542ddce6f702b2e578c",
+  "declarationName": "claim_2_non_deleted_never_retire_or_remove",
+  "id": "FCL-0WNVHE",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-stage2-dpd-claim2-non-deleted-never-retire",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J1Z84Y",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Live, edited, renamed, and unknown dependent documents never retire or emit remove",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

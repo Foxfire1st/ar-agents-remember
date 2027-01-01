@@ -371,7 +371,7 @@
       }
     ],
     "emittedBendttSha256": "sha256:0c2b6752b6b3b91c451789da69034f7f15a43d57496c2d1516346228165063e8",
-    "executedAt": "2027-01-01T00:34:42.372252+00:00",
+    "executedAt": "2027-01-01T03:27:10.167263+00:00",
     "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
     "negativeControlPassed": true,
     "outcome": "passed",
@@ -387,7 +387,7 @@
     "leaf": "261112-BUG-L116",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-proof-package/v1",
   "sourceFiles": [
     {
@@ -398,14 +398,14 @@
   "title": "Stage 1 deleted-uncarded short-circuit, allowed_actions, and provenance admission Bend2 proof",
   "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
   "writer": {
-    "at": "2027-01-01T01:35:34+01:00",
+    "at": "2027-01-01T04:39:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

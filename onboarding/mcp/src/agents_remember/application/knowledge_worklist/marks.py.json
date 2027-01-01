@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d6b4995eacd7d52620ae7456cbbc8fab60d3379a",
+        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
         "content": "sha256:26126dd81ddece6c2769c243c9047d1432410d0a789afb6bf1eae4343e128125",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "d6b4995eacd7d52620ae7456cbbc8fab60d3379a",
-        "content": "sha256:7cabf440e4a53b992b6dd2755c30a6652e97badc855a47cf9b97645b977cda41",
+        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "content": "sha256:616f446448e68827b88a798fd42082bc4da5750fc3e0b6aa20404c0c5fbd87e3",
         "locator": {
           "kind": "symbol",
           "name": "changed_document_items"
@@ -35,6 +35,24 @@
         "leaf": "260928-MIK-L118"
       },
       "rationale": "The document row is raised here for a base dependent whose document this task changed or moved, and it is answered only by the record the writer confirmed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "content": "sha256:1023ce9a2ee81e2dd5d8eaea342d3296b059176820ddea06a54fbdafd7b9818d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_candidate_tracks_same_document"
+        }
+      },
+      "id": "RLZ-S016CA",
+      "invariant": "INV-ZHTFZ9",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-ZHTFZ9",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Verifies candidate DependentRecord still tracks the deleted base document before changed_document_items emits documentDeleted=true.",
       "role": "enforcement"
     }
   ],

@@ -20,14 +20,11 @@ so a weakness or a dependent this task itself records is new and raises nothing.
 - **`weakness_anchor_items`** walks the base tree's weakness records, keeps the open ones whose anchor
   path this task changed, and emits one item per weakness carrying the path, the weakness kind, the
   recorded anchor content and the question. A closed weakness raises no fresh maintenance obligation.
-- **`changed_document_items`** walks the base tree's dependents and emits one item for each whose
-  document this task changed. With the candidate's own file map, a document the candidate no longer holds
-  raises nothing, while a document renamed from its recorded path keeps its identity and the item names
-  the path it now stands at.
+- **`changed_document_items`** walks the base tree's dependents and delegates resolution to `_resolve_dependent_document` (using `DeletedDocContext(candidate_memory, deleted_paths, candidate_symlinks)`). Live edited documents emit a `changed_document` item at their path; renamed documents keep their identity at the destination path. When a regular-file tracked document is in `deleted_paths` (and not renamed, not shadowed by a candidate directory, neither the path nor any ancestor is in `candidate_symlinks` via `_path_or_ancestor_in`, and `_candidate_tracks_same_document` confirms the candidate `DPD-*` still exists and tracks the same base document), `changed_document_items` emits an item carrying `facts["documentDeleted"] = True` and identity suffix `"deleted"`, omitting it once the candidate `DPD-*` is removed or retargeted.
 - **Registration.** Both kinds register their subject pattern, their facts, the row that satisfies them
   and their owner in the item-kind registry; the package `__init__` imports this module, so the kinds
   exist wherever the worklist does.
-- **`mark_items`** returns both kinds' items for one run, each raised once.
+- **`mark_items`** returns both kinds' items for one run (passing optional `deleted: DeletedDocContext | None` to `changed_document_items`), each raised once.
 
 ### Conventions
 

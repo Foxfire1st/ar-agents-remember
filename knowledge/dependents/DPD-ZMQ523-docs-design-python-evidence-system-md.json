@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "dd69ba6193bdae9de8b7e37577339ed897dabc03",
+    "codeTree": "a7215e2bca61e0a3239f2302ce5acf23f9a1186e",
     "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate on the merged master line combining 261112-BUG-L115/L116/L117 (DPD removal and curation-pipeline unit-regression registrations on existing support consumer lists) and mcp-v3.9.0 260715-CFGUI (four settings test modules registered in mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml), leaving the documented evidence-lane and lifecycle admission rules, 19 contracts, and 138 artifacts unchanged.",
-    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
-    "uncommitted": false
+    "statement": "docs/design/python-evidence-system.md remains accurate on synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e: preserves mcp-v3.9.0 (260715-CFGUI four settings test modules) and 261112-BUG-L115/L116/L117/L118 (L118 only registered two unit-regression Stage 2B dependent-removal test modules on existing support consumer lists; 19 contracts and 138 governed artifacts unchanged).",
+    "task": "261112-BUG-L118",
+    "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 77,
+  "revision": 78,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
+      "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "81e316db6eae442a42aeb3252427074a7f715dcf",
+      "blob": "b7973e8dcea849163b0d8b0beb3b91051087ddbc",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,11 +107,11 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T05:12:28+01:00",
+    "at": "2027-01-01T05:23:59+01:00",
     "by": "agent",
-    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
     "seat": "27010101-0003-4000-8000-261112000118",

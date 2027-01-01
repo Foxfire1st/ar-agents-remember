@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "dd69ba6193bdae9de8b7e37577339ed897dabc03",
+    "codeTree": "a7215e2bca61e0a3239f2302ce5acf23f9a1186e",
     "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md remains accurate on the merged master line combining 261112-BUG-L115/L116/L117 (DPD removal and curation-pipeline unit-regression registrations in mcp/tests/test-evidence-lanes.toml) and mcp-v3.9.0 260715-CFGUI (four settings test modules in unit-regression and integration), with the stress-durability lane anchor updated to mcp/tests/test-evidence-lanes.toml:981-983 and the documented pytest lane names, bootstrap, and coverage flow unchanged.",
-    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
-    "uncommitted": false
+    "statement": "docs/design/python-pytest-bootstrap.md remains accurate on synced L118 candidate tree a7215e2bca61e0a3239f2302ce5acf23f9a1186e: preserves mcp-v3.9.0 (260715-CFGUI four settings test modules) and 261112-BUG-L115/L116/L117/L118 (L118 only added two unit-regression Stage 2B dependent-removal test modules in mcp/tests/test-evidence-lanes.toml, shifting the stress-durability lane anchor to lines 983-985 without altering pytest lane names, bootstrap, or coverage orchestration).",
+    "task": "261112-BUG-L118",
+    "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
   "id": "DPD-ZT8YY7",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 88,
+  "revision": 89,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
+      "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
+        "blob": "552f2a9ca4d51308bbe1085d68468558abdd9493",
         "content": "sha256:cd1aadd0727e9055f7406e87eef73a6c7dd5a3457bbfc784c93a7ed4fc7eccc7",
         "locator": {
-          "end": 983,
+          "end": 985,
           "kind": "line_range",
-          "start": 981
+          "start": 983
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,11 +129,11 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T05:12:28+01:00",
+    "at": "2027-01-01T05:23:59+01:00",
     "by": "agent",
-    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
     "seat": "27010101-0003-4000-8000-261112000118",

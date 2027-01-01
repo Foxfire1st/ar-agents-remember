@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-        "content": "sha256:1c6db4ed477bc37802d97c8f2c6dd7358dd9bf6559c8dd90f168f70463eca43e",
+        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+        "content": "sha256:4f5059c1e9e690a16a3ee5a73c9b977d164889f2a0a7525738018fd2339b9153",
         "locator": {
           "kind": "symbol",
           "name": "_validate_family_reply"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
+        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
         "content": "sha256:42227822f8641ed857b7445a10d63d7b8888cedd7d08facf35dd1e742a281f3d",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-        "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+        "content": "sha256:654e296ede2093e241a306f407126b54faa44ea460946bcb907a5e3057cd0a62",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_dependents"
+        }
+      },
+      "id": "RLZ-KMB92K",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Re-verifies live deletion authority and emits canonical_dependent_removal(did) directly on emit_remove, bypassing sanitize_dependent_record.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+        "content": "sha256:2d94e2c7efb2d50f953576444e2c1bd38df4f7a7cb59dec0d7a24ef9bf4cd56b",
         "locator": {
           "kind": "symbol",
           "name": "_validate_dependent_reply"
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
+        "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
         "content": "sha256:571cc0762b2a5d7b6558b1195a32a718def86770f2b35cbc35729d56fa05fcac",
         "locator": {
           "kind": "symbol",
@@ -76,81 +94,14 @@
   ],
   "references": {
     "1": {
-      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, `_proposed_family_members`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, enforce proposed record members in `examined[]`, and triage unassigned invariant memberships using bounded family briefs.",
+      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, `_proposed_family_members`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, enforce proposed record members in `examined[]`, and triage unassigned invariant memberships using bounded family briefs.\n\nAnchor: `run_stage2b`; `_run_families`; `_collect_family_items`; `_disk_spillover_families`; `_proposed_family_members`; `_check_family_row`; `_validate_family_reply`",
       "targets": [
         {
           "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:1c6db4ed477bc37802d97c8f2c6dd7358dd9bf6559c8dd90f168f70463eca43e",
+            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+            "content": "sha256:66df8f49ff89915797bb33f883eece54fa02f67e5e5cc67289351a45a3fd98e9",
             "locator": {
-              "kind": "symbol",
-              "name": "_validate_family_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:4878caf22b4091d30979247b04bca3fb879694747f221d4b26af1d7d8952660b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_disk_spillover_families"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:571cc0762b2a5d7b6558b1195a32a718def86770f2b35cbc35729d56fa05fcac",
-            "locator": {
-              "kind": "symbol",
-              "name": "_collect_family_items"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:35df31ded6bfb95d89da605b9a08cb2968fe2665fcf122d29c673a6385689661",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_families"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:7abe68e066b1cf6f2f381221c9f5c60e223ddb8582f4fbdc18e882ecaae6c530",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_stage2b"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:4f4d0a5a9dd0c412b0b767e2fb318f876b6cce6f1a968de3d39c2d96c4c8de73",
-            "locator": {
-              "kind": "symbol",
-              "name": "_proposed_family_members"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:42227822f8641ed857b7445a10d63d7b8888cedd7d08facf35dd1e742a281f3d",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_family_row"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -158,59 +109,14 @@
       ]
     },
     "2": {
-      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` reconcile changed-document and touched-stale dependents (forbidding `redefer` on edited documents) plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action` and live deletion-authority re-verification for canonical `action='retire'` removals (bypassing `sanitize_dependent_record`), reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.\n\nAnchor: `_validate_dependent_reply`; `_validate_generic_reply`; `_collect_dependent_items`; `_run_dependents`; `_run_generic`",
       "targets": [
         {
           "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+            "blob": "c5dea0e35fa078461cb56ae6f705b1d0efc60e43",
+            "content": "sha256:66df8f49ff89915797bb33f883eece54fa02f67e5e5cc67289351a45a3fd98e9",
             "locator": {
-              "kind": "symbol",
-              "name": "_validate_dependent_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:66ee485d3fc4f2a90db5fbf7e18723d375b55befb43adfbac5753bd5e940d5e4",
-            "locator": {
-              "kind": "symbol",
-              "name": "_validate_generic_reply"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:b86ca2625f13b459e12d784c064ec65949383a9253174cef3d98795ac1672b73",
-            "locator": {
-              "kind": "symbol",
-              "name": "_collect_dependent_items"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:c271487271a920c0e5fdb6407bf9c49ee38e84bcb823e32e5b5a87673e649084",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_dependents"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52ccdcc6fc2a5eb26d59f448b664b626f04add61",
-            "content": "sha256:425e9d8ddead992c23e9560a164d96c353fae8d797c1cec504450977cfcc08f6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_generic"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,0 +1,226 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:25dde6bb68485c6d8a02dd876a84092c0caf8bb805e9f7b20bad5d776d208d11",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c05_stage2b_dependent_reply_validation_holes"
+        }
+      },
+      "facet": "Verifies Stage 2B rejects confirm+effect='retire', conflicting history_row.subject, and omitted record key on retire.",
+      "id": "PRF-301PF1",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:64999c6d1100cc309fe0ef8696dc5cf8ce34e7fd87077fbc04f4e1fd0c0efcac",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c07_real_ar_bridge_refuses_symlink_broken_symlink_and_spoofed_remove_before_mutation"
+        }
+      },
+      "facet": "Verifies real InProcessARBridge refuses symlink, broken-symlink, and spoofed-remove Stage 2B attempts before any memory mutation.",
+      "id": "PRF-6YV7WX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:f92997005b66c0d8ab1ef52515e5582217e1654a588791f511001db6bfe58a38",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip"
+        }
+      },
+      "facet": "Verifies PostMqcCheckpoint persists/restores memoryBaseCommit into bundle gitMeta and preserves last-DPD prior-removal detection when knowledge/dependents/ is absent.",
+      "id": "PRF-AZDWM9",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-K478W9",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:f7ad03efa9042c763e41788693cce6d8b8b2b9c3f8b1abc04853d5b9e249e866",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c01_outgoing_draft_guard_aborts_publish_dry_run_and_commit_on_reappeared_doc"
+        }
+      },
+      "facet": "Verifies guard_outgoing_draft_dependent_removals aborts StopReason.GATE_FAILED before dry-run and commit when a deleted document reappears.",
+      "id": "PRF-BSAR77",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:3a6e23c8d27ef8677736b19653e6b6c110bed943502b4b69bc5a115df198e9df",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c01_patch_pre_last_write_wins_aliases_and_p2_shape_checks"
+        }
+      },
+      "facet": "Verifies validate_patch_pre enforces post-patch last-write-wins dependent removal bounds, remove_record_keys, handoff: aliases, non-removal confirm rejection, and exact canonical removal shape.",
+      "id": "PRF-E4DPDS",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-SXH9ZM",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:ff4f18a5d6e6be1e75d259d35ee79e64ef38f20defa1fd8dbc73e2071a0f8a9e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c06_git_timeouts_ambient_git_dir_lowercase_sparse_and_non_git"
+        }
+      },
+      "facet": "Verifies fail-closed handling on Git timeouts, ambient GIT_DIR decoys, lowercase s sparse flags, unslashed sparse dir prefixes, and non-Git absent paths.",
+      "id": "PRF-FRD3ZJ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:0c2442c2aa4803001011feed3b078e5a1c2ed9c9b0e54936be87485e6a2d9f48",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c01_cross_channel_remove_rejected_everywhere"
+        }
+      },
+      "facet": "Verifies model-supplied remove keys are rejected across family, membership, invariant/rejudge, unexplained, and generic channels.",
+      "id": "PRF-HE6QD6",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:20f180b6d896c889be5e227a7ad58e0cdd28a91dd89ce8330fddd5cf64113154",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_p2_3_fresh_deleted_worklist_item_hydrates_in_changed_doc_and_deferrals"
+        }
+      },
+      "facet": "Verifies deleted-doc changed_document worklist items propagate into bundle obligations and Stage 2B candidate hydration.",
+      "id": "PRF-K4VNEG",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-4JD2MT",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:01b0b769127d35ec3a1b5c859936ddb2ceb8e548e0aae12052c20969133eb714",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c07_real_ar_bridge_e2e_stage2b_write_handoff_mqc_kic"
+        }
+      },
+      "facet": "Drives real linked-worktree InProcessARBridge Stage 2B deletion retirement through write_handoff, MQC (gate pass, 0 blocking), and KIC (R27.4-record-kept pass, 0 refusals).",
+      "id": "PRF-MRJFY1",
+      "invariant": "INV-78GNBA",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-78GNBA",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:4e60690d1fb6ff835b3aa380c02926b541558d56be6963392cd180180b6383cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c02_worklist_and_stage2b_agree_on_deleted_symlink_submodule_and_parent_symlink"
+        }
+      },
+      "facet": "Verifies worklist marks and Stage 2B agree on deleted tracked symlinks (120000), submodules (160000), and parent-symlink escapes without deadlock.",
+      "id": "PRF-PGZC6F",
+      "invariant": "INV-ZHTFZ9",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-ZHTFZ9",
+        "leaf": "261112-BUG-L118"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+        "content": "sha256:04b8aa143818205a6734f8844984a506d2d8696fc0fd5982176e2e886f13bdfe",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_c03_retargeted_live_dpd_never_deleted_without_git_rename"
+        }
+      },
+      "facet": "Verifies retargeted candidate DPD-* records never emit documentDeleted=true or get removed when an unrelated old document is deleted.",
+      "id": "PRF-QSDEEE",
+      "invariant": "INV-ZHTFZ9",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-ZHTFZ9",
+        "leaf": "261112-BUG-L118"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Council `C-01`–`C-06` and `P2-1`–`P2-3` regressions proving Stage 3 last-write-wins bounds, cross-channel `remove` blocking, outgoing-draft guards, worklist-vs-Stage-2B agreement, candidate-document binding, checkpoint `memoryBaseCommit` restoration, Stage 2B reply validation, and fail-closed Git handling.\n\nAnchor: `test_c01_patch_pre_last_write_wins_aliases_and_p2_shape_checks`; `test_c01_cross_channel_remove_rejected_everywhere`; `test_c01_outgoing_draft_guard_aborts_publish_dry_run_and_commit_on_reappeared_doc`; `test_c02_worklist_and_stage2b_agree_on_deleted_symlink_submodule_and_parent_symlink`; `test_c03_retargeted_live_dpd_never_deleted_without_git_rename`; `test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip`; `test_c05_stage2b_dependent_reply_validation_holes`; `test_c06_git_timeouts_ambient_git_dir_lowercase_sparse_and_non_git`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:5a2bd77be2b9f11a7358d5b5a5d8c515201ef16ce5729da7d2dc87f5f7788689",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Real linked-worktree `InProcessARBridge` E2E proving Stage 2B deletion retirement through `write_handoff`, `memory_quality_check` (`knowledgeGateSummary.state='pass'`), and `knowledge_integrity_check`, plus pre-mutation symlink and spoofed-`remove` refusals.\n\nAnchor: `test_c07_real_ar_bridge_e2e_stage2b_write_handoff_mqc_kic`; `test_c07_real_ar_bridge_refuses_symlink_broken_symlink_and_spoofed_remove_before_mutation`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5c9e4d45f13e3eff025a1c35ee7d45e00254a634",
+            "content": "sha256:5a2bd77be2b9f11a7358d5b5a5d8c515201ef16ce5729da7d2dc87f5f7788689",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

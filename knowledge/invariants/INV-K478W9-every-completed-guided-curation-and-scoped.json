@@ -12,7 +12,8 @@
     "write_post_mqc_checkpoint persists checkpoint_refs.json (SHA-256 verified via refs.sha256, carrying fileDiffs, storedBaseById, invariantCatalog, linkedPathsByInv, ownedEntryIdsByInv, requiredCoverIdsByInv, sharedPrefix, sharedDiffFiles, and sharedHasVerifiedTests merged via stage3/rejudge_context.merge_checkpoint_cover_maps and populated on Stage2Result) and post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) as two separate atomic_write_bytes files; restore_stage_objects reconstructs Stage0State with shared_prefix so repair/scoped_repair.py::_execute_repair_body preserves Round-2 KV-cache prefix sharing. Legacy checkpoints omitting ownedEntryIdsByInv/requiredCoverIdsByInv default cleanly to empty dicts.",
     "verify_checkpoint_live_trees fails closed with CHECKPOINT_DRIFT before any repair edit if live code or live memory candidate trees diverge from the checkpoint or expectedMemoryTree.",
     "orchestrator.py::_finalize_run (invoked in finally by _run_managed_curation for both Round-1 and repair/scoped_repair.py) preserves cross-process prior_logged_call_ids and attempts provenance flushing and backend cleanup on every exit.",
-    "ProvenanceItem.to_document persists optional deterministicOrigin (rule, phase, subject, evidenceDigest) and post_mqc_checkpoint.py::restore_stage_objects restores it via DeterministicOrigin.from_document, defaulting legacy checkpoints omitting deterministicOrigin to None so zero-call verification fails closed on missing or tampered origins."
+    "ProvenanceItem.to_document persists optional deterministicOrigin (rule, phase, subject, evidenceDigest) and post_mqc_checkpoint.py::restore_stage_objects restores it via DeterministicOrigin.from_document, defaulting legacy checkpoints omitting deterministicOrigin to None so zero-call verification fails closed on missing or tampered origins.",
+    "PostMqcCheckpoint persists memory_base_commit (memoryBaseCommit, sourced from gitMeta and defaulting to '' for legacy checkpoints) and restore_stage_objects restores gitMeta.memoryBaseCommit into post_stage1_bundle so stage2/dependent_evidence.py::_resolve_memory_base_ref resolves canonical memory base across Round 2+ repairs."
   ],
   "exclusions": [],
   "id": "INV-K478W9",
@@ -27,20 +28,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-invariant/v1",
-  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) and SHA-256 verified checkpoint_refs.json (carrying fileDiffs, storedBaseById, invariantCatalog, linkedPathsByInv, ownedEntryIdsByInv, requiredCoverIdsByInv, sharedPrefix, sharedDiffFiles, and sharedHasVerifiedTests) as two separate files restoring exact Stage 0 shared_prefix and Stage 3 rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree, round-tripping typed DeterministicOrigin on ProvenanceItem verbatim across checkpoints while defaulting legacy checkpoints without deterministicOrigin to None.",
+  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) and SHA-256 verified checkpoint_refs.json (carrying fileDiffs, storedBaseById, invariantCatalog, linkedPathsByInv, ownedEntryIdsByInv, requiredCoverIdsByInv, sharedPrefix, sharedDiffFiles, and sharedHasVerifiedTests) as two separate files restoring exact Stage 0 shared_prefix and Stage 3 rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree, round-tripping typed DeterministicOrigin on ProvenanceItem verbatim across checkpoints while defaulting legacy checkpoints without deterministicOrigin to None, and persists memoryBaseCommit (memory_base_commit) on PostMqcCheckpoint restored into post_stage1_bundle['gitMeta'] by restore_stage_objects so Round 2+ dependent removal bounds resolve against canonical memory base rather than a mutated leaf HEAD.",
   "supersedes": [],
   "title": "Post-MQC checkpoint and live-tree drift guard for repair rounds",
   "writer": {
-    "at": "2027-01-01T01:23:05+01:00",
+    "at": "2027-01-01T04:39:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

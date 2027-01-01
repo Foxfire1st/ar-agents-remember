@@ -1,0 +1,48 @@
+{
+  "assumptions": [
+    "ASM-FD729W",
+    "ASM-W5SQ60"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all 80 (DocumentState x deferred x stale x DependentAction) states that emitRemove == (is_deleted_state(st) && is_retire_action(act)) and (emitRemove && injectConfirmed) == False.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 9,
+    "uncoveredClauses": [
+      "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
+      "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
+      "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
+      "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest)."
+    ]
+  },
+  "declarationDigest": "sha256:326f7070768615c8070f2f67a9d70fb5e4a59470d55cd0a5f2587f73de8a8750",
+  "declarationName": "claim_1_emit_remove_exact_and_disjoint_from_confirmed",
+  "id": "FCL-77SYA3",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-stage2-dpd-claim1-emit-remove-exact",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J1Z84Y",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Stage 2B emit_remove holds iff (deleted & retire) and is disjoint from confirmed injection",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

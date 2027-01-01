@@ -1,0 +1,87 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:c9e67f7129a270cedabbafc9436ce936ccabbaa48d55a192d7fc373ac00d00d8",
+      "reason": "Refreshed proposition matches: regular-file deleted tracked documents only (symlinks/submodules/parent-symlink escapes/renames/dir shadows/retargeted candidate DPD records excluded) surface documentDeleted=true while candidate DPD exists, refuse changed confirmation while stored, accept retired/retire after removal, omit post-removal; verified by C-02/C-03 agreement tests and C-07 real InProcessARBridge E2E (MQC gate pass, KIC ok).",
+      "ref": {
+        "kind": "report",
+        "locator": "Refreshed workerAssumptions assessment (code lane)",
+        "path": "role-reports/reviewer/27010101-0002-4000-8000-261112000118/role-launch/261112-BUG-L118-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:c9e67f7129a270cedabbafc9436ce936ccabbaa48d55a192d7fc373ac00d00d8",
+      "candidateRef": "code-tree:dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "ref": {
+        "kind": "code",
+        "locator": "test_c07_real_ar_bridge_e2e_stage2b_write_handoff_mqc_kic",
+        "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+      },
+      "role": "worker",
+      "summary": "Worklist generation (compute.py, marks.changed_document_items, _candidate_tracks_same_document), bundle obligations (obligations.py), gate predicate (predicates.changed_document_open), and knowledge_writer agree with Stage 2B so regular-fil",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "basis": "Verified by marks.py/predicates.py/render_obligations_md.py unit tests, C-02/C-03 worklist+Stage 2B agreement tests (deleted tracked symlink 120000, submodule 160000, parent-symlink escape, retargeted candidate DPD-* without Git rename), and C-07 real linked-worktree InProcessARBridge E2E tests driving build_bundle -> run_stage2b -> write_handoff(commit=False/True) -> memory_quality_check (blockingCount=0, knowledgeGateSummary.state='pass') -> knowledge_integrity_check (refusalCount=0) plus pre-mutation symlink/broken-symlink/spoofed-remove refusals.",
+  "id": "ASM-ZQ6ZEW",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "content": "sha256:a563246d22b4c767036ae55b812d2a1077a341b1d78869cbaf21f529dde7922b",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
+        "content": "sha256:abeb5c7a9952d21f416e7d966f480f38513491d3ff4e39364417118c26b2cedc",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:worklist-gate-and-writer-removal-contract",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "proposition": "Worklist generation (compute.py, marks.changed_document_items, _candidate_tracks_same_document), bundle obligations (obligations.py), gate predicate (predicates.changed_document_open), and knowledge_writer agree with Stage 2B so regular-file deleted tracked documents (excluding deleted symlinks/submodules, parent-symlink escapes, renames, directory shadows, and retargeted candidate DPD-* records) surface with documentDeleted=true while candidate DPD-* exists, refuse changed confirmation while stored, accept retired/retire once removed, and omit the worklist item post-removal.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

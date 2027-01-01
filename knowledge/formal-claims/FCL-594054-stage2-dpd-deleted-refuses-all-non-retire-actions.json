@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-FD729W",
+    "ASM-W5SQ60"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all deferred x stale inputs that StateDeleted refuses ActConfirm, ActSkipDeferredUnedited, and ActReDefer regardless of deferred or stale state.",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 9,
+    "uncoveredClauses": [
+      "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
+      "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
+      "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
+      "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest)."
+    ]
+  },
+  "declarationDigest": "sha256:4b33f3d5b52899122f2931a5cda2bf0a86e0d9b46daef662bc89d8c3067b29da",
+  "declarationName": "claim_3_deleted_refuses_all_non_retire_actions",
+  "id": "FCL-594054",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-stage2-dpd-claim3-deleted-refuses-non-retire",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J1Z84Y",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Verified deleted dependent documents refuse confirm, redefer, and skip_deferred_unedited",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

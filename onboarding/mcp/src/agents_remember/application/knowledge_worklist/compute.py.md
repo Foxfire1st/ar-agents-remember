@@ -147,10 +147,10 @@ the incomplete entries.
   compares existing decision/facet JSON and Markdown: new records and deletions raise no item here;
   the leaf's own open `raise` row exempts only its status-only reconsideration mark. Both additions
   receive `planned.mark`, then join the same sort and digest; they do not widen one-pass family scope.
-- **MIK-R118 and MIK-R124 marks.** `mark_items(K_B, changed_paths, candidate_files=C, renamed)` returns both
+- **MIK-R118 and MIK-R124 marks.** `mark_items(K_B, changed_paths, candidate_files=C, renamed, deleted=DeletedDocContext(...))` returns both
   kinds from the run's own changed paths: one `weakness_anchor` per **open** base weakness whose anchored file
   this task changed, and one `changed_document` per base dependent whose document changed — named at the path
-  it now stands at when the document was renamed, and omitted when C no longer holds it. A weakness or
+  it now stands at when the document was renamed, or carrying `documentDeleted=true` (when `DeletedDocContext` supplies regular-file `deleted_paths` filtered to `status == "deleted"` with `content in ("text", "binary")` and not in `base_symlinks()`, plus `candidate_symlinks` and `candidate_memory`) while the candidate `DPD-*` still tracks that deleted document, and omitted once removed. A weakness or
   dependent this task itself records raises nothing, because the items are read from K_B. Both kinds receive
   `planned.mark` and join the one sort and digest. `weakness_anchor` is registered advisory: it shows what the
   change asks and refuses nothing (MIK-R118 rule 4). `changed_document` is answered by the confirmed `record`
@@ -430,5 +430,7 @@ These spans and input-card identities were independently rechecked after the sup
 - The non-text predicate the gate and the lane share (MIK-L32). [69]
 
 - Current assembly includes removed-link-target items, equal-change groups and selected mechanical route context. [78]
+
 - The extracted linkage owner keeps per-side changed-line intersection and file-locator nontext coverage. [80]
+
 - The orchestrator shares its actual classifier, exact pairing and candidate knowledge side with the active request-scoped classification owner before computing scope/linkage. [83]

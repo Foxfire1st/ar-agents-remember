@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+        "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
         "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+        "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
         "content": "sha256:b0f503cd1a7547d887b92a3a1bdb14dd269783cdbd8da470d1f6595518eb46bf",
         "locator": {
           "kind": "symbol",
@@ -36,6 +36,24 @@
       },
       "rationale": "Renders bounded unresolvable-link prompts in curation-bundle.md within the 45 KB Markdown cap.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
+        "content": "sha256:c33d6d834378d1eb8d83e9d1ee3eb53b54495bcbbcaf806b557be9bf9fd80e75",
+        "locator": {
+          "kind": "symbol",
+          "name": "_changed_document_snippet"
+        }
+      },
+      "id": "RLZ-WCFD56",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-4JD2MT",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Renders explicit [deleted] suffix on changed_document Markdown bullets carrying documentDeleted=true.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+            "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
             "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+            "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
             "content": "sha256:afd1d875596716c89f846ff9716e16abd1460867759e99998f05f3ccc0ed84dd",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+            "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
             "content": "sha256:fd23420915b1c29efe8ed1f765d2805c8385ccb9cde413d172a24c7daebb439e",
             "locator": {
               "kind": "symbol",
@@ -92,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+            "blob": "2ad958528bcb138630dba23f7e6fef647e648945",
             "content": "sha256:296b1e4c4f40f6b9d32cbfb83f6860b7bac13f314b2a40d81af9edbf994e87a1",
             "locator": {
               "kind": "symbol",

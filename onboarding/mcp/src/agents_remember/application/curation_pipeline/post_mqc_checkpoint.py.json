@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-        "content": "sha256:c68d764f25b8e1569bc18939b8d2a3e6a75ebcadc876c165efb040d754962c10",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "content": "sha256:9b51ac16f1636a54414f895675ed0d06ab9aab25becdde3d18879cceed17fc39",
         "locator": {
           "kind": "symbol",
           "name": "PostMqcCheckpoint"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-        "content": "sha256:5531e1bed8f8f6625e15aaa679f7437b0b7890ef457fa6ac0278dbe1cf8acc22",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "content": "sha256:99eb76d70100ea5cdb87bffe8149afda0ee55b673562618216cd683dc535b78f",
         "locator": {
           "kind": "symbol",
           "name": "restore_stage_objects"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-        "content": "sha256:07d6b7e27e9045babdbf2910e7082cf5f3a6450f7dd8bde5a997ac1171ff71c3",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "content": "sha256:6c5506c0232b91b1ebd5098b6689ffe81e5c363ad7a8864ffc34995b2b58d2af",
         "locator": {
           "kind": "symbol",
           "name": "load_post_mqc_checkpoint"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
         "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
         "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
         "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
         "locator": {
           "kind": "symbol",
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-        "content": "sha256:0d64c1eda816966b634f89c1a778cf0a18897c16a4400f1fd689ebc952832c76",
+        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "content": "sha256:8d13147ad13e2cd320fdd2c4988a6edc774757866a699880116f3ec82b0aac57",
         "locator": {
           "kind": "symbol",
           "name": "build_post_mqc_checkpoint"
@@ -130,70 +130,14 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` (including `ownedEntryIdsByInv`/`requiredCoverIdsByInv`, `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests`, and `deterministicOrigin` round-trip with legacy `None` fallback) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.",
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` (including `memoryBaseCommit`) and `checkpoint_refs.json` (including `ownedEntryIdsByInv`/`requiredCoverIdsByInv`, `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests`, and `deterministicOrigin` round-trip with legacy `None` fallback) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.\n\nAnchor: `PostMqcCheckpoint`; `write_post_mqc_checkpoint`; `load_post_mqc_checkpoint`; `verify_checkpoint_live_trees`; `verify_canonical_review_directives`; `restore_stage_objects`",
       "targets": [
         {
           "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:c68d764f25b8e1569bc18939b8d2a3e6a75ebcadc876c165efb040d754962c10",
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:6ff461a55855f324fe274ee913b0002b49af1c41f2f8e19f5c9f267b6f21517a",
             "locator": {
-              "kind": "symbol",
-              "name": "PostMqcCheckpoint"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
-            "locator": {
-              "kind": "symbol",
-              "name": "write_post_mqc_checkpoint"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:07d6b7e27e9045babdbf2910e7082cf5f3a6450f7dd8bde5a997ac1171ff71c3",
-            "locator": {
-              "kind": "symbol",
-              "name": "load_post_mqc_checkpoint"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
-            "locator": {
-              "kind": "symbol",
-              "name": "verify_checkpoint_live_trees"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
-            "locator": {
-              "kind": "symbol",
-              "name": "verify_canonical_review_directives"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ef7f605810280c3a7b7ccb42218c545bef4ecb57",
-            "content": "sha256:5531e1bed8f8f6625e15aaa679f7437b0b7890ef457fa6ac0278dbe1cf8acc22",
-            "locator": {
-              "kind": "symbol",
-              "name": "restore_stage_objects"
+              "kind": "file"
             }
           },
           "kind": "code"

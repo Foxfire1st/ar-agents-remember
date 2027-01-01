@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-W5SQ60"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+    "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves over all DocumentState x deferred x stale inputs that ActSkipDeferredUnedited is valid iff StateLive && deferred (yielding DispNone) and ActReDefer is valid iff StateLive (yielding DispDeferredOrReDeferred).",
+    "targetId": "INV-0GBWN7",
+    "targetRevision": 9,
+    "uncoveredClauses": [
+      "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
+      "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
+      "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
+      "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest)."
+    ]
+  },
+  "declarationDigest": "sha256:886dea88f855c8ebc0cb1545424dd60631e5ef120fcfd6343c75f07ef93395e0",
+  "declarationName": "claim_3_skip_and_redefer_soundness",
+  "id": "FCL-NXXVNM",
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-stage2-dpd-claim3-skip-redefer-soundness",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "packageId": "PPK-J1Z84Y",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "Stage 2B skip_deferred_unedited and redefer are sound over live vs non-live states",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

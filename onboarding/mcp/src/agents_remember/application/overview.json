@@ -3458,7 +3458,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:c980fe23b2ebd29a6ccd59a6d87b48418d3cae8a0ad9c75c163f0188d45f9891",
             "locator": {
               "end": 310,
@@ -3471,7 +3471,7 @@
         },
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:ed847b9296ba6e853e462fb019fb44c0e70235c5c522d5fd47c5a5e0313eeaa9",
             "locator": {
               "end": 317,
@@ -3583,7 +3583,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:819d4ad74e6b71226fe3f393197fc02580e6a65b1b529af46a6679bf8904538b",
             "locator": {
               "kind": "symbol",
@@ -4444,7 +4444,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:6a0cb1ee01635e6ae5f037f542cda3cab2cbd796c59deb871991988db5db2bee",
             "locator": {
               "end": 297,
@@ -4457,7 +4457,7 @@
         },
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:c4414c9b9181a2a719cd07c545e6d927a9698cba24a8eb9e52a99c87b3af547e",
             "locator": {
               "end": 331,
@@ -4703,8 +4703,8 @@
         },
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:e85ffae51eff04e6fb0b8b8bff8caa7dec13ea3c157e2c853de7f0bdf9a0879c",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
+            "content": "sha256:24914e2922a9fe33e764635c7483a619375f25720ce41ecca2ffcd308358df16",
             "locator": {
               "kind": "file"
             },
@@ -4752,7 +4752,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:645ad28dfc832dc12cd15d0f35a54af64ba73722273c56e8dc794990b6841cdb",
             "locator": {
               "kind": "symbol",
@@ -4764,7 +4764,7 @@
         },
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:67532ca80eb06aeadd30e19a0d3dbbb44521b4d18dd257413b5c720368f97ecc",
             "locator": {
               "kind": "symbol",
@@ -4885,8 +4885,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:e85ffae51eff04e6fb0b8b8bff8caa7dec13ea3c157e2c853de7f0bdf9a0879c",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
+            "content": "sha256:24914e2922a9fe33e764635c7483a619375f25720ce41ecca2ffcd308358df16",
             "locator": {
               "kind": "file"
             },
@@ -5166,7 +5166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:645ad28dfc832dc12cd15d0f35a54af64ba73722273c56e8dc794990b6841cdb",
             "locator": {
               "kind": "symbol",
@@ -6366,7 +6366,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:645ad28dfc832dc12cd15d0f35a54af64ba73722273c56e8dc794990b6841cdb",
             "locator": {
               "kind": "symbol",
@@ -6378,7 +6378,7 @@
         },
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:745b91cd85c870eabd8e1222c8587bb9d4dd9fc021ef79c6e2529838c1b3fb66",
             "locator": {
               "end": 37,
@@ -6773,7 +6773,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "blob": "eb449758bf6fca160610bcbfcf25a0c11699bc0c",
             "content": "sha256:e4126e9578ac24024abc32d08be6dff7f28e0ba1750c59e9d867ea1c7a2f4df3",
             "locator": {
               "end": 554,
@@ -6791,7 +6791,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "blob": "ed63e1997d477beb2c93a9e7f8b2571b69b46a95",
             "content": "sha256:00c302e8103ee8cc817ac44cbe9d1d4a511d0241580660098086d60e6c523dc7",
             "locator": {
               "end": 349,
@@ -8073,7 +8073,7 @@
       ]
     },
     "552": {
-      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
+      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch` and dependent-removal sanitization, last-write-wins dependent bounds, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
       "targets": [
         {
           "anchor": {
@@ -8110,8 +8110,8 @@
         },
         {
           "anchor": {
-            "blob": "d5def43a9258db1998c41eec5fa311d72f66f94f",
-            "content": "sha256:35f51bb5e4dc591e788cea75e1f56b8aa7ce2597f23c883e982b2d06663bf584",
+            "blob": "657870d142139b0193ac785a7df27f48e31a0479",
+            "content": "sha256:911b9345c7fe5b0fd78efcd1cf5a688312ef6696c01028fab440c9efef990a69",
             "locator": {
               "kind": "file"
             },
@@ -8121,8 +8121,8 @@
         },
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:09ee11ae8429d1dcf2678cc439d816ff410e6925f99ebe5c4d79a201838d0ca8",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
             "locator": {
               "kind": "file"
             },
@@ -8154,8 +8154,8 @@
         },
         {
           "anchor": {
-            "blob": "73d188c39f1984ebad96c0a5cc30cf18153937ee",
-            "content": "sha256:58c8cfb33538f53577feb1e6024d4bfc283aaa0499e002b6492d740950bc4718",
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:c55f31f117be3d81c2e1e7d5962be4568a5926b2ca342dbf35c87dbb0772f404",
             "locator": {
               "kind": "file"
             },

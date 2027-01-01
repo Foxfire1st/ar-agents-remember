@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:9302128ceb82fd3e3fb240c31bd9a545105e40434d673307b2feca793ed2cc2e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:94fab03806289a579e784f9498c726103d4ad5ffca8e553a11f377494db9e9c8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:5b3c29170c3c3b0823a9915e69d235c5b68d5163183c37c1759be151dd163dc9",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:3067da3defeb25f39becf2b5d985e64cf20f330afe507649615729467c8057c2",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:7a64a28b5896d1809cf79d6441f4851cc8f1862b7c852e24da46f16b221a09c6",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:e2ca879da5adea0dc24cec0e1bc2721093c5dd0e075fe2a7e67cc65206fa1bc5",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
         "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
         "locator": {
           "kind": "symbol",
@@ -162,63 +162,36 @@
       },
       "rationale": "Carries typed ValidationProblem records alongside unmatched problems and violations into repair requests.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
+        "content": "sha256:bbb92095c01be34be257d03bab4dae346a20d968506ef1332db9d40f86c277fc",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_draft_with_align"
+        }
+      },
+      "id": "RLZ-ZZXDA9",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Invokes guard_outgoing_draft_dependent_removals before every commit attempt across publish, MQC repair, and scoped rejudgments.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`Stage3Result`, `Stage3Inputs`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, packed batch halving, fail-closed route-index refresh, and moved-alignment commits.",
+      "note": "`Stage3Result`, `Stage3Inputs`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, packed batch halving, fail-closed route-index refresh, and outgoing-draft dependent-removal guarded moved-alignment commits.\n\nAnchor: `Stage3Result`; `Stage3Inputs`; `run_packed_batches`; `_refresh_route_index`; `commit_draft_with_align`",
       "targets": [
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
-            "content": "sha256:e83e753801ef5f608d9a9c05cb1a1ad711d0359e0fcc8d3f777484ba1600e8d8",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
+            "content": "sha256:3ff038ca8c690b2a9f00d120cae89d9fdaa3d9317fc03cb7e634bb8ffdfd2407",
             "locator": {
-              "kind": "symbol",
-              "name": "Stage3Result"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
-            "content": "sha256:1fff5b8a8759809974544533d78f1ae2451afbc7b738a2422d83bb94a6641a04",
-            "locator": {
-              "kind": "symbol",
-              "name": "Stage3Inputs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
-            "content": "sha256:f8227c3d9c1438582803ca6a0c63688d92cf1de6c9192a749cacdf0de64cf81a",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_packed_batches"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
-            "content": "sha256:242764fb7d6396844a807f850211c871e542d525e983c35385a7ed66395963f0",
-            "locator": {
-              "kind": "symbol",
-              "name": "_refresh_route_index"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
-            "content": "sha256:71f3b2e95f0e39ca62150b90c9f0a82e76deaf5a1f1e571a7c0237eef61a2aed",
-            "locator": {
-              "kind": "symbol",
-              "name": "commit_draft_with_align"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -230,7 +203,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
             "locator": {
               "kind": "symbol",
@@ -282,7 +255,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:4bed5b79c480c47ed06d45bd67e1a330b13181f3c12a65926bb1dd92f9b3d7c2",
             "locator": {
               "kind": "symbol",
@@ -293,7 +266,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
             "locator": {
               "kind": "symbol",
@@ -304,7 +277,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:94fab03806289a579e784f9498c726103d4ad5ffca8e553a11f377494db9e9c8",
             "locator": {
               "kind": "symbol",
@@ -315,7 +288,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:4f6a26f931462727aa5ba9db8745234e0a4f3d5f82c05be10f9a928439179024",
             "locator": {
               "kind": "symbol",
@@ -326,7 +299,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:b7da885262c7072a2e4a8b5aaf7a8b5bca2560ed5289fb848cd3c585b91b9246",
             "locator": {
               "kind": "symbol",
@@ -337,7 +310,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
             "locator": {
               "kind": "symbol",
@@ -348,7 +321,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:9302128ceb82fd3e3fb240c31bd9a545105e40434d673307b2feca793ed2cc2e",
             "locator": {
               "kind": "symbol",
@@ -359,7 +332,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:e2ca879da5adea0dc24cec0e1bc2721093c5dd0e075fe2a7e67cc65206fa1bc5",
             "locator": {
               "kind": "symbol",
@@ -370,7 +343,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:3067da3defeb25f39becf2b5d985e64cf20f330afe507649615729467c8057c2",
             "locator": {
               "kind": "symbol",
@@ -381,7 +354,7 @@
         },
         {
           "anchor": {
-            "blob": "816758a010a029dc5c5a253095e1cc7e758a65a2",
+            "blob": "74b745ff9a442a75d6d2456f67df3fbce6951f72",
             "content": "sha256:5b3c29170c3c3b0823a9915e69d235c5b68d5163183c37c1759be151dd163dc9",
             "locator": {
               "kind": "symbol",

@@ -9,7 +9,8 @@
   "applicability": "Every converted knowledge validator comparison against one or more memory bases, at every route that runs it.",
   "conditions": [
     "The comparison base holds the record ID.",
-    "A missing exact DPD- dependent ID (is_dependent_id) is exempt only when candidate histories hold a valid RecordRow(disposition='retired', effect='retire') about that DPD- subject (is_dependent_retirement_row / retired_dependent_ids)."
+    "A missing exact DPD- dependent ID (is_dependent_id) is exempt only when candidate histories hold a valid RecordRow(disposition='retired', effect='retire') about that DPD- subject (is_dependent_retirement_row / retired_dependent_ids).",
+    "knowledge_gate/predicates.py::changed_document_open refuses changed confirmation for a documentDeleted=true worklist item while its candidate DPD-* still exists in K_C and accepts retired+effect='retire' once removed, matching stage2/dependent_evidence.py::verify_dependent_removal_authority."
   ],
   "exclusions": [
     "Retirement, which changes status, keeps the file and is not a deletion.",
@@ -27,20 +28,20 @@
     "leaf": "260928-MIK-L52",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "Validator rule R27.4-record-kept: every record ID a comparison base holds exists in the candidate, except an exact DPD- dependent record whose document this task deleted and whose removal is answered by a valid retired RecordRow(disposition='retired', effect='retire') without leaking retired non-dependent records; every other kind leaves use by status retired only.",
+  "statement": "Validator rule R27.4-record-kept: every record ID a comparison base holds exists in the candidate, except an exact DPD- dependent record whose document this task deleted and whose removal is answered by a valid retired RecordRow(disposition='retired', effect='retire') without leaking retired non-dependent records; every other kind leaves use by status retired only; worklist marks, gate predicate changed_document_open, and Stage 2B deletion authority agree with R27.4-record-kept by surfacing verified regular-file deleted documents (excluding symlinks, submodules, renames, directory shadows, parent-symlink escapes, and retargeted DPD-* records), refusing confirmation while stored in K_C, and admitting retired/retire removal once deleted.",
   "supersedes": [],
   "title": "R27.4-record-kept exact DPD- dependent-removal exemption",
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T04:39:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

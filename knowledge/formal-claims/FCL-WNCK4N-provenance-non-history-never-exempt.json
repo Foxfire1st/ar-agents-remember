@@ -10,7 +10,7 @@
   "covers": {
     "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that deterministic_provenance_exempt returns False for KindEntry and KindRecord.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 8,
+    "targetRevision": 9,
     "uncoveredClauses": [
       "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
       "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof)."
@@ -29,18 +29,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-formal-claim/v1",
   "title": "Entry and record items are never deterministically exempt from LLM calls",
   "writer": {
-    "at": "2027-01-01T01:29:33+01:00",
+    "at": "2027-01-01T04:39:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

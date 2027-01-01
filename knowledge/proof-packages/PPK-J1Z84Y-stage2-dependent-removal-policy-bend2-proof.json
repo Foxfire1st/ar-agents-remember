@@ -1,0 +1,256 @@
+{
+  "engine": "bend2",
+  "entrypoint": "knowledge/formal-sources/stage2_dependent_removal_policy/PROOF.bend",
+  "id": "PPK-J1Z84Y",
+  "latestRun": {
+    "checkedDeclarations": [
+      {
+        "declarationDigest": "sha256:e934bac469c3e435c73183b584bf8ef8a2cded75fd65c3d093d5a13257dd771f",
+        "emittedName": "DocumentState.arms",
+        "name": "DocumentState.arms"
+      },
+      {
+        "declarationDigest": "sha256:1bfad14cf569642209f2f53f67537f5f8701ecffa81f2a46af1a508a10049442",
+        "emittedName": "DocumentState",
+        "name": "DocumentState"
+      },
+      {
+        "declarationDigest": "sha256:2497017e946b20d5bc4ef027d98af8d87fb15ab5cca60178fa1b85a42067dc84",
+        "emittedName": "DependentAction.arms",
+        "name": "DependentAction.arms"
+      },
+      {
+        "declarationDigest": "sha256:1918fc4a632280816fba4bd2d0d4105ffa0b1b3204faaa36f7907125febab840",
+        "emittedName": "DependentAction",
+        "name": "DependentAction"
+      },
+      {
+        "declarationDigest": "sha256:5a6ef8683793cba0170eb8a99b85b06f11d50ed465fadeb99453c344852cef4b",
+        "emittedName": "RequiredDisposition.arms",
+        "name": "RequiredDisposition.arms"
+      },
+      {
+        "declarationDigest": "sha256:50e449436f9b020e138d43f4a252fe004fb37da3aef119a03e59283628790f2e",
+        "emittedName": "RequiredDisposition",
+        "name": "RequiredDisposition"
+      },
+      {
+        "declarationDigest": "sha256:ee65b4233f8b8bd874f324788c1acbe1530c0545bc68e5818eb8a8ef3b91ff97",
+        "emittedName": "DependentActionObs.arms",
+        "name": "DependentActionObs.arms"
+      },
+      {
+        "declarationDigest": "sha256:2b28eaa8d385df4ac23eaa7c2f8265325f745651ae0e1cfb2d5785afc10b7d1d",
+        "emittedName": "DependentActionObs",
+        "name": "DependentActionObs"
+      },
+      {
+        "declarationDigest": "sha256:97440c147831449df6bceaafa839deeccb8c933696f2ec38fc2b6c7b5ef5dcc9",
+        "emittedName": "DependentActionDecision.arms",
+        "name": "DependentActionDecision.arms"
+      },
+      {
+        "declarationDigest": "sha256:83c4803ed849e662e8e5d6725e613cfa6c56a38bc983f8aa7793f9b800cc322d",
+        "emittedName": "DependentActionDecision",
+        "name": "DependentActionDecision"
+      },
+      {
+        "declarationDigest": "sha256:cd054a61959f139563202ac71d65e2194ea24e1862b6b2f6cceb92a2a9054626",
+        "emittedName": "bool__and",
+        "name": "bool_and"
+      },
+      {
+        "declarationDigest": "sha256:caa95075ab11a8e5c1f35cfceaf0e72fb27cdfe7fac44463c97ada5ec18d4942",
+        "emittedName": "bool__not",
+        "name": "bool_not"
+      },
+      {
+        "declarationDigest": "sha256:55430884119e5fd9b5890a4d6b5547c1fb1ac8248c72cd59356e56c72fb5cf22",
+        "emittedName": "bool__or",
+        "name": "bool_or"
+      },
+      {
+        "declarationDigest": "sha256:9d794f0ce2cbccd47a5529d8b999c9daa8291bd3d91e9f1ea4789fbecf4b6f5e",
+        "emittedName": "is__deleted__state",
+        "name": "is_deleted_state"
+      },
+      {
+        "declarationDigest": "sha256:408c4188f44c2be32e51d3c458b3656c4634e5c27c77d4bccc1a98bc9380e818",
+        "emittedName": "is__live__state",
+        "name": "is_live_state"
+      },
+      {
+        "declarationDigest": "sha256:68f92bd1b211d2f4df104cda123efb088ab8a6ec7e1c364370b1acd0b50c290d",
+        "emittedName": "is__retire__action",
+        "name": "is_retire_action"
+      },
+      {
+        "declarationDigest": "sha256:e7749e9f314441e9bd56e79997051e668a9a10d723221b8fe659ba68b8ce6a9b",
+        "emittedName": "is__retired__disp",
+        "name": "is_retired_disp"
+      },
+      {
+        "declarationDigest": "sha256:40cfcbd42db5679d37bf6b515b61cd67d760856bf9a1fdf6bfd5f277593edb10",
+        "emittedName": "is__changed__disp",
+        "name": "is_changed_disp"
+      },
+      {
+        "declarationDigest": "sha256:8d86d9dfd5e094b00d280bcf74d8cacd2221436d0873f24e54ca75178246de54",
+        "emittedName": "is__none__disp",
+        "name": "is_none_disp"
+      },
+      {
+        "declarationDigest": "sha256:4dea7d6dde21516ca2d4b4f6943ea24f612ec36806edeeea0a94dae9682751d3",
+        "emittedName": "is__deferred__disp",
+        "name": "is_deferred_disp"
+      },
+      {
+        "declarationDigest": "sha256:65cf6501ab604d776a00d12004045dd7497448af954223fc5ce039441db74d45",
+        "emittedName": "dec__valid",
+        "name": "dec_valid"
+      },
+      {
+        "declarationDigest": "sha256:25e06dba1c51469a2ec7730528e59b67c31bb4aa6bf2832f4881df5d281dc90c",
+        "emittedName": "dec__emit__remove",
+        "name": "dec_emit_remove"
+      },
+      {
+        "declarationDigest": "sha256:684fd56021b6314274f333b63ae04bd7ebe74b0280a26ea2c3b0b35d61a354ce",
+        "emittedName": "dec__inject__confirmed",
+        "name": "dec_inject_confirmed"
+      },
+      {
+        "declarationDigest": "sha256:23e40f949640fd1dcb2de7c736d9492997067c75f026ade726f16ef3be4d3c89",
+        "emittedName": "dec__require__record__null",
+        "name": "dec_require_record_null"
+      },
+      {
+        "declarationDigest": "sha256:8dbb60b419465629f7ceba92c20187f6b5749d17803fd331ba62e4d24162b160",
+        "emittedName": "dec__require__record__present",
+        "name": "dec_require_record_present"
+      },
+      {
+        "declarationDigest": "sha256:0750f4b1f3c10d901f1ef1268325a7a55d1a59ef6f4e569d3b8f93a30b877878",
+        "emittedName": "dec__required__disp",
+        "name": "dec_required_disp"
+      },
+      {
+        "declarationDigest": "sha256:727ef7927d7ff908bf75d588fc989e171923899a16d22a7f566363437bf59bb5",
+        "emittedName": "deny__decision",
+        "name": "deny_decision"
+      },
+      {
+        "declarationDigest": "sha256:2be0f938df83e558dd41e62a960db6823911035bb512fa605d1dcd3d46652427",
+        "emittedName": "decide__confirm__non__deleted",
+        "name": "decide_confirm_non_deleted"
+      },
+      {
+        "declarationDigest": "sha256:d1668ea46bc8942a6702946fe9d857796027a3909eb8c04622d5579cd00e7888",
+        "emittedName": "decide__non__deleted",
+        "name": "decide_non_deleted"
+      },
+      {
+        "declarationDigest": "sha256:e00c26a6307d4828540bd81f0533af9def2ed5dacf0bff0088679e60f964350c",
+        "emittedName": "decide__fields",
+        "name": "decide_fields"
+      },
+      {
+        "declarationDigest": "sha256:ec080e9bf13ac5e4c8da6fe93c2fb18fba5247120be2837f9712a157cb89d9d6",
+        "emittedName": "decide__dependent__action",
+        "name": "decide_dependent_action"
+      },
+      {
+        "declarationDigest": "sha256:05568ea54000166c9c82237b46df37cffee830409fbd5917f6d216219c308d5b",
+        "emittedName": "claim__1__retire__iff__deleted__and__canonical__zero__confirmed",
+        "name": "claim_1_retire_iff_deleted_and_canonical_zero_confirmed"
+      },
+      {
+        "declarationDigest": "sha256:326f7070768615c8070f2f67a9d70fb5e4a59470d55cd0a5f2587f73de8a8750",
+        "emittedName": "claim__1__emit__remove__exact__and__disjoint__from__confirmed",
+        "name": "claim_1_emit_remove_exact_and_disjoint_from_confirmed"
+      },
+      {
+        "declarationDigest": "sha256:e63c22d9614cb1b43b2453447fd983d285a5d771da671542ddce6f702b2e578c",
+        "emittedName": "claim__2__non__deleted__never__retire__or__remove",
+        "name": "claim_2_non_deleted_never_retire_or_remove"
+      },
+      {
+        "declarationDigest": "sha256:4b33f3d5b52899122f2931a5cda2bf0a86e0d9b46daef662bc89d8c3067b29da",
+        "emittedName": "claim__3__deleted__refuses__all__non__retire__actions",
+        "name": "claim_3_deleted_refuses_all_non_retire_actions"
+      },
+      {
+        "declarationDigest": "sha256:886dea88f855c8ebc0cb1545424dd60631e5ef120fcfd6343c75f07ef93395e0",
+        "emittedName": "claim__3__skip__and__redefer__soundness",
+        "name": "claim_3_skip_and_redefer_soundness"
+      },
+      {
+        "declarationDigest": "sha256:d88a46268cfc1a457065eadc4dc86f4bced4951af9247da594d65460b1ca346d",
+        "emittedName": "claim__3__confirm__non__deleted__stale__and__deadlock__freedom",
+        "name": "claim_3_confirm_non_deleted_stale_and_deadlock_freedom"
+      },
+      {
+        "declarationDigest": "sha256:bf9fe8631246b4efc4d08f9244fb7a2c064e7179ff9aa7667b45d7573af8d4c4",
+        "emittedName": "Sigma.arms",
+        "name": "Sigma.arms"
+      },
+      {
+        "declarationDigest": "sha256:3a68d64b81f5c8a25b71c85795790c1ba5a1026ed9db29f95da1ef8e693ee9cf",
+        "emittedName": "Sigma",
+        "name": "Sigma"
+      },
+      {
+        "declarationDigest": "sha256:5d22439ea3abcafcd1aa7fad7e5fe7b6238b9366df82ae956c2ebbbd4804f724",
+        "emittedName": "Pair",
+        "name": "Pair"
+      },
+      {
+        "declarationDigest": "sha256:6f5901446c458af9b0625a2b8cc7b9fa02464793f1d81a2ff17483619877819a",
+        "emittedName": "Bool.arms",
+        "name": "Bool.arms"
+      },
+      {
+        "declarationDigest": "sha256:fa6aa932e277e7132c6e571cab695a0b29655b55fbae89a734b0965e11d7a164",
+        "emittedName": "Bool",
+        "name": "Bool"
+      }
+    ],
+    "emittedBendttSha256": "sha256:fa85efaf360a5ad1da5d337ae6a678ee9bdae71e9244146eba27bd039b4beff0",
+    "executedAt": "2027-01-01T03:27:41.736197+00:00",
+    "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
+    "negativeControlPassed": true,
+    "outcome": "passed",
+    "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+    "runnerRole": "curator",
+    "sourceClosureSha256": "sha256:38b97a131bed783ee803419efa8f2496c1e10c73fcf669e1c40360446472329d"
+  },
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "ppk-stage2-dependent-removal-policy",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-proof-package/v1",
+  "sourceFiles": [
+    {
+      "path": "knowledge/formal-sources/stage2_dependent_removal_policy/PROOF.bend",
+      "sha256": "sha256:2434b896d2d3fc76b534fe2ebda2410e6cbe893a9799152c21a3654e0c31e4cd"
+    }
+  ],
+  "title": "Stage 2B dependent removal policy finite decision-table Bend2 proof",
+  "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}

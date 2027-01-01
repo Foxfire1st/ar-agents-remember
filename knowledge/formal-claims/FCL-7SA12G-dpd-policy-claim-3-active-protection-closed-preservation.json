@@ -14,7 +14,8 @@
     "uncoveredClauses": [
       "Immutability of closed historical leaf files (R22.7-history-frozen) enforced by surrounding validator and Git closeout machinery (ASM a3).",
       "Construction of grounded_retired_dpd_ids in rules_history.py::_grounded_retired_dpd_ids.",
-      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof)."
+      "Structured ProblemLocation/where_section/target_id and Finding.subject propagation in authoring_rows.py, history_check.py, and rules_history.py (verified by pytest outside this finite absent-subject policy proof).",
+      "Stage 2B/worklist/gate deleted-document DPD-* discovery, changed_document_open refusal while stored, and Stage 2B action='retire' policy added alongside INV-78GNBA r4 in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this absent-subject validator/writer policy proof)."
     ]
   },
   "declarationDigest": "sha256:7e715a902e57c73cedaa4721695f71a64f2c8df40fc058a1f07ee90471f59203",
@@ -30,18 +31,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-0APAHP",
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-formal-claim/v1",
   "title": "DPD policy Claim 3: active protection and closed-history preservation",
   "writer": {
-    "at": "2027-01-01T01:29:33+01:00",
+    "at": "2027-01-01T04:43:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

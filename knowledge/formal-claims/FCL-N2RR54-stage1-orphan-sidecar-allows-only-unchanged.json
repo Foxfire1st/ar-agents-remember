@@ -14,7 +14,8 @@
     "uncoveredClauses": [
       "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
       "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests).",
-      "Stage 2A/2B/3 prompt guidance in prompts.py outside the finite Stage 1 target/action policy table (verified by pytest)."
+      "Stage 2A/2B/3 prompt guidance in prompts.py outside the finite Stage 1 target/action policy table (verified by pytest).",
+      "Stage 2B document_deleted/action='retire' prompt guidance in prompts.py and Stage 2B dependent removal policy added in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this Stage 1 policy proof)."
     ]
   },
   "declarationDigest": "sha256:3431f539667f282b4cf02a97238c33d13b7b450434d03ef3db32b1a8c5ac5149",
@@ -30,18 +31,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-formal-claim/v1",
   "title": "Stage 1 orphan sidecar restricts allowed_actions to unchanged only",
   "writer": {
-    "at": "2027-01-01T01:29:33+01:00",
+    "at": "2027-01-01T04:43:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
+    "leaf": "261112-BUG-L118",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

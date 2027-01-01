@@ -1,0 +1,110 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:466f5feaa381925ae87da0dab51aec6e50620c86682d256c1dc345e1613acc90",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_outgoing_draft_dependent_removals"
+        }
+      },
+      "id": "RLZ-E6MQ38",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Validates every outgoing Stage 3 draft record and DPD-* retired history row against live DependentRemovalBounds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
+        "locator": {
+          "kind": "symbol",
+          "name": "canonical_dependent_removal"
+        }
+      },
+      "id": "RLZ-FCGSCX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Constructs deterministic canonical dependent removal records {id, key, kind:'dependent', remove:True, fields:{}} with zero confirmed injection.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_canonical_dependent_removal"
+        }
+      },
+      "id": "RLZ-H6VG6D",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Enforces exact canonical removal shape (exact id and key == dependent_id, remove=True, empty fields, no extra/keep keys).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "decide_dependent_action"
+        }
+      },
+      "id": "RLZ-RJZFZW",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R118-INV-0GBWN7",
+        "leaf": "261112-BUG-L118"
+      },
+      "rationale": "Implements the total 80-state pure finite Stage 2B dependent action decision table (Bend2 proof target) admitting retire exclusively for deleted documents.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`DocumentState`, `DependentAction`, `RequiredDisposition`, `DependentActionObs`, `DependentActionDecision`, and `decide_dependent_action` implement the total 80-state pure Stage 2B dependent removal decision table formally modeled 1:1 in `stage2_dependent_removal_policy/PROOF.bend`.\n\nAnchor: `DocumentState`; `DependentAction`; `RequiredDisposition`; `DependentActionObs`; `DependentActionDecision`; `decide_dependent_action`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `has_spoofed_remove`, `check_forbidden_record_removes`, and `validate_outgoing_draft_dependent_removals` enforce canonical `remove: true, fields: {}` shape, `handoff:` alias normalization, cross-channel `remove` blocking, and outgoing-draft dependent removal bounds.\n\nAnchor: `canonical_dependent_removal`; `is_canonical_dependent_removal`; `normalize_dependent_subject`; `has_spoofed_remove`; `check_forbidden_record_removes`; `validate_outgoing_draft_dependent_removals`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+            "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

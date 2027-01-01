@@ -73,8 +73,7 @@ the dependent's ID, and only the confirmed record answers it:
   that has moved means the confirmation describes the previous code, and the item stays open with the remedy to write
   the dependent again in this task.
 
-A document the leaf deleted has no record in K_C. That removal is answered by a `retired` row about the removed
-record; any other disposition leaves the item open, naming the disposition and the removal.
+A document the leaf deleted carries `facts["documentDeleted"] = True` while its candidate `DPD-*` still exists in K_C: `changed_document_open` refuses any `changed` confirmation while the record remains stored (requiring removal with `remove: true, fields: {}` and a `retired` row with `effect="retire"`). Once removed from K_C, `_removed_document_reason` accepts a `retired` row with `effect="retire"` about the removed record and refuses any other disposition or effect.
 
 ### Verdict and witness projection
 

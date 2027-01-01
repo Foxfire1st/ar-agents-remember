@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-        "content": "sha256:0c6af53d9d38a8d1ed944277a29713670cc74e96c137882c643721c5386fff51",
+        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "content": "sha256:4304a30919e478ef8bb891f8a37afb7fe42e5e8b9f94debab6f761eb9d2a14bd",
         "locator": {
           "kind": "symbol",
           "name": "sanitize_dependent_record"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
         "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-        "content": "sha256:291ae38a833f6e51616fe584bed6fc295f48975a205a657ca59ab9cbf7692e08",
+        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+        "content": "sha256:7733299691c8a06787df02c09f4c627aa89be98a4010f390328a767a85cda012",
         "locator": {
           "kind": "symbol",
           "name": "_apply_stored_family_routes"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
         "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+        "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
         "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
         "locator": {
           "kind": "symbol",
@@ -94,48 +94,14 @@
   ],
   "references": {
     "1": {
-      "note": "`strip_writer_owned_fields`, `sanitize_keep_row`, `sanitize_record_for_store`, and `sanitize_dependent_record` strip writer-owned fields on top-level `fields` and `stands_on_patch` links/anchors, compute canonical `keep` lists from `KEEPABLE_FIELDS` (stripping absent base fields), conditionally set `confirmed` when no deferral op is present, and merge unresolvable dependent links into `stands_on_patch.remove`.",
+      "note": "`strip_writer_owned_fields`, `sanitize_keep_row`, `sanitize_record_for_store`, and `sanitize_dependent_record` strip writer-owned fields on top-level `fields` and `stands_on_patch` links/anchors, short-circuit `remove=True` to `canonical_dependent_removal` without injecting `confirmed` (stripping stray `remove` keys otherwise), compute canonical `keep` lists from `KEEPABLE_FIELDS` (stripping absent base fields), conditionally set `confirmed` when no deferral op is present, and merge unresolvable dependent links into `stands_on_patch.remove`.\n\nAnchor: `strip_writer_owned_fields`; `sanitize_keep_row`; `sanitize_record_for_store`; `sanitize_dependent_record`",
       "targets": [
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:ca7f756529ae1b8c0001aa7e09a0a3df884476924822f075023319b4e8da9f14",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
             "locator": {
-              "kind": "symbol",
-              "name": "strip_writer_owned_fields"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:ce4a2ee1b34bfb2cf754022bdaedb52099c5f66546a63b481580ce6e9dd94166",
-            "locator": {
-              "kind": "symbol",
-              "name": "sanitize_keep_row"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:c6a166e03817c260333aeb043f9c68a047e9edc97559f35e33cfd8eb294efbed",
-            "locator": {
-              "kind": "symbol",
-              "name": "sanitize_record_for_store"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:0c6af53d9d38a8d1ed944277a29713670cc74e96c137882c643721c5386fff51",
-            "locator": {
-              "kind": "symbol",
-              "name": "sanitize_dependent_record"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -147,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:e0807105f504828c74c3ac930ca3f3292ec996f999710976c09e0f33cc81e649",
             "locator": {
               "kind": "symbol",
@@ -158,7 +124,7 @@
         },
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:8eb3acaa32a16f514e8a2049e491bf381f93e86e05fc2ed97bd06fa20b5b604e",
             "locator": {
               "kind": "symbol",
@@ -174,7 +140,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
             "locator": {
               "kind": "symbol",
@@ -185,12 +151,12 @@
         },
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:bfd3b57f6a228aff0ad36c3bf505c35b3d1dbd8c2fb250f4b4038c3aadfdd663",
             "locator": {
-              "end": 200,
+              "end": 203,
               "kind": "line_range",
-              "start": 160
+              "start": 163
             }
           },
           "kind": "code"
@@ -198,48 +164,14 @@
       ]
     },
     "4": {
-      "note": "`sync_family_member_routes` normalizes `FAM-*` `examined[]`, extends uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), and gates `no_impact` -> `rerouted` updates on `allow_disposition_flip`.",
+      "note": "`sync_family_member_routes` normalizes `FAM-*` `examined[]`, extends uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), and gates `no_impact` -> `rerouted` updates on `allow_disposition_flip`.\n\nAnchor: `_add_uncovered_routes`; `_record_synthesized_family_prov`; `_apply_stored_family_routes`; `sync_family_member_routes`",
       "targets": [
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:46659e0bbc00153a12501791bef4178c2bb45127929b4e3c000b7fc9308f7435",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
+            "content": "sha256:8d34c33079ccacd69caccbbe0dd4af8e8d019da7a9cfcae25a3a96fec1f75f6f",
             "locator": {
-              "kind": "symbol",
-              "name": "_add_uncovered_routes"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:85ab3698a09135b306f49a71f6061bb7332bd8cb39e3027264ca370e1d94f9d6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_record_synthesized_family_prov"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:291ae38a833f6e51616fe584bed6fc295f48975a205a657ca59ab9cbf7692e08",
-            "locator": {
-              "kind": "symbol",
-              "name": "_apply_stored_family_routes"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
-            "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
-            "locator": {
-              "kind": "symbol",
-              "name": "sync_family_member_routes"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -251,7 +183,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:b7a9ddef313bc785187e5ac4e45ca9d15395cd73f0c460b60233a7e202771ce7",
             "locator": {
               "kind": "symbol",
@@ -262,7 +194,7 @@
         },
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
             "locator": {
               "kind": "symbol",
@@ -273,7 +205,7 @@
         },
         {
           "anchor": {
-            "blob": "9fbaec7aa23989eec78ac26dfa1b10a91b15a826",
+            "blob": "1e007d6fd448670c4fead8c6489d0e46b97e6377",
             "content": "sha256:5219d2dadfe68259dbef0826a60427916aba880a8ef3ed2b2e63297a4349a594",
             "locator": {
               "kind": "symbol",

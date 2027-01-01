@@ -1,0 +1,76 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:95e574eaa2cafe9edd0d85dc001150eb82a041c024302b23cf85ca0a0d5efe99",
+      "reason": "Refreshed proposition matches: retire requires explicit record=null, confirm rejects effect=retire and conflicting subject; unrelated Stage 2/3 channels forbid remove keys; validate_patch_pre enforces post-patch last-write-wins bounds across handoff: aliases; guard_outgoing_draft_dependent_removals aborts before every dry-run (publish.run_stage3) and commit (rejudge.commit_draft_with_align, also the MQC patch path).",
+      "ref": {
+        "kind": "report",
+        "locator": "Refreshed workerAssumptions assessment (code lane)",
+        "path": "role-reports/reviewer/27010101-0002-4000-8000-261112000118/role-launch/261112-BUG-L118-code-review-r2-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 2,
+      "stance": "accepted",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:95e574eaa2cafe9edd0d85dc001150eb82a041c024302b23cf85ca0a0d5efe99",
+      "candidateRef": "code-tree:dd89d49b31fadd4b26f657f830e839d2edffb68b",
+      "ref": {
+        "kind": "code",
+        "locator": "_run_dependents",
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+      },
+      "role": "worker",
+      "summary": "Every Stage 2B dependent reply passes through decide_dependent_action in _validate_dependent_reply (requiring explicit record=null on retire, rejecting effect=retire on confirm and conflicting subject) and _run_dependents, all unrelated Sta",
+      "task": "261112-BUG-L118"
+    }
+  ],
+  "basis": "Verified by Stage 2B unit tests, C-01/C-05 regression tests covering last-write-wins validate_patch_pre (remove_record_keys, non-removal confirms with/without kind, unauthorized retained draft removals, handoff: aliases), cross-channel remove rejection (families, membership, knowledge/rejudge, unexplained, generic), outgoing-draft guard aborts before dry-run/commit on reappeared docs, confirm+effect=retire / conflicting subject / missing record key rejection, sanitize_dependent_record defense-in-depth, and real InProcessARBridge E2E (write_handoff, MQC, KIC) in test_curation_pipeline_stage2b_dependent_removal_e2e.py.",
+  "id": "ASM-W5SQ60",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-4JD2MT"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "9555c56fc51e09aa01e13a2e81c1fbef08c3d5c0",
+        "content": "sha256:67696e040b15fa3addf5881138d9580fc3edb14d0d6b7baf36dfacb42dc660ea",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L118-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:stage2b-dispatch-and-canonical-removal-wiring",
+    "leaf": "261112-BUG-L118",
+    "task": "261112-BUG"
+  },
+  "proposition": "Every Stage 2B dependent reply passes through decide_dependent_action in _validate_dependent_reply (requiring explicit record=null on retire, rejecting effect=retire on confirm and conflicting subject) and _run_dependents, all unrelated Stage 2/3 channels forbid remove keys, emit_remove re-verifies verify_dependent_removal_authority and emits canonical_dependent_removal(did) directly bypassing sanitize_dependent_record, Stage 3 validate_patch_pre enforces post-patch last-write-wins bounds across handoff: aliases, and guard_outgoing_draft_dependent_removals aborts fail-closed before every dry-run (publish.run_stage3) and commit (rejudge.commit_draft_with_align).",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2027-01-01T04:39:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L118",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010101-0003-4000-8000-261112000118",
+    "task": "261112-BUG"
+  }
+}
