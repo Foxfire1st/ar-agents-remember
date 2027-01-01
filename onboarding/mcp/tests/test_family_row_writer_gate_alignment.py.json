@@ -221,77 +221,7 @@
         }
       ]
     },
-    "4": {
-      "note": "The module is selected in unit-regression and listed on its four source-derived artifact consumer lists.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b3c55b55fc7452a5cb8dc0de2781e7a3493f55f0",
-            "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
-            "locator": {
-              "end": 219,
-              "kind": "line_range",
-              "start": 219
-            },
-            "path": "mcp/tests/test-evidence-lanes.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
-            "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
-            "locator": {
-              "end": 351,
-              "kind": "line_range",
-              "start": 351
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
-            "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
-            "locator": {
-              "end": 3188,
-              "kind": "line_range",
-              "start": 3188
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
-            "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
-            "locator": {
-              "end": 4613,
-              "kind": "line_range",
-              "start": 4613
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
-            "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
-            "locator": {
-              "end": 5955,
-              "kind": "line_range",
-              "start": 5955
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "5": {
+    "7": {
       "note": "`test_hidden_change_subject_propagation_and_zero_regex_problem_locations` proves zero-regex structured subject/location propagation across validator hidden-change `Violation.subject`, `Problem.to_validation_problem()`, crossing, worklist, family-row, and D7 owner-history refusals.",
       "targets": [
         {

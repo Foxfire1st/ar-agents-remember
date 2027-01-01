@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4b13c5bb253e0035fd61fa451c89559be3ce9831",
-    "commit": "5c5dddf907469690348b74d810820a0ca59cf2a1",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "Confirmed mcp/README.md remains accurate with zero edits after docs/reference/mcp-tools.md reconciliation in 261230-GIT-L4; mcp/README.md lists only MCP tool group names and tool names, none of which were added, removed, or renamed.",
-    "task": "261230-GIT-L4",
+    "statement": "mcp/README.md still stands on the surfaces it cites: the packaging metadata, the dashboard collaborator composition, MCP settings location, role-start entry points, the MCP server and explainer surface, and the MCP tools reference. The changed blob of mcp/src/agents_remember/cli/dashboard.py only adds an opt-in include_settings_routes flag that registers the live-only settings routes on the dashboard app (and passes include_settings_routes=False for simulation builds), leaving the documented collaborator composition and MCP server behaviour intact while extending the dashboard's HTTP surface.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "mcp/README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 58,
+  "revision": 59,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+      "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -59,17 +59,25 @@
       "blob": "32eea31af5e18691bbc87cc6e8b0942f852981b5",
       "kind": "file",
       "path": "docs/reference/mcp-tools.md"
+    },
+    {
+      "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/settings/routes.py"
     }
   ],
   "writer": {
-    "at": "2026-12-30T18:15:05+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L4",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26123004-f7b0-4000-8003-261230000004",
-    "task": "261230-GIT"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

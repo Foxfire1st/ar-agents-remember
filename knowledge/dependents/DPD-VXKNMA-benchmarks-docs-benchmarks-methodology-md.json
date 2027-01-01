@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "3f4013543046f58fb520e4297108335486566483",
-    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "benchmarks/docs/benchmarks-methodology.md remains accurate after install/runtime.py added the read-only verificationReady summary field without changing include_benchmarks behavior.",
-    "task": "261222-FV3-L3",
+    "statement": "Confirmed benchmarks/docs/benchmarks-methodology.md remains accurate after install/runtime.py updated only the _close_user_settings_permissions docstring.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "document": "benchmarks/docs/benchmarks-methodology.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/benchmarks/runner_modules/roots.py"
     },
     {
-      "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+      "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -77,14 +77,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2027-01-01T01:24:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

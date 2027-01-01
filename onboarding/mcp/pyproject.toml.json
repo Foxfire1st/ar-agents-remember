@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
-        "content": "sha256:f6ac7e81cbc3774faee02441bc0099fa5bda2de06f8feeeef8ab6064b1ffe395",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+        "content": "sha256:fba007d40ecc71949ee5fa3fd3b20b382dbc27706e8f0ea16e709e37dbd8dde7",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
-        "content": "sha256:21a75e0f680c6c056104a2e6489aa78fbe137012e5e6883894824c570e604350",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+        "content": "sha256:4fc268955f1ddcbd67690bdf776554ce5bc649f38e019992c0fd35eed2ef5c5b",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
         "content": "sha256:4055e548864a1eca42d449e14501334c2765fa3c518cbae5d5c577156985290c",
         "locator": {
           "end": 62,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
-        "content": "sha256:f6ac7e81cbc3774faee02441bc0099fa5bda2de06f8feeeef8ab6064b1ffe395",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+        "content": "sha256:fba007d40ecc71949ee5fa3fd3b20b382dbc27706e8f0ea16e709e37dbd8dde7",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
         "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
         "locator": {
           "end": 48,
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
         "content": "sha256:b4a57e61211f82e5dd53a6361714bfe993f4ae5323150b88505ee4e67f49a9c4",
         "locator": {
           "end": 18,
@@ -113,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
         "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
         "locator": {
           "end": 35,
@@ -132,7 +132,7 @@
     },
     {
       "anchor": {
-        "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+        "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
         "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
         "locator": {
           "end": 11,
@@ -169,12 +169,12 @@
       ]
     },
     "10": {
-      "note": "The package README documents the installable MCP command and setup-oriented tool surface for PyPI/package readers: the What you need, Install steps, Start and stop the dashboard and the host, Tools, and More sections.",
+      "note": "The package README documents the installable MCP command and setup-oriented tool surface for PyPI/package readers: the What you need, Install steps, Start and stop the dashboard and the host, Tools, and More sections.\n\nAnchor: `readme = \"README.md\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
-            "content": "sha256:f6ac7e81cbc3774faee02441bc0099fa5bda2de06f8feeeef8ab6064b1ffe395",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+            "content": "sha256:fba007d40ecc71949ee5fa3fd3b20b382dbc27706e8f0ea16e709e37dbd8dde7",
             "locator": {
               "kind": "file"
             }
@@ -188,12 +188,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
             "content": "sha256:517c8a6bf9dd9c30609d30101aa553af6e8a792f28a9d1c0a22c4f46ad748b69",
             "locator": {
-              "end": 725,
+              "end": 729,
               "kind": "line_range",
-              "start": 725
+              "start": 729
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -400,7 +400,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:095335f60fd1743aab12bdcc60086559bee662894a61e2378b318fdcf6cf5409",
             "locator": {
               "end": 21,
@@ -417,7 +417,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:56d5658353a8b7c8d238f402dd65aa85f57d171c9bbc54740712e71650b8f7ab",
             "locator": {
               "end": 97,
@@ -456,12 +456,12 @@
       ]
     },
     "19": {
-      "note": "The editable locked distribution records version 3.8.4.",
+      "note": "The editable locked distribution records version 3.9.0.\n\nAnchor: `version = \"3.9.0\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
-            "content": "sha256:49ee084759bb6c3a545de708e2209daae2b1d3d309c125550a7524bbd1576de7",
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+            "content": "sha256:181e82d97fd4f6835f4bff66bc6da81bc92d3a9f245c5798c795e472a7c1ff5b",
             "locator": {
               "end": 8,
               "kind": "line_range",
@@ -518,12 +518,12 @@
       ]
     },
     "20": {
-      "note": "The package metadata declares version 3.8.4.",
+      "note": "The package metadata declares version 3.9.0.\n\nAnchor: `version = \"3.9.0\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
-            "content": "sha256:21a75e0f680c6c056104a2e6489aa78fbe137012e5e6883894824c570e604350",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+            "content": "sha256:4fc268955f1ddcbd67690bdf776554ce5bc649f38e019992c0fd35eed2ef5c5b",
             "locator": {
               "end": 7,
               "kind": "line_range",
@@ -535,16 +535,15 @@
       ]
     },
     "21": {
-      "note": "The runtime reads package metadata and uses version 3.8.4 in an uninstalled checkout.",
+      "note": "The runtime reads package metadata and uses version 3.9.0 in an uninstalled checkout.",
       "targets": [
         {
           "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:e0d5ecdc3a1079e7454e7b06dff129d89524d4ca715686cc22b491954307d0d7",
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
             "locator": {
-              "end": 20,
-              "kind": "line_range",
-              "start": 14
+              "kind": "symbol",
+              "name": "_resolve_server_version"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },
@@ -557,7 +556,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
             "locator": {
               "end": 35,
@@ -574,7 +573,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:9c9589a45bad47c5165fded8e14b1a07072add3b2cdf372ee146351d6024b763",
             "locator": {
               "end": 34,
@@ -591,7 +590,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
             "locator": {
               "end": 11,
@@ -603,7 +602,7 @@
         },
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:83c3b93adb069c2a572655ced91a3540122ab509675a02b295cf336dc86972b4",
             "locator": {
               "end": 21,
@@ -636,7 +635,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:9c5ba653b34073b7260267abaceaece0ed46baa9e23deed1dff116c6916189c2",
             "locator": {
               "end": 37,
@@ -653,7 +652,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:bf6928fc16876af88fa7073ad12d44131eb1e6059be0c670fed419dcd45ee862",
             "locator": {
               "end": 29,
@@ -670,7 +669,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
             "content": "sha256:43f844776cf6e57701b309311532887152646d4bfa3d82bd27b1daee66d01488",
             "locator": {
               "end": 39,
@@ -683,7 +682,7 @@
         },
         {
           "anchor": {
-            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
             "content": "sha256:b3e2c7380327e0126f7337c1e64e80e9c1fa1ed8d33ba7a18d8abbf9f4b99004",
             "locator": {
               "end": 127,
@@ -736,12 +735,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:259a30190aa5c671243a3b24ec2ecc6604a6e891d50f3c283d1f4f433e687f20",
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
             "locator": {
-              "end": 23,
-              "kind": "line_range",
-              "start": 14
+              "kind": "symbol",
+              "name": "_resolve_server_version"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },

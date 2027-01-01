@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
-    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
+    "codeTree": "dd69ba6193bdae9de8b7e37577339ed897dabc03",
+    "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate: test-evidence-lanes.toml and evidence-lifecycle.toml only registered two new unit-regression curation-pipeline test modules on existing support consumer lists (19 contracts and 138 artifacts unchanged).",
-    "task": "261112-BUG-L117",
-    "uncommitted": true
+    "statement": "docs/design/python-evidence-system.md remains accurate on the merged master line combining 261112-BUG-L115/L116/L117 (DPD removal and curation-pipeline unit-regression registrations on existing support consumer lists) and mcp-v3.9.0 260715-CFGUI (four settings test modules registered in mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml), leaving the documented evidence-lane and lifecycle admission rules, 19 contracts, and 138 artifacts unchanged.",
+    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+    "uncommitted": false
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 76,
+  "revision": 77,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "b3c55b55fc7452a5cb8dc0de2781e7a3493f55f0",
+      "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "312ec1e4ad0764d8841202619cc9fa3e95a6abc3",
+      "blob": "81e316db6eae442a42aeb3252427074a7f715dcf",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:23:05+01:00",
+    "at": "2027-01-01T05:12:28+01:00",
     "by": "agent",
+    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

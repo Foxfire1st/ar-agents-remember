@@ -1,0 +1,77 @@
+{
+  "path": "dashboard/src/data/paseoCatalog.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+        "content": "sha256:06a26b0ec921561a0b6aa88ab14ea3a5861acf161c51751176b79028eaacf32c",
+        "locator": {
+          "kind": "symbol",
+          "name": "paseoCatalog shared pure helpers > caches per-(agentId, modelId) options, supports deferred retries, and merges onto agents"
+        }
+      },
+      "facet": "Verifies per-(agentId, modelId) caching, deferred retry clearing, abort-on-clear, and applyModelOptionsToAgents merging.",
+      "id": "PRF-03JRBS",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+        "content": "sha256:f1ca30ee431cb612ae123b5292fc60b5f9067753c8ac74d420a78fe34536bba9",
+        "locator": {
+          "kind": "symbol",
+          "name": "paseoCatalog shared pure helpers > matches ordinary choices case-insensitively and curator-pipeline models case-sensitively by ID"
+        }
+      },
+      "facet": "Verifies exact case-sensitive ID matching for curator-pipeline and case-insensitive ID/label matching for ordinary harnesses.",
+      "id": "PRF-2BG4TF",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+        "content": "sha256:55842ce7929d268946744db42f447be838417377d3f3ab6cdd579c1dbb7402c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "paseoCatalog shared pure helpers > resolves scope-free catalog choices, unknown discovery states, and unavailable reasons"
+        }
+      },
+      "facet": "Verifies scope-free resolveCatalogChoice, unknownModels, unknownServiceTiers, and unavailableModelReason helpers.",
+      "id": "PRF-VSWEQ7",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies case-sensitive `curator-pipeline` matching, scope-free choice resolution, and per-pair options caching with deferred retry and merge.\n\nAnchor: `paseoCatalog shared pure helpers`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+            "content": "sha256:8ca68ed06aa2e74e562922d02dc1ab41a6666db943c69f4daeaf5b18230c004a",
+            "locator": {
+              "end": 129,
+              "kind": "line_range",
+              "start": 54
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

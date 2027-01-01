@@ -1,0 +1,161 @@
+{
+  "path": "mcp/tests/test_settings_catalog_and_repo_edges.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Changing a role's effective model blocks stale per-level and step-up effort, serviceTier and feature selections, and refuses the save with 422 while the file bytes are unchanged.\n\nAnchor: `test_inherited_effective_model_change_blocks_stale_level_and_step_up_fields`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A corrupt repository settings layer is surfaced as a state load error, a `repo-settings-corrupt` field error and a refused save without touching the user file.\n\nAnchor: `test_corrupt_selected_repo_settings_layer_is_surfaced_on_state_validate_and_save`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A selected-model bridge failure reports offline with the bridge detail, and saved selected-model parts degrade to `paseo:saved` while `hostOnline` stays false and the error is preserved.\n\nAnchor: `test_selected_model_catalog_bridge_failure_reports_offline_and_error`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Typed host profile failures degrade to empty host provenance while unexpected exceptions propagate instead of being swallowed.\n\nAnchor: `test_safe_host_profiles_catches_typed_errors_and_surfaces_unexpected_exceptions`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The per-row catalog checker resolves inherited models from the flat role row and emits dependent clears for effort, serviceTier and featureValues when the harness or model scope changes.\n\nAnchor: `RowCatalogChecker`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ed6fc2a19cddbe81e786a9beff7febb4780f5cb",
+            "content": "sha256:0033e915cfe5c010d5fc3f2bd9a2b887900c2e05a0989296acd8d5dbc332531f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/catalog_row_checks.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The settings service evaluates the patched document, catalog outcome and deferred conflicts, and refuses an invalid candidate save with 422 before any write.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:0c93709d96123a13cd7912c6b2bbc87628e7d23eec33ee270634a5563341879c",
+            "locator": {
+              "kind": "symbol",
+              "name": "save_settings_patch"
+            },
+            "path": "mcp/src/agents_remember/application/settings/service.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+            "content": "sha256:9f573a841b5055a3790a468b0b02482e1bf21f6ab53a20fcb45ddb318d704694",
+            "locator": {
+              "end": 255,
+              "kind": "line_range",
+              "start": 174
+            },
+            "path": "mcp/src/agents_remember/application/settings/service.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Repository override provenance carries the source path and the parse error when the repository layer cannot be read.\n\nAnchor: `build_settings_provenance`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+            "content": "sha256:356aeb504caf5546a172308e8a12ba399e7d04d5c9c10ac2481ba1a743c82670",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/provenance.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The selected-model catalog response derives `hostOnline`, origin and error from the per-part discovery sources.\n\nAnchor: `_selected_model_status`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "278ee67462a74a6898764039c4a8456f4caa094e",
+            "content": "sha256:57251c61481945f7ae5a54fa82efb120ca2b18d92ce836cd28a966f900c819c7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/settings/catalog.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The `unit-regression` lane selects this module.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

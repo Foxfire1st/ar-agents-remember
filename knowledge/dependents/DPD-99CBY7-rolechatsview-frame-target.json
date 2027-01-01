@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "b1955115db1075c9b22fee15a088834006f7e57a",
+    "commit": "5fb71ef844a4c3d38fc24cc7e6d0662352a732e5",
     "role": "curator",
-    "statement": "Verified RoleChatsView.tsx after adding selectedLeafTaskSignal forwarding into usePipelineExecutionPolling: shown-chat identity publication remains driven solely by the active unbound frame's reported agent when no report is open.",
-    "task": "261112-BUG-L101",
+    "statement": "Verified RoleChatsView.tsx after adding settledOptionsMeta and settingsRevision forwarding into useShownModelOptions: shown-chat identity publication remains driven solely by the active unbound frame's reported agent when no report is open.",
+    "task": "260715-CFGUI-L2",
     "uncommitted": true
   },
   "document": "dashboard/src/cockpit/RoleChatsView.tsx",
@@ -17,12 +17,12 @@
     "leaf": "260928-MIK-L190",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
       "anchor": {
-        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
         "content": "sha256:79b9c4f7e05d7510a2bbbe85ca53a13faefb2b29437a77738ad872cca309aaa6",
         "locator": {
           "kind": "symbol",
@@ -35,14 +35,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "260715-CFGUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
-    "task": "261112-BUG"
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

@@ -15,7 +15,7 @@ layers survives switches.
 ### Logic
 
 - Operations is injected explicitly. EngineRoom stays unbuilt; DetailPanel renders 2/2/3 across Chats/File Viewer/Operations because hide/show stops its clock. LifecycleList renders three times; the nested bell once, because the handlers it takes are the shell's stable ones — the list's selection callback
-and the bell's way into a chat. File Viewer and sidebar chat retain DOM identity through switches; sidebar ARIA remains outside this suite.
+and the bell's way into a chat. File Viewer, RoleChatsPane, SettingsPanel, and sidebar chat retain DOM identity and memoized stability through switches; sidebar ARIA remains outside this suite.
 
 ### Conventions
 
@@ -45,25 +45,12 @@ No configured live documentation source was available for this pass.
 
 
 
-- The keep-alive case observes the File Viewer layer identity instead of the Engine Room. [13]
-
-
-
-
-
 - The hidden-not-unmounted wrapper whose identity survives a switch. [14]
 
-
-
-
-- The mounted layers the render counts observe. [15]
-
-
-
-
-
-
 - The River-hidden sidebar case keeps the same document-chat node across the EventRiver toggle. [16]
+
+- The keep-alive case observes File Viewer, RoleChatsPane, and SettingsPanel DOM identity and visibility across tab switches. [13]
+- The mounted persistent layers (including `SettingsPanel`) the render counts observe. [15]
 
 
 

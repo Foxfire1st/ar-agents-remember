@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/app_projection.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "51d4652be75c737f468f71a58a255b758ff221f3",
+        "content": "sha256:97f868fefd761f42ef5f165c047cfbd4a8b5619a4aad7218d256768c58809877",
+        "locator": {
+          "kind": "symbol",
+          "name": "project_app_settings"
+        }
+      },
+      "id": "RLZ-QC6KT0",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Allowlist-projects agents-remember-settings.json with redacted=True and provider envKeys names only, withholding secret values, commands, headers, and extra fields.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "project_app_settings reads raw installation JSON defensively and emits only allowlisted dashboard, tool-log, and Paseo runtime keys with provider env names only and redacted flags set.\n\nAnchor: `project_app_settings`; `_project_paseo_runtime`; `_read_raw_app_json`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "51d4652be75c737f468f71a58a255b758ff221f3",
+            "content": "sha256:bc377879f234c978bae966a207e076ddf69a0e5666cc288c3c2cb0f1f8e411b7",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

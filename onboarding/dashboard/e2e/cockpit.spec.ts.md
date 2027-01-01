@@ -2,9 +2,9 @@
 
 ## Current A10 retained-source account
 
-The retained Playwright source checks attention queue ranking/empty views, task-rail grouping and cross-origin Role chats clipboard policy. The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance.
+The retained Playwright source checks attention queue ranking/empty views, task-rail grouping, cross-origin Role chats clipboard policy, and the 5th Settings tab (switching across Agent Roles, Curator Pipeline, Workflow & Quality Gates, and Installation Read-Only sections). The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance.
 
-- The retained Playwright source checks attention queue ranking/empty views, task-rail grouping and cross-origin Role chats clipboard policy. The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance. [3]
+- The retained Playwright source checks attention queue ranking/empty views, task-rail grouping, cross-origin Role chats clipboard policy, and the 5th Settings tab (switching across Agent Roles, Curator Pipeline, Workflow & Quality Gates, and Installation Read-Only sections). The old PTY/stage/inspector/set/composer contract and removed chats-E2E sibling supplies no current proof. Fixture gallery and mocked route assertions are not a fresh run or native-host acceptance. [3]
 
 The attention-queue test ranks its gallery alarm against the actionable-drift item: the provider-down
 entry that used to hold the first slot went with the retired search providers, so the spec's first-item
@@ -71,7 +71,7 @@ No relevant domain documentation was found.
 
 ### Repo-Internal References
 
-- The primary cockpit e2e source; the earlier 202-expectations fix-round caption is historical, not a current reached-assertion count. [1]
+- The primary cockpit e2e source covering attention queue, task-rail grouping, Role chats clipboard policy, and the 5th Settings tab; the earlier 202-expectations fix-round caption is historical, not a current reached-assertion count. [1]
 
 - The dev fixture gallery and scenarios the suite drives. [2]
 

@@ -1,0 +1,111 @@
+{
+  "path": "dashboard/src/panels/settings/draftOps.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "content": "sha256:de9bcdc97909f90cd18756ce96f2c9387e3d8a7eea3b043124b51540fa17d789",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > emits non-overlapping set/remove ops without null values"
+        }
+      },
+      "facet": "Proves buildSettingsOperations emits minimal non-overlapping set/remove path operations with zero null values.",
+      "id": "PRF-52CE58",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "content": "sha256:7bfc3eaab3ade6196e6c43bda5e908e9fd684a2a84603c686873abf4340e2573",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > syncs serviceTier and featureValues.service_tier to a single op and omits afterTries on uncounted roles"
+        }
+      },
+      "facet": "Proves single-key serviceTier sync and omission of afterTries on roles that do not support retry counts.",
+      "id": "PRF-6JVG3D",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "content": "sha256:b05a4c7de114ad7387b2b676daef765148dcb252b5ed25fd67819ef1e0573b13",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > diffs curatorPipeline profiles, atomic renames/deletes, and workflow/qualityGate fields without nulls"
+        }
+      },
+      "facet": "Verifies minimal non-overlapping set/remove patch operations without nulls for Curator Pipeline and Workflow & Quality Gates edits.",
+      "id": "PRF-9Y4WWD",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.4",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "content": "sha256:e64c20b399df3532d6be75e3f7e69fa9c6590efeb165e3d7624cc60bf8b7bad1",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > validates Curator Pipeline prompt budgets, env var names, extraBody JSON, shell quoting, and byte formatting"
+        }
+      },
+      "facet": "Verifies pure Curator Pipeline budget math, env-var regex, extraBody parsing, and shell-quoted CLI command formatting.",
+      "id": "PRF-H1ATXS",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+        "content": "sha256:ef31d0d1b5d228b0510aab83a63238cb2ad5493ebdb459c3f24a3819a318ae15",
+        "locator": {
+          "kind": "symbol",
+          "name": "settings draft path operations > applies dependent clears and detects empty <overwrite> instructions"
+        }
+      },
+      "facet": "Proves dependent-clear path clearing and live empty-<overwrite> instruction detection.",
+      "id": "PRF-QBMDSM",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies non-overlapping patch operations without nulls across roles, Curator Pipeline, and Workflow & Quality Gates, plus serviceTier sync, afterTries gating, dependent clears, empty `<overwrite>` detection, and Curator Pipeline helpers.\n\nAnchor: `settings draft path operations`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+            "content": "sha256:4eaee419c32757fc33cc6f05bfbe494c47f9e861f97df2a205cee27500dfa2ba",
+            "locator": {
+              "end": 215,
+              "kind": "line_range",
+              "start": 29
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

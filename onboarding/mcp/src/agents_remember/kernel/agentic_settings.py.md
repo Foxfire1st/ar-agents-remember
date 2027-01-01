@@ -8,6 +8,8 @@
 
 The loader still rereads the guarded user file plus optional repository layer and assembles frozen agentic settings. Its current execution registry is an ID vocabulary, not a harness-definition table or free-form escape hatch.
 
+The module now exposes `validate_agentic_settings_layers(user_data, user_source, *, repo_data=None, repo_source=None, emit_alias_warnings=True)` as the public validation seam: it validates and merges already-read in-memory layers without touching disk, so callers holding a candidate document (the settings service, dry-run validation, and the catalog adapter) can reuse the exact merge, repository-authority, and launch-time rules. `load_agentic_settings(coordination_root, repo_root=None)` remains the per-use disk reader and is now a thin wrapper that reads both files and delegates to that seam with alias warnings enabled. The facade re-exports `validate_agentic_settings_layers` in `__all__`.
+
 ## Code Commentary
 
 `_parse_orchestration` parses `roleMessageLimit` through the shared positive-integer validator with the field/source named in failures, and defaults an absent/null value to `DEFAULT_ROLE_MESSAGE_LIMIT`. The facade exports that constant. Dynamic role-message enforcement is a separate consumer: the delivered wake text is bounded, while body and attachment payload files are not.
@@ -73,7 +75,7 @@ canonical role.
 
 
 
-- The repository-authority refusal skips removed role rows [13]
+- The repository-authority refusal skips removed role rows. [13]
 
 
 
@@ -136,7 +138,9 @@ Re-exports `CURATOR_PIPELINE_HARNESS`, refuses `curator-pipeline` in repository-
 
 - Exact envelope source/key survives typed projection. [3]
 
-- Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline. [4]
+- Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline.
+
+Anchor: `_step_up_row_origins` [4]
 
 
 

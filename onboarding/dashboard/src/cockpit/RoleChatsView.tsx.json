@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
-        "content": "sha256:50124003a81d461064b16079746505c0660f2ba60ed2307c96826b9f12c929b5",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+        "content": "sha256:91b9f1bad5fe60d32c11355d63528f2089724c242e83adf5c5102f951202aaf0",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,25 @@
     },
     {
       "anchor": {
-        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+        "content": "sha256:79b9c4f7e05d7510a2bbbe85ca53a13faefb2b29437a77738ad872cca309aaa6",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleChatsView"
+        }
+      },
+      "id": "RLZ-7A8ZNW",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Passes settingsRevision into useShownModelOptions so selected-model options caches invalidate on settings save.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
         "content": "sha256:79b9c4f7e05d7510a2bbbe85ca53a13faefb2b29437a77738ad872cca309aaa6",
         "locator": {
           "kind": "symbol",
@@ -38,12 +56,12 @@
     },
     {
       "anchor": {
-        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
-        "content": "sha256:06a49818ae110f831f914507de15313dd6bba6126a0137f98ddf1d0a3391afdc",
+        "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+        "content": "sha256:3a7514b648b68eac1226537af3e291a87749abd1338448c2f9586db543fd5b53",
         "locator": {
-          "end": 223,
+          "end": 245,
           "kind": "line_range",
-          "start": 133
+          "start": 138
         }
       },
       "id": "RLZ-XFZP5T",
@@ -58,11 +76,11 @@
   ],
   "references": {
     "1": {
-      "note": "The view uses matching saved or settled metadata, derives `selectedLeafTaskSignal` for `usePipelineExecutionPolling`, asks for the shown pair, keeps eligible Start available on saved inventory, omits nonfresh feature values for new Start, and composes the shared launcher, native frame, conditional dock, and report reader.",
+      "note": "The view uses matching saved or settled metadata, forwards `metadataSettingsRevision` via `settledOptionsMeta` into `useShownModelOptions`, derives `selectedLeafTaskSignal` for `usePipelineExecutionPolling`, asks for the shown pair, keeps eligible Start available on saved inventory, omits nonfresh feature values for new Start, and composes the shared launcher, native frame, conditional dock, and report reader.",
       "targets": [
         {
           "anchor": {
-            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
             "content": "sha256:b63ea686b06919a05fa0545940e32a4d95f972d6f6bb4357a0ac08aa2c53ce30",
             "locator": {
               "kind": "symbol",
@@ -73,8 +91,19 @@
         },
         {
           "anchor": {
-            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
-            "content": "sha256:906ddc130dc1892b72c20d8bbd8c2de975bc7ec2ec09e5d4059f2c987a61a2e7",
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:06ce2cdba12ce581bbcf8344eb78f424a330e6ae5785cb597ec3635b4c25b689",
+            "locator": {
+              "kind": "symbol",
+              "name": "settledOptionsMeta"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:19c7ac0ffdd9c411884cc08c44e2b521c2f530cba4938f63ab6d7c799f1c6664",
             "locator": {
               "kind": "symbol",
               "name": "useRoleChatsPresentation"
@@ -118,12 +147,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
             "content": "sha256:82b99de25fefeed78c7446ed82c86f3830a8800aacf91ad8f102da168e291f32",
             "locator": {
-              "end": 280,
+              "end": 302,
               "kind": "line_range",
-              "start": 256
+              "start": 278
             }
           },
           "kind": "code"

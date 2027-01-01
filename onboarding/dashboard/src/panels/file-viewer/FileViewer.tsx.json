@@ -391,12 +391,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:569306adb3dd290f840dcaeb5ddc42fb8bbced63e529270a4bc4f7df6cdc0292",
             "locator": {
-              "end": 575,
+              "end": 592,
               "kind": "line_range",
-              "start": 570
+              "start": 587
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -404,12 +404,12 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:3e60d8be764c89820a7bbd83686a05a499aad84240e6e89a1929958ce006a397",
             "locator": {
-              "end": 575,
+              "end": 592,
               "kind": "line_range",
-              "start": 569
+              "start": 586
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -417,12 +417,12 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:306832e2054f2394fcd3196d50acce4eda3ce48b61027b6db3c6995d8bb91a1b",
             "locator": {
-              "end": 479,
+              "end": 496,
               "kind": "line_range",
-              "start": 461
+              "start": 478
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },

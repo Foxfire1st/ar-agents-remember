@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans paseoCatalog.ts, roleLaunchModel.ts, and roleChatModelOptions.ts with unit tests proving exact curator-pipeline matching, scope-free choice resolution, and per-pair options caching."
+  },
+  "applicability": "Dashboard RoleLauncher and Settings consumers of the dynamic Paseo catalog and per-(agentId, modelId) selected-model options cache.",
+  "conditions": [
+    "dashboard/src/data/paseoCatalog.ts remains free of dashboard/src/cockpit imports.",
+    "matchesModelChoice enforces exact case-sensitive ID equality for curator-pipeline and case-insensitive ID/label matching for ordinary harnesses.",
+    "createModelOptionsCache tags each cache instance with catalogRefresh generation and settingsRevision and clears aborted or deferred answers cleanly."
+  ],
+  "exclusions": [
+    "HTTP transport and authentication headers, which remain in caller-supplied readers such as roleChatModelOptions.ts and settingsApi.ts."
+  ],
+  "id": "INV-DZ9G2K",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "dashboard/src/data/paseoCatalog.test.ts (3/3 passed) + RoleChats.modelOptions.test.tsx (13/13 passed) + oxlint import/no-cycle (0 errors)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §1.1",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Pure shared Paseo catalog types, case-sensitive curator-pipeline matching, scope-free choice resolution, and per-(agentId, modelId) options caching live in dashboard/src/data/paseoCatalog.ts with zero data-to-cockpit imports and are shared by both RoleLauncher and Settings.",
+  "supersedes": [],
+  "title": "Shared pure Paseo catalog seam with zero data-to-cockpit imports",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

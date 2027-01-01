@@ -1,0 +1,91 @@
+{
+  "path": "dashboard/src/panels/settings/CuratorHostSeatFields.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+        "content": "sha256:63bc1e8cab5339596566df6e0533a29f7a6a58f78ab98c854336684779bdaa9c",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatFields"
+        }
+      },
+      "id": "RLZ-5PHK1J",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Renders host_seat profile inputs, the reuseSession switch, and the explicit notice that claude is the supported host_seat harness on pinned Paseo 0.17.4.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`HostSeatHarnessField` and `HostSeatFields` render the `claude` Paseo `0.17.4` guidance/warning, optional model/effort, budget fields, and `reuseSession` switch.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+            "content": "sha256:53adc0ac82c7e02dd19e04e12dae06700f7d6059031d5ebfb4b8b477f7720586",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatHarnessField"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+            "content": "sha256:63bc1e8cab5339596566df6e0533a29f7a6a58f78ab98c854336684779bdaa9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatFields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`updateProfileField`, `PositiveIntInput`, and `TimeoutInput` enforce positive numeric parsing and strip empty/undefined fields without writing `null`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+            "content": "sha256:f142cdd168762bc389c10f0cdf66e232c0bc630199fb721a44ae49ab3117590b",
+            "locator": {
+              "kind": "symbol",
+              "name": "updateProfileField"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+            "content": "sha256:d256f2ad9c7042a83997173a816edb28c2d41457497eb0b5f1afa0fe790c181a",
+            "locator": {
+              "kind": "symbol",
+              "name": "PositiveIntInput"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+            "content": "sha256:4cc4a173c4cb4bb28272d5f8efd456cfbd9cd458520bf1dd4beb46e1cad84268",
+            "locator": {
+              "kind": "symbol",
+              "name": "TimeoutInput"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -160,6 +160,18 @@
       "targets": [
         {
           "anchor": {
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:2daf18adfed663cb3ed8f6014973838572a94032ec6f02acde27be4766ee286b",
+            "locator": {
+              "kind": "symbol",
+              "name": "SERVER_VERSION"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
             "blob": "471b48f301d3bd2da84048566dd7b8840efc9b56",
             "content": "sha256:1a615312493f81bf519f95e6142623ba9e7e5c2eebf8c3b1c36b30c0debb630e",
             "locator": {
@@ -177,17 +189,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:1a985a46d97b845f6978f80a6293ef3c0fd9336f2fbade3a227c725d0b2cedaf",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },
           "kind": "code"
         }

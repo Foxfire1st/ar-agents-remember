@@ -76,8 +76,6 @@ The suite is the contract guard for the dashboard store reducers; the sliding-wi
 the bounded buffer documented in the store sidecar.
 
 
-- System under test: the Zustand store these reducers belong to, including its one full reset transaction. [1]
-
 - Sliding-window guard pins `EVENT_WINDOW` (2000): newest retained, oldest slid off. [2]
 
 - Snapshot fold + named-delta upsert/removed + wholesale metrics/analytics + conn channel. [3]
@@ -96,6 +94,8 @@ the bounded buffer documented in the store sidecar.
 - A typed reparsed clone, with its volatile ages bumped, builds the idle snapshots of the change-gate tests. [8]
 
 - The projection mirror the store folds into its id-keyed maps on each snapshot. [9]
+
+- System under test: the Zustand store these reducers belong to, including its one full reset transaction. [1]
 
 
 ### Cross-Repo References

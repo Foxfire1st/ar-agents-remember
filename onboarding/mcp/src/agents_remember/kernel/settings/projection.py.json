@@ -1,0 +1,180 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/projection.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+        "content": "sha256:fc16dd4407b2eb9fa91fb2ce2381886ba6fbad01ae063b47cb450c4c01f3cb13",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_preserved_deferred_keys"
+        }
+      },
+      "id": "RLZ-PSWMP9",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Extracts sorted dotted paths for non-v1 deferred orchestration keys present on disk so the UI discloses preserved keys honestly without adding editable controls.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "A deterministic unified diff is rendered between formatted current and candidate documents.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:ed56ebaa60159fe0340f1305205e335ee2e8e108d165f8cd6ca4725140bdd3a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_settings_diff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:e7894158c575504c1ed0adbb2580c79ed306a6aaedaf31275b522dd51ce65086",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 19
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Only allowlisted editable fields are projected, with per-level rows filtered by the role's effective level.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:d067598458324f730a3c7e3e14a0b441076da0f09acb4fdfbf6e9ebc2f2e2511",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_editable_settings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:799b88b6e151d998d6bde4796981036691c9f50c817be84b8c274343a0239a27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_project_roles_map"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Preserved extraArgs are exposed as flag-name presence maps rather than values.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:d8672d010275b299193892a5f5b73ecdcccfe74cd3100ff116e7e5ec8e7f8993",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_preserved_extra_args"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:4c9dc7ef2c7ac7c75051d3cb08cbab01b5f39786abd3f31500dd7156bfc6c553",
+            "locator": {
+              "kind": "symbol",
+              "name": "_role_extra_arg_map"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Top-level keys outside orchestration and non-v1 deferred orchestration keys are listed as preserved names.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:354e92c53a67575917e93eca58c55a37bdab0c220f4dcda15e1edae63041a149",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_preserved_top_level_keys"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:fc16dd4407b2eb9fa91fb2ce2381886ba6fbad01ae063b47cb450c4c01f3cb13",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_preserved_deferred_keys"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The investigator alias is canonicalized in projections only, leaving stored documents untouched.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:799b88b6e151d998d6bde4796981036691c9f50c817be84b8c274343a0239a27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_project_roles_map"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+            "content": "sha256:e85a493490cd3b2c466ca915860a435c802668c7d11b3df57648bdecf90b6f16",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 124
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "A save round trip asserts preserved top-level and deferred keys and editable-field-driven launch resolution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:078be49c850aa8fcec3594e72f34cf4c05d4802c7c633126b8137945848af758",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_save_to_next_role_launch_resolution_round_trip"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

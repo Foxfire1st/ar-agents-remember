@@ -31,14 +31,4 @@ All worlds are prepared through `writer_worklist_test_support.prepare_worklist` 
 - Active and retired empty families admit explicit `[]` and omitted `examined` and satisfy both `family_row_open` and `evaluate_leaf_gate`. [1]
 - Empty or omitted `examined` is refused when members exist at `K_B` only or `K_C` only, without a `reached_family` item or worklist, or when the same write adds a member. [2]
 - A member absent from `K_C` stamps its worklist base revision and satisfies `family_row_open`, while unknown names, non-invariants, and invalid bases are refused. [3]
-
-
-
-
-
-
-
-
-
-- The module is selected in unit-regression and listed on its four source-derived artifact consumer lists. [4]
-- `test_hidden_change_subject_propagation_and_zero_regex_problem_locations` proves zero-regex structured subject/location propagation across validator hidden-change `Violation.subject`, `Problem.to_validation_problem()`, crossing, worklist, family-row, and D7 owner-history refusals. [5]
+- `test_hidden_change_subject_propagation_and_zero_regex_problem_locations` proves zero-regex structured subject/location propagation across validator hidden-change `Violation.subject`, `Problem.to_validation_problem()`, crossing, worklist, family-row, and D7 owner-history refusals. [7]

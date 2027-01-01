@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-        "content": "sha256:e0d5ecdc3a1079e7454e7b06dff129d89524d4ca715686cc22b491954307d0d7",
+        "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+        "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
         "locator": {
           "kind": "symbol",
           "name": "_resolve_server_version"
@@ -26,10 +26,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:1a985a46d97b845f6978f80a6293ef3c0fd9336f2fbade3a227c725d0b2cedaf",
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_resolve_server_version"
             }
           },
           "kind": "code"
@@ -37,14 +38,15 @@
       ]
     },
     "2": {
-      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity (`3.8.4`).",
+      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity (`3.9.0`).",
       "targets": [
         {
           "anchor": {
-            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
-            "content": "sha256:1a985a46d97b845f6978f80a6293ef3c0fd9336f2fbade3a227c725d0b2cedaf",
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_resolve_server_version"
             }
           },
           "kind": "code"

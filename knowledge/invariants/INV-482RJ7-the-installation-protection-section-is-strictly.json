@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans InstallationSection, settingsApi, useSettingsController, and paseo_allowance_table.py with Vitest and pytest proofs to guarantee zero secret display, zero accidental installation edits, and single-path Paseo scan compliance."
+  },
+  "applicability": "Dashboard Settings Installation & Protection section, settingsApi AppSettingsProjection, focus revalidation state merge, and Paseo single-path ADDRESS allowance accounting.",
+  "conditions": [
+    "Renders only allowlist-projected agents-remember-settings.json fields and provider envKeys names with redacted badges and zero editable inputs or secret values.",
+    "Preserves appSettings and preservedDeferredKeys across focus revalidation and counts frontend read-only Paseo address references in paseo_allowance_table.py."
+  ],
+  "exclusions": [
+    "Editing agents-remember-settings.json from the Dashboard, which is excluded from v1."
+  ],
+  "id": "INV-482RJ7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "260715-CFGUI-L3-worker-freeze-2-expanded-evidence.md#cfgui-r03--v1--secondary-settings-sections-build-sync-docs-memory-alignment--v390-bump; Vitest 86/86 PASS, test_paseo_single_path PASS, and Playwright verification on clean tree 2ef73fac0adb46f7e44481acc4e236aa843c7374"
+      ],
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "CFGUI-R03@v1 §1.3",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Installation & Protection section is strictly read-only, displays the allowlist-projected agents-remember-settings.json summary with provider envKeys names and redacted badges without secret values, counts its read-only Paseo address references in paseo_allowance_table.py, and shows settings.json protection modes, honest loopback and dirfd trust-boundary explanation, and copyable open/close commands.",
+  "supersedes": [],
+  "title": "Installation section is strictly read-only, redacted, and Paseo-counted",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

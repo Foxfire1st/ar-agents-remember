@@ -219,4 +219,4 @@ No meaningful cross-repo references found.
 
 
 
-- The lifecycle catalog lists mcp/tests/test_lifecycle_playthrough_end_to_end.py as an exact consumer of _user_settings_guard.py, checkpoint_landing_test_support.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and writer_worklist_test_support.py. [20]
+- The lifecycle catalog lists mcp/tests/test_lifecycle_playthrough_end_to_end.py as an exact consumer of _user_settings_guard.py, checkpoint_landing_test_support.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and writer_worklist_test_support.py. That consumer row text now occurs several times in the catalog, so the membership is cited against the whole catalog file instead of one ambiguous line. [20]

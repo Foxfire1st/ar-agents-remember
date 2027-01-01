@@ -1,0 +1,102 @@
+{
+  "path": "dashboard/src/panels/settings/model.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+        "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+        "locator": {
+          "kind": "symbol",
+          "name": "SETTINGS_ROLES"
+        }
+      },
+      "id": "RLZ-KNRQS9",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Declares metadata for all 11 roles (9 core roles plus review-presenter and consolidation-reviewer) encoding effectiveLevel, stepUp, afterTries, curator-pipeline, and extraArgs eligibility.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SETTINGS_ROLES` encodes effective level, `stepUp`, `afterTries`, `curator-pipeline`, and `extraArgs` rules for all 11 roles.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SETTINGS_ROLES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:63261b0ed016e5b83036b9f35d0ab6540372edc9b4945d4e8bf973305467f583",
+            "locator": {
+              "kind": "symbol",
+              "name": "roleMetaFor"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`hasEmptyInstructionOverwrite`, `effectiveServiceTier`, `checkExtraArgsConflict`, `harnessesForRole`, and `collectEmptyOverwritePaths` implement the pure client validation and display rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:bec9ff5b3920dcd08fe389b7593ecb7f27e322abf94ac7ef8134bb50ee154141",
+            "locator": {
+              "kind": "symbol",
+              "name": "hasEmptyInstructionOverwrite"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:3dfd733c42a2ad4c361d7965a0ccacd5c2dab34c626db0eec671f5effec9ed34",
+            "locator": {
+              "kind": "symbol",
+              "name": "checkExtraArgsConflict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:4a2ef54ec1e692429ee11b40ddd53a29ba0780849c6de25d3940a58faa01eda4",
+            "locator": {
+              "kind": "symbol",
+              "name": "harnessesForRole"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:0347f4f95693ce0fda8471f714f2fde4a9d1f8eb4957765f880f0133933c6d24",
+            "locator": {
+              "kind": "symbol",
+              "name": "collectEmptyOverwritePaths"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

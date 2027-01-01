@@ -1,0 +1,93 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed manual-chmod-only, permanently-open settings, and a single carved-out dirfd Settings writer, binding all future settings endpoints, install/read tools, and rest-protection invariants."
+  },
+  "alternatives": [
+    {
+      "option": "Carve out POST /api/settings/user as the sole product surface permitted to transiently add owner-write on the verified owner dirfd around a pre-moded atomic replace (0 ms writable window on settings.json) and restore directory mode in finally:, gated by external flock, live host-offline check, positive same-origin plus runtime UI token, and explicit protectionRestoreError, while keeping install, user_settings_init, server_info, and all reads strictly chmod-free.",
+      "reason": "Delivers one-click Dashboard Settings saves with zero manual terminal chmod trips while preserving 444/555 rest protection, zero writable-file window on settings.json, and chmod-free install/init/read surfaces.",
+      "status": "chosen"
+    },
+    {
+      "option": "Require the user to manually run chmod u+w in a terminal before every Dashboard Settings save and chmod 444/555 afterwards.",
+      "reason": "Rejected by Developer ruling D-Q2 (2026-12-31) because manual shell unlock/relock trips defeat seamless UI settings management.",
+      "reconsider_when": "If the Developer chooses to remove automated directory-mode handling from the Dashboard Settings writer and revert to manual-only shell unlocks.",
+      "status": "rejected"
+    },
+    {
+      "option": "Leave settings.json permanently writable (0600/0700) or permit install/MCP tools to chmod it generally.",
+      "reason": "Removes the OS-level protection that stops accidental writes from tests, helpers, scripts, or task code outside the single audited Settings save endpoint.",
+      "reconsider_when": "If OS-level rest protection of settings.json is replaced by a stronger external isolation boundary.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "INV-4GV8PF, INV-R34KP2, and FAM-23CS4N record POST /api/settings/user as the sole MIK-R137 v2 carve-out while keeping install, user_settings_init, server_info, and all reads strictly chmod-free.",
+    "INV-0F6N9Y drops its obsolete exclusion of a Dashboard settings editor UI; INV-R4QNJW, INV-BT9HFV, and INV-JRXN00 remain intact.",
+    "docs/reference/settings-json.md and install/runtime.py document the dirfd flow, honest loopback same-UID trust boundary, and SIGKILL recovery via server_info.openUserSettings."
+  ],
+  "context": "Developer rulings D-Q1..D-Q3 and 4/4 Architect Council consensus (2026-12-31) added the Dashboard Settings Page while keeping ~/.config/agents-remember/settings.json closed at rest (444 inside a 555 folder), requiring an explicit MIK-R137 v2 ruling on how Dashboard saves interact with file protection, host liveness, and v1 editing scope.",
+  "decider": "Developer (2026-12-31 rulings D-Q1..D-Q3 with 4/4 Architect Council consensus)",
+  "id": "DEC-BGTT4Z",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-4GV8PF"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-R34KP2"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-0F6N9Y"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-23CS4N"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-0XVSYN"
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+        "content": "sha256:098be10cdfc288ba3a92b2c4e580fb0c126a6e1a7a564e2464ea0c6b4195986b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_close_user_settings_permissions"
+        },
+        "path": "mcp/src/agents_remember/install/runtime.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "dec-mik-r137-v2",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

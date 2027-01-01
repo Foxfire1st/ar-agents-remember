@@ -1,0 +1,118 @@
+{
+  "path": "mcp/src/agents_remember/cli/settings/guards.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+        "content": "sha256:e128b271babafb1feb0867372b3c17c3b51a78428adc6b6f0efb584b9d963bad",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_settings_write_guards"
+        }
+      },
+      "id": "RLZ-GPB0R2",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Enforces positive same-origin browser proof, Content-Type: application/json, and constant-time verification of the memory-only per-daemon runtime X-AR-Settings-Token header.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Same-origin proof requires a Host header and a matching Sec-Fetch-Site/Origin pair, with each refusal reason named.\n\nAnchor: `_same_origin_refusal_reason`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Write guards enforce positive same-origin, JSON Content-Type, and constant-time comparison of the runtime UI token.\n\nAnchor: `require_settings_write_guards`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "One 256-bit UI token is minted per live dashboard instance and held only in app state.\n\nAnchor: `ensure_settings_ui_token`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The 256 KiB body ceiling is enforced on declared and streamed bodies before JSON parsing.\n\nAnchor: `read_bounded_json`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Every settings response carries Cache-Control: no-store.\n\nAnchor: `no_store_json`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+            "content": "sha256:dd28a2af661e66c5ddaa875fa49b8a26058efa6edfd852168b0bc348a2f409e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The HTTP suite covers the guard matrix, token issuance, secret redaction, and the chunked oversize 413 refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:d559c725c8994af78cabe4d81bd502f3f253133cfa6e138a5d3999ba51e2e6c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_http_security_guards_token_issuance_redaction_and_repo_provenance"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

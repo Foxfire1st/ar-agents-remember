@@ -16,7 +16,7 @@ This route owns retained dashboard projection state, task/document identity and 
 
 3. Review entry/summary/catalogue and comparison transports carry selected server identity and typed answer/refusal states. Tree and lane clients are used only where a comparison exists; transport acceptance is not complete schema decoding or dataset truth.
 
-4. Task-document body, artifacts, reports, notes, files and requirements use their dedicated readers. Knowledge selections and hash navigation remain separate from task projection.
+4. Task-document body, artifacts, reports, notes, files and requirements use their dedicated readers. Knowledge selections and hash navigation remain separate from task projection. `paseoCatalog.ts` supplies pure shared dynamic Paseo catalog types, case-sensitive `curator-pipeline` matching, scope-free choice resolution, and per-`(agentId, modelId)` options caching (zero `data -> cockpit` imports) shared by RoleLauncher and Settings. `settingsApi.ts` supplies the typed Settings state, catalog, validate, and token-authenticated save client.
 
 5. actions.ts retains attention dismissal only; directExecutionGrant.ts carries explicit Give/Revoke to server-owned grant authority. Neither creates local approval or a hosted session.
 
@@ -67,6 +67,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 | Stream liveness and visible-tab wake policy | [streamLiveness.ts](streamLiveness.ts.md) · [screenWakeLock.ts](screenWakeLock.ts.md) |
 
 | Review client family mirror | [reviewFamily.ts](reviewFamily.ts.md) |
+| Shared Paseo catalog seam and Settings HTTP client | [paseoCatalog.ts](paseoCatalog.ts.md) · [settingsApi.ts](settingsApi.ts.md) |
 
 ## Grant mutation adapter
 
@@ -120,8 +121,6 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 
 - Retired at the fifth freeze d59c3493: dashboard/src/data/review.ts:435-460 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c5a74a85af20a8fb48cc44f59de7e926d589d3fc; dashboard/src/panels/review/reading/useChangeSet.ts:188-202 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 10e466b17feee2530c06b2670fef496c6c9e755f; dashboard/src/data/reviewTrees.supersede.test.ts:40-67 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab; dashboard/src/data/reviewTransport.ts:162-183 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit d21bc8a6c5d30e2394a72d056bff216b766407c2; dashboard/src/data/review.ts:649-673 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 4a0442d62eb842661a3dd04686c376d0f0dbc61f; dashboard/src/data/reviewTrees.ts::mergedCards - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 10e466b17feee2530c06b2670fef496c6c9e755f; dashboard/src/panels/review/ReviewSurface.tsx::useReviewChangePage - the symbol it cited now occurs 2 times in the file, so no single home can be named and it is not given to the likelier one; dashboard/src/panels/review/ReviewSurface.tsx::ReviewChangeOverlay - the symbol it cited now occurs 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
-- The store owns task-document resources and separate bounded conditional-read caches for change-set lists, files and intent summaries. [108]
-
 - The mirrored change types and the entry's optional facts. [1]
 
 - One file's classification as a single read; a transport failure is `unavailable`. [2]
@@ -151,8 +150,6 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 
 - The server builds one native task forest from declared child rows; the browser no longer runs the removed creation-order hierarchy helper. [24]
 
-
-- The one full scenario-store reset restores every projected collection, including `closeoutQueues`, in one transaction and is invoked by the development scenario player. [25]
 
 - The route's read-only client and its comparison call. [29]
 
@@ -240,8 +237,6 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 - Browser selection keys carry the server entry key verbatim, rather than reconstructing a hierarchy or partially stamped creation ordering. [104]
 
 - Volatile-age equality includes elapsedSeconds. [105]
-
-- Full scenario reset increments generation once and clears closeout queues. [106]
 
 - Drift display consumes reporting counts; `selectors.ts` defines no provider groupings. [107]
 
@@ -345,3 +340,7 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 - The Knowledge reader record and summaries carry optional revision state and writer fields. [124]
 - Intent Review outline rows carry the candidate revision state and compact writer shape. [125]
 - Same-revision family comparisons retain both snapshot operands. [126]
+
+- The one full scenario-store reset restores every projected collection, including `closeoutQueues` and `settingsRevision`, in one transaction and is invoked by the development scenario player. [25]
+- Full scenario reset increments generation once and clears closeout queues and `settingsRevision`. [106]
+- The store owns task-document resources, bounded conditional-read caches for change-set lists, files and intent summaries, and monotonic `settingsRevision`. [108]

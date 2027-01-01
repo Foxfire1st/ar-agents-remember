@@ -1,0 +1,75 @@
+{
+  "path": "dashboard/src/panels/settings/Banners.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+        "content": "sha256:6b427f375ed8994e7f7f48edc871ed9a5c8ee5c31c5136dcf4891496748afb59",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsBanners"
+        }
+      },
+      "id": "RLZ-MJVZMW",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Renders host-offline lock status with Refresh, corrupt loadError alert, 409 external conflict banner with Reload/Inspect fresh state, protectionRestoreError with closeCommand, and validation/dependent-clear banners.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SettingsBanners` renders host-offline lock, corrupt loadError, persistent protectionRestoreError, 409 external conflict, deferred extraArgs, and validation/dependent-clear banners.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "content": "sha256:d2d4f7e87f719f99e43f0ff00b3b74629c30c2c037d7c71cd4ece07c8688a195",
+            "locator": {
+              "kind": "symbol",
+              "name": "OfflineBanner"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "content": "sha256:46d5ea7e82282e376aca2e7f0b2c0beb9f60fd709fdcbe1455aed854bf644620",
+            "locator": {
+              "kind": "symbol",
+              "name": "RestoreErrorBanner"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "content": "sha256:f52cbce4547b74e5cc2244f698ecf943835ad978005730574ee2758415ded4e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ConflictBanner"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+            "content": "sha256:6b427f375ed8994e7f7f48edc871ed9a5c8ee5c31c5136dcf4891496748afb59",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsBanners"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

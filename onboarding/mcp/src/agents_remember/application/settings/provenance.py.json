@@ -1,0 +1,85 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/provenance.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Repo orchestration leaves are flattened into dotted per-field provenance\n\nAnchor: `_collect_dotted_leaves`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+            "content": "sha256:356aeb504caf5546a172308e8a12ba399e7d04d5c9c10ac2481ba1a743c82670",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A corrupt repository layer is reported with its source path and error\n\nAnchor: `_repo_override_provenance`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+            "content": "sha256:356aeb504caf5546a172308e8a12ba399e7d04d5c9c10ac2481ba1a743c82670",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Host profile fields are mapped onto editable role field names\n\nAnchor: `_PROFILE_FIELD_MAP`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+            "content": "sha256:356aeb504caf5546a172308e8a12ba399e7d04d5c9c10ac2481ba1a743c82670",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Repo and host provenance are surfaced on the settings state response.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+            "content": "sha256:d559c725c8994af78cabe4d81bd502f3f253133cfa6e138a5d3999ba51e2e6c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_http_security_guards_token_issuance_redaction_and_repo_provenance"
+            },
+            "path": "mcp/tests/test_settings_http_api.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Corrupt repo layer provenance keeps source and error\n\nAnchor: test_corrupt_selected_repo_settings_layer_is_surfaced_on_state_validate_and_save",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+            "content": "sha256:4ec6069107bd118aecc3ee4b226db730fd6f3b52903d1520f9fb173dfd213483",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_catalog_and_repo_edges.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

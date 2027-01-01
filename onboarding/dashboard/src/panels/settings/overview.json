@@ -1,0 +1,82 @@
+{
+  "path": "dashboard/src/panels/settings",
+  "references": {
+    "1": {
+      "note": "`SettingsPanel` composes sticky action bar, safety banners, inline diff, collapsible section rail, fleet table, and role editor behind `React.memo`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+            "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsPanel"
+            },
+            "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`useSettingsController` coordinates lazy abort-safe loading, focus revalidation, validation invalidation, memory-only write tokens, and cross-tab `settingsRevision` invalidation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4e9a5c28812c4f5f78cc8499b7b68224b5d280f1",
+            "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSettingsController"
+            },
+            "path": "dashboard/src/panels/settings/useSettingsController.ts"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`model.ts` and `draftOps.ts` define all 11 role capabilities and minimal non-overlapping patch-operation generation without nulls across roles, Curator Pipeline, and Workflow & Quality Gates.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:6a2aa537ef711b5a8746ce4ee6ea559449169ff90f15a61f938b25bf670f3c4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SETTINGS_ROLES"
+            },
+            "path": "dashboard/src/panels/settings/model.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+            "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
+            "locator": {
+              "kind": "symbol",
+              "name": "buildSettingsOperations"
+            },
+            "path": "dashboard/src/panels/settings/draftOps.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+            "content": "sha256:23b6e0149005709d7522aa06412168dc5f1e2deea50616ec5cd59f7b8d568d86",
+            "locator": {
+              "end": 90,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "dashboard/src/panels/settings/model.ts"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-route/v1"
+}

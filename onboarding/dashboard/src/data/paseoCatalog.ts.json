@@ -1,0 +1,209 @@
+{
+  "path": "dashboard/src/data/paseoCatalog.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:fc42a7c8fbf5dd248f7d4fd40479c5ec9a25098080b847dd2097433ec143bd30",
+        "locator": {
+          "kind": "symbol",
+          "name": "matchesChoice"
+        }
+      },
+      "id": "RLZ-35JMQA",
+      "invariant": "INV-AFTG56",
+      "origin": {
+        "handoffEntry": "L202-A6b-attach-214ded",
+        "leaf": "260928-MIK-L202"
+      },
+      "rationale": "Locates the selected model by its supplied host ID or label before checking the offered tier.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:f9d904de9ef171e9bcb0519735b83797db0f5dac48df1f1de50f739dfed7b875",
+        "locator": {
+          "kind": "symbol",
+          "name": "matchesModelChoice"
+        }
+      },
+      "id": "RLZ-EP93B5",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Enforces exact case-sensitive ID matching for curator-pipeline models and case-insensitive ID/label matching for ordinary harnesses in one shared module.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:10fe9d4b9eaff21545d4a661edd093dff8abf62f1538e3b5767e8fafe2bc02ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolveCatalogChoice"
+        }
+      },
+      "id": "RLZ-FDQ2NH",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Provides scope-free catalog choice resolution and stale/unlisted value detection shared across RoleLauncher and Settings.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:f9d904de9ef171e9bcb0519735b83797db0f5dac48df1f1de50f739dfed7b875",
+        "locator": {
+          "kind": "symbol",
+          "name": "matchesModelChoice"
+        }
+      },
+      "id": "RLZ-HDAMGQ",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Disables fuzzy label/case fallback for curator-pipeline and types pipeline execution and availability fields.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:3e6c3b2896d8df1f5859985d5ad516edfb2a55edf899b4f4f276b84cc2f50a89",
+        "locator": {
+          "kind": "symbol",
+          "name": "createModelOptionsCache"
+        }
+      },
+      "id": "RLZ-P6084X",
+      "invariant": "INV-DZ9G2K",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Centralizes per-(agentId, modelId) selected-model options caching, deferred retry handling, and generation/settingsRevision invalidation.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+        "content": "sha256:269f35963cf679ede6c2d65e0f9e61792d35a54c2639e3d7dca4633543047066",
+        "locator": {
+          "end": 73,
+          "kind": "line_range",
+          "start": 71
+        }
+      },
+      "id": "RLZ-Q3NMZ5",
+      "invariant": "INV-7DMXZ3",
+      "origin": {
+        "handoffEntry": "curate-w7-dashboard-mode-wire",
+        "leaf": "261112-BUG-L11"
+      },
+      "rationale": "Dashboard catalog carrier for host-supplied default, with the resolver and backend projection as enforcement.",
+      "role": "unclassified"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Exact case-sensitive `curator-pipeline` model matching and case-insensitive ordinary choice matching share one helper.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:f9d904de9ef171e9bcb0519735b83797db0f5dac48df1f1de50f739dfed7b875",
+            "locator": {
+              "kind": "symbol",
+              "name": "matchesModelChoice"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:fc42a7c8fbf5dd248f7d4fd40479c5ec9a25098080b847dd2097433ec143bd30",
+            "locator": {
+              "kind": "symbol",
+              "name": "matchesChoice"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Scope-free catalog resolution and unknown/unavailable helpers serve both RoleLauncher and Settings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:10fe9d4b9eaff21545d4a661edd093dff8abf62f1538e3b5767e8fafe2bc02ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolveCatalogChoice"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:24dd8154840d7de7e81f35d0985732f952abda9be57071e075ad6202e140022a",
+            "locator": {
+              "kind": "symbol",
+              "name": "unknownModels"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:770daff4038a486e3b72ef4e695bbf05509c8c22949ec05d05772f6c604bbff8",
+            "locator": {
+              "kind": "symbol",
+              "name": "unavailableModelReason"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Shared per-`(agentId, modelId)` options cache supports abort-on-clear, deferred retry, generation and `settingsRevision` tagging, and agent merge.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:3e6c3b2896d8df1f5859985d5ad516edfb2a55edf899b4f4f276b84cc2f50a89",
+            "locator": {
+              "kind": "symbol",
+              "name": "createModelOptionsCache"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:d34e87e0bf837b87647ab290749a32283abccf27651bafab245b19a4237655e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "applyModelOptionsToAgents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

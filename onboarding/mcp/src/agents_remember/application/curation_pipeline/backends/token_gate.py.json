@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+        "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
         "content": "sha256:3029832e0a510abce93005bdc0c078bd5d800c74865a2df748090a0ffa676a79",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
-        "content": "sha256:9d0550b4e2493cb690115fc0caec980cd124fa445d5dcb2ad9d5ec9b853496b8",
+        "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+        "content": "sha256:a19780e598f85dd7ead6ed66a94871a52a8a93427803b78f5651886f6e1352aa",
         "locator": {
           "kind": "symbol",
           "name": "compute_prompt_budget"
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`count_tokens`, `compute_prompt_budget`, `check_request_budget`, and `profile_fingerprint_with_digest` enforce offline token counting, fail-closed prompt budgets (`>= 8,192`, `4,096` margin, no 160K ceiling), pre-call `slice_overflow` refusal, and canonical profile fingerprinting.\n\nAnchor: `count_tokens`; `compute_prompt_budget`; `check_request_budget`; `profile_fingerprint_with_digest`",
+      "note": "token_gate re-exports the single-owned prompt-budget constants and delegates compute_prompt_budget to kernel.settings.prompt_budget.compute_curator_prompt_budget, preserving the fail-closed 8,192-token floor, the 4,096-token protocol margin, and identical CurationBackendError text.\n\nAnchor: `compute_prompt_budget`; `compute_curator_prompt_budget`; `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS`; `MIN_PROMPT_BUDGET_TOKENS`",
       "targets": [
         {
           "anchor": {
-            "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
-            "content": "sha256:9f0fb5869a0a8f088d70c3372b2b9105ac913a0bcc416f95c7609542d4e796da",
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
             "locator": {
               "kind": "file"
             }

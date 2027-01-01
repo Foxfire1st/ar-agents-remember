@@ -1,0 +1,133 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/patcher.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+        "content": "sha256:e2ce1015a73a14b64da6b02090633a0b8f7fd02ee20dcc3936360d3cafb1abfc",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_settings_operations"
+        }
+      },
+      "id": "RLZ-9HZ99Y",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Applies allowlisted set/remove patch operations onto a deep copy while preserving untouched top-level, deferred, and inert keys verbatim without writing null.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Operations are applied to a deep copy and untouched keys are reported as unchanged.\n\nAnchor: `apply_settings_operations`, `PatchResult`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The system-specialist alias is normalized only in mappings the request edits, and conflicting dual keys are refused.\n\nAnchor: `_normalize_touched_investigator_aliases`, `_normalize_alias_in_mapping`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "serviceTier and featureValues.service_tier are kept single-keyed unless both are edited in one request.\n\nAnchor: `_sync_service_tier_keys`, `_service_tier_target`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "extraArgs removal is admitted only when the effective harness is outside the extraArgs harness set.\n\nAnchor: `_verify_extra_args_removals`, `_effective_row_harness`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Empty ancestors are pruned upward without writing null, preserving registered custom harness entries.\n\nAnchor: `_prune_empty_ancestors`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Null and non-object containers on disk are refused rather than overwritten.\n\nAnchor: `_ensure_container`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Patcher behavior is asserted for preservation, pruning, alias handling, tier sync, and extraArgs removal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:f74fa9f095dba4aa2bc6809f95bb0ee9ea4bccdfa6e6909efd2d2bd26caac426",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_patcher_preserves_untouched_keys_and_prunes_empty_parents_without_null"
+            },
+            "path": "mcp/tests/test_settings_kernel_policy.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

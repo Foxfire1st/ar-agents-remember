@@ -10,7 +10,7 @@ Renders host-offered feature controls, instruction chips and non-applied Base pr
 
 ## Code Commentary
 
-`FeatureControl` dispatches permission-bearing features to `PermissionFeatureNote` and other features to `FeatureOverrideSelect`. The selector uses the shared `launcherSelect`, with the role-default option first and the complete selected label plus default provenance in `title`. The permission note is a settings-owned shared `launcherChip`, not an override control. In ordinary mode, `RoleLaunchFeatures` maps all features of the selected model, keeps explicit values in the agent override, and keeps the selected mode when editing a feature on a launcher-created override. Its basePreview branch instead renders noninteractive Base chips, explicitly not applied-choice claims for the stepped-up execution.
+`RoleLaunchFeatures` delegates ordinary feature rendering to the shared [`CatalogFeatureControl`](../grammar/CatalogFeatureControl.tsx.md) with `allowPermissionBearing={false}` and `variant="launcher"`: permission-bearing features render as read-only settings-owned `launcherChip` notes, while selectable features use `launcherSelect` with the role-default option first and the complete selected label plus default provenance in `title`. In ordinary mode, `RoleLaunchFeatures` maps all features of the selected model, keeps explicit values in the agent override via `withFeatureValue`, and keeps the selected mode when editing a feature on a launcher-created override. Its `basePreview` branch instead renders noninteractive Base chips using `featureValueText`, explicitly not applied-choice claims for the stepped-up execution.
 
 Once options are ready, ordinary `RoleLaunchDefaults` renders the optional `InstructionsChip`. Its `basePreview` branch explicitly labels the Base mode and instructions as non-applied. The adjacent [mode selector](role-launcher/ModeOverrideSelect.tsx.md) owns the ordinary mode control. An `Instructions` chip appears only when notes are present; its hover names their source and whether they replace or add to the baseline. Agent/model/effort provenance belongs to the corresponding selectors in `RoleLauncher`, not to a defaults line here. These are display changes, not permission or payload changes.
 
@@ -35,17 +35,10 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 - The backend checks the explicit reason and the configured failed-review threshold. A step-up reads mode from its own settings row, falls back to spawnHarness when stepping up from curator-pipeline without inheriting pipeline fields, and otherwise follows the same-harness and model inheritance rule. [5]
 
-
-- RoleLaunchFeatures retains settings-owned permissions and non-applied Base previews; feature labels match host IDs or labels without a built-in speed alias. [6]
-
 - The instruction chip appears when notes are present and identifies their source and baseline treatment. [7]
-
-
-- Permission dispatch preserves settings-owned chips; FeatureOverrideSelect owns selectable labels and hover. [1]
-
 
 - The feature-value updater retains identities and removes only an empty override. [2]
 
-
-
+- `RoleLaunchFeatures` delegates to shared `CatalogFeatureControl` with `allowPermissionBearing={false}` and `variant="launcher"`, keeping settings-owned permission chips read-only and preserving hover provenance. [1]
 - Ready ordinary defaults render the instructions chip. The preview branch labels the base mode and optional instructions as non-applied. [3]
+- `RoleLaunchFeatures` retains settings-owned permissions and non-applied Base previews via `featureValueText`; feature labels match host IDs or labels without a built-in speed alias. [6]

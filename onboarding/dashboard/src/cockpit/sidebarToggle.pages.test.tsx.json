@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
         "content": "sha256:ac4c415adbf61c9b36699d8a878ddaadfa1bb363ee3d59ecb147be9a145310cf",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
         "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
         "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
         "content": "sha256:f09a55704de8a1c83277762ba42e4d621e08647e516575341fee54c81bfcadc5",
         "locator": {
           "kind": "symbol",
@@ -71,12 +71,12 @@
     },
     {
       "anchor": {
-        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
         "content": "sha256:d5c00e4b5090b2a8fb461ad472be9f1e300377b2c04f25dee871f422767e3633",
         "locator": {
-          "end": 200,
+          "end": 267,
           "kind": "line_range",
-          "start": 171
+          "start": 238
         }
       },
       "facet": "Each resizable page's sidebar hides to a zero-flex panel with its separator removed, keeps the toggle reachable outside it, gives the main column the width, stores the choice and restores it on a new mount.",
@@ -91,16 +91,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Exact page-side population",
+      "note": "Exact eight-entry page-side population including Settings left rail.",
       "targets": [
         {
           "anchor": {
-            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
-            "content": "sha256:322a1ebd4a1e14325054803882febe5d91461f14df6f74d822c2f5df2f1e1fe4",
+            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+            "content": "sha256:537b1fb60a5dfd235bf5851972dc3c68974265d96d04c18034c00fd21190c97a",
             "locator": {
-              "end": 162,
-              "kind": "line_range",
-              "start": 130
+              "kind": "symbol",
+              "name": "PAGES"
             }
           },
           "kind": "test"
@@ -112,12 +111,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
             "content": "sha256:c3e90daec7ea808088ac39ef4ea744b90b77c61b4baddb637ec8bd764ec7b39a",
             "locator": {
-              "end": 199,
+              "end": 266,
               "kind": "line_range",
-              "start": 170
+              "start": 237
             }
           },
           "kind": "test"
@@ -129,12 +128,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
             "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
             "locator": {
-              "end": 208,
+              "end": 275,
               "kind": "line_range",
-              "start": 202
+              "start": 269
             }
           },
           "kind": "test"

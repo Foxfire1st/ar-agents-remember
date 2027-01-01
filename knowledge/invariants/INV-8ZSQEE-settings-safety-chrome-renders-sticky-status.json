@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans settingsApi.ts, ActionBar.tsx, and Banners.tsx with mounted SettingsPanel tests verifying memory-only token transport, offline lock, 409 conflict, loadError, and protectionRestoreError banners."
+  },
+  "applicability": "Dashboard Settings HTTP client, sticky action bar, inline JSON diff preview, and safety/diagnostic banners.",
+  "conditions": [
+    "writeToken stays in React memory only and is transmitted exclusively via the X-AR-Settings-Token header on POST /api/settings/user.",
+    "When hostOnline is false or loadError is present, editing and Save lock read-only while preserving unsaved dirty drafts.",
+    "409 external conflicts allow reload or fresh-state inspection without discarding edits, and protectionRestoreError remains visible with copyable closeCommand."
+  ],
+  "exclusions": [
+    "Modal confirmation dialogs for diff review, which are deliberately replaced by the inline collapsible SettingsDiffPanel."
+  ],
+  "id": "INV-8ZSQEE",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "SettingsPanel.test.tsx (10/10 passed, including X-AR-Settings-Token no-storage check, offline lock/recovery, 409 conflict, protectionRestoreError, corrupt loadError, post-diff-edit & in-flight validate invalidation, and axe-core 0 violations)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §3.1",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Settings safety chrome renders sticky status/actions, inline collapsible JSON diff from POST /api/settings/user/validate that clears on subsequent edits, read-only host-offline lock preserving dirty drafts, corrupt loadError alert, 409 external conflict inspection without wiping edits, persistent protectionRestoreError with copyable closeCommand, and memory-only X-AR-Settings-Token transmission.",
+  "supersedes": [],
+  "title": "Settings safety chrome guards token, offline lock, conflicts, and restore",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

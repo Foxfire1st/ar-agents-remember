@@ -10,6 +10,23 @@
           "name": "SinglePathTests.test_only_the_bridge_and_the_runtime_commands_reach_paseo"
         }
       },
+      "facet": "Verifies frontend settingsApi.ts and InstallationSection.tsx read-only Paseo address references match exact counted entries in paseo_allowance_table.py.",
+      "id": "PRF-00NHC0",
+      "invariant": "INV-482RJ7",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.3",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "351522539a7cadfa392a9316316a9870d161d625",
+        "content": "sha256:1722d22b7eb7a4230a1f1caa8a2bbd3670687b1fd0913477826a363fd35a1464",
+        "locator": {
+          "kind": "symbol",
+          "name": "SinglePathTests.test_only_the_bridge_and_the_runtime_commands_reach_paseo"
+        }
+      },
       "facet": "The tree scan finds Paseo only in the bridge and the runtime commands, so the browser fetch adds no second path to it.",
       "id": "PRF-E486A6",
       "invariant": "INV-T0Y3RS",
@@ -74,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a956e84f5f54db3affbfed061123c50c45224066",
+            "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
             "content": "sha256:c0f96035095a6cafee6a525b8304484c3630e793efab340e18e7eb22a34b7dd6",
             "locator": {
               "end": 59,

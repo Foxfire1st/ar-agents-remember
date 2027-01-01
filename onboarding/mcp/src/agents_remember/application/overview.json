@@ -6036,7 +6036,7 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:64f996fc0ef576998b70475499dfe493ca03ceafeb0f1e7e4a979aa8b21b075c",
             "locator": {
               "kind": "symbol",
@@ -8030,49 +8030,16 @@
       ]
     },
     "550": {
-      "note": "`OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI structured-I/O HTTP plugin, zero-regex strict/single-fence JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory.",
+      "note": "`token_gate.py` keeps the vendored `o200k_base` counting, the deterministic 4-char/token fallback and `profile_fingerprint_with_digest`, while `compute_prompt_budget` delegates its fail-closed budget arithmetic to `kernel/settings/prompt_budget.py::compute_curator_prompt_budget` and re-exports `MIN_PROMPT_BUDGET_TOKENS` and `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS` from that owner, so the 4,096-token protocol margin and the 8,192-token floor are declared once; `OpenAICompatBackend`, `extract_json` and `build_backend` remain the local-AI structured-I/O HTTP plugin, zero-regex strict/single-fence JSON extraction and profile-to-backend factory.\n\nAnchor: `compute_prompt_budget`",
       "targets": [
         {
           "anchor": {
-            "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
-            "content": "sha256:e2db5774a6efa8fdc4f5729fe5fec5322919eb4aaf7c5b45d996d0e0da7c7b7b",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
-            "content": "sha256:5f1904ee3a81b23b0a13ba36c2ce8a0d7bcfd33f29157b6ad07858db0f398c14",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/json_extract.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
-            "content": "sha256:9f0fb5869a0a8f088d70c3372b2b9105ac913a0bcc416f95c7609542d4e796da",
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
-            "content": "sha256:4b456da3b5dfa17b759af7feffd0eeeda985394ac1479569d609b23aab5da6f5",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
           },
           "kind": "code"
         }

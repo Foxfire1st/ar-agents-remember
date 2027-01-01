@@ -75,12 +75,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:6ae77bdf6abb146eeb71ad12c45aa458951015f18c3e53cf3fa6a85396de8a63",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:258ebfa6947f4585f5918546489553da2d78ae52efdbfd1bffd2adaf1bc209c9",
             "locator": {
-              "end": 354,
-              "kind": "line_range",
-              "start": 335
+              "kind": "symbol",
+              "name": "emptyWorkspace"
             },
             "path": "dashboard/src/data/store.ts"
           },
@@ -88,11 +87,24 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:cced200f36c56e8c93fbe17acab52d082f0cf155115644acc4f21d0020efd118",
             "locator": {
               "kind": "symbol",
               "name": "reset"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:ae5ff59699df0618b75b26c987e3744acc4f393fec19459e2afe9c42067e0d2b",
+            "locator": {
+              "end": 401,
+              "kind": "line_range",
+              "start": 397
             },
             "path": "dashboard/src/data/store.ts"
           },

@@ -1,0 +1,75 @@
+{
+  "path": "dashboard/src/panels/settings/RoleFields.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+        "content": "sha256:426657d78449f7f8f91eb7276b30e46e2b6e648cdbd5e4331a5f336b18722152",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleFields"
+        }
+      },
+      "id": "RLZ-FBZTVM",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Renders dynamic harness/model/effort/mode/serviceTier controls, unlisted preservation, custom mode non-blocking warning, curator-pipeline mode hiding, and shared CatalogFeatureControl with allowPermissionBearing={true}.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`RoleFields` renders dynamic Harness/Model/Effort/Mode/ServiceTier controls, hides Mode on `curator-pipeline`, renders badged `CatalogFeatureControl` (`allowPermissionBearing={true}`), and surfaces live empty `<overwrite>` errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+            "content": "sha256:140217a76d0c8100e7e0e2fe51f0f6d1dffdfdeadcacf1aeccd8c2c9f15695dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "ModeField"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+            "content": "sha256:dddf60b07537485e04ace9bef72c75495489415df8cf78285f24cd7e49c97f89",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleFeaturesSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+            "content": "sha256:a20cf7012d7d605ee6d650fcaeec51ab90ae9bc462ee084825be91ba7f4830d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "NotesField"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+            "content": "sha256:426657d78449f7f8f91eb7276b30e46e2b6e648cdbd5e4331a5f336b18722152",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleFields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

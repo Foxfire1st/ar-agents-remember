@@ -16,6 +16,8 @@ An optional stepUp is projected from RoleStepUp choices to the public spelling o
 
 role_launch_preparation._role_defaults retains its patchable seam and reads the host profile before delegating here. `host_role_profile(role, profiles, read_at)` formats pure host role-profile matches and passed-over IDs for `paseo_catalog.read_host_role`. User-only authority and effective no-op refusal remain loader/core responsibilities.
 
+Per-use loading now delegates to `validate_agentic_settings_layers` in `kernel/agentic_settings.py`, which validates each present layer in memory before merging; `load_agentic_settings` remains the disk-reading wrapper around it. The defaults projection, step-up projection and host-profile formatting described above are unchanged by that seam.
+
 ## Evidence
 
 
@@ -26,7 +28,7 @@ role_launch_preparation._role_defaults retains its patchable seam and reads the 
 
 
 
-- Loader validates authority and effective alternative distinctness. [3]
+- The loader validates each present layer's authority and effective alternative distinctness, then merges them; `load_agentic_settings` is the disk-reading wrapper over `validate_agentic_settings_layers`. [3]
 
 
 

@@ -1,0 +1,108 @@
+{
+  "path": "dashboard/src/panels/settings/CuratorPipelineSection.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+        "content": "sha256:bfefc7547d7bbe65af21392f8b8c7c18f5293dec69b679622222f8b52401d574",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineSection"
+        }
+      },
+      "id": "RLZ-BZR0FJ",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Renders the defaultProfile picker, add-profile bar, profile list with reference badges, and selected profile editor coordinating synchronous action-drawer resets and rename/delete flows.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`CuratorPipelineSection` resolves `effectiveId` with `Object.hasOwn`, derives `actionMode` synchronously against `(effectiveId, resetGeneration)`, and coordinates profile selection and addition.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:bfefc7547d7bbe65af21392f8b8c7c18f5293dec69b679622222f8b52401d574",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineSection"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`ProfileActionDrawer` keys `RenameProfilePanel` and `DeleteProfilePanel` by `${selectedId}:${resetGeneration}` and synchronizes lifted `extraBodyDrafts` on rename and delete.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:de301cb113503706ffe89d6a3d7d324da713bb7597af28df8ddba21d2cfa7d45",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProfileActionDrawer"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:69753545b32921bb6bc570f27913cc51334e32b395963b86b5b0422bb0de0f85",
+            "locator": {
+              "end": 362,
+              "kind": "line_range",
+              "start": 310
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`ProfileListCard` renders `defaultProfile` selection, duplicate-checked profile creation, and live reference-count badges.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:9bb522ac735be72c91e7786b9b02cd83c85f2b275d4348bb4e709859edb3c911",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProfileListCard"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:405e61c778b656a97f244c0735120beee8186cb8a7dbd6a891f16061a69f102d",
+            "locator": {
+              "kind": "symbol",
+              "name": "DefaultProfilePicker"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+            "content": "sha256:4676e9255effa664633ea74436b002fbdf80827941601ed3738aaef843997279",
+            "locator": {
+              "kind": "symbol",
+              "name": "AddProfileBar"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

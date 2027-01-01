@@ -1,0 +1,91 @@
+{
+  "path": "dashboard/src/panels/settings/WorkflowQualitySection.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+        "content": "sha256:5f4f8e02468a6d9da05e5556636a5fbcc1f05c9232208e275ff898dcedd2ec81",
+        "locator": {
+          "kind": "symbol",
+          "name": "WorkflowQualitySection"
+        }
+      },
+      "id": "RLZ-HNVQTT",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Renders positive-integer workflow inputs with lifted invalid-draft state, the masterFullCheck role=switch control, memoryCapBytes with GiB/MiB readout, and the read-only preserved-keys disclosure card.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PositiveIntWorkflowField` and `PreservedDiskKeysCard` lift invalid integer drafts into parent state and disclose top-level, deferred, `extraArgs`, and unused keys read-only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "content": "sha256:01dfd2fb1ab45bf07db880006510a1e939d953a86c0dc87ecba7e2f52dd1d6bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "PositiveIntWorkflowField"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "content": "sha256:5a92ef108a2b737afec5bfcff0249732045088b436349baf203761d8fb0441ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "PreservedDiskKeysCard"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`WorkflowQualitySection`, `WorkflowNumericFields`, and `QualityGateFields` edit the five per-use runtime-read keys with `role=\"switch\"` and human-readable byte readout.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "content": "sha256:7fc13194034889e64ff2e532b4f47703b5cfcd70ee4255da2558359ad9f1472e",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkflowNumericFields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "content": "sha256:8b663735218609a8b8ad26efe05c93293ffdfc20c7e0402d98acd18d2d9f81f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "QualityGateFields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+            "content": "sha256:5f4f8e02468a6d9da05e5556636a5fbcc1f05c9232208e275ff898dcedd2ec81",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkflowQualitySection"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

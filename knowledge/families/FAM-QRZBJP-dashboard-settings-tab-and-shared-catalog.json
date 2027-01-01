@@ -1,0 +1,56 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The shared catalog seam, permission-gated feature control, keep-alive Settings tab, safety chrome, Agent Roles editor, and cross-tab RoleChatsPane invalidation jointly deliver safe live user-settings editing without reload or launcher permission regression, which no individual member guarantees alone."
+  },
+  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing badged switches/selects in Settings), provides keyboard-navigable Agent Roles, Curator Pipeline CRUD (with referential integrity guards, live prompt-budget readouts, env-var apiKeyEnv and lifted extraBody validation, Paseo 0.17.4 claude host_seat notice, synchronous drawer resets, and copyable CLI --check), Workflow & Quality Gates (editing only five per-use runtime-read keys with read-only preserved/deferred key disclosure), and strictly read-only redacted Installation & Protection (counted in paseo_allowance_table.py), enforces memory-only write tokens, host-offline read-only locks, lifted local validation gating across switches/Discard/Reload, conflict/restore banners, StrictMode-safe initialization, post-edit diff invalidation, and minimal non-overlapping set/remove patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
+  "id": "FAM-QRZBJP",
+  "members": [
+    "INV-DZ9G2K",
+    "INV-R0CWTB",
+    "INV-ZMPH44",
+    "INV-4ABXBW",
+    "INV-8ZSQEE",
+    "INV-N9W56A",
+    "INV-T3DSQY",
+    "INV-TRYSZ3",
+    "INV-8M9RTX",
+    "INV-MNZAC6",
+    "INV-482RJ7",
+    "INV-ZDAJ6X"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "fam-settings-tab",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 2,
+  "routes": [
+    "dashboard/src/cockpit",
+    "dashboard/src/data",
+    "dashboard/src/grammar",
+    "dashboard/src/panels/settings",
+    "mcp/src/agents_remember/application/settings",
+    "mcp/src/agents_remember/kernel/settings",
+    "mcp/src/agents_remember/models/settings",
+    "mcp/tests"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Dashboard Settings tab, shared Paseo catalog, and cross-tab invalidation",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

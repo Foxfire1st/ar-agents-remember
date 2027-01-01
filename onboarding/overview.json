@@ -1215,12 +1215,12 @@
         },
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
             "content": "sha256:ce637e309f39d9b2f42d45e9eb8751592f1fc897100b47a09b863bc6c4c282c0",
             "locator": {
-              "end": 414,
+              "end": 419,
               "kind": "line_range",
-              "start": 401
+              "start": 406
             },
             "path": "CONTRIBUTING.md"
           },
@@ -1250,8 +1250,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
-            "content": "sha256:92132786f0d87e567307fb3a0b5428ee36a207e747b2719cd29d4dad8fdfa8af",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:0cfce803f3c055e73d925860e8423f8ac2c9835206837fec20e809a7016863e1",
             "locator": {
               "kind": "file"
             },
@@ -1266,7 +1266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
             "content": "sha256:bbfd1937021076d96de292d1b156ca0ecfcc2ad34b7afac7ab45dbb9ed15bd80",
             "locator": {
               "end": 134,
@@ -1431,12 +1431,12 @@
         },
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
             "content": "sha256:a987f35360e6c923130e35e738e51fe98cdeea1499aa0eab7ea4e391d72ba5ec",
             "locator": {
-              "end": 416,
+              "end": 421,
               "kind": "line_range",
-              "start": 409
+              "start": 414
             },
             "path": "CONTRIBUTING.md"
           },
@@ -2012,7 +2012,7 @@
       ]
     },
     "314": {
-      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.",
+      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.\n\nAnchor: `removedPartStores`",
       "targets": [
         {
           "anchor": {
@@ -2027,8 +2027,8 @@
         },
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
-            "content": "sha256:be101a1f4b034315c6561d661bc18571789228ebc3e396b8b87d1d022515932b",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+            "content": "sha256:5af3d4dc04b468fb3db37745c8902b77a906a3df1740613c890f09479baa1642",
             "locator": {
               "kind": "file"
             },
@@ -4750,12 +4750,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
             "content": "sha256:c2562d02499dd78554bc93ae2959260d4c9021af9f7dcf5c8e3fa9330f94b754",
             "locator": {
-              "end": 169,
+              "end": 174,
               "kind": "line_range",
-              "start": 137
+              "start": 142
             },
             "path": "CONTRIBUTING.md"
           },
@@ -5012,7 +5012,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
             "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
             "locator": {
               "end": 11,
@@ -5084,8 +5084,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
-            "content": "sha256:92132786f0d87e567307fb3a0b5428ee36a207e747b2719cd29d4dad8fdfa8af",
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:0cfce803f3c055e73d925860e8423f8ac2c9835206837fec20e809a7016863e1",
             "locator": {
               "kind": "file"
             },

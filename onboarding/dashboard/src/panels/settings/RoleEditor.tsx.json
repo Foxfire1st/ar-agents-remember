@@ -1,0 +1,75 @@
+{
+  "path": "dashboard/src/panels/settings/RoleEditor.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+        "content": "sha256:0c78d7a96a67c40247b4dcfee2f63c7a9e597a48cbaaf59ed0cebd1b5e406f9b",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleEditor"
+        }
+      },
+      "id": "RLZ-NFG1S3",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Composes primary fields, shared features, notes with empty-<overwrite> error, collapsible step-up alternative, collapsible Advanced effective-level override, preserved extraArgs chip/prompt, and provenance panel.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`RoleEditor` composes primary `RoleFields`, `StepUpSection`, `AdvancedSection`, `ExtraArgsPrompt`, and `ProvenancePanel` using `useRoleEditorOptions`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+            "content": "sha256:8c2b9cecab1429ee75732d85b6c209c470cefebcd19f415acd9b586ec8eb8051",
+            "locator": {
+              "kind": "symbol",
+              "name": "ExtraArgsPrompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+            "content": "sha256:49d2669a0cec2e5221048dab4a260daa44ce54feb4336d35bd30464dd4f92252",
+            "locator": {
+              "kind": "symbol",
+              "name": "StepUpSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+            "content": "sha256:66a79662c123c8de318c3fff9fc4df729ab42ff83badd53903f8a13093a6fc76",
+            "locator": {
+              "kind": "symbol",
+              "name": "AdvancedSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+            "content": "sha256:0c78d7a96a67c40247b4dcfee2f63c7a9e597a48cbaaf59ed0cebd1b5e406f9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleEditor"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

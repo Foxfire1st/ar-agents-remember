@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "Verified docs/design/canvas-host.md remains accurate at candidate tree d9a0dc5a5714: forwarding pipeline_recovery inside serving/app.py:_build_serving_runtime leaves canvas page/API routes, CSP/sandbox/write-guard headers, protocol operations, session limits, and review-presenter contracts unchanged.",
-    "task": "261112-BUG-L100",
+    "statement": "docs/design/canvas-host.md still stands on the canvas host, presenter, and serving composition surfaces it names: the canvas policy/protocol/evidence/readiness/session modules, the presenter and explainer server stack, serving/app.py's create_app composition, serving/canvas.py's page_asset route, serving/write_guard.py's cross-origin and foreign-host refusals, and the dashboard canvas/explainer views. The only touched link, mcp/src/agents_remember/serving/app.py, changed solely to mark replay/simulation mode on app state (app.state.ar_replay_mode) so live-only route registration can be gated; the documented canvas host composition, page asset serving, and write-guard posture are unchanged, so every recorded link remains valid and the document needs no edit.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/canvas/explainer_server.py"
     },
     {
-      "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+      "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
@@ -173,14 +173,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
-    "task": "261112-BUG"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

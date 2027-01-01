@@ -1,0 +1,69 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/readonly_reader.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "State reads return an immutable snapshot with etag and optional load error\n\nAnchor: `ReadonlySettingsSnapshot`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d49562f0315eceedb63263bc20c0e63c7c95190",
+            "content": "sha256:b8780aecedab4e73146d61b5b92752171047ca41e5d359ba57a45de7ae123ac8",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Directory and file are opened with O_NOFOLLOW inside a dirfd\n\nAnchor: `read_user_settings_readonly`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/locks.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Shared owner-aware regular-file read refuses symlinks and foreign owners\n\nAnchor: `read_regular_bytes_in_dirfd`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d49562f0315eceedb63263bc20c0e63c7c95190",
+            "content": "sha256:b8780aecedab4e73146d61b5b92752171047ca41e5d359ba57a45de7ae123ac8",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Read-only surfaces perform no chmod and leave bytes unchanged\n\nAnchor: `test_read_only_surfaces_are_chmod_free_and_legacy_location_is_refused`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_settings_dirfd_writer.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

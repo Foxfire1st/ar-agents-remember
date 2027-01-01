@@ -1,0 +1,91 @@
+{
+  "path": "dashboard/src/panels/settings/CuratorProfileFields.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+        "content": "sha256:76b3709f9a78605b0211cc4d1326949115579b7ba4fdc68a53aa4b193717642f",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorProfileFields"
+        }
+      },
+      "id": "RLZ-S3V3QG",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Renders openai_compatible fields (including apiKeyEnv env-var validation and lifted extraBody JSON validation preserved across switches), live computed token budget readout, and the copyable CLI preflight command.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PromptBudgetBanner`, `CliCheckRow`, and `ExtraBodyEditor` provide live token-budget readouts, copyable CLI-only preflight commands, and lifted invalid-JSON preservation across switches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "content": "sha256:4419f145241e00651bd2a1b576f038fcb1d89568128453bcae41640821e6ced0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PromptBudgetBanner"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "content": "sha256:149a1b1dbd5d569ce2600a42efe70b5e404579b1f115d75b73d2050c6dc40787",
+            "locator": {
+              "kind": "symbol",
+              "name": "CliCheckRow"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "content": "sha256:02b75315aab89e190b5a8ec3904adde0668c3f48c8df2b33c0748bfd212bb7b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "ExtraBodyEditor"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`CuratorProfileFields` and `OpenAiAuthAndOutputFields` enforce env-var-only `apiKeyEnv` validation, `structuredOutput` selection, and `openai_compatible` vs `host_seat` dispatch.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "content": "sha256:d90636209bd1d158f2c85e16892e2c664042594b642c3c66241c8bb02ab2efd5",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAiAuthAndOutputFields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+            "content": "sha256:76b3709f9a78605b0211cc4d1326949115579b7ba4fdc68a53aa4b193717642f",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorProfileFields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

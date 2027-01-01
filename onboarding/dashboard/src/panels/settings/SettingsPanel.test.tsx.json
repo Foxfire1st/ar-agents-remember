@@ -1,0 +1,162 @@
+{
+  "path": "dashboard/src/panels/settings/SettingsPanel.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:da867c9f1800495c8e0891006e9ac970fa0fd11f88993c4fd68816ae5740d4b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > releases the Review JSON diff button and allows immediate re-validation when an edit lands during an in-flight validate"
+        }
+      },
+      "facet": "Proves an edit during an in-flight validate immediately releases validating state and discards the stale pre-edit reply.",
+      "id": "PRF-8QYPGX",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:86ec9f4c24eb81b8ad32dc8d2244d57c8a7aacc850e41b84350dc37d81b23a27",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > invalidates the open inline JSON diff on subsequent draft or extraArgs edits and re-validates on the next click"
+        }
+      },
+      "facet": "Proves subsequent draft or extraArgs edits immediately close and invalidate the open inline JSON diff.",
+      "id": "PRF-FZFR4J",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:85d2a52e469f6c3500540b9d222abb9513d0cee8f769af1eabfb983ea3bf7435",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > handles off-claude extraArgs prompt, role-specific stepUp/level rules, provenance repo selector, and empty <overwrite> live error"
+        }
+      },
+      "facet": "Proves off-Claude extraArgs confirmation, role-specific stepUp/level rules, repo provenance inspection, and live empty-<overwrite> error blocking Save.",
+      "id": "PRF-G9XAT9",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:0a4553f0f9c0418082492e7ae430d292e771a20df80cd436a1197b5dd77ecbbb",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > completes initial state and catalog load under an AbortSignal-honoring fetch in plain and StrictMode renders"
+        }
+      },
+      "facet": "Proves initial state and catalog loading completes cleanly under an AbortSignal-honoring fetch in both plain and React StrictMode renders.",
+      "id": "PRF-GFE8VK",
+      "invariant": "INV-T3DSQY",
+      "origin": {
+        "handoffEntry": "CFGUI-R02-F1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:f9356cf6305d6cb8c3ca7fd7100b91d39af4906ccfb5aaaf7b201234361b105f",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > edits role + permission-bearing feature, previews inline diff, saves with X-AR-Settings-Token, and bumps settingsRevision"
+        }
+      },
+      "facet": "Verifies that Settings renders editable permission-bearing feature controls with an explicit permission badge through CatalogFeatureControl.",
+      "id": "PRF-TB45GH",
+      "invariant": "INV-R0CWTB",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:853beb5d2668c1d0018a9bbf707ea7b455024935d7767fe631de04dab7e2767b",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > lazy-loads only on first active=true with zero fetches while hidden"
+        }
+      },
+      "facet": "Proves zero settings HTTP fetches occur while active is false and initial loading starts only on first activation.",
+      "id": "PRF-Y715QM",
+      "invariant": "INV-ZMPH44",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:1fcd9ded463bf82067aea302dcb420f8b8eac1289dbde225be7c2abee441183c",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > renders 409 external conflict (preserving draft), protectionRestoreError, and corrupt loadError cleanly"
+        }
+      },
+      "facet": "Proves 409 external conflict inspection without draft loss, persistent protectionRestoreError with closeCommand, and corrupt loadError alert.",
+      "id": "PRF-Z3M8GZ",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+        "content": "sha256:44643df07bf4fcea02dbc2dfdb50bcddf46a6eca29180dfbbd959e2c7c1099f8",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel core behavior and safety chrome > locks read-only when host is offline and preserves dirty drafts across offline/online recovery"
+        }
+      },
+      "facet": "Proves offline lock disables editing and Save while preserving unsaved drafts across host recovery.",
+      "id": "PRF-Z7SG05",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, StrictMode abort-safe init, validation invalidation, and zero axe violations.\n\nAnchor: `SettingsPanel core behavior and safety chrome`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+            "content": "sha256:ad025f5206f37d6913e3697892680d94d24d6d978f56372f394aed8b5d8a75dd",
+            "locator": {
+              "end": 927,
+              "kind": "line_range",
+              "start": 297
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

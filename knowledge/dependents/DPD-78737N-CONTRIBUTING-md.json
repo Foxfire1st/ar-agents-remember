@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a495ed65d1c67236bd580a64fd157eb4e6d67b84",
-    "commit": "f81833b14af2a780629f5c97514c48837ee706a7",
+    "codeTree": "dd69ba6193bdae9de8b7e37577339ed897dabc03",
+    "commit": "9d75f6f24f152d6a844cda2eb3f6dff0b73eab39",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate: mcp/tests/test-evidence-lanes.toml only added two unit-regression test modules without changing lane names, definitions, or contributor commands.",
-    "task": "261112-BUG-L117",
-    "uncommitted": true
+    "statement": "Confirmed CONTRIBUTING.md on the merged master line combining mcp-v3.9.0 (260715-CFGUI-L4: line 15 lists shipped package_data/citations/ and verification/, lines 74-96 document all four steps of scripts/bootstrap-mcp-venv.sh including post-transaction languages warm plus --ensure alongside --replace, and L3 refreshed mcp/certification-profile-v1.json digests) with 261112-BUG-L116/L117 (which only registered unit-regression test modules in mcp/tests/test-evidence-lanes.toml), leaving the seven-lane registry, commit-check, contributor commands, and certification rules accurate and unchanged.",
+    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 85,
+  "revision": 87,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "b3c55b55fc7452a5cb8dc0de2781e7a3493f55f0",
+      "blob": "64864562a169d24fdad912f78bca2a0671e0a570",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T01:23:05+01:00",
+    "at": "2027-01-01T05:12:28+01:00",
     "by": "agent",
+    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-12",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L117",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123122-0003-4000-8000-261112000117",
+    "seat": "27010101-0003-4000-8000-261112000118",
     "task": "261112-BUG"
   }
 }

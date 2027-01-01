@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
-    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
+    "codeTree": "ef2897d94a18a9961cc939c7c6c3c4d3ad22225b",
+    "commit": "0a1932ca545f11257396c00113612a820891b5e4",
     "role": "curator",
-    "statement": "Confirmed docs/reference/runtime-layout.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: adding toolchain_manifest_digest() in manifest.py leaves runtime and verification cache layout unchanged.",
-    "task": "261222-FV3-L4",
+    "statement": "Confirmed docs/reference/runtime-layout.md against candidate tree ef2897d94a18a9961cc939c7c6c3c4d3ad22225b: line 227 now documents both Bootstrap user_settings_init (create-only) and the live dashboard Settings tab (POST /api/settings/user) under the 444/555 dirfd read-only protection contract and Paseo host-offline lock, resolving DFR-29SBNB, and stands_on links (including install/runtime.py, dirfd_writer.py, and cli/settings/routes.py) are current.",
+    "task": "260715-CFGUI-L4",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+      "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -387,17 +387,29 @@
       "heading": "Files outside the coordination root",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/verification.py"
+    },
+    {
+      "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+      "heading": "Files outside the coordination root",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py"
+    },
+    {
+      "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+      "heading": "Files outside the coordination root",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/settings/routes.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T23:09:26+01:00",
+    "at": "2027-01-01T03:21:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L4",
+    "leaf": "260715-CFGUI-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8004-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071504-cf04-4000-8000-260715000403",
+    "task": "260715-CFGUI"
   }
 }

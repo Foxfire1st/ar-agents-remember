@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans SettingsPanel, ActionBar, draftOps, and secondaryStyles with Vitest proofs to prevent Save bypassing visible validation alerts across tab/profile switches or dirty-0 reverts and prevent null-valued patches."
+  },
+  "applicability": "Dashboard SettingsPanel section shell, SettingsActionBar Discard enablement, buildSettingsOperations secondary diffing, and secondaryStyles responsive layout.",
+  "conditions": [
+    "Mounts all four Settings sections with keyboard Arrow/Home/End rail navigation, <= 40rem collapse, and host-offline read-only locking.",
+    "Lifts local validation drafts (workflowDrafts, extraBodyDrafts) with explicit resetGeneration reset only on Discard, Reload, or successful Save, enabling Discard on lone invalid drafts even at dirtyCount === 0.",
+    "Emits minimal non-overlapping set/remove patch operations without null values for Curator Pipeline and Workflow & Quality Gates."
+  ],
+  "exclusions": [
+    "Modal confirmation dialogs for diff review, which stay replaced by the inline collapsible diff panel."
+  ],
+  "id": "INV-ZDAJ6X",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "260715-CFGUI-L3-worker-freeze-2-expanded-evidence.md#cfgui-r03--v1--secondary-settings-sections-build-sync-docs-memory-alignment--v390-bump; Vitest 86/86 PASS, oxlint 0/0, tsc -b 0, knip 0, live Chromium F2/F3 8/8 PASS on clean tree 2ef73fac0adb46f7e44481acc4e236aa843c7374"
+      ],
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "CFGUI-R03@v1 §1.4",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "SettingsPanel mounts all four Settings sections with keyboard arrow/Home/End navigation, lifted local validation gating reset solely on explicit Discard/Reload/Save, Discard enablement for local invalid drafts, and host-offline read-only locking, while buildSettingsOperations emits minimal non-overlapping set and remove patch operations without nulls for Curator Pipeline and Workflow & Quality Gates edits.",
+  "supersedes": [],
+  "title": "SettingsPanel four-section nav, lifted validation gating, and null-free ops",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

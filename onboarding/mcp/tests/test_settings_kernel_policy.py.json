@@ -1,0 +1,342 @@
+{
+  "path": "mcp/tests/test_settings_kernel_policy.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+        "content": "sha256:f74fa9f095dba4aa2bc6809f95bb0ee9ea4bccdfa6e6909efd2d2bd26caac426",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_patcher_preserves_untouched_keys_and_prunes_empty_parents_without_null"
+        }
+      },
+      "facet": "Verifies allowlisted set/remove patching preserves untouched top-level, deferred, and inert keys verbatim without null values.",
+      "id": "PRF-5QMT7T",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+        "content": "sha256:3ce72ddb0bc4e2008996307af2537c6749ab4d64ddc9e896e16fc85998511a09",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_extract_preserved_deferred_keys_lists_non_v1_orchestration_entries"
+        }
+      },
+      "facet": "Verifies extract_preserved_deferred_keys extracts sorted dotted paths for deferred orchestration keys present on disk.",
+      "id": "PRF-XC2BNE",
+      "invariant": "INV-MNZAC6",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.2",
+        "leaf": "260715-CFGUI-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The unit-regression lane selects mcp/tests/test_settings_kernel_policy.py; membership selects evidence and establishes no invocation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "The strict request DTOs that forbid extra fields, whole documents, null sets, and values on remove.\n\nAnchor: `SettingsPatchOperationDTO`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b083ba7fc8f55aed89c3747d4aaaeb38522e9904",
+            "content": "sha256:a663773c85b8c17eba898c7e3bfe64fc325ef914139ea85c3d887fdca352cf8d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/settings/requests.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The editable-role and effective-level assertions against the identity registry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:1fe15273635402e2e68ca31dec8158b67dd804b8dd815f911000a20f71291ba4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_editable_roles_and_effective_levels_match_identity_registry"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "The allowlist refusals for duplicates, overlaps, unknowns, and nulls.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:c8ab7e3afbd5c7a65021de9b0a72aef441d9f12d0309eca8f859f295c95a66f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_allowlist_refuses_duplicates_overlaps_unknowns_and_nulls"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The verbatim-preservation and null-free pruning assertions over a document carrying inert and hidden fields.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:f74fa9f095dba4aa2bc6809f95bb0ee9ea4bccdfa6e6909efd2d2bd26caac426",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_patcher_preserves_untouched_keys_and_prunes_empty_parents_without_null"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "The alias preservation, normalization, and conflicting-dual-key refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:3cdfbe03ffdf16468a53c04f1ff0be211966af1b9b4cf2e8bb3ba4a174ae76fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_system_specialist_alias_preserved_until_investigator_is_edited"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "15": {
+      "note": "The deferred extraArgs conflict, its same-request escape hatch, and the two removal refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:a328b1aa1fedcecd3c4a6229fa6eac145829a03fd0139b4ba543d34a167300ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_deferred_extra_args_conflict_and_escape_hatch_removal"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "16": {
+      "note": "The curator profile referential-integrity guard across defaultProfile and both curator rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:89e8c66a8bd546e03d4828a4701fbedbd47f8242f739e2f91fb09d738c4dc1fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curator_profile_delete_rename_referential_integrity_guard"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "17": {
+      "note": "The full strict merge validator, launch-time invariant checks, and deferred-key projection coverage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:99f35e67d006064d9759454367c4a31c3c40e4c61c2ddc68e41e764fa48ccc1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_full_strict_merge_validator_and_launch_time_invariants"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:3ce72ddb0bc4e2008996307af2537c6749ab4d64ddc9e896e16fc85998511a09",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_extract_preserved_deferred_keys_lists_non_v1_orchestration_entries"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "18": {
+      "note": "The single-ownership comparison between the backend gate and the kernel budget formula.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:061f023e606601ea65652c901b582cc31e6267f85781bb0bb1189f9795de3e11",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curator_prompt_budget_constants_and_formula_are_single_owned"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The editable role vocabulary and the effective per-level role map the registry case compares against.\n\nAnchor: `EDITABLE_ROLES`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The batch admission checks that refuse duplicate, overlapping, null-valued, and non-allowlisted path operations.\n\nAnchor: `validate_operation_batch`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The verbatim-preserving patcher that syncs service-tier keys, verifies extraArgs removals, and prunes empty ancestors without writing null.\n\nAnchor: `apply_settings_operations`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/patcher.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The in-memory global and repo-local layer merge the validation cases drive without re-reading disk.\n\nAnchor: `validate_agentic_settings_layers`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The candidate validation seam reporting deferred extraArgs conflicts, curator profile references, and launch-time invariants.\n\nAnchor: `validate_candidate_document`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The single-owned fail-closed prompt budget formula and its two constants.\n\nAnchor: `compute_curator_prompt_budget`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+            "content": "sha256:bc4ffc13787d05ef9688ff57f67b6dc94656b7517c972c20557018a3821f8461",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The backend gate now delegates to the kernel formula and re-exports the same constants.\n\nAnchor: `compute_prompt_budget`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

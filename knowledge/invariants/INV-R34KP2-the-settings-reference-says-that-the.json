@@ -11,7 +11,7 @@
     "Shell-safe operands preserve spaces, quotes and metacharacters."
   ],
   "exclusions": [
-    "No product-authored user edit or change of harness configuration."
+    "No product-authored user edit or permission change outside the explicitly carved-out Dashboard POST /api/settings/user surface (MIK-R137 v2)."
   ],
   "id": "INV-R34KP2",
   "origin": {
@@ -25,27 +25,20 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The settings reference says that the user's file is closed and why, and gives the two commands for folder and file with the configuration folder the product reads, quoted so that a path with a space stays whole; the product emits the same two commands for the exact path.",
+  "statement": "The settings reference explains why the user's file stays closed at rest (444/555), documents POST /api/settings/user (MIK-R137 v2) as the sole carved-out dirfd transient unlock/relock save surface with its loopback trust boundary and SIGKILL recovery, and gives the two shell-quoted commands for manual folder/file open and close matching the exact paths the product emits.",
   "supersedes": [],
+  "title": "Settings reference and commands document closed 444/555 and save carve-out",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L204",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

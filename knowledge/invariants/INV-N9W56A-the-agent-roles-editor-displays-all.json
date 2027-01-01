@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans model.ts, draftOps.ts, FleetTable.tsx, RoleEditor.tsx, RoleFields.tsx, and ProvenancePanel.tsx with unit and mounted tests covering all 11 roles, minimal path ops, extraArgs confirmation, and provenance."
+  },
+  "applicability": "Dashboard Settings Agent Roles fleet overview table, global defaults strip, per-role editor, provenance panel, and patch-operation builder.",
+  "conditions": [
+    "SETTINGS_ROLES covers all 11 roles with per-role stepUp, afterTries (worker/curator/consolidator only), effectiveLevel, curator-pipeline, and extraArgs rules.",
+    "buildSettingsOperations emits minimal non-overlapping set/remove path operations without null values, synchronizes serviceTier to a single key, and gates off-Claude extraArgs removal on explicit confirmation.",
+    "ProvenancePanel shows configured-repo system/settings.json overrides alongside exact Paseo host-profile matches as future-launch precedence."
+  ],
+  "exclusions": [
+    "Secondary Settings sections (Curator Pipeline CRUD, Workflow & Quality Gates, Installation Read-Only), which belong to CFGUI-R03@v1."
+  ],
+  "id": "INV-N9W56A",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "draftOps.test.ts (3/3 passed) + SettingsPanel.test.tsx (10/10 passed, including all 11 roles, off-claude extraArgs prompt, stepUp/afterTries/level rules, provenance repo selector, empty <overwrite>, <=40rem collapse, and axe-core 0 violations)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §3.2",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Agent Roles editor displays all 11 roles in a selectable fleet overview table plus global spawn/harnesses defaults, dynamic catalog pickers with stale-value preservation, badged permission-bearing features, live empty-<overwrite> detection, role-specific stepUp/afterTries/rolesPerLevel rules, off-Claude deferred extraArgs clear confirmation, per-field repo/host-profile provenance, and typed minimal path-operation generation without nulls.",
+  "supersedes": [],
+  "title": "Agent Roles editor enforces role capabilities, provenance, and minimal ops",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

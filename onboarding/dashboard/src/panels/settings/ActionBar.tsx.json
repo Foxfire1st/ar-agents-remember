@@ -1,0 +1,105 @@
+{
+  "path": "dashboard/src/panels/settings/ActionBar.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+        "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsDiffPanel"
+        }
+      },
+      "id": "RLZ-FT8MF1",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Displays the inline collapsible unified diff preview returned by POST /api/settings/user/validate with no forced modal.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsActionBar"
+        }
+      },
+      "id": "RLZ-J5XXX4",
+      "invariant": "INV-8ZSQEE",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.1",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Renders active settings path, host/protection chips, dirty change count, Review JSON diff toggle, Discard, Reload, and amber primary Save button.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+        "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsActionBar"
+        }
+      },
+      "id": "RLZ-TGE68S",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.4",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Enables Discard when local invalid drafts exist even at dirtyCount === 0 while keeping dirtyCount equal to effective patch operations.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SettingsActionBar` renders file path, host/protection status, dirty count, sidebar toggle, and Review JSON diff / Discard (via `canDiscard`) / Reload / Save controls.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+            "content": "sha256:6725b781009d3cc3f10905aad974cd2554aeae84f16d734eab9c3177eb80ec07",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProtectionChip"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+            "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsActionBar"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`SettingsDiffPanel` renders the inline collapsible JSON diff preview from server validation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+            "content": "sha256:a2c436493a84384066aa55d22b611428b79760ce73280fd32c18f6bd48dc6a3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsDiffPanel"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

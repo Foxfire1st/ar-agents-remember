@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans store.ts, roleChatOptionsLoader.ts, RoleChats.tsx, RoleChatsView.tsx, and useSettingsController.ts with integration tests proving live cross-tab cache invalidation and stale-reply rejection."
+  },
+  "applicability": "Cross-tab invalidation from SettingsPanel saves into already-mounted RoleChatsPane instances and window-focus revalidation inside SettingsPanel.",
+  "conditions": [
+    "A successful save calls forgetRememberedRoleDefaults() and dashboardStore.getState().bumpSettingsRevision().",
+    "useRoleChatOptionsLoader clears retained options/saved-catalog state on settingsRevision changes, discards pre-save in-flight replies via loadGenerationRef, and preserves explicit user overrides, active requests, and execution receipts.",
+    "Window focus in active SettingsPanel revalidates etag and hostOnline without wiping unsaved dirty drafts."
+  ],
+  "exclusions": [
+    "Automatic page reload or clearing of explicit user launcher overrides and active execution receipts."
+  ],
+  "id": "INV-4ABXBW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Cockpit.settingsInvalidation.test.tsx (2/2 passed) + SettingsPanel.test.tsx offline/focus recovery test + store.test.ts (16/16 passed)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02@v1 §2.2",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Saving in Settings clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop retained options/model caches, discard stale in-flight replies by generation, preserve explicit user overrides and active request receipts, and refresh defaults without page reload; window focus revalidates etag and hostOnline without wiping dirty drafts.",
+  "supersedes": [],
+  "title": "Settings saves invalidate mounted RoleChatsPane caches without reload",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

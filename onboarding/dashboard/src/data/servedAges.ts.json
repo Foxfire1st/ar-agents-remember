@@ -25,7 +25,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:926d6a6de6cec9af70b4ca36310f6f429f5a6c996284d53811f49b3bb4e27ef7",
             "locator": {
               "kind": "symbol",
@@ -37,12 +37,12 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:794f07c7bce4d34fe6cecf59bc38067c4d391a9862137a96a1a7996ba9e07c92",
             "locator": {
-              "end": 78,
+              "end": 81,
               "kind": "line_range",
-              "start": 77
+              "start": 80
             },
             "path": "dashboard/src/data/store.ts"
           },

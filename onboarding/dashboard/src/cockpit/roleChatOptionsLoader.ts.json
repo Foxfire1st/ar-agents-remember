@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:825544bae9ad8aec5923a063865748f724855143d149ed93ba72274dc1eff3d9",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:084d2cc7ab8783c6d6605908d9cf2aefe5557487ede05592cd224764556bcaa1",
+        "locator": {
+          "kind": "symbol",
+          "name": "useRoleChatOptionsLoader"
+        }
+      },
+      "id": "RLZ-3FG0RD",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Subscribes to settingsRevision, invalidates retained options/saved-catalog state, drops stale in-flight replies by loadGenerationRef, and preserves active requests and execution receipts across settings refreshes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:604ecd4fbe06a08333a7b9243a82216d3a1cf5a41fd7ebc8a1977b2c741e6eed",
         "locator": {
           "kind": "symbol",
           "name": "readSavedCatalog"
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
         "content": "sha256:2c9dbf79ce363bd3cd9f2d9396cab4b4a7c173af6b182a5262e45a555eeebd2c",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:304c9b9ba0339e018fb611ec5a5783b1d4a75fb4121c305b8f57538322da57c2",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:27c9b658a6392fd088ddcb1cddc2a57f41b9a4a89d8ebe4956321aba2daf46f2",
         "locator": {
           "kind": "symbol",
           "name": "runOptionsLoad"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:304c9b9ba0339e018fb611ec5a5783b1d4a75fb4121c305b8f57538322da57c2",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:27c9b658a6392fd088ddcb1cddc2a57f41b9a4a89d8ebe4956321aba2daf46f2",
         "locator": {
           "kind": "symbol",
           "name": "runOptionsLoad"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:7789503dc26a1a54ab6e01fb346b63228453fecf690eec866d133f5add9f2864",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:084d2cc7ab8783c6d6605908d9cf2aefe5557487ede05592cd224764556bcaa1",
         "locator": {
           "kind": "symbol",
           "name": "useRoleChatOptionsLoader"
@@ -93,12 +111,12 @@
     },
     {
       "anchor": {
-        "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-        "content": "sha256:62d8fe9674733fcdf3ab9ea09723b2454953674bffd8d97b7bb89028edd45c5f",
+        "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+        "content": "sha256:bc0a4597a66deb9e28dc8cb2707485b498f2dd95abf639073560ea3328a988b9",
         "locator": {
-          "end": 284,
+          "end": 350,
           "kind": "line_range",
-          "start": 233
+          "start": 286
         }
       },
       "id": "RLZ-RDS19H",
@@ -113,15 +131,26 @@
   ],
   "references": {
     "1": {
-      "note": "useRoleChatOptionsLoader is a current owner of the behavior described above.",
+      "note": "`useRoleChatOptionsLoader` and `preserveActiveRequestReceipt` own scoped options loading, `settingsRevision` invalidation, generation-guarded stale reply rejection, and receipt preservation.",
       "targets": [
         {
           "anchor": {
-            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
-            "content": "sha256:7789503dc26a1a54ab6e01fb346b63228453fecf690eec866d133f5add9f2864",
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:084d2cc7ab8783c6d6605908d9cf2aefe5557487ede05592cd224764556bcaa1",
             "locator": {
               "kind": "symbol",
               "name": "useRoleChatOptionsLoader"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:ae3b40f5a033ccc499a5a739a0b5805a4bed34bada8a9f448948ced2ce50f359",
+            "locator": {
+              "kind": "symbol",
+              "name": "preserveActiveRequestReceipt"
             }
           },
           "kind": "code"

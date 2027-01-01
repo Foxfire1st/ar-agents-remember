@@ -1,0 +1,2972 @@
+{
+  "closed": true,
+  "leaf": "260715-CFGUI-L2",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-31T23:59:59+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "260715-CFGUI-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26071502-cf02-4000-8000-260715000202",
+      "task": "260715-CFGUI"
+    },
+    "reviewer": {
+      "at": "2026-12-31T23:59:59+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "260715-CFGUI-L2",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "a781f945-9a29-5bb8-8429-838a755beebd",
+      "task": "260715-CFGUI"
+    },
+    "round": 2,
+    "tree": "c65e517c383d34775e4bad88722d9c926e0d89fd",
+    "verdictRef": "notes/reports/reviewer/a781f945-9a29-5bb8-8429-838a755beebd/260715-CFGUI-L2-memory-review-verdict-round-2.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-05Y9ZG",
+      "items": [
+        "sha256:14a134acd4b5146c17fb26b616d4cf7612ffd01392dff9a435362a87067dc6bb"
+      ],
+      "reason": "Multiline ternary formatting of readOptions return expression in roleChatModelOptions.ts.",
+      "subject": "hunk:sha256:14a134acd4b5146c17fb26b616d4cf7612ffd01392dff9a435362a87067dc6bb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0FWPFR",
+      "items": [
+        "sha256:203992aa6ff17bbc328bc986215ba28fa03d97fd7e4bdca26b5f00713b230e57"
+      ],
+      "reason": "Delete-only removal of local launchInProgress symbol in roleChatModelOptions.ts replaced by shared MODEL_OPTIONS_DEFERRED in paseoCatalog.ts.",
+      "subject": "hunk:sha256:203992aa6ff17bbc328bc986215ba28fa03d97fd7e4bdca26b5f00713b230e57"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-A0VKEA"
+        },
+        {
+          "after": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:27c9b658a6392fd088ddcb1cddc2a57f41b9a4a89d8ebe4956321aba2daf46f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "runOptionsLoad"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "before": {
+            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "content": "sha256:304c9b9ba0339e018fb611ec5a5783b1d4a75fb4121c305b8f57538322da57c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "runOptionsLoad"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "id": "RLZ-N8EDE3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0MNNQA",
+      "items": [
+        "sha256:9516dae55e197088117257b0f3c0f5b3d6850cc2ca789bdea9b99cffcb18a295"
+      ],
+      "reason": "RoleChats.tsx and roleChatOptionsLoader.ts add settingsRevision invalidation and loadGenerationRef stale-reply filtering without altering single-line failure presentation or sticky error recovery.",
+      "revision": 3,
+      "subject": "INV-C7AT8R"
+    },
+    {
+      "disposition": "rerouted",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-0TJ8V4",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Added dashboard/src/grammar to routes because INV-63Z0MN realizations RLZ-G5BZYA and RLZ-DNT2PS moved from RoleLaunchFeatures.tsx to shared CatalogFeatureControl.tsx; family guarantee is unchanged.",
+      "revision": 9,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1M8YVY",
+      "items": [
+        "sha256:5b96a4d3c2d632d9b5d14ae61d9089e88e58407b7de4822d1f6892cdbb53cc30"
+      ],
+      "reason": "Created onboarding card and sidecar for cross-tab Settings invalidation integration tests.",
+      "sources": [
+        {
+          "blob": "1219ca0c2de74d7c634679d39e1052df864e1232",
+          "path": "dashboard/src/cockpit/Cockpit.settingsInvalidation.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/Cockpit.settingsInvalidation.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1Z2W67",
+      "items": [
+        "sha256:fae6d452fb2dc6005ad60f6fa003c48ee26baae61e1c8cd307edb03024fb3b74"
+      ],
+      "reason": "Updated card prose and citations [1], [3], [6] for delegation to shared CatalogFeatureControl with allowPermissionBearing={false} and variant='launcher'.",
+      "sources": [
+        {
+          "blob": "8f0878dbc8f09517678d3e42d965a75ac9db42a8",
+          "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-27QM07",
+      "items": [
+        "sha256:51ebd68aeb9d1447e0de35ca66c922da41e321f4de2cced428406015d374113a"
+      ],
+      "reason": "Updated card prose and citation [1] for dashboardStore.settingsRevision subscription and forwarding into useRoleChatOptionsLoader and RoleChatsView.",
+      "sources": [
+        {
+          "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+          "path": "dashboard/src/cockpit/RoleChats.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleChats.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-30R3ZK",
+      "items": [
+        "sha256:0da4c73256c69a7dbbee7f3b314640899ce8722baa1f2673f8a9e2555c809d0d"
+      ],
+      "reason": "Created onboarding card and sidecar for pure shared Paseo catalog unit tests.",
+      "sources": [
+        {
+          "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+          "path": "dashboard/src/data/paseoCatalog.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/paseoCatalog.test.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3DF7TV",
+      "items": [
+        "sha256:16fab1438d1d29e12fbc6be2bf9526a2cbad2aa24a00f6461021ab9e4278d35e",
+        "sha256:69044695228928e9f73b6cd16ec5947ec4da7c41db88f99aebed29e7cee4f874",
+        "sha256:7d4a82cf5a7dd4c72a7e2bbcc9b5fdc5e3a048f27252d3199b4065c15ef0d1d2",
+        "sha256:93b5da5fd5b31f83ab3535eda4fbe8f65b63c7964dcca052c94eaea10e68c832"
+      ],
+      "reason": "Updated card prose and citation [1] for the 8th page-side walk covering the Settings left rail.",
+      "sources": [
+        {
+          "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+          "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+    },
+    {
+      "deferralIds": [
+        "DFR-A7WZ05"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-3G4WNQ",
+      "items": [],
+      "reason": "Deferred docs/dashboard.md Settings tab and shared catalog documentation updates to Leaf 3 (CFGUI-R03@v1), which owns public doc updates.",
+      "revision": 17,
+      "subject": "DPD-23C91T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3RDYYH",
+      "items": [
+        "sha256:420b540e0251c5279d1556d13ab72a4a51826bbd13ee9ade5654a670c54812b6"
+      ],
+      "reason": "Created onboarding card and sidecar for pure shared Paseo catalog types, matchers, resolution, and options cache.",
+      "sources": [
+        {
+          "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+          "path": "dashboard/src/data/paseoCatalog.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/paseoCatalog.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:7f4751bc812e6d12f72913fadfed237234f8e33c9f4b71ddab89ec520da1cc5b",
+            "locator": {
+              "end": 621,
+              "kind": "line_range",
+              "start": 540
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:58e6a0f6c6f4761665f0f839e49053ec659d4fc86a599191c1ac0a8b7c3cb16c",
+            "locator": {
+              "end": 600,
+              "kind": "line_range",
+              "start": 523
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-DYQR7W"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3REJ9T",
+      "items": [
+        "sha256:286a725891b032901d7744a4bdad92936620b50ce1b49b6caee4505220b8a13b"
+      ],
+      "reason": "CFGUI-R02@v1 adds 'settings' to SidebarPage and mounts the Settings left section-rail toggle outside SettingsSectionRail in ActionBar.",
+      "revision": 4,
+      "subject": "INV-7QYXJP"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0EASG7",
+          "revision": 2
+        },
+        {
+          "id": "INV-68QN0P",
+          "revision": 1
+        },
+        {
+          "id": "INV-A0240E",
+          "revision": 1
+        },
+        {
+          "id": "INV-BS7TH8",
+          "revision": 2
+        },
+        {
+          "id": "INV-VZJRTM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-3V9XB7",
+      "items": [
+        "sha256:e57e4f6de1c1179ecce2b3ab4b704b041a330bbafeae2490e9c5d906e6276798"
+      ],
+      "reason": "Examined all 5 members after forwarding settingsRevision in RoleChats.tsx; selected Investigator bounded capacity and UUID addressability guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-3NG1K9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-496NMG",
+      "items": [
+        "sha256:15095c158a2803cf5459dc0f2b1fd5675733370ab2f21fad532d823f80ae01c7"
+      ],
+      "reason": "Created panels/settings/overview.md and child file cards governing the new dashboard/src/panels/settings/ route.",
+      "sources": [
+        {
+          "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+          "path": "dashboard/src/panels/settings/ActionBar.tsx"
+        },
+        {
+          "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+          "path": "dashboard/src/panels/settings/Banners.tsx"
+        },
+        {
+          "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+          "path": "dashboard/src/panels/settings/FleetTable.tsx"
+        },
+        {
+          "blob": "0609f9bd0df29403b09e143caf9a160d95597d2e",
+          "path": "dashboard/src/panels/settings/ProvenancePanel.tsx"
+        },
+        {
+          "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+          "path": "dashboard/src/panels/settings/RoleEditor.tsx"
+        },
+        {
+          "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+          "path": "dashboard/src/panels/settings/RoleFields.tsx"
+        },
+        {
+          "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+          "path": "dashboard/src/panels/settings/SettingsPanel.test.tsx"
+        },
+        {
+          "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+          "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+        },
+        {
+          "blob": "72544556011ab25808ec102854b1f29eeaa03654",
+          "path": "dashboard/src/panels/settings/draftOps.test.ts"
+        },
+        {
+          "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+          "path": "dashboard/src/panels/settings/draftOps.ts"
+        },
+        {
+          "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+          "path": "dashboard/src/panels/settings/model.ts"
+        },
+        {
+          "blob": "9d13c4368831ff3da04226a43ae2c0f135aca210",
+          "path": "dashboard/src/panels/settings/styles.ts"
+        },
+        {
+          "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+          "path": "dashboard/src/panels/settings/useSettingsController.ts"
+        },
+        {
+          "blob": "cdf8527a9d6e373c12174bd21064229ff026f94c",
+          "path": "dashboard/src/panels/settings/useSettingsModelOptions.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:fc42a7c8fbf5dd248f7d4fd40479c5ec9a25098080b847dd2097433ec143bd30",
+            "locator": {
+              "kind": "symbol",
+              "name": "matchesChoice"
+            },
+            "path": "dashboard/src/data/paseoCatalog.ts"
+          },
+          "before": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:66782e740f6da145798ff87f1be04b4fcd86fc160811d1825c0b7d948b981eea",
+            "locator": {
+              "end": 548,
+              "kind": "line_range",
+              "start": 548
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-35JMQA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5D0RX8",
+      "items": [
+        "sha256:9e577c18b08098eb663ab2cdd227c21a815e91779422bc1be65963cd62854504"
+      ],
+      "reason": "Moved matchesChoice from roleLaunchModel.ts to shared dashboard/src/data/paseoCatalog.ts (re-exported by roleLaunchModel.ts); host-catalog resolution before create is unchanged.",
+      "revision": 2,
+      "subject": "INV-AFTG56"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+            "locator": {
+              "end": 142,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-6WEANN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5D8J0S",
+      "items": [
+        "sha256:6afa7ea9e8d31e8270e32b9e02f3ddfa8270a3ca5c8e2027e578252428497a69"
+      ],
+      "reason": "RoleChats.tsx only forwards settingsRevision into the options loader and view; Investigator slot acquisition and exact UUID preservation are unchanged.",
+      "revision": 2,
+      "subject": "INV-BS7TH8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5V2ABZ",
+      "items": [
+        "sha256:d470461c2b562e3970a444bca96320a14e542b32dee6ce647f79cde5a6d66d01"
+      ],
+      "reason": "Created onboarding card and sidecar for 11-role settings capability metadata and client validation helpers.",
+      "sources": [
+        {
+          "blob": "c769166f182e9d0d17091dfaf4fd35bac9ecd116",
+          "path": "dashboard/src/panels/settings/model.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/model.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-62JJKS",
+      "items": [
+        "sha256:b3a736053cd7eb0d6f5f6ecdbd4ccb531514cdce065bfa10e797c50c1a724431"
+      ],
+      "reason": "Optional settingsRevision prop added to RoleChatOptionsLoaderArgs interface in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:b3a736053cd7eb0d6f5f6ecdbd4ccb531514cdce065bfa10e797c50c1a724431"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:4c2fb361e99955e3293224aaa0c76328d9401a5147594e34ba530c21fb743da3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:abee294bc3bb97f7c683b79b0cde8e1cc858d7bed784a6b71181ec089491f15a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-JEPM88"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-67A1MB",
+      "items": [
+        "sha256:6cab043aad34856549672d3f3ef19d60a265e69d30e3e0a9beebae5b18f4d080"
+      ],
+      "reason": "Cockpit.tsx only registers the 5th Settings tab in VIEWS, FULL_BLEED_VIEWS, and MainLayers; declared-wait task and operations surface rendering is untouched.",
+      "revision": 3,
+      "subject": "INV-3WWG5K"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:91b9f1bad5fe60d32c11355d63528f2089724c242e83adf5c5102f951202aaf0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:50124003a81d461064b16079746505c0660f2ba60ed2307c96826b9f12c929b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-5Y0T30"
+        },
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:9f19f466a20870d44762e88bece3d6e226c5858b76ea5e4adebdd17da6f97586",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:cd4f2a69be15d9494449810b5d2d7991eb4bf34194dc7b8543c64ce8758c2118",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-N8BY9K"
+        },
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:4c2fb361e99955e3293224aaa0c76328d9401a5147594e34ba530c21fb743da3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:abee294bc3bb97f7c683b79b0cde8e1cc858d7bed784a6b71181ec089491f15a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-WPHE33"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6SW13M",
+      "items": [
+        "sha256:dcf3cca0d28e8bf31f86f3ebb5bf375ab661de04396413207547e1695a5dcd29"
+      ],
+      "reason": "Cockpit.tsx, RoleChats.tsx, and RoleChatsView.tsx changes add the Settings tab and settingsRevision forwarding without altering chat navigation or real frame shown-identity publication.",
+      "revision": 1,
+      "subject": "INV-AE8ZGP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-74D5Y7",
+      "items": [
+        "sha256:6e793ca6d052445579532b13ae82b59f51fc69250dfc10a6405796a09adb7b94",
+        "sha256:9874b23695b1b2cdced9099a3231c3596e73b069071d737f5c45027edeefda54"
+      ],
+      "reason": "Created onboarding card and sidecar for Podracer token-based Settings Panda styles and <=40rem collapse.",
+      "sources": [
+        {
+          "blob": "9d13c4368831ff3da04226a43ae2c0f135aca210",
+          "path": "dashboard/src/panels/settings/styles.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/styles.ts"
+    },
+    {
+      "deferralIds": [
+        "DFR-VYFX39"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-7784B8",
+      "items": [],
+      "reason": "Deferred docs/concepts.md four-tab wording update to Leaf 3 (CFGUI-R03@v1), which owns public doc updates.",
+      "revision": 50,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-79NKPX",
+      "items": [
+        "sha256:c55c72848002b8a77191d0cd08c4d863b3f3efa02e45ae6ba5e168d08e3c8fa1"
+      ],
+      "reason": "Created onboarding card and sidecar for dynamic role/stepUp/level catalog fields, badged shared features, and notes.",
+      "sources": [
+        {
+          "blob": "beac4050e8e04b1aaab20922e2991801b5a119e2",
+          "path": "dashboard/src/panels/settings/RoleFields.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/RoleFields.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7WCRJF",
+      "items": [
+        "sha256:3c00fede7265444648667e4dffcc0e70b73ec44198b7888fc8d0e33fe39862c6"
+      ],
+      "reason": "Dispatches to preserveActiveRequestReceipt when refresh.preserveReceipt is true inside applyOptionsSuccess in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:3c00fede7265444648667e4dffcc0e70b73ec44198b7888fc8d0e33fe39862c6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-958B24"
+        },
+        {
+          "after": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:27c9b658a6392fd088ddcb1cddc2a57f41b9a4a89d8ebe4956321aba2daf46f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "runOptionsLoad"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "before": {
+            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "content": "sha256:304c9b9ba0339e018fb611ec5a5783b1d4a75fb4121c305b8f57538322da57c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "runOptionsLoad"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "id": "RLZ-F54MNM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-81F5HN",
+      "items": [
+        "sha256:a7550ddc94a54f97ee0dbdaffdf5a6d39666ab2aaf3bc1c50a08f571796d1dc5"
+      ],
+      "reason": "RoleChats.tsx and roleChatOptionsLoader.ts add settingsRevision invalidation and preserveActiveRequestReceipt without changing post-dispatch settled exact-request reuse.",
+      "revision": 1,
+      "subject": "INV-ZQV6YN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8FFRGY",
+      "items": [
+        "sha256:7dbbcc32253cb0bb2db9b4a23d8101dc86b0298184a613f9e490d9b4d0bf32f6"
+      ],
+      "reason": "Created onboarding card and sidecar for selected role settings editor, step-up, advanced level override, and extraArgs prompt.",
+      "sources": [
+        {
+          "blob": "e1ed053d2e2b3d9f9fe8be05ee9dd655f37fe5ec",
+          "path": "dashboard/src/panels/settings/RoleEditor.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/RoleEditor.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8KBPYC",
+      "items": [
+        "sha256:c0c76cb67002d987484c8a958b324ae9ebf3fd1c240327cc21ff1870951fb2c7"
+      ],
+      "reason": "Stamps settingsRevision onto optionsState inside applyOptionsSuccess in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:c0c76cb67002d987484c8a958b324ae9ebf3fd1c240327cc21ff1870951fb2c7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8Z5RFD",
+      "items": [
+        "sha256:4215087f4716d9230e633e3a8b3e0c5370e18d3df9beb6efa182ede7f6fc8e17"
+      ],
+      "reason": "Internal OptionsLoadContext fields (settingsRevision, loadGenerationRef, preserveReceiptRef) in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:4215087f4716d9230e633e3a8b3e0c5370e18d3df9beb6efa182ede7f6fc8e17"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:f9d904de9ef171e9bcb0519735b83797db0f5dac48df1f1de50f739dfed7b875",
+            "locator": {
+              "kind": "symbol",
+              "name": "matchesModelChoice"
+            },
+            "path": "dashboard/src/data/paseoCatalog.ts"
+          },
+          "before": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:f9d904de9ef171e9bcb0519735b83797db0f5dac48df1f1de50f739dfed7b875",
+            "locator": {
+              "kind": "symbol",
+              "name": "matchesModelChoice"
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-HDAMGQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9A4NS3",
+      "items": [
+        "sha256:3e7ef5b1fa0cda83965e506199b42d15a5c81cf056b8e1204c11d5a1594c8d20"
+      ],
+      "reason": "Moved exact case-sensitive matchesModelChoice from roleLaunchModel.ts to shared dashboard/src/data/paseoCatalog.ts (re-exported by roleLaunchModel.ts); Curator Guided-pipeline launcher behavior is unchanged.",
+      "revision": 2,
+      "subject": "INV-0F6N9Y"
+    },
+    {
+      "disposition": "rerouted",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 6
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 4
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 5
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 6
+        }
+      ],
+      "id": "ROW-9AYW90",
+      "items": [
+        "sha256:e7e8cd52d3bcf43a7f06a443cad865b78623ac5aa300536bcf141382369041e2"
+      ],
+      "reason": "Added dashboard/src/data to routes because INV-0F6N9Y realization RLZ-HDAMGQ (matchesModelChoice) moved from roleLaunchModel.ts to paseoCatalog.ts; guided-curation core guarantee is unchanged.",
+      "revision": 13,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-9D81WT",
+      "items": [
+        "sha256:5faf37e2b6781c11ea04a9bb7be600ff5d75a6e44a38f00271fa8286d4bf31ba"
+      ],
+      "reason": "INV-7DMXZ3 only moved its TypeScript RoleAgentChoice.defaultModeId carrier (RLZ-Q3NMZ5) from roleLaunchModel.ts into shared paseoCatalog.ts; backend _resolve_mode and Paseo permission-mode ownership are unchanged, and Settings permits custom modes with a non-blocking warning rather than rejecting unlisted modes.",
+      "subject": "reconsider:DEC-6BZSX5#1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9J2ZTK",
+      "items": [
+        "sha256:278eb85f94d8b75f914d07068f5c4bf5b2e33da0a72d1482f8b6094b96d8e43c",
+        "sha256:dd8ce7504d3e6ae9dd1db214475944886d7fd62767d32ab209baacd192e63fa0"
+      ],
+      "reason": "Created onboarding card and sidecar for Settings per-(agentId, modelId) options hook reusing paseoCatalog cache.",
+      "sources": [
+        {
+          "blob": "cdf8527a9d6e373c12174bd21064229ff026f94c",
+          "path": "dashboard/src/panels/settings/useSettingsModelOptions.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/useSettingsModelOptions.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:7f4751bc812e6d12f72913fadfed237234f8e33c9f4b71ddab89ec520da1cc5b",
+            "locator": {
+              "end": 621,
+              "kind": "line_range",
+              "start": 540
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:58e6a0f6c6f4761665f0f839e49053ec659d4fc86a599191c1ac0a8b7c3cb16c",
+            "locator": {
+              "end": 600,
+              "kind": "line_range",
+              "start": 523
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-EYJNC3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9M7DPK",
+      "items": [
+        "sha256:6d82a1bdf641af3662bc8b02f194d2b325d9d05cb72322153b0a6b75ce32876b"
+      ],
+      "reason": "Adding the Settings ViewLayer in Cockpit.tsx MainLayers does not alter the retained DocumentChat frame across Operations, task documents, and review.",
+      "revision": 2,
+      "subject": "INV-VMREN3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9PJ4KS",
+      "items": [
+        "sha256:a01fff1ab21d6226959a9e7aa870c537ee36c68a4541e1a5b938035cfb060140"
+      ],
+      "reason": "Created onboarding card and sidecar for settings patch-operation and dependent-clear unit tests.",
+      "sources": [
+        {
+          "blob": "72544556011ab25808ec102854b1f29eeaa03654",
+          "path": "dashboard/src/panels/settings/draftOps.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/draftOps.test.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ASW610",
+      "items": [
+        "sha256:6cf59e36cd1529970d0046abff87bf3a87790e3336c4ec26ac887e01ab2abadd"
+      ],
+      "reason": "Updated card prose for 'settings' added to SidebarPage.",
+      "sources": [
+        {
+          "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
+          "path": "dashboard/src/grammar/SidebarToggle.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/grammar/SidebarToggle.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-A0WKTC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-AT3VAZ",
+      "items": [
+        "sha256:9c5efb1eb2d2a70ec7951b9df43b596e48dad552e2571b6db02632a59ebe84d0"
+      ],
+      "reason": "RoleChats.tsx only forwards settingsRevision for cross-tab cache invalidation; persisted Investigator request UUID restore and Result/Retry/Revive behavior are unchanged.",
+      "revision": 1,
+      "subject": "INV-A0240E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B0DWSR",
+      "items": [
+        "sha256:13d5292e1b03ed6276c8cab9576b5f8902c8e9ef24fbd92408fec9029883cb37"
+      ],
+      "reason": "Created onboarding card and sidecar for minimal non-overlapping settings patch-operation builder and clear helper.",
+      "sources": [
+        {
+          "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+          "path": "dashboard/src/panels/settings/draftOps.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/draftOps.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BC1B3E",
+      "items": [
+        "sha256:c9d6e33c3ba8ac182190456352f2beb361e109f8966ac8dbdce0f5b480adc205"
+      ],
+      "reason": "Updated card prose and citations [1], [2], [3], [6], [7], [8], [9] for LauncherDocumentFields extraction (819 lines).",
+      "sources": [
+        {
+          "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BMJBW4",
+      "items": [
+        "sha256:09c568f473984dad8f6eff156e2cfa48c2f6f2425c2a1f4a475dd6d2c0a7f203"
+      ],
+      "reason": "Parameter list formatting of presentModelOptions in roleChatModelOptions.ts.",
+      "subject": "hunk:sha256:09c568f473984dad8f6eff156e2cfa48c2f6f2425c2a1f4a475dd6d2c0a7f203"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-43CXH6",
+          "revision": 2
+        },
+        {
+          "id": "INV-5MP23G",
+          "revision": 3
+        },
+        {
+          "id": "INV-6SGHBB",
+          "revision": 6
+        },
+        {
+          "id": "INV-8J056T",
+          "revision": 1
+        },
+        {
+          "id": "INV-C7AT8R",
+          "revision": 3
+        },
+        {
+          "id": "INV-DH5NRM",
+          "revision": 1
+        },
+        {
+          "id": "INV-EFDE52",
+          "revision": 1
+        },
+        {
+          "id": "INV-TA2JW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZVQ7E3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-C4QEMG",
+      "items": [
+        "sha256:fa39f4b70578c27066e94c5b63f7ba39d59bbb2284d1458ae8bd815f74459568"
+      ],
+      "reason": "Examined all 9 members after RoleChats/roleChatOptionsLoader settingsRevision wiring; controls-only launcher strip and report-one-action-away guarantee is unchanged.",
+      "revision": 8,
+      "subject": "FAM-RT2XDA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:3a7514b648b68eac1226537af3e291a87749abd1338448c2f9586db543fd5b53",
+            "locator": {
+              "end": 245,
+              "kind": "line_range",
+              "start": 138
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:06a49818ae110f831f914507de15313dd6bba6126a0137f98ddf1d0a3391afdc",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 133
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-XFZP5T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D6WKZH",
+      "items": [
+        "sha256:acca42b2a4fd072fcf9a1f110255dd637a36a02b3eb4d6815c68620cc1e1f1d3"
+      ],
+      "reason": "RoleChatsView.tsx adds settledOptionsMeta forwarding metadataSettingsRevision into useShownModelOptions; saved inventory usability and omitting nonfresh feature values on new Start are unchanged.",
+      "revision": 1,
+      "subject": "INV-1DBF74"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D9F0NG",
+      "items": [
+        "sha256:5eadf4fbb5a5d744fa4f5910236438553004bc3d733acfd063f5bd83775aa5d6"
+      ],
+      "reason": "Updated card prose and citation [5] for monotonic settingsRevision and bumpSettingsRevision.",
+      "sources": [
+        {
+          "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+          "path": "dashboard/src/data/store.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/store.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DKMCZM",
+      "items": [
+        "sha256:8748133eb8ab46ae47e81979ef9996c660bb8aecfa81f3a6ff568c8367ec3002"
+      ],
+      "reason": "Created onboarding card and sidecar for 11-role fleet overview table and global spawn/harnesses defaults strip.",
+      "sources": [
+        {
+          "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+          "path": "dashboard/src/panels/settings/FleetTable.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/FleetTable.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:084d2cc7ab8783c6d6605908d9cf2aefe5557487ede05592cd224764556bcaa1",
+            "locator": {
+              "kind": "symbol",
+              "name": "useRoleChatOptionsLoader"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "before": {
+            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "content": "sha256:7789503dc26a1a54ab6e01fb346b63228453fecf690eec866d133f5add9f2864",
+            "locator": {
+              "kind": "symbol",
+              "name": "useRoleChatOptionsLoader"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "id": "RLZ-R0BVV4"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DTEM3J",
+      "items": [
+        "sha256:b8ebf37a0a83f99b66e4a3259f9be27e0f5c8b4c2ff32c90b0efd585c59c473f"
+      ],
+      "reason": "useRoleChatOptionsLoader still keys its effect on Boolean(args.boundSelection) so equal-scope task deltas do not abort bound DocumentChat reads; adding settingsRevision invalidation preserves this contract.",
+      "revision": 1,
+      "subject": "INV-CGK4FW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:e8fc08685f28b4f24e3c203811cdb1445d5e57c7d51238d37d15ab42771c819b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
+            "content": "sha256:602e84a346a41bf58dc1eb034bee38702b7bd72f1f7e3b33d2964ac332a734ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DWS0S8",
+      "items": [
+        "sha256:340dc066a7dffee3df98cf056f95b7fe573c9c6ee7331239d329fd9b6cf09b87"
+      ],
+      "reason": "Post-sync re-anchor of whole-file catalog realizations on mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml after master v3.8.4 sync merged 261112-BUG-L115 and 260715-CFGUI-L1 catalog rows; test_outside_scratch_root.py and test_worktree_start_preview.py remain registered and INV-T8672G is unaffected.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DX2SDZ",
+      "items": [
+        "sha256:46c9e456d15c0b72f4dffaf3b9f0b9fcb4688f15c1814a794d5f4317cf4b4a7a"
+      ],
+      "reason": "Updated data overview and citations [25], [106], [108] to document paseoCatalog.ts, settingsApi.ts, and settingsRevision in store.ts.",
+      "sources": [
+        {
+          "blob": "175bfdec08f6e9b334ad834bd7de55adb2c3d477",
+          "path": "dashboard/src/data/paseoCatalog.test.ts"
+        },
+        {
+          "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+          "path": "dashboard/src/data/paseoCatalog.ts"
+        },
+        {
+          "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+          "path": "dashboard/src/data/settingsApi.ts"
+        },
+        {
+          "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+          "path": "dashboard/src/data/store.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E07W2E",
+      "items": [
+        "sha256:41d2b0d047f643dfe072963ad6893559c346ace1176ae0f43eb996f40aa41204"
+      ],
+      "reason": "Optional preserveReceipt parameter added to applyOptionsSuccess signature in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:41d2b0d047f643dfe072963ad6893559c346ace1176ae0f43eb996f40aa41204"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-3DKC7T",
+          "revision": 2
+        },
+        {
+          "id": "INV-MXTMP8",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ENTNN0",
+      "items": [
+        "sha256:04c7d05a7be9d8b1571e76511d5ed0479c84dfe5409f95981608f0991744978a"
+      ],
+      "reason": "Examined both members after moving INV-MXTMP8 RLZ-YFEGZV into dashboard/src/grammar/CatalogFeatureControl.tsx (already within family routes); compact launcher choice-preservation guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-AW30YS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:a51a69c9a0d5699169e67d30b05c2fb01597f6e6f7fbbb43845e3dff720911c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:e225a0cb94bc38895dee45319410e8d4c1be1f2e93afc7fc176efa8e13319761",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleChatsPane"
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-5P93PT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ETZNJM",
+      "items": [
+        "sha256:db1aa09ef98f22cc3dead0419f66bbadfa0e9db8178cf95b4d8865a7fb4a8291"
+      ],
+      "reason": "RoleChats.tsx only subscribes to dashboardStore.settingsRevision and passes it to useRoleChatOptionsLoader and RoleChatsView; bound adoption, held naming, and Investigator request identity are unchanged.",
+      "revision": 3,
+      "subject": "INV-5MP23G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "content": "sha256:96fd2b9880f5347ef710fbc8c3a28a3ea1274c9ef5a4a2305308c8d76bee7eac",
+            "locator": {
+              "kind": "symbol",
+              "name": "LauncherFeatureSelect"
+            },
+            "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:9e0f636b76e7e7b2a67e44bdc6c06650891e19b0a19a8dd085fdacaf7d401ae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "FeatureControl"
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-YFEGZV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F2845C",
+      "items": [
+        "sha256:f6fd82ff23833f289c23dde620f741c07130f4e4d501d9f981cad3cf24ea7ff0"
+      ],
+      "reason": "Extracted selectable-feature hover renderer from FeatureControl in RoleLaunchFeatures.tsx to LauncherFeatureSelect in dashboard/src/grammar/CatalogFeatureControl.tsx; hover text and provenance contract are unchanged.",
+      "revision": 2,
+      "subject": "INV-MXTMP8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+            "content": "sha256:37527f7842fe25fe8c4d8087c74ce4cc1484800a75fc63378494dd5160403a96",
+            "locator": {
+              "end": 111,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+          },
+          "before": {
+            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
+            "content": "sha256:744d6f4b808837ca9245a1d338505d6e224b8c56a5ddec31a7020c7cfdc41360",
+            "locator": {
+              "end": 150,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+          },
+          "id": "RLZ-JCRA6D"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FHCT86",
+      "items": [
+        "sha256:a627e574b1f69cf7ae5a7cc48f692a3b2e7285a0477a384587c5700a4e87e15d"
+      ],
+      "reason": "CFGUI-R02@v1 wires dashboardStore.settingsRevision into useShownModelOptions so cached shown-model options clear on Settings saves as well as manual Refresh.",
+      "revision": 2,
+      "subject": "INV-J2SF5K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FR6CBN",
+      "items": [
+        "sha256:8b90c189992074a1c2da68686347e9c272c23652a8c78eee0a8667a314f8fbc4"
+      ],
+      "reason": "Updated card prose and citation [1] for settingsRevision cache clearing, loadGenerationRef stale-reply rejection, and preserveActiveRequestReceipt.",
+      "sources": [
+        {
+          "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+          "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatOptionsLoader.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FT4H1V",
+      "items": [
+        "sha256:1f13a95adee795faa510e8d669ecee2a146966db008898bd4563a000285e526f"
+      ],
+      "reason": "Created onboarding card and sidecar for typed Settings state, catalog, validate, and token-authenticated save client.",
+      "sources": [
+        {
+          "blob": "6e1cc08c2fae8aaa96cc837b9cf2007322eb4e54",
+          "path": "dashboard/src/data/settingsApi.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/settingsApi.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G0G5SB",
+      "items": [
+        "sha256:c9a53dfea6eac1e6f659e5df8af60e1a085d1adacd2dad547f56d4280145d099"
+      ],
+      "reason": "Created onboarding card and sidecar for shared allowPermissionBearing-gated Paseo feature control.",
+      "sources": [
+        {
+          "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+          "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/grammar/CatalogFeatureControl.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G3S7RH",
+      "items": [
+        "sha256:feb110edbd0606091aab4916ac196c117845e42b9904ef0b305067dc37cc0b59"
+      ],
+      "reason": "Reviewed tray/overview.md after trayShell.test.tsx updated its view-tab radio count from 4 to 5; tray/overview.md makes no tab-count claim and remains accurate unchanged.",
+      "sources": [
+        {
+          "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
+          "path": "dashboard/src/tray/trayShell.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/tray/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GAPF5J",
+      "items": [
+        "sha256:061e93e004aa67c9f7fa7e14146708603fa3c197ac8657e8ac9cf27aa0b8fde8",
+        "sha256:07e4b5e4fe57d78148942bf809c6e6d4005732b0f2ae43904e4869e98e92dcd7",
+        "sha256:14ec7c3775a3b77149eba1503eac98dd3ada721e119b0cfaee38df3c6dd21d19",
+        "sha256:512a38d99dae821837674c445c6de512d32ab1da24ce1197b06e201260e4de17",
+        "sha256:651ad34484ce708fcc7e965fb422aa613e98b6227a202fa0bb392b29be8f8500",
+        "sha256:671d7cce4808b5dcae44ee025bfded6a3bd96ea5d8785f0f466301c93d47a397",
+        "sha256:76f6b5f17fcbfa003366650d0b004a63e1483fc251a554c436bfff14261516e2",
+        "sha256:78f5706e1a7b13ccde86f2d13b352a7e94854faaeb7f98d42197800f7fe5587a",
+        "sha256:8491c42c47899d0aae661d7eadcc8fd391ae41c73568cb67cbf3fbc11b5cac7f",
+        "sha256:be0da32037436485277eb0c3e55d32b36b319fbd32d390b87750c382b9ab2a99",
+        "sha256:be9708ce390c1391208796e7499c146d5b4f14cbee01b94ac2021f0a54be03f0",
+        "sha256:d9ea3bfa105f6be377c82298167f8bed84ebb741d57f64c91e5a2dee9a600419"
+      ],
+      "reason": "Updated card prose and citations [13], [15] to cover SettingsPanel memoization and DOM identity retention across tab switches.",
+      "sources": [
+        {
+          "blob": "5708039bcaed2fb2e0f848d52c1176c7101ee80d",
+          "path": "dashboard/src/cockpit/Cockpit.memo.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/Cockpit.memo.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GNTGV1",
+      "items": [
+        "sha256:31268c149b9f091d9e84489ab256e565d04533b65bc873c5202469cea89d91bc"
+      ],
+      "reason": "Created onboarding card and sidecar for per-field repository override and Paseo host-profile provenance panel.",
+      "sources": [
+        {
+          "blob": "0609f9bd0df29403b09e143caf9a160d95597d2e",
+          "path": "dashboard/src/panels/settings/ProvenancePanel.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/ProvenancePanel.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-MGGEBY",
+          "revision": 2
+        },
+        {
+          "id": "INV-VDWN33",
+          "revision": 5
+        },
+        {
+          "id": "INV-WQ8YGE",
+          "revision": 2
+        },
+        {
+          "id": "INV-X0KED3",
+          "revision": 3
+        },
+        {
+          "id": "INV-XZYGEB",
+          "revision": 3
+        },
+        {
+          "id": "INV-YK0D2W",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0BXKJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-GWZ1MP",
+      "items": [
+        "sha256:6bc61485bac5a8a09b77cf48ce9095e1ff0c8e3a3a4a037cd1e0a6307e754ec0"
+      ],
+      "reason": "Examined all 7 members after adding settingsRevision to store.ts; host-driven single TaskEntry guarantee is unchanged.",
+      "revision": 5,
+      "subject": "FAM-14NZRC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "25cdc4f9d4c2c448525f6bdfbf2ac21c9bb66f23",
+            "content": "sha256:269f35963cf679ede6c2d65e0f9e61792d35a54c2639e3d7dca4633543047066",
+            "locator": {
+              "end": 73,
+              "kind": "line_range",
+              "start": 71
+            },
+            "path": "dashboard/src/data/paseoCatalog.ts"
+          },
+          "before": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:d9a6d4e5b8397e605c45dd4ceccbdc2c7f95805e9fc3d56031130fe03cfcc5cb",
+            "locator": {
+              "end": 93,
+              "kind": "line_range",
+              "start": 91
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-Q3NMZ5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-H832RQ",
+      "items": [
+        "sha256:e5b4bd04b640d7921899741ed4ebad9982423b96922a1278822f3f6b6c47ad54"
+      ],
+      "reason": "Moved RoleAgentChoice.defaultModeId catalog carrier from roleLaunchModel.ts to shared dashboard/src/data/paseoCatalog.ts (re-exported by roleLaunchModel.ts); start permission-mode precedence is unchanged.",
+      "revision": 4,
+      "subject": "INV-7DMXZ3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HCQC5V",
+      "items": [
+        "sha256:cd17ae98a876a356f971c6a48dd784d18d399b0f3af77b1606cdd4b28ff642b4"
+      ],
+      "reason": "Generation-guard helper checks in readSavedCatalog/runOptionsLoad preamble in roleChatOptionsLoader.ts supporting CFGUI-R02@v1 §2.2.",
+      "subject": "hunk:sha256:cd17ae98a876a356f971c6a48dd784d18d399b0f3af77b1606cdd4b28ff642b4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HZQDBZ",
+      "items": [
+        "sha256:6282050cf9338ca655f5f60b27c68d6a060740522a3b9a4913090efeda48be51"
+      ],
+      "reason": "Created onboarding card and sidecar for SettingsPanel Vitest and axe-core test suite.",
+      "sources": [
+        {
+          "blob": "d0ea4005ea85c4fd455e67bd60945c0ea03d338d",
+          "path": "dashboard/src/panels/settings/SettingsPanel.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/SettingsPanel.test.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+            "locator": {
+              "end": 142,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-YGH2ER"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J5V2AX",
+      "items": [
+        "sha256:694e4771fd89a56a5ebceba48e2481852007121d438b336530eb9582e18946d7"
+      ],
+      "reason": "RoleChats.tsx only forwards settingsRevision; Result execution rereading, capability refresh, and mounted frame steering are untouched.",
+      "revision": 1,
+      "subject": "INV-EFDE52"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8P06Y0",
+          "revision": 2
+        },
+        {
+          "id": "INV-GY49SV",
+          "revision": 4
+        },
+        {
+          "id": "INV-MN80QW",
+          "revision": 2
+        },
+        {
+          "id": "INV-VMREN3",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y7WR54",
+          "revision": 2
+        },
+        {
+          "id": "INV-YFAHQM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-J8RX1B",
+      "items": [
+        "sha256:8cb125dfd4cf4bbcd368f340ac41691c7b76ae2e3c69d43ba02247e1e6290b4d"
+      ],
+      "reason": "Examined all 6 members after adding the Settings ViewLayer in Cockpit.tsx; sidebar DocumentChat switching and hide-without-unloading guarantee is unchanged.",
+      "revision": 4,
+      "subject": "FAM-0W20JV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JGTG21",
+      "items": [
+        "sha256:0eca429726301bc8b9c01d8afde3fcf6d0b16b0b9580049f2037887fa58b1260"
+      ],
+      "reason": "Interface field settingsRevision added to OptionsFlowState in roleChatOptionsLoader.ts supporting useRoleChatOptionsLoader (CFGUI-R02@v1 §2.2).",
+      "subject": "hunk:sha256:0eca429726301bc8b9c01d8afde3fcf6d0b16b0b9580049f2037887fa58b1260"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:e8fc08685f28b4f24e3c203811cdb1445d5e57c7d51238d37d15ab42771c819b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
+            "content": "sha256:602e84a346a41bf58dc1eb034bee38702b7bd72f1f7e3b33d2964ac332a734ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JTJRF5",
+      "items": [
+        "sha256:db38e4d3204c6ce7f48b84945c39607e0e400227ac6d40dbd03725a41e16d416"
+      ],
+      "reason": "Post-sync re-anchor of whole-file catalog realizations on mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml after master v3.8.4 sync merged 261112-BUG-L115 and 260715-CFGUI-L1 catalog rows; test_provider_limit_hold.py and test_held_delivery_tick_cost.py remain registered and INV-1ZKP4R is unaffected.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "content": "sha256:776d31e95ad2d819b3d8e5f18f95ce1f8439b42e3c5d4f7c257e4c8c4091714b",
+            "locator": {
+              "kind": "symbol",
+              "name": "chosenFeatureText"
+            },
+            "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:5a56dc01cee577221dded10630b7848a3434d846fdb2332cdf274638f7c80aba",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-DNT2PS"
+        },
+        {
+          "after": {
+            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "content": "sha256:4408d8fb6adb6457af878d18d41e9bb2bd12a9c41ad034fbad8423aea56ba8b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "featureValueText"
+            },
+            "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:e0d79930e5a47a875ee44bf38cbd164ad4946d28c8ca3c2ba05c32830286f514",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-G5BZYA"
+        },
+        {
+          "after": {
+            "blob": "8f0878dbc8f09517678d3e42d965a75ac9db42a8",
+            "content": "sha256:6e58bda389d7bb12ad31cd6857d7c7447bb26be49c790ea10166951a6da9ef1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLaunchDefaults"
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:d53d8119487a1ae9079c5088f9fed06a8f67b17323ea9c4379433a75f52fbcb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLaunchDefaults"
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-G82K8R"
+        },
+        {
+          "after": {
+            "blob": "8f0878dbc8f09517678d3e42d965a75ac9db42a8",
+            "content": "sha256:f468be224bc74f86ebdb6e5cfc1f98e5e8a1628a377d9646ec965b0bf9c740b3",
+            "locator": {
+              "end": 49,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:8cafdaad8fb9fa8b8677aeb34b78b8e22c971ebcb781a99ca6c2c27fcfd705bd",
+            "locator": {
+              "end": 135,
+              "kind": "line_range",
+              "start": 135
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-K9235Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KCHYYR",
+      "items": [
+        "sha256:6185a4fe5024f9b5f95cd5d7910813cb0e6bf273464b8c544bc1bf196ab0b96e"
+      ],
+      "reason": "Extracted featureValueText (RLZ-G5BZYA) and chosenFeatureText (RLZ-DNT2PS) from RoleLaunchFeatures.tsx into dashboard/src/grammar/CatalogFeatureControl.tsx and reformatted RoleLaunchFeatures/RoleLaunchDefaults; launcher feature preservation and stepped-up Base preview semantics are unchanged.",
+      "revision": 4,
+      "subject": "INV-63Z0MN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KQ03YD",
+      "items": [
+        "sha256:c70c091762e109943b87ac5c83c5b732ec1cf8919e83f1fda22ec54f6113f7c0"
+      ],
+      "reason": "Created onboarding card and sidecar for extracted RoleLauncher document-selector controls.",
+      "sources": [
+        {
+          "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+          "path": "dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KQ0PPV",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md remains accurate after Cockpit.tsx added the 5th Settings tab.",
+      "revision": 46,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "rerouted",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-M4Q7VS",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Added dashboard/src/data and dashboard/src/grammar to routes because INV-002A1G, INV-7DMXZ3, and INV-AFTG56 moved shared catalog/feature realizations into paseoCatalog.ts and CatalogFeatureControl.tsx; family guarantee is unchanged.",
+      "revision": 7,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N4NEMT",
+      "items": [
+        "sha256:623634395899eb86908d73b7920bd04b9b202bcd52fbb356e590b35455901eeb"
+      ],
+      "reason": "Created onboarding card and sidecar for sticky Settings action bar and inline JSON diff panel.",
+      "sources": [
+        {
+          "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+          "path": "dashboard/src/panels/settings/ActionBar.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/ActionBar.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N707FN",
+      "items": [
+        "sha256:cd6735f90402170fadc695ad0e3c5c2bd1277335a7e8cc4401032310fec5568d"
+      ],
+      "reason": "Created onboarding card and sidecar for lazy abort-safe Settings controller, focus revalidation, diff invalidation, and cross-tab save invalidation.",
+      "sources": [
+        {
+          "blob": "8f24ecf4c0001f84f241bf66ee0cd1dad0ca1454",
+          "path": "dashboard/src/panels/settings/useSettingsController.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/useSettingsController.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N87KSW",
+      "items": [
+        "sha256:5b10dbe4666955b369fffd5cb8517742ab550055e3a6c122d427f3545ac36d52"
+      ],
+      "reason": "Helper preserveActiveRequestReceipt in roleChatOptionsLoader.ts supporting useRoleChatOptionsLoader receipt preservation across settingsRevision refreshes (CFGUI-R02@v1 §2.2).",
+      "subject": "hunk:sha256:5b10dbe4666955b369fffd5cb8517742ab550055e3a6c122d427f3545ac36d52"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NPND91",
+      "items": [
+        "sha256:4d42cd3603ba18e93be09489f84f0e34923bf706a4a30be7347355c0ea9c57a0",
+        "sha256:c0d403243ebf6f7bca9583a6a6eb7c8ac2cd94efc5ca4874dd8f0ddbe2d8b926"
+      ],
+      "reason": "Updated card prose and citations [1], [5] for the five-radio-view shell assertion.",
+      "sources": [
+        {
+          "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
+          "path": "dashboard/src/tray/trayShell.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/tray/trayShell.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NRZKZQ",
+      "items": [
+        "sha256:746c6888a74e6827501c56a8eada26f51558e309f508a5601c322ec0722ad82f"
+      ],
+      "reason": "Updated card prose and citations [1], [2] for shared paseoCatalog.ts createModelOptionsCache/applyModelOptionsToAgents consumption and settingsRevision invalidation.",
+      "sources": [
+        {
+          "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+          "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatModelOptions.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NVP7WV",
+      "items": [
+        "sha256:14403bb4f2fed6fe14fccf5c0e0dd125d9f7772191746bad81d5a86422a72b61",
+        "sha256:6077ada54ab057fb7273c0e9374e0925313c5339e2fde41c98375872e77cd9d5",
+        "sha256:624cc8a1661c44de34c2ba3aa0f66af5ae0e06ae569b775f3c13799815e3126e",
+        "sha256:9dbef536ea66008fc0f574a33e1ac7917aaeca46b07627c301d7e79fb06fd992",
+        "sha256:c4d8d7c9be28a9898117d06fd9960ebee74e19813c324a3c15e9d3d1450431ce"
+      ],
+      "reason": "Updated card prose and citations [14], [15], [28] for the five-tab ModeBar contract and SettingsPanel React.memo export check.",
+      "sources": [
+        {
+          "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
+          "path": "dashboard/src/cockpit/Cockpit.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/Cockpit.test.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:1364ebefc7567a21676a67bf8c1d7c77cb4f3d4f451f53d2bc8286f502dfe60c",
+            "locator": {
+              "end": 606,
+              "kind": "line_range",
+              "start": 524
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:60bc25696b100ddfbef71aa797ce37aced694af3c96337092f369c0042e28c6f",
+            "locator": {
+              "end": 585,
+              "kind": "line_range",
+              "start": 507
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-1Q53AD"
+        },
+        {
+          "after": {
+            "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+            "content": "sha256:afb832c5359d50676b3ce7d2d7de375f625cbbaf9a93aa961f1dae32961bf4bb",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "before": {
+            "blob": "9ffeb3bd2a7fdd01dc8fb820561b247906a6567d",
+            "content": "sha256:f7237e8a316f37da08963b6c39f3aff66925ceeefbd84b83dfbe431b4e2a55be",
+            "locator": {
+              "end": 142,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "dashboard/src/cockpit/RoleChats.tsx"
+          },
+          "id": "RLZ-XXYE2Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P0FDQ0",
+      "items": [
+        "sha256:5df4c6520835577a91f81b070aef536bf4a0c6e48b8f3ea2e4ca63c89786f5b8"
+      ],
+      "reason": "Adding the sibling Settings ViewLayer in Cockpit.tsx and forwarding settingsRevision in RoleChats.tsx do not change the persistent Chats native frame wrapper or reload/in-reach bounds.",
+      "revision": 4,
+      "subject": "INV-D0QATN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PA23EM",
+      "items": [
+        "sha256:6f5d451e654effc3ee4919cce8c5cfda75941fd9230a9bc451766e43f9c19928"
+      ],
+      "reason": "Delete-only removal of local ModelSelection/ModelOptions interfaces in roleChatModelOptions.ts moved to shared paseoCatalog.ts.",
+      "subject": "hunk:sha256:6f5d451e654effc3ee4919cce8c5cfda75941fd9230a9bc451766e43f9c19928"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "de9f1b934bb20c88cb97e94f7c524ef9ad7e511a",
+            "content": "sha256:a90d719272d0b829a13a47e5006110e8402682941d1ba588eeb5404d80cc2b2f",
+            "locator": {
+              "end": 588,
+              "kind": "line_range",
+              "start": 582
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:ecf5217348563a4381f569317ba3b67f49fec33a99700cc49d9fc4876ed9aa9f",
+            "locator": {
+              "end": 649,
+              "kind": "line_range",
+              "start": 639
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-76V41E"
+        },
+        {
+          "after": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:604ecd4fbe06a08333a7b9243a82216d3a1cf5a41fd7ebc8a1977b2c741e6eed",
+            "locator": {
+              "kind": "symbol",
+              "name": "readSavedCatalog"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "before": {
+            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "content": "sha256:825544bae9ad8aec5923a063865748f724855143d149ed93ba72274dc1eff3d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "readSavedCatalog"
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "id": "RLZ-9TW834"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PBNHGE",
+      "items": [
+        "sha256:258c8d2c318957afeaf50cad9c9d2abc5ea6825227e73a4e14e5ff83fab22a10"
+      ],
+      "reason": "roleLaunchModel.ts imports unknownServiceTiers from shared paseoCatalog.ts and readSavedCatalog adds a loadGenerationRef guard; Paseo catalog discovery and per-operation resolution rules are unchanged.",
+      "revision": 4,
+      "subject": "INV-RQ2ZB8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:1364ebefc7567a21676a67bf8c1d7c77cb4f3d4f451f53d2bc8286f502dfe60c",
+            "locator": {
+              "kind": "symbol",
+              "name": "MainLayers"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:60bc25696b100ddfbef71aa797ce37aced694af3c96337092f369c0042e28c6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "MainLayers"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-4S029K"
+        },
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "VIEWS"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:29d3d4539fa8862f31ceefba386db2c2bb6805610e1898aeb18a22f4b2ab535f",
+            "locator": {
+              "kind": "symbol",
+              "name": "VIEWS"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-51Q8P8"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-PX2SAX",
+      "items": [
+        "sha256:225dd4bd8d85aa4907f9f254bb9848bcf7176826d090194bdc54f65338f139d0"
+      ],
+      "reason": "CFGUI-R02@v1 adds Settings as the 5th bottom tab in Cockpit.tsx VIEWS and MainLayers keep-alive ViewLayer while keeping Chats first and non-bar pages excluded from ordinary load.",
+      "revision": 2,
+      "subject": "INV-XB45X4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:e8fc08685f28b4f24e3c203811cdb1445d5e57c7d51238d37d15ab42771c819b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QF54HP",
+      "items": [
+        "sha256:7dd3c4863e44a8fbce3886383278fd84e1867386a3447ea3308f19477c3c6c25"
+      ],
+      "reason": "Post-sync re-anchor of whole-file lane-catalog realization on mcp/tests/test-evidence-lanes.toml after master v3.8.4 sync merged 261112-BUG-L115 and 260715-CFGUI-L1 catalog rows; every registered test module exists on the synced tree and INV-BXWQRD is unaffected.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
+            "content": "sha256:602e84a346a41bf58dc1eb034bee38702b7bd72f1f7e3b33d2964ac332a734ee",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
+            "content": "sha256:2d9b57422542fb081ac99cf8e44aaec216757a8130e9cff688284ef123f1a8f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "content": "sha256:e8fc08685f28b4f24e3c203811cdb1445d5e57c7d51238d37d15ab42771c819b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QSB450",
+      "items": [
+        "sha256:89e436d64537198916d01884311318a584fb96e5954889f8e74cbb5549c95074"
+      ],
+      "reason": "Post-sync re-anchor of whole-file catalog realizations on mcp/tests/evidence-lifecycle.toml and mcp/tests/test-evidence-lanes.toml after master v3.8.4 sync merged 261112-BUG-L115 and 260715-CFGUI-L1 catalog rows; both catalogs retain exact unique consumer and lane registrations and INV-H1BCMX is unaffected.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R9ZSBJ",
+      "items": [
+        "sha256:f3d854b4a574460229aec215914b8db71474566c28be9557bf26dcefbf8e2160"
+      ],
+      "reason": "Updated card prose and citations [1], [2], [3], [4], [5], [9], [11] for shared paseoCatalog.ts type/matcher extraction and re-exports.",
+      "sources": [
+        {
+          "blob": "de9f1b934bb20c88cb97e94f7c524ef9ad7e511a",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleLaunchModel.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RKE85B",
+      "items": [
+        "sha256:d6542378c64f98d23eee766ab01cbb03cce5905d1440641c4e8f54181ea6ea71"
+      ],
+      "reason": "Import block in roleChatModelOptions.ts importing shared types and cache helpers from paseoCatalog.ts (covered behaviorally by CFGUI-R02@v1 §1.1).",
+      "subject": "hunk:sha256:d6542378c64f98d23eee766ab01cbb03cce5905d1440641c4e8f54181ea6ea71"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SCBKFJ",
+      "items": [
+        "sha256:2d3f2373f9b1cc03b102e08c2ece6eb48e432ab5ee5b1aaa7c3e8e458677b238"
+      ],
+      "reason": "Confirmed RoleChatsView.tsx after adding settledOptionsMeta and settingsRevision forwarding into useShownModelOptions.",
+      "revision": 7,
+      "subject": "DPD-99CBY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+            "content": "sha256:bc0a4597a66deb9e28dc8cb2707485b498f2dd95abf639073560ea3328a988b9",
+            "locator": {
+              "end": 350,
+              "kind": "line_range",
+              "start": 286
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "before": {
+            "blob": "2fa42e4750002265642f65e833bd8e0b9704f855",
+            "content": "sha256:62d8fe9674733fcdf3ab9ea09723b2454953674bffd8d97b7bb89028edd45c5f",
+            "locator": {
+              "end": 284,
+              "kind": "line_range",
+              "start": 233
+            },
+            "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+          },
+          "id": "RLZ-RDS19H"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-THVJJS",
+      "items": [
+        "sha256:7be8e1536be9dc4b777cfb06f8fb85fc00c2b910e0729e431260bd4c9a10813a"
+      ],
+      "reason": "runOptionsLoad adds generation tagging and receipt preservation on settingsRevision refreshes; explicit Refresh still renews the provider snapshot before listing models and shown-model options.",
+      "revision": 1,
+      "subject": "INV-TRCBNZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+            "content": "sha256:859e11afa91793ac182813e698aae21e2e20a86c6701be4aff75debad5b36c6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "CatalogFeatureControl"
+            },
+            "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+          },
+          "before": {
+            "blob": "e0af34aedc785a3cbcf6653a375cc6db8f457f0c",
+            "content": "sha256:9e0f636b76e7e7b2a67e44bdc6c06650891e19b0a19a8dd085fdacaf7d401ae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "FeatureControl"
+            },
+            "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+          },
+          "id": "RLZ-000KJN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TTJ041",
+      "items": [
+        "sha256:aab42977bbde0fe6f39e3c42761905ceada6e1a04374b135b7c4693430800763"
+      ],
+      "reason": "Extracted FeatureControl from RoleLaunchFeatures.tsx into shared CatalogFeatureControl in dashboard/src/grammar/CatalogFeatureControl.tsx; RoleLaunchFeatures passes allowPermissionBearing={false}, preserving launch feature meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-002A1G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V4SCC9",
+      "items": [
+        "sha256:2370f5b5d06dcfd7c7738ad9e079842861aacabe049f87fd528ab1d7fb2c691a"
+      ],
+      "reason": "Updated dashboard/src overview and citations [1], [35], [40], [43], [44], [97] for the 5-tab bar, Settings keep-alive ViewLayer, and RoleChatsPane settingsRevision invalidation.",
+      "sources": [
+        {
+          "blob": "5708039bcaed2fb2e0f848d52c1176c7101ee80d",
+          "path": "dashboard/src/cockpit/Cockpit.memo.test.tsx"
+        },
+        {
+          "blob": "1219ca0c2de74d7c634679d39e1052df864e1232",
+          "path": "dashboard/src/cockpit/Cockpit.settingsInvalidation.test.tsx"
+        },
+        {
+          "blob": "d26c3d0be142b2c7764a4a3e46346b6f4231f70d",
+          "path": "dashboard/src/cockpit/Cockpit.test.tsx"
+        },
+        {
+          "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+          "path": "dashboard/src/cockpit/Cockpit.tsx"
+        },
+        {
+          "blob": "c3d63b42688f7c49755a2246785d70d373040514",
+          "path": "dashboard/src/cockpit/RoleChats.tsx"
+        },
+        {
+          "blob": "8f0878dbc8f09517678d3e42d965a75ac9db42a8",
+          "path": "dashboard/src/cockpit/RoleLaunchFeatures.tsx"
+        },
+        {
+          "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+          "path": "dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx"
+        },
+        {
+          "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        },
+        {
+          "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+          "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+        },
+        {
+          "blob": "a820f323e572e06ddd20b2f247a17056e6d04ed0",
+          "path": "dashboard/src/cockpit/roleChatOptionsLoader.ts"
+        },
+        {
+          "blob": "de9f1b934bb20c88cb97e94f7c524ef9ad7e511a",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        },
+        {
+          "blob": "f412239e4dcc82a36389cd70c19674d5c8f62f90",
+          "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:a6f7ae9fe8351d3244b847d5f44f29033208ef0df06b6554efdafcb9e021eff7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "before": {
+            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "content": "sha256:63131e7c401e305491c686120e8997cbc39005dd32f73c8fab54837a14886e46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "id": "RLZ-YZ49MW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-W24HVM",
+      "items": [
+        "sha256:57fbea5ae3087a6453ecdea20a7e80cde9ee06ead015fb68462f03629bc34f40"
+      ],
+      "reason": "store.ts only adds monotonic settingsRevision and bumpSettingsRevision; no CGC/GrepAI projection state is reintroduced.",
+      "revision": 1,
+      "subject": "INV-GQ9C07"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WDT8MR",
+      "items": [
+        "sha256:dd6f9249a34d970b2d5f8239afc80fea42acdedb757fd9955bb040381652cf6c"
+      ],
+      "reason": "Return-type annotation update on readOptions in roleChatModelOptions.ts using shared ModelOptionsReadOutcome from paseoCatalog.ts.",
+      "subject": "hunk:sha256:dd6f9249a34d970b2d5f8239afc80fea42acdedb757fd9955bb040381652cf6c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WH76YJ",
+      "items": [
+        "sha256:c2de362c1354f037c3cbfb75e5637797de315c2ea48a11630168097eb48ea963"
+      ],
+      "reason": "Created onboarding card and sidecar for Settings offline lock, loadError, 409 conflict, and protectionRestoreError banners.",
+      "sources": [
+        {
+          "blob": "26a8cea111fc13ca26740d4ee15ead4821d7d21b",
+          "path": "dashboard/src/panels/settings/Banners.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/Banners.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:a6f7ae9fe8351d3244b847d5f44f29033208ef0df06b6554efdafcb9e021eff7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "before": {
+            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "content": "sha256:63131e7c401e305491c686120e8997cbc39005dd32f73c8fab54837a14886e46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "id": "RLZ-RG81PB"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YEZ3HN",
+      "items": [
+        "sha256:cfc0c4df5df3764ab3692d3227c9163cfdc0a97b0796ae4642564792a96226e2"
+      ],
+      "reason": "store.ts only adds monotonic settingsRevision and bumpSettingsRevision; single server-built TaskEntry storage and reducers are unchanged.",
+      "revision": 2,
+      "subject": "INV-MGGEBY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YWSXP8",
+      "items": [
+        "sha256:b2fad891b0ea14053c028988a830931272130dd28a2905f6170d0bffa7703d0a"
+      ],
+      "reason": "Updated card prose and citations [32], [34], [36], [66], [88], [107] for the 5th full-bleed Settings tab and keep-alive SettingsPanel ViewLayer.",
+      "sources": [
+        {
+          "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+          "path": "dashboard/src/cockpit/Cockpit.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/Cockpit.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YXSWPF",
+      "items": [
+        "sha256:23650e2f8858c96acca942754cf3170e698a006d52bef08cbea4e610fba2a7c4"
+      ],
+      "reason": "Replaces local withModelOptions call with shared applyModelOptionsToAgents from paseoCatalog.ts inside presentModelOptions.",
+      "subject": "hunk:sha256:23650e2f8858c96acca942754cf3170e698a006d52bef08cbea4e610fba2a7c4"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7GVWYD",
+          "revision": 4
+        },
+        {
+          "id": "INV-AE8ZGP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G71Q09",
+          "revision": 1
+        },
+        {
+          "id": "INV-JD110F",
+          "revision": 1
+        },
+        {
+          "id": "INV-K9B8G8",
+          "revision": 1
+        },
+        {
+          "id": "INV-ME6CA1",
+          "revision": 4
+        },
+        {
+          "id": "INV-PH90HV",
+          "revision": 3
+        },
+        {
+          "id": "INV-TA1XAA",
+          "revision": 1
+        },
+        {
+          "id": "INV-YNWH01",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZPRPXZ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Z96MPF",
+      "items": [
+        "sha256:41dfb59c885afe9e3b764f04127b85e6ce4fd1fcdb86db0d347d923cd53e82ac"
+      ],
+      "reason": "Examined all 10 members after Cockpit/RoleChats/RoleChatsView updates; Operations tree attention and identity-reach guarantee is unchanged.",
+      "revision": 7,
+      "subject": "FAM-57TZPE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZDV1G2",
+      "items": [
+        "sha256:3fb49e11b6bab488b6126f197ff2bc6f5f7fcd8f4d8a1104826902c93b23e992"
+      ],
+      "reason": "Created onboarding card and sidecar for memoized SettingsPanel shell and collapsible section rail.",
+      "sources": [
+        {
+          "blob": "5b960e93e44e344d77b0d7bc00dd7c63d2c6c813",
+          "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/SettingsPanel.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZF9DR0",
+      "items": [
+        "sha256:f2f57e05565bda326bade49c03fb620f621b9827146e63868fe620dc174aebce"
+      ],
+      "reason": "Switches readOptions 409 launch-in-progress sentinel in roleChatModelOptions.ts to shared MODEL_OPTIONS_DEFERRED from paseoCatalog.ts.",
+      "subject": "hunk:sha256:f2f57e05565bda326bade49c03fb620f621b9827146e63868fe620dc174aebce"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZG11ZK",
+      "items": [],
+      "reason": "Confirmed docs/reference/harnesses.md remains accurate after RoleLauncher.tsx extracted LauncherDocumentFields.",
+      "revision": 24,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
+            "content": "sha256:7f8c7855edf0c11613078ca558dfaaec09f7508f9fdc90ae805a40074742d357",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-P6CYPA"
+        },
+        {
+          "after": {
+            "blob": "de9f1b934bb20c88cb97e94f7c524ef9ad7e511a",
+            "content": "sha256:a48700f3b6df8c7b72e00529aec038ec56511d6da7a3bd5d91f09edf3451af6a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:5b38b09e40f75559dc420997aa5afb1656dbe482331009707a357413190b8520",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-V5XNE3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZMSQVK",
+      "items": [
+        "sha256:bb6ac613a1e7728d49b641441f0284a7dd27d5258894a788f5ddf29f7c2d5e2b"
+      ],
+      "reason": "Extracting LauncherDocumentFields from RoleLauncher.tsx and shared catalog types into paseoCatalog.ts preserves Bootstrap's taskless free-agent launcher behavior unchanged.",
+      "revision": 1,
+      "subject": "INV-Y9RR2B"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZPD5AF",
+      "items": [
+        "sha256:9f685fe260bd4d3153c3dc2fe34459bc6d0d98587345370894f7e92ec4e509a0"
+      ],
+      "reason": "Delete-only removal of unused RoleModelChoice import in roleChatModelOptions.ts after moving interfaces to paseoCatalog.ts.",
+      "subject": "hunk:sha256:9f685fe260bd4d3153c3dc2fe34459bc6d0d98587345370894f7e92ec4e509a0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZYEC7F",
+      "items": [
+        "sha256:2e4be3395751370d7791ca1ec61be49d667737bd06f231d1f8d45ce1e5d001c2"
+      ],
+      "reason": "Updated grammar overview to document CatalogFeatureControl.tsx and 'settings' in SidebarPage.",
+      "sources": [
+        {
+          "blob": "128140512bbcc8c5c4463f2828c98c7186916c92",
+          "path": "dashboard/src/grammar/CatalogFeatureControl.tsx"
+        },
+        {
+          "blob": "2db9e55946bd7ed913e2698f4a6adce0c0e81a5f",
+          "path": "dashboard/src/grammar/SidebarToggle.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/grammar/overview"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:110cdfd90ef2dc0aa7e8bbc8b742382aa27393dbf862af7edb613fa65567a528",
+      "record": "DPD-23C91T",
+      "revision": 17,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:184eae42a5230ed057b04ae0082693049f371db02fe0264ff19b2d4fd06ed45a",
+      "record": "DPD-71WYH4",
+      "revision": 50,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:f2b9f0b69a73d0bb8c49c134ebbf53f5cc337540e56a2df517f84df0eef8e992",
+      "record": "DPD-99CBY7",
+      "revision": 7,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:492d9aca3ae37e48e88a86b8ca6a1dc0bd18b079bc389e082541823be88493be",
+      "record": "DPD-PMZ21Z",
+      "revision": 46,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:67f07755baa6615358aa5338f820e02226f2958ff88be638bc2705e52dc86757",
+      "record": "DPD-PYMM5P",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:c860c42b972fe74888115923422cf1a33977ae401471c891a123bf322b818a6c",
+      "record": "FAM-GDXSJG",
+      "revision": 9,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:046d98eea4abf161697ff7e8351c56d28516ba61d6ac823be174c5aafe811c14",
+      "record": "FAM-N17BB4",
+      "revision": 7,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:72d7483a2fde62114aeea0f097d7a357f8ed0f08b9b84ffeb9e8caa92cd433b9",
+      "record": "FAM-Q20PAQ",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:26dca2f41d4e010f0a2038c195a857e8e5c06ab500a328138a7bcfa651dcf27a",
+      "record": "FAM-QRZBJP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:fcdd6acd8c4b616e9302e73a38b639d340e832ab45aa5d8f5e01db72877f4980",
+      "record": "INV-4ABXBW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:1f9fc9a0dbfb8678e1c1f5ba0a3cfefb0783e32577c06fcbfeefa3f8ae456c88",
+      "record": "INV-7QYXJP",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:f3f710f48dee0bf2175a840d0c960043c2458eb111f76bffbb1b0743dec56a63",
+      "record": "INV-8ZSQEE",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:5ade8bde02c57042ba75eece1c3a192b80d5943d296a1d5bacd8913c39a70f8e",
+      "record": "INV-DZ9G2K",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae53cdf6daef890d2629e54d16da24e1e591d97c5f608cd0bc990814a3170948",
+      "record": "INV-J2SF5K",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:f68ff72aae18e5f97222bb6c5a9bb8bf12cb4fce3d4bc6d54d187fc99861e4a3",
+      "record": "INV-N9W56A",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:b026e4a9b919b66454b1cb6649295d93eedccb23a8e458de31d0ab33bdeabf06",
+      "record": "INV-R0CWTB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:8d501637992d308383a0bb78b2052c8c6c85e83c84addee78252ed0ad7522a89",
+      "record": "INV-T3DSQY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:b44b3f64ed9be81ee2bf4140e704c5de60dac38510b066390b21d655e326bc40",
+      "record": "INV-TRYSZ3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:aeca565036bcad0bf6117d4a89e9d18cc05bb18116905a22abe4fe7a11c8dd3c",
+      "record": "INV-XB45X4",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:cc91c3d879d98a23a1c0eced7ba995049234a662d41f6603384ee97ec70ee7fe",
+      "record": "INV-ZMPH44",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-31T23:11:16+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071502-cf02-4000-8000-260715000202",
+        "task": "260715-CFGUI"
+      }
+    }
+  ]
+}

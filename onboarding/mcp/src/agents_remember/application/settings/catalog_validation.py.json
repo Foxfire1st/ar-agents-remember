@@ -1,0 +1,67 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/catalog_validation.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`validate_against_catalog` returns catalog errors, warnings, and dependent clears as one structured outcome.\n\nAnchor: `validate_against_catalog`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+            "content": "sha256:4a7d0c33743fb024e6613f32d3e9e81d4b13cc6f6b59634614ef4b949089388b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Per-level rows inherit the flat model only while the effective harness is unchanged.\n\nAnchor: `_check_level_roles`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+            "content": "sha256:4a7d0c33743fb024e6613f32d3e9e81d4b13cc6f6b59634614ef4b949089388b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Step-up harness resolution falls back to the spawn harness under the curator-pipeline harness.\n\nAnchor: `_step_up_harness`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+            "content": "sha256:4a7d0c33743fb024e6613f32d3e9e81d4b13cc6f6b59634614ef4b949089388b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Unknown discovery source suppresses harness and model checks instead of raising false errors.\n\nAnchor: `_providers_known`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+            "content": "sha256:4a7d0c33743fb024e6613f32d3e9e81d4b13cc6f6b59634614ef4b949089388b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

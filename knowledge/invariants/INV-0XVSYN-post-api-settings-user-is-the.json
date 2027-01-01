@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans the dirfd atomic writer, service lock and offline gate, HTTP origin/token guards, live-only route registration, allowlist redactor, and verbatim patcher with pytest proofs to prevent chmod exposure on settings.json, offline writes, CSRF saves, secret leakage, and replay-mode mutation routes."
+  },
+  "applicability": "Dashboard Settings backend writer (POST /api/settings/user), live-only /api/settings/* routes, installation allowlist redactor, and kernel patcher.",
+  "conditions": [
+    "POST /api/settings/user acquires the external flock, verifies live host reachability (503 settings-host-offline before any chmod), checks positive same-origin plus runtime X-AR-Settings-Token and 256 KiB JSON bounds, validates strictly, and publishes via owner-verified dirfd transient directory-only u+w unlock/relock around a pre-moded atomic replace (0 ms writable window on settings.json).",
+    "Untouched top-level, deferred, and inert keys are preserved verbatim without null; installation summaries are strictly allowlist-projected with redacted=True; /api/settings/* routes never mount in replay or simulation mode; post-publish directory relock OSError is returned as protectionRestoreError without masking the completed save."
+  ],
+  "exclusions": [
+    "Same-UID hostile local processes with loopback HTTP access (honestly documented loopback trust boundary) and uninterruptible SIGKILL/power-loss interruptions of finally:, whose residual open folder is surfaced by server_info.openUserSettings."
+  ],
+  "id": "INV-0XVSYN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "CFGUI-R03@v1 §4 and 20261231_cfgui-settings-page-council-consensus.md (D-Q1..D-Q3 / MIK-R137 v2); verified by pytest settings dirfd, HTTP security/offline/replay, and kernel policy suites on tree 2ef73fac0adb46f7e44481acc4e236aa843c7374"
+      ],
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "CFGUI-R03@v1 §4-writer",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "POST /api/settings/user is the sole product surface permitted to save closed user settings, enforcing an external state-home lock, a live host-offline server gate (503 before any chmod), positive same-origin plus constant-time per-daemon runtime UI token and 256 KiB JSON guards, verbatim untouched-key preservation, allowlist-redacted installation projection, live-loopback-only route mounting excluded from replay/simulation modes, and owner-verified dirfd transient directory-only unlock/relock around a pre-moded atomic replace with a 0 ms writable window on settings.json and explicit post-publish protectionRestoreError reporting.",
+  "supersedes": [],
+  "title": "Dashboard Settings writer enforces dirfd zero-window, offline, and CSRF guards",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}
