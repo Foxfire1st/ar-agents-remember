@@ -1,0 +1,120 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The allowlist refuses duplicate, overlapping, unknown, and null-valued operations with typed codes, and `__init__.py` re-exports the settings policy surface including `extract_preserved_deferred_keys`.\n\nAnchor: `validate_operation_batch`; `extract_preserved_deferred_keys`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b6ef81fa730f7928e076cbd349d711a36c7f6dca",
+            "content": "sha256:bbd0e3ca158c3ab4218ab89d62d6c7099ffc1f8254fecf9b757265c34d6519fc",
+            "locator": {
+              "end": 73,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Editable roles and effective levels match the identity registry.\n\nAnchor: `EDITABLE_ROLES`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+            "content": "sha256:d63933c5b24a448058bb70a9d2e0a2a035625b9634f169ed95ffc0f0ec300968",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The patcher preserves untouched keys and prunes empty ancestors without leaving null families.\n\nAnchor: `apply_settings_operations`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/patcher.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The system-specialist alias is preserved until investigator is edited, and conflicting dual keys fail cleanly.\n\nAnchor: `_normalize_alias_in_mapping`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+            "content": "sha256:c0ad8d19a446ce7a2af1c287592f9ba579acec204d6566132e8cad3eb977b2b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/patcher.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Deferred extraArgs conflicts are reported structurally and removal is admitted only off Claude.\n\nAnchor: `detect_deferred_extra_args_conflicts`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Curator profile delete and rename referential integrity is guarded across default profile and curator slots.\n\nAnchor: `check_curator_profile_references`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Prompt-budget constants and formula are single-owned and shared with the curation backend.\n\nAnchor: `compute_curator_prompt_budget`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+            "content": "sha256:bc4ffc13787d05ef9688ff57f67b6dc94656b7517c972c20557018a3821f8461",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

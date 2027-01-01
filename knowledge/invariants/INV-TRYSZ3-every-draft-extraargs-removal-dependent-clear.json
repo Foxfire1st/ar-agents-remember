@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents displaying stale pre-edit JSON diffs or wedging the Review JSON diff button during overlapping validate replies; guarded by two dedicated SettingsPanel tests."
+  },
+  "applicability": "Every draft, extraArgs-removal, dependent-clear, or discard mutation and overlapping POST /api/settings/user/validate call in useSettingsController.",
+  "conditions": [
+    "invalidateDraftValidation increments both draftMutationGenRef and validateSeqRef and clears validating, validation, diffOpen, saveNotice, and errorNotice immediately on any draft mutation.",
+    "useValidateAction compares seq and draftMutationGenRef so discarded pre-edit replies neither publish stale diffs nor lock the Review JSON diff button."
+  ],
+  "exclusions": [
+    "Backend validation semantics on POST /api/settings/user/validate."
+  ],
+  "id": "INV-TRYSZ3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "SettingsPanel.test.tsx::invalidates the open inline JSON diff on subsequent draft or extraArgs edits (PASS) + SettingsPanel.test.tsx::releases the Review JSON diff button and allows immediate re-validation when an edit lands during an in-flight validate (PASS)"
+      ],
+      "path": "260715-CFGUI-L2-curator-handoff-l2.json"
+    },
+    "handoffEntry": "CFGUI-R02-F2",
+    "leaf": "260715-CFGUI-L2",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every draft, extraArgs-removal, dependent-clear, or discard mutation immediately invalidates cached validation, closes the inline JSON diff panel, and releases validating state using an independent validate request sequence so in-flight pre-edit validate replies never lock the Review JSON diff button and the next click re-validates immediately.",
+  "supersedes": [],
+  "title": "Settings draft mutations invalidate cached diff and isolate in-flight validate",
+  "writer": {
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
+  }
+}

@@ -6,13 +6,13 @@
 
 ## Purpose
 
-RoleChatsPane accepts the single served TaskEntry array and keeps canonical launcher intent, report takeover state and refresh generations, and composes the scope hook, run controls, options loader and persistent view.
+RoleChatsPane accepts the single served TaskEntry array and keeps canonical launcher intent, report takeover state and refresh generations, and composes the scope hook, run controls, options loader and persistent view. It subscribes to `dashboardStore` `settingsRevision` via `useDashboard` and forwards it into `useRoleChatOptionsLoader` and `RoleChatsView` (`optionReads`) so Settings saves invalidate retained options and model-options caches without a page reload.
 It also accepts the bell's agent request and holds it as `requestedChat` beside a seat-derived launcher
 selection, so a request from the task column reaches the frame without the pane drawing a chat list. Stored requests and receipt actions belong to roleChatControls; the native-frame mount belongs to RoleChatsView.
 
 ## Code Commentary
 
-The launcher is its row of controls: free-form reply prose and report-path listings are not rendered under them, while `RoleChatsView` (`:289`) -> `RoleLauncher` (`:1031-1042`) -> `RoleExecutionStatus` renders one failure line (a refused/unresolved/unknown start, failed guided-pipeline `stopReason`/detail, unreachable host, or failed options/catalogue/report action) or, when no failure exists, one compact status notice (advisory warning, active guided-pipeline progress, or `catalogWarning`) before fallback. Canonical scope and request identity gate async options/results. Per-request active execution and saved retry selection survive in scoped tab storage; receipts drive frame targets and backend status/report fields, and a named chat outranks the execution's agent
+The launcher is its row of controls: free-form reply prose and report-path listings are not rendered under them, while `RoleChatsView` -> `RoleLauncher` -> `RoleExecutionStatus` renders one failure line (a refused/unresolved/unknown start, failed guided-pipeline `stopReason`/detail, unreachable host, or failed options/catalogue/report action) or, when no failure exists, one compact status notice (advisory warning, active guided-pipeline progress, or `catalogWarning`) before fallback. Canonical scope and request identity gate async options/results. Per-request active execution and saved retry selection survive in scoped tab storage; receipts drive frame targets and backend status/report fields, and a named chat outranks the execution's agent
 when the frame target is resolved. Result re-reads the execution, refreshes capabilities, steers the frame and opens the recorded report in the shared reader; the pane is hidden under the report takeover so the frame survives. Retry reuses the saved request; Revive uses the selected backend capability. Fast/provider-default disclosure keeps tier separate from effort.
 
 ## Invariants And Boundaries
@@ -26,8 +26,6 @@ to the plugin, not this pane.
 The current source and test assertions below establish the documented ownership; test citations do not claim a rerun in this pass.
 
 
-
-- The pane binds task scope, options metadata and actions to the launcher and preserves its frame and report owner. [1]
 
 - Selected Result/report reads retain UUID and live-target guards. [2]
 
@@ -45,3 +43,5 @@ The launcher row is no longer defined here: `RoleLauncher` and `useRoleLaunchPro
 Selected sprint/master Investigators adopt and restore their exact saved request UUID from executions[], including a completed selection with a newer sibling. Automatic and manual Result/report, Retry and Revive retain that UUID and complete canonical document references through remount. The same persistent native frame and controls-only row remain in place; the selected document’s primary Manager/Orchestrator is refreshed separately and remains its coordinator.
 
 - Options restoration selects the saved request rather than a newer sibling. [5]
+
+- The pane binds task scope, options metadata, `settingsRevision` invalidation, and actions to the launcher and preserves its frame and report owner. [1]

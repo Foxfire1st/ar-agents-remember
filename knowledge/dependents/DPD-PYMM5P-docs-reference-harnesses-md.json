@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "b1955115db1075c9b22fee15a088834006f7e57a",
+    "commit": "5fb71ef844a4c3d38fc24cc7e6d0662352a732e5",
     "role": "curator",
-    "statement": "docs/reference/harnesses.md remains accurate after L112 reworded two internal inspection comments in cli/paseo_launch.py without changing launch behavior.",
-    "task": "261112-BUG-L112",
+    "statement": "Verified docs/reference/harnesses.md after extracting LauncherDocumentFields from RoleLauncher.tsx: harness IDs, role settings precedence, curator-pipeline, and extraArgs documentation remain accurate.",
+    "task": "260715-CFGUI-L2",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+      "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+      "blob": "435470ce5e5748fc639a1c216c0c167e3099c7f6",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
@@ -149,17 +149,22 @@
       "heading": "The harness ids of the role settings",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py"
+    },
+    {
+      "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T13:34:41+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
+    "leaf": "260715-CFGUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

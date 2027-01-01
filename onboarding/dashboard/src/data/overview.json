@@ -201,16 +201,15 @@
       ]
     },
     "106": {
-      "note": "Full scenario reset increments generation once and clears closeout queues.",
+      "note": "Full scenario reset increments generation once and clears closeout queues and `settingsRevision`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:6ae77bdf6abb146eeb71ad12c45aa458951015f18c3e53cf3fa6a85396de8a63",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:258ebfa6947f4585f5918546489553da2d78ae52efdbfd1bffd2adaf1bc209c9",
             "locator": {
-              "end": 354,
-              "kind": "line_range",
-              "start": 335
+              "kind": "symbol",
+              "name": "emptyWorkspace"
             },
             "path": "dashboard/src/data/store.ts"
           },
@@ -218,12 +217,24 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:cced200f36c56e8c93fbe17acab52d082f0cf155115644acc4f21d0020efd118",
+            "locator": {
+              "kind": "symbol",
+              "name": "reset"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:ae5ff59699df0618b75b26c987e3744acc4f393fec19459e2afe9c42067e0d2b",
             "locator": {
-              "end": 392,
+              "end": 401,
               "kind": "line_range",
-              "start": 388
+              "start": 397
             },
             "path": "dashboard/src/data/store.ts"
           },
@@ -263,12 +274,12 @@
       ]
     },
     "108": {
-      "note": "The store owns task-document resources and separate bounded conditional-read caches for change-set lists, files and intent summaries.",
+      "note": "The store owns task-document resources, bounded conditional-read caches for change-set lists, files and intent summaries, and monotonic `settingsRevision`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:9e75a6091a7a3a3ae07b97946eb4c9096dff054d990f7eb7ee663613c694a3d0",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:258ebfa6947f4585f5918546489553da2d78ae52efdbfd1bffd2adaf1bc209c9",
             "locator": {
               "kind": "symbol",
               "name": "emptyWorkspace"
@@ -652,12 +663,12 @@
       ]
     },
     "25": {
-      "note": "The one full scenario-store reset restores every projected collection, including `closeoutQueues`, in one transaction and is invoked by the development scenario player.",
+      "note": "The one full scenario-store reset restores every projected collection, including `closeoutQueues` and `settingsRevision`, in one transaction and is invoked by the development scenario player.",
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:9e75a6091a7a3a3ae07b97946eb4c9096dff054d990f7eb7ee663613c694a3d0",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:258ebfa6947f4585f5918546489553da2d78ae52efdbfd1bffd2adaf1bc209c9",
             "locator": {
               "kind": "symbol",
               "name": "emptyWorkspace"
@@ -668,12 +679,24 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:aff2d7fe87df5231806b8623410ce3eda8d0bb1912968bcc421581512eadf443",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:cced200f36c56e8c93fbe17acab52d082f0cf155115644acc4f21d0020efd118",
             "locator": {
-              "end": 392,
+              "kind": "symbol",
+              "name": "reset"
+            },
+            "path": "dashboard/src/data/store.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:ae5ff59699df0618b75b26c987e3744acc4f393fec19459e2afe9c42067e0d2b",
+            "locator": {
+              "end": 401,
               "kind": "line_range",
-              "start": 386
+              "start": 397
             },
             "path": "dashboard/src/data/store.ts"
           },

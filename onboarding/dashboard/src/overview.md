@@ -12,7 +12,7 @@ A configured Step up action stays in the shared wrapping launcher and sends cano
 
 The dashboard is the operator-facing React cockpit for server-composed task, lifecycle, enclosure, observer and native-host evidence. Its browser layer presents that evidence and requests explicitly owned operations; it does not become lifecycle, candidate-selection, certification, recovery, commit or integration authority.
 
-The current product bar is Chats, Operations, Knowledge and File Viewer. Chats is the default; a valid knowledge-reader address selects Knowledge, while a valid review address selects the review page within Operations. Injected retained views have no product-bar entry and establish no fresh mounted evidence.
+The current product bar is Chats, Operations, Knowledge, File Viewer and Settings. Chats is the default; a valid knowledge-reader address selects Knowledge, while a valid review address selects the review page within Operations. Injected retained views have no product-bar entry and establish no fresh mounted evidence.
 
 Current Chats mounts the native Role Chats pane and embedded Paseo chat. The host owns chat navigation. The dashboard owns the role-launch controls, task/workspace/request addressing and report presentation around that frame. The older FEUI/CHATS structured-conversation architecture remains important inherited intent and child-route history; it is not the present shell's full-page Chats composition.
 
@@ -44,7 +44,7 @@ The task reader presents one track-and-knob Direct execution switch only on a pl
 
 `Cockpit` wires live inputs and chooses the hash-derived initial view. `CockpitShell` owns the screen wake-lock driver and shell state/actions. Removed AR session catalog/reconciliation feeds supply no current driver. Shell state owns navigation, selected native task-entry context, rail preference and widths, and artifact/change-set takeover targets.
 
-Operations, File Viewer, Knowledge and Role Chats are mounted layers whose visibility changes. The File Viewer comment distinguishes retained reader state from its deferred boot catalog read. Notes are mounted after first opening and remain hidden after Back, preserving their listing and open note; a change-set target takes screen precedence. The review page mounts conditionally in the railed grid beside the existing right rail, with the Operations content hidden underneath. Retention claims belong to the layer that owns them.
+Operations, File Viewer, Knowledge, Role Chats and Settings are mounted layers whose visibility changes. The File Viewer comment distinguishes retained reader state from its deferred boot catalog read; Settings similarly lazy-loads state and catalog only on first activation (`active === true`) so dirty edits survive tab switches. Notes are mounted after first opening and remain hidden after Back, preserving their listing and open note; a change-set target takes screen precedence. The review page mounts conditionally in the railed grid beside the existing right rail, with the Operations content hidden underneath. Retention claims belong to the layer that owns them.
 
 Operations keeps its last task view, change set, intent review or notes document across a visit to another tab. Returning restores the selected diff file and filter. A remembered reader whose task is absent after hydration gives way to the task view; pressing an already-open Operations tab also returns to that view.
 
@@ -52,11 +52,11 @@ The shell's main viewport deliberately hides overflow: panels own their scrollpo
 
 The task list fills the left rail; attention lives behind its header bell in a bounded overlay rather than a sibling height-consuming block. Compact grouping, bell and Clear all controls share viewTabLook authority. These presentation changes retain the bell's placement and the row identity contracts; under the dismissal contract every served row is one acknowledgement per occurrence, Clear all included, and the reducer serves the newest entry first.
 
-Operations’ right rail selects Event River or the selected task’s native document chat. When a review names a leaf, the same right rail defaults to that leaf’s explainer or its no-seat placeholder; an ordinary document retains its own chat. The review column preloads while closed, and the one native frame stays in the same mounted position. The review target resolves its task through the shared task map and names pending or missing task identity. The page-wide TrayLayer is mounted by the shell, and its Tray button sits beside the four view tabs. Native tasks still come from `s.tasks` as memoized `Object.values`; the stable empty-array fallback belongs to `analytics?.engineProcesses`.
+Operations’ right rail selects Event River or the selected task’s native document chat. When a review names a leaf, the same right rail defaults to that leaf’s explainer or its no-seat placeholder; an ordinary document retains its own chat. The review column preloads while closed, and the one native frame stays in the same mounted position. The review target resolves its task through the shared task map and names pending or missing task identity. The page-wide TrayLayer is mounted by the shell, and its Tray button sits beside the five view tabs. Native tasks still come from `s.tasks` as memoized `Object.values`; the stable empty-array fallback belongs to `analytics?.engineProcesses`.
 
 ### Native Chats and execution identity
 
-`RoleChatsPane` retains launch selection, scoped options, execution receipts, request restoration and report state. It checks current document/request scope before accepting execution results. Request-addressed roles distinguish a saved unresolved request from an accepted receipt, preserve retry payloads and withhold Start/Revive when the saved request has no receipt. Options reads are activated by a complete visible selection, can be aborted, and handle the backend's launch-in-progress answer with a bounded delayed reread. This scoped reread must not be confused with the historical prohibition on background retry loops for serving-build identity.
+`RoleChatsPane` retains launch selection, scoped options, execution receipts, request restoration and report state. It subscribes to `dashboardStore.settingsRevision` so Settings saves clear remembered defaults and invalidate retained options and selected-model options caches without a page reload, dropping pre-save in-flight replies by generation while preserving explicit user overrides and active request receipts. It checks current document/request scope before accepting execution results. Request-addressed roles distinguish a saved unresolved request from an accepted receipt, preserve retry payloads and withhold Start/Revive when the saved request has no receipt. Options reads are activated by a complete visible selection, can be aborted, and handle the backend's launch-in-progress answer with a bounded delayed reread. This scoped reread must not be confused with the historical prohibition on background retry loops for serving-build identity.
 
 The embedded frame obtains its descriptor from the backend, distinguishes not-configured, unreachable, origin-not-listed and backend failures, and offers explicit Retry. Its controller follows receipt-derived agent/workspace identity and retains the frame while the pane is hidden. The inherited native-route policy keeps the host's own list as navigation, the launcher strip limited to controls and its failure presentation, and requested model/effort/service-tier intent distinct from observed host values. The inherited Parent-control contract follows the current native child's SDK parent/workspace relation only while the live front value is known; that plugin-side relation was not independently re-adjudicated here.
 
@@ -112,7 +112,7 @@ A slow host or native drawing answer remains waiting while the application answe
 
 The plugin's Parent action retains the live selected-source/relation checks. Canonical selection, exact launched-request identity, dynamic model/effort/tier validation and observed host values remain their existing owners; chat cache and display messages acquire no task acceptance or launch authority.
 
-The dashboard frontend is the operator-facing React cockpit. Product views are native Chats, Operations, Knowledge and File Viewer. Notes and change sets have focused takeovers; the review page lives within Operations beside its shared task chat. Task detail remains the Operations layer’s persistent panel. Retained internal/dev layouts present observer evidence, with Engine Room reading its process and ledger slices; terminal-catalog and adapter/control owners are absent, and injected layouts add no product-bar entry.
+The dashboard frontend is the operator-facing React cockpit. Product views are native Chats, Operations, Knowledge, File Viewer and Settings. Notes and change sets have focused takeovers; the review page lives within Operations beside its shared task chat. Task detail remains the Operations layer’s persistent panel. Retained internal/dev layouts present observer evidence, with Engine Room reading its process and ledger slices; terminal-catalog and adapter/control owners are absent, and injected layouts add no product-bar entry.
 
 - [data overview](data/overview.md) — retained projection state, task/document identity and the
 
@@ -132,7 +132,7 @@ The terminal catalog and adapter/control routes are not registered in the pinned
 
 The current product Chats layer mounts `RoleChatsPane` in `MainLayers`, backed by the shared native `PaseoChatFrame`, and stays mounted while other dashboard views are shown. The host's own chat list and screen, not the retained controlled-session cockpit or `ConversationSurface`, own this product destination. Operations has its separate retained document-chat frame; neither route promises an additional dashboard conversation-history database.
 
-The product bar contains Chats, Operations, Knowledge and File Viewer, with the separate Tray button beside its tabs. Notes Reader and Change-Set Viewer have focused takeovers; the review page is an Operations surface with its own tree and reading column beside the shared task-chat rail. Engine Room, Memory, Topology and Hangar have no product-bar entry and remain available through injected initialView or dev/test composition.
+The product bar contains Chats, Operations, Knowledge, File Viewer and Settings, with the separate Tray button beside its tabs. Notes Reader and Change-Set Viewer have focused takeovers; the review page is an Operations surface with its own tree and reading column beside the shared task-chat rail. Engine Room, Memory, Topology and Hangar have no product-bar entry and remain available through injected initialView or dev/test composition.
 
 - Chats is the opening view and there is exactly one full-page Chats destination; Operations is a product destination (260928-MIK-L79).
 
@@ -142,7 +142,7 @@ The explainer’s exact-task header menu is the explicit way to choose another c
 
 ## Invariants And Boundaries
 
-- Present navigation has four destinations and one full-page native Chats destination. Injected pages and historical structured Chats must retain their own scope.
+- Present navigation has five destinations (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`) and one full-page native Chats destination. Injected pages and historical structured Chats must retain their own scope.
 
 - Shared task-map and bounded resource ownership lives in the dashboard store. Browser projection/cache and observer rendering do not acquire server transaction authority.
 
@@ -371,7 +371,7 @@ For `role === 'curator'`, the Dashboard launcher renders the synthetic `curator-
 
 - Conditional reads retain only admitted successful bytes and guard abort/identity before publishing a response. 
 
-- The four-entry product bar and retained product layers remain distinct from injected views; review URL state can override ordinary opening view. 
+- The five-entry product bar and retained product layers remain distinct from injected views; review URL state can override ordinary opening view. 
 
 - Question/read identity and memory-input epoch prevent superseded responses from display or inappropriate unshown reuse; live-watch notification is separately wired by the surface. 
 
@@ -387,17 +387,12 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 
 - Launcher provenance and its saved, unknown and known-empty catalog cases are stated and cited in the child cards this route points at; the deleted component carries no current claim here.
 
-- Operations retains its mounted task, ordinary diff, intent review and notes surfaces across a bottom-tab visit. [97]
 - The tab handler restores an owned remembered reader, dismisses one whose served task is absent after hydration, and resets on a repeated Operations press. [98]
 
 
 - Master validation in placement applies only to documented subTasks; other listed kinds retain list placement under existing identity/cycle guards, not a kind-rejection or own-master-validation rule. [73]
 
 - EngineRoomImpl builds its model from engineProcesses alone and selects the process/ledger data for enclosure presentation; it reads no lifecycle collection or provider projection. [42]
-
-- The cockpit retains Engine Room for injected initialView tests, gives it no dashboard/product-bar entry, and mounts its layout only when the selected view is engine. This is source ownership, not executed visual proof. [43]
-
-- The Knowledge destination in the registry. [1]
 
 - A reader URL opens the shell on the Knowledge view. [2]
 
@@ -433,16 +428,11 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 
 - Current imported source owns this scoped route boundary: the cockpit's persistent Chats layer mounts the Role-chats pane. [34]
 
-
-- RoleChatsPane renders the shared launcher view with scoped options, role launch controls and the existing frame and report owner. [35]
-
 - The route's embedded chat frame. [36]
 
 - Test and hook completion share hang guards. [38]
 
 - Bounded source guard scans dashboard test and support files. [39]
-
-- RoleChatsPane supplies the current scope, request controls, metadata and independent refresh generations. [40]
 
 
 > - The root already says Engine Room has no product-bar entry and is exercised through injected initialView. The changed so — source ownership, not executed visual proof. [41] [42] [43]
@@ -590,12 +580,6 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 - The ready-bound subscription is released on relink or stop. [94]
 - The explainer's exact-task header menu is the explicit way to choose another chat in that column, while resolveDocumentFrameProps gates explainer frame targeting on showFrame over the shared persistent frame. [96]
 
-
-- The four-entry product bar and retained product layers remain distinct from injected views; review URL state can override ordinary opening view. [44]
-
-
-
-
 - Shell navigation, persistent layers and shared drivers. [6]
 
 
@@ -620,3 +604,10 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 
 
 - Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `"types": ["node"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), the compiler-API test files read TypeScript 7 through the single `src/test/compilerProgram.ts` seam, with the retired alias absent from manifest, lock and sources, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`. [103]
+
+- The Knowledge destination in the five-entry view registry. [1]
+- RoleChatsPane renders the shared launcher view with scoped options, `settingsRevision` invalidation, role launch controls and the existing frame and report owner. [35]
+- RoleChatsPane supplies the current scope, request controls, metadata, `settingsRevision`, and independent refresh generations. [40]
+- The cockpit retains Engine Room for injected initialView tests, gives it no dashboard/product-bar entry, and mounts its layout only when the selected view is engine. This is source ownership, not executed visual proof. [43]
+- The five-entry product bar (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`) and retained product layers remain distinct from injected views; review URL state can override ordinary opening view. [44]
+- Operations retains its mounted task, ordinary diff, intent review and notes surfaces across a bottom-tab visit. [97]

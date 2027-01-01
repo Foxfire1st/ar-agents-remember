@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "docs/reference/repository-certification-profile.md remains accurate after L115 refreshed the 28 lockDigest values, selector configurationDigest, and canonical profileDigest in mcp/certification-profile-v1.json for v3.8.4.",
-    "task": "261112-BUG-L115",
+    "statement": "Confirmed docs/reference/repository-certification-profile.md remains accurate after mcp/certification-profile-v1.json refreshed its v3.9.0 lockDigest and profileDigest values.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T01:24:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
-    "task": "261112-BUG"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

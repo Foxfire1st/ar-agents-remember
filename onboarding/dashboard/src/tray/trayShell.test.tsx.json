@@ -4,14 +4,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Checks shell tray composition and review-column first-target behavior.\n\nAnchor: \"it('puts the Tray button outside the view tabs, the tray beside the one frame, and the rest outside the body', async () => {\"",
+      "note": "Checks shell tray composition (Tray button outside the five view tabs) and review-column first-target behavior.\n\nAnchor: `puts the Tray button outside the view tabs, the tray beside the one frame, and the rest outside the body`",
       "targets": [
         {
           "anchor": {
-            "blob": "5282a752da51ba67382691fdda972d90e98fd9f7",
-            "content": "sha256:1622d617fceceebdb2fac603ebc5705de3db0b1b2658260d6307606be3ea2bba",
+            "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
+            "content": "sha256:c869b46a6e926dc2888f3595d288e60f1f78202a4661abc76f0b62445b2dff28",
             "locator": {
-              "end": 105,
+              "end": 106,
               "kind": "line_range",
               "start": 93
             }
@@ -25,7 +25,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5282a752da51ba67382691fdda972d90e98fd9f7",
+            "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
             "content": "sha256:bab42963964c507dd7d04c098c6208b9c4a969c86c5d9488a1b7c6ded2a93e5d",
             "locator": {
               "end": 141,
@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5282a752da51ba67382691fdda972d90e98fd9f7",
+            "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
             "content": "sha256:6ed2e34220fc93f7b1b7368a7aca9ef401bd38e6d92c63ff6bf05f05628c14a9",
             "locator": {
               "end": 155,
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5282a752da51ba67382691fdda972d90e98fd9f7",
+            "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
             "content": "sha256:6432d3fe402af4293d2e1e79f5b2a3e80493d226cd890040db2796f5116b3309",
             "locator": {
               "end": 190,
@@ -72,12 +72,12 @@
       ]
     },
     "5": {
-      "note": "The review-column cases now expect the explainer placeholder identity as the automatically published default. The separate explicit a-arch target remains untouched while the shown identity changes. The stand-in surface/frame setup still proves shell composition and pending-default behavior rather than live host delivery.\n\nAnchor: file",
+      "note": "The review-column cases expect the explainer placeholder identity as the automatically published default while keeping explicit targets untouched; asserts shell composition over five view tabs rather than live host delivery.",
       "targets": [
         {
           "anchor": {
-            "blob": "5282a752da51ba67382691fdda972d90e98fd9f7",
-            "content": "sha256:ce0495b90b84213f0c2cf868486047ec6d597b2f5dc5e052a0090bef9de5d494",
+            "blob": "6407004b10b6ea3f44db903d6d84a0a76784cad4",
+            "content": "sha256:32a0babdcefc1d2c04a58333cacd6eeff8e41031f0419ef4fcee1e596544a5ca",
             "locator": {
               "kind": "file"
             }

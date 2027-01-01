@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
             "content": "sha256:22ef1aef188c52d0e92ee8363abd3de03d7873af12b8c1a024d22409cb7d56d2",
             "locator": {
               "end": 120,
@@ -106,12 +106,12 @@
         },
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
             "content": "sha256:e50df3e24f617cc0af0d8d9271e33df35749e8c9dab80a6fb473fe38b61cd1de",
             "locator": {
-              "end": 589,
+              "end": 593,
               "kind": "line_range",
-              "start": 577
+              "start": 581
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -194,12 +194,12 @@
         },
         {
           "anchor": {
-            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
             "content": "sha256:e50df3e24f617cc0af0d8d9271e33df35749e8c9dab80a6fb473fe38b61cd1de",
             "locator": {
-              "end": 589,
+              "end": 593,
               "kind": "line_range",
-              "start": 577
+              "start": 581
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },

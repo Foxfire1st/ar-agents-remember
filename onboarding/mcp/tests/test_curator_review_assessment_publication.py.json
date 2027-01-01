@@ -8,12 +8,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
-              "end": 796,
+              "end": 799,
               "kind": "line_range",
-              "start": 796
+              "start": 799
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -21,12 +21,12 @@
         },
         {
           "anchor": {
-            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 833,
+              "end": 836,
               "kind": "line_range",
-              "start": 833
+              "start": 836
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -39,12 +39,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
-              "end": 796,
+              "end": 799,
               "kind": "line_range",
-              "start": 796
+              "start": 799
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -52,12 +52,12 @@
         },
         {
           "anchor": {
-            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 833,
+              "end": 836,
               "kind": "line_range",
-              "start": 833
+              "start": 836
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -213,37 +213,6 @@
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "8": {
-      "note": "The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1445`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3071`).",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
-            "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
-            "locator": {
-              "end": 1468,
-              "kind": "line_range",
-              "start": 1468
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
-            "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
-            "locator": {
-              "end": 3106,
-              "kind": "line_range",
-              "start": 3106
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
         }
       ]
     }

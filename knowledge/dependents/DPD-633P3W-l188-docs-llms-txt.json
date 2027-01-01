@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "Verified docs/llms.txt remains accurate at candidate tree d9a0dc5a5714: adding pipeline_recovery to dashboard.serving_collaborators alters no product summary, dashboard port/tabs, install step, or linked documentation entry.",
-    "task": "261112-BUG-L100",
+    "statement": "Confirmed docs/llms.txt accurately lists all five Dashboard tabs including Settings and tracks the v3.9.0 mcp/pyproject.toml bump while re-deferring untouched pre-base DFR-EH4H04.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "deferrals": [
@@ -13,13 +13,13 @@
         "file": "docs/llms.txt",
         "note": "Qualify the role-agent, harness, host and seat-server entries for detached native curation and for providers whose catalog takes no tool server, then confirm DPD-633P3W."
       },
-      "createdAt": "2026-12-20T18:51:36.911336Z",
-      "createdByLeaf": "261130-FEA-L10",
-      "fileBlob": "fc9da75668c261c6689454273e3bab908621bc01",
-      "id": "DFR-EH4H04",
+      "createdAt": "2027-01-01T00:24:10.078414Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+      "id": "DFR-GZBGAC",
       "owner": "261112-BUG",
       "passage": "docs/llms.txt lines 15-26 ('Each role seat is launched with its own bound server, `agents-remember-task`' ... 'The host starts a harness for each role agent.' ... 'Host. The program that runs role agents and shows their chats. It is Paseo.') and line 39 ('Role agent. A chat of a harness that the host runs in one role for one assignment.'): pre-base unqualified host-chat and bound-server claims.",
-      "reason": "Inherited defect not touched by 261130-FEA-L10, which changed no line of docs/llms.txt: native detached curation (cli/curate_execution.py:1-8, cli/role_pipeline_seat.py:426, docs/roles.md:3-6) runs without a host chat, and cli/paseo_catalog.py:656-664 and cli/paseo_launch.py:472-475,566-567 omit the task server when the catalog reports that the provider takes none. Memory-only deferral under Manager rulings 2026-12-20T18:30Z, 18:33Z and 18:36Z (notes/MANAGER-RULINGS.md) and Reviewer M1 (261130-FEA-L10-memory-r1.md); no confirmation is written."
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3; re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "docs/llms.txt",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -48,12 +48,12 @@
       "kind": "anchor"
     },
     {
-      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+      "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -73,7 +73,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/bootstrap.md"
     },
     {
-      "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+      "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/core.py"
     },
@@ -84,14 +84,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T19:51:34+01:00",
+    "at": "2027-01-01T01:24:02+01:00",
     "by": "agent",
-    "effort": "xhigh",
-    "harness": "claude",
-    "leaf": "261130-FEA-L10",
-    "model": "claude-opus-5-5",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
-    "task": "261130-FEA"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

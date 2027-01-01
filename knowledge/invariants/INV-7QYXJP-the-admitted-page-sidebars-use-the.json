@@ -7,7 +7,7 @@
     ],
     "justification": "One normative Rule8 visibility-to-space obligation connects the shared widget, hidden resizable panels, shell track calculation and page-edge control placement. Frame continuity or tree navigation alone cannot prevent a hidden panel retaining width or stranding its toggle. The review chat track/overlay branch is its Rule11 specialization, not a separate chat-lifecycle assertion."
   },
-  "applicability": "The dashboard-owned Operations left/right rails; Knowledge tree and outline/citation aside where its responsive layout shows them; File Viewer explorer; change-set changed-file rail; Notes/requirements rail where present; and review tree/chat sidebars.",
+  "applicability": "The dashboard-owned Operations left/right rails; Knowledge tree and outline/citation aside where its responsive layout shows them; File Viewer explorer; change-set changed-file rail; Notes/requirements rail where present; Settings left section rail; and review tree/chat sidebars.",
   "conditions": [
     "The native SidebarToggle is named for its sidebar, exposes aria-expanded and stays outside the sidebar being hidden; a notes view without a rail draws no rail toggle.",
     "Operations puts its left/right controls at the main-column edges and removes each hidden rail track from the grid; the shell's railedColumns reads the stored opsLeft.open/opsRight.open and the rail widths, and the page walk asserts the exact columns. With no rail tracks the main uses minmax(0,1fr); otherwise it keeps its existing380px minimum. At40rem and narrower the shell is one column without overwriting the stored rail widths.",
@@ -18,7 +18,8 @@
     "File Viewer puts its Explorer sidebar toggle in the external toolbar; the same state hides its outer mounted explorer panel and resize handle together, leaving the DualPane as the outer group main panel.",
     "The change-set page puts its Changed files sidebar toggle in the external header; the same state hides the mounted file-list panel and handle in its current panel group. A horizontal group releases file-list width to the remaining diff/partner content; the narrow vertical group removes that stacked list without removing the main or optional partner panes.",
     "The review tree toggle is first in the reading head, outside the tree. Closing sets the tree grid track to0px, marks the retained tree aria-hidden and invisible, removes its handle, and at40rem and narrower removes its stacked display. Showing restores that retained tree rather than remounting its contents.",
-    "Page/side open-state keys and the review chat closed-first exception remain the separate visibility-state policy; numerical tree/chat class defaults, resize bounds and saved values remain the separate numeric-width policy. The separate shared-control policy owns only the shared control and visibility-to-layout behavior."
+    "Page/side open-state keys and the review chat closed-first exception remain the separate visibility-state policy; numerical tree/chat class defaults, resize bounds and saved values remain the separate numeric-width policy. The separate shared-control policy owns only the shared control and visibility-to-layout behavior.",
+    "Settings puts its left section-rail toggle in the sticky ActionBar outside SettingsSectionRail; hiding marks the retained rail display:none, aria-hidden, and inert while releasing the track to the main column, and collapses cleanly at 40rem and narrower."
   ],
   "exclusions": [
     "The all-page storage/persistence policy and review-chat open-lifetime exception; those are not broadened or certified by this bounded visibility/width record.",
@@ -42,23 +43,20 @@
     "leaf": "260928-MIK-L89",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
   "statement": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid.",
   "supersedes": [],
   "title": "The admitted page sidebars use the shared toggle outside the panel they hide",
   "writer": {
-    "at": "2026-11-30T08:45:36+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L14",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

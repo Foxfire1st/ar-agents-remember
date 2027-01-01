@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
         "content": "sha256:16d78ed5ce3e1a8c849848cbe3a3752629cb745916c18a5cd86e479e72cc4dd4",
         "locator": {
-          "end": 188,
+          "end": 190,
           "kind": "line_range",
-          "start": 188
+          "start": 190
         }
       },
       "id": "RLZ-5V66K6",
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
         "content": "sha256:1d354da8cf4b95a9cab62a6316951683f51fde8e88f09859fb09304cb325a608",
         "locator": {
-          "end": 129,
+          "end": 131,
           "kind": "line_range",
-          "start": 128
+          "start": 130
         }
       },
       "id": "RLZ-9NWQP5",
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
-        "content": "sha256:ddab2868457d4a8f0cfcb52006bd4ed1b1261f6d0486c3adb85c5584776ca7cf",
+        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+        "content": "sha256:2e9448bb661e0025b0431bf579556f54dc4408f14cde9d8823df6deb97c8e063",
         "locator": {
           "end": 203,
           "kind": "line_range",
@@ -60,12 +60,12 @@
     },
     {
       "anchor": {
-        "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
         "content": "sha256:96a35052361f8bcce02b2abac47475d058521ddfa4ff1d2624aa0392a616126a",
         "locator": {
-          "end": 354,
+          "end": 357,
           "kind": "line_range",
-          "start": 344
+          "start": 347
         }
       },
       "id": "RLZ-NTJVPR",
@@ -79,12 +79,12 @@
     },
     {
       "anchor": {
-        "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+        "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
         "content": "sha256:0329e130ac8f552e548165776fe5e12f64ccd3ab60de746effceebff168ff68c",
         "locator": {
-          "end": 211,
+          "end": 214,
           "kind": "line_range",
-          "start": 205
+          "start": 208
         }
       },
       "id": "RLZ-PX0EHZ",
@@ -99,12 +99,12 @@
   ],
   "references": {
     "1": {
-      "note": "The guide describes ordered Refresh, selectable saved inventory, and the separate treatment of feature overrides on Start and Retry.",
+      "note": "The guide describes ordered Refresh, selectable saved inventory, separate feature-override handling on Start and Retry, and the five-tab cockpit including the Settings tab and live-loopback-only `/api/settings/*` routes.\n\nAnchor: `## Settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
-            "content": "sha256:64eb60a5836d5615e498ba0760864dc0236330982eb0ed4285bd7377fd674571",
+            "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+            "content": "sha256:535bd77312a45bd35808892dbe44ae42504aadc8fb4dac9e6f86d62a82489145",
             "locator": {
               "kind": "file"
             }
@@ -118,12 +118,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-            "content": "sha256:31e1ff14d04084f54bad5ce0ccbe54b38baf4b987a7ab48903488981851f6295",
+            "blob": "09b11da6d9ae93d9bf9a5ddb9a9bc64861e70af4",
+            "content": "sha256:f508048a41ab04fb5f34dc0af0b9e772f574621236db80061fbfc8f7ce5c168b",
             "locator": {
-              "end": 173,
-              "kind": "line_range",
-              "start": 118
+              "kind": "symbol",
+              "name": "useShownModelOptions"
             },
             "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
           },
@@ -131,12 +130,24 @@
         },
         {
           "anchor": {
-            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
-            "content": "sha256:a6d210598c8fa19164f4da857ace115d3f4892461ad7a05948752174798977f3",
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:19c7ac0ffdd9c411884cc08c44e2b521c2f530cba4938f63ab6d7c799f1c6664",
             "locator": {
-              "end": 152,
+              "kind": "symbol",
+              "name": "useRoleChatsPresentation"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "213b1f238bc5088d00bc608a135299d051aac5e1",
+            "content": "sha256:3483d99975948340e2f3d4645d8de1fe8fb5931ec91b6726edb7983192a9aec0",
+            "locator": {
+              "end": 245,
               "kind": "line_range",
-              "start": 134
+              "start": 183
             },
             "path": "dashboard/src/cockpit/RoleChatsView.tsx"
           },
@@ -149,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+            "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
             "content": "sha256:d492525e1bf249bbfbe3018a6e7685a651786a03cb4a5103062c0a18d13049c9",
             "locator": {
               "end": 9,

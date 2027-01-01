@@ -91,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+            "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
             "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
             "locator": {
               "end": 87,
@@ -215,42 +215,14 @@
       ]
     },
     "25": {
-      "note": "The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json.",
+      "note": "The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json. The consumer lines now occur three times in the catalog, so the citation names the whole file rather than one ambiguous line.",
       "targets": [
         {
           "anchor": {
-            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
-            "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
+            "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
+            "content": "sha256:57d2c04bb119c873aae6cb4e3d698bfffd6f18f719daf11b0ad3f6e28f8f4b74",
             "locator": {
-              "end": 169,
-              "kind": "line_range",
-              "start": 169
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
-            "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
-            "locator": {
-              "end": 1435,
-              "kind": "line_range",
-              "start": 1435
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
-            "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
-            "locator": {
-              "end": 3000,
-              "kind": "line_range",
-              "start": 3000
+              "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

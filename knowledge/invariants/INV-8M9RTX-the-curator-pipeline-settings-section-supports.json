@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans five Curator Pipeline UI and model modules with Vitest proofs to prevent broken profile references, inline secret leakage in apiKeyEnv, browser SSRF preflight, and stale drawer or validation state."
+  },
+  "applicability": "Dashboard Settings Curator Pipeline section (orchestration.curatorPipeline) and its model/action helpers.",
+  "conditions": [
+    "Supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles with live prompt-budget readouts and env-var-only apiKeyEnv plus lifted JSON-object extraBody validation.",
+    "Enforces inline referential integrity guards on rename/delete for profiles referenced by defaultProfile, roles.curator.model, or rolesPerLevel.*.curator.model with optional atomic reference updates and synchronous drawer resets.",
+    "Displays a copyable POSIX-quoted agents-remember curate --check --profile <id> command with no browser-triggered preflight endpoint."
+  ],
+  "exclusions": [
+    "Browser-triggered outbound preflight probing of Curator profiles, which is deliberately excluded."
+  ],
+  "id": "INV-8M9RTX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "260715-CFGUI-L3-worker-freeze-2-expanded-evidence.md#cfgui-r03--v1--secondary-settings-sections-build-sync-docs-memory-alignment--v390-bump; Vitest 86/86 PASS and live Chromium F2/F3 8/8 PASS on clean tree 2ef73fac0adb46f7e44481acc4e236aa843c7374"
+      ],
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "CFGUI-R03@v1 §1.1",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Curator Pipeline settings section supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles with live effective_max_tokens and prompt-budget readouts, env-var-only apiKeyEnv validation, JSON-object extraBody validation preserved across switches, a pinned Paseo 0.17.4 claude host_seat notice, a referential integrity guard with optional atomic reference updates, synchronous action-drawer reset on profile shifts or Discard/Reload, and a copyable CLI curate --check command without browser preflight.",
+  "supersedes": [],
+  "title": "Curator Pipeline Settings CRUD, referential guard, and CLI-only check",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

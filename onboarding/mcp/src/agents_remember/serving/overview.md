@@ -27,11 +27,15 @@ The read-only catalogue and changed-intent summary routes accept an optional rec
 
 The process-shared moved watcher compares on review-page opening and relevant leaf turn ends, with planning bindings checked only on page opening and a short binding-keyed cooldown for repeated opens. It captures through the existing comparison owner and publishes exact-leaf notices in process, without messaging a seat or writing a held store. An open stream without an explainer can still carry a moved notice without an Update offer; an unavailable precise block count there remains a provisional notification value. The existing state SSE connection multiplexes projection/memory events with notices: notice exhaustion cannot close that page stream, ordinary stream exhaustion does, and close cancels/gathers pending reads and releases subscriptions. The lifespan cancels and drains the watcher with its other background tasks.
 
+`create_app` stamps `app.state.ar_replay_mode` from the supplied replay (`replay.before_tick is not None or replay.now is not None`) before it invokes the collaborators' extra API routes, which is how the settings-route registration declines inside a replay app. The stamp is a composition fact carried on app state, not a request value, and it changes no route's admission, refusal or acceptance behavior.
+
 ## Construction And Ownership
 
 Native requests own variable packed-reference and Git census observations during each call. Dashboard reads retain their separate bounded process caches. Shared Git generation history keeps a fixed-size alternate-path witness and uses the full incoming census for revision changes.
 
 Configured McpRuntimeConfig and admitted roots feed the dashboard; untrusted request values do not install arbitrary host roots. Compilation, task authority, canonical knowledge comparison, native role launch and independent acceptance remain with their actual owners. Serving capsule_delivery is an immutable copied value, not a harness-specific carrier/protocol planner.
+
+The dashboard composition root's `api_routes` registers the native role-launch routes, then the developer chat/tray routes, and then — only when `include_settings_routes` is true and the app is not in replay mode — the user-settings routes, all as the app's extra API routes beside the retained review/read ports. `serving_collaborators` takes that keyword with a default of true; the simulation app composes its collaborators with `include_settings_routes=False`, so a replay dashboard never mounts the settings routes. This is a composition decision made at build time, not a request-selectable surface, and it confers no new authority on any route.
 
 ## Running Processes And Build Currentness
 
@@ -340,7 +344,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - The published surface, unchanged: the three route constants, the three ports and the two parsers. [83]
 
-- The dashboard composition root registers the native role-launch routes, then the developer chat/tray routes, as the app's extra API routes beside the retained review/read ports. [84]
+- The dashboard composition root registers the native role-launch routes, then the developer chat/tray routes, and then the user-settings routes when `include_settings_routes` is true and the app is not in replay mode, as the app's extra API routes beside the retained review/read ports; `serving_collaborators` takes that keyword (default true) and the simulation app passes `include_settings_routes=False`. [84]
 
 - The collaborator that stops the route's child computations. [89]
 
@@ -393,7 +397,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 - Master validation in placement applies only to documented subTasks; other listed kinds retain list placement under existing identity/cycle guards, not a kind-rejection or own-master-validation rule. [137]
 
 
-- The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots. [138]
+- The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots; `create_app` also stamps `app.state.ar_replay_mode` from the supplied replay before it invokes the collaborators' extra API routes. [138]
 
 
 - The existing state stream opts into review-memory invalidations only through supplied review identity; no-selector streams retain their ordinary event path. [139]

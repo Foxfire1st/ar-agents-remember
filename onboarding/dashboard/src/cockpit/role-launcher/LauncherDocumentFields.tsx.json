@@ -1,0 +1,69 @@
+{
+  "path": "dashboard/src/cockpit/role-launcher/LauncherDocumentFields.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+        "content": "sha256:e3b76eafedd78a5f69ce1e220ec4bef229cb20a4ed377b161e069a241fb7ae1c",
+        "locator": {
+          "kind": "symbol",
+          "name": "LauncherDocumentFields"
+        }
+      },
+      "id": "RLZ-XWRW55",
+      "invariant": "INV-R0CWTB",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §1.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Extracts sprint/master/task selector controls from RoleLauncher.tsx to reduce RoleLauncher.tsx to 819 lines without altering DOM or test contracts.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`boundRoleLabel` preserves `(held)`/`(running)` bound status wording and `docSelectTitle` preserves complete document hover or purpose-only empty hover.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+            "content": "sha256:13a63114f44d78d680e4ba8fb775b1143ca5ed4fcaf150efcaf59540f1a8e3a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "boundRoleLabel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+            "content": "sha256:05331be8d9ead03bbfb923615d590e1096e6b46362fd4eddc413b73934d8d931",
+            "locator": {
+              "kind": "symbol",
+              "name": "docSelectTitle"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`LauncherDocumentFields` composes Role, Sprint, Master, and Task selectors using shared `launcherSelect` metrics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "552faf4f7f31567c573eabc0a87f091efa5f954e",
+            "content": "sha256:e3b76eafedd78a5f69ce1e220ec4bef229cb20a4ed377b161e069a241fb7ae1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "LauncherDocumentFields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

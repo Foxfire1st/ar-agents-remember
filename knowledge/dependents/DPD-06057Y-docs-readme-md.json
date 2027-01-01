@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "9756513043546d30bd92959daeadbf3e37499513",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "Verified docs/README.md remains accurate after mcp/pyproject.toml bumped to 3.8.0 and restored standard MIT license.",
-    "task": "261222-FV3-L6",
+    "statement": "Read all 121 lines of docs/README.md in full against final code tree 9756513043546d30bd92959daeadbf3e37499513: docs/README.md is the documentation index (naming the four install steps including 'agents-remember dashboard' and linking dashboard.md and all guide/reference/contributor pages) and makes no direct citation to mcp/src/agents_remember/cli/dashboard.py or dashboard internals. Mounting live-only backend settings routes in cli/dashboard.py (excluded in replay/sim mode) leaves every link, command, and summary in docs/README.md accurate; confirmed with stands_on unchanged.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/README.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+      "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-31T15:58:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "260715-CFGUI-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071501-cf01-4000-8000-260715000103",
+    "task": "260715-CFGUI"
   }
 }

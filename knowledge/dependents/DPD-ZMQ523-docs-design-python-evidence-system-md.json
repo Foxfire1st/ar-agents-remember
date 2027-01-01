@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "1cda3ce0cf1f5b8807a564d252a4018ca8b485e1",
+    "commit": "d3eb931928fc2b9792e1ed9d544d8084a07131e3",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate after L115 registered the two new DPD removal test modules in test-evidence-lanes.toml, evidence-lifecycle.toml, and dependency_ownership.py.",
-    "task": "261112-BUG-L115",
-    "uncommitted": true
+    "statement": "docs/design/python-evidence-system.md remains accurate after merging 261112-BUG-L115 (which registered the two DPD removal test modules in mcp/tests/test-evidence-lanes.toml, mcp/tests/evidence-lifecycle.toml, and dependency_ownership.py) and 260715-CFGUI-L1 (which registered the four settings test modules in mcp/tests/test-evidence-lanes.toml and mcp/tests/evidence-lifecycle.toml), leaving the documented evidence-lane and lifecycle admission rules unchanged.",
+    "task": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
+    "uncommitted": false
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "8fd967ce3f2f15f9a631454dc9d721fd5112a9df",
+      "blob": "5a6234fa11c9551040cb0ec48b93fc55ba85c11e",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2026-12-31T23:37:51+01:00",
     "by": "agent",
+    "crossing": "260715_HARNESS-SETTINGS-PAGE-crossing-1",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
-    "task": "261112-BUG"
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

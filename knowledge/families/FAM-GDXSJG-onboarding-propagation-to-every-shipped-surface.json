@@ -19,33 +19,26 @@
     "leaf": "260928-MIK-L71",
     "task": "260928-MIK"
   },
-  "revision": 8,
+  "revision": 9,
   "routes": [
     "dashboard/src/cockpit",
-    "skills/l-01-agent-lifecycles",
-    "mcp/src/agents_remember/package_data/runtime/skills",
+    "dashboard/src/grammar",
     "mcp/src/agents_remember/application/skill_resources",
-    "scripts"
+    "mcp/src/agents_remember/package_data/runtime/skills",
+    "scripts",
+    "skills/l-01-agent-lifecycles"
   ],
   "schema": "ar-family/v1",
   "title": "onboarding-propagation-to-every-shipped-surface",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L36",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

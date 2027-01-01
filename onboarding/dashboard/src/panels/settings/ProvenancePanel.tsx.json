@@ -1,0 +1,42 @@
+{
+  "path": "dashboard/src/panels/settings/ProvenancePanel.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "0609f9bd0df29403b09e143caf9a160d95597d2e",
+        "content": "sha256:b77f23e60e4951a752eac11217db4165826283fb993e5469522fcd21d3c6574c",
+        "locator": {
+          "kind": "symbol",
+          "name": "ProvenancePanel"
+        }
+      },
+      "id": "RLZ-AMBK5Y",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Provides the configured-repo selector and displays repo system/settings.json overrides alongside exact Paseo host-profile matches labeled as future-launch precedence.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`ProvenancePanel` selects a configured repo layer and displays repo overrides alongside exact Paseo host-profile matches for future launches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0609f9bd0df29403b09e143caf9a160d95597d2e",
+            "content": "sha256:b77f23e60e4951a752eac11217db4165826283fb993e5469522fcd21d3c6574c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenancePanel"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

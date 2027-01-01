@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "b1955115db1075c9b22fee15a088834006f7e57a",
+    "commit": "5fb71ef844a4c3d38fc24cc7e6d0662352a732e5",
     "role": "curator",
-    "statement": "Confirmed docs/guides/review-page-and-explainer.md Formal proofs reading-column bullet (lines 277-282) matching knowledge_read statuses and clickable knowledge/formal-sources/ links, resolving DFR-AFADT3.",
-    "task": "261222-FV3-L6",
+    "statement": "Verified docs/guides/review-page-and-explainer.md after adding the 5th Settings tab in Cockpit.tsx: review page, explanation tabs, tray routing, and review-presenter settings guidance remain accurate.",
+    "task": "260715-CFGUI-L2",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -186,7 +186,7 @@
       "path": "dashboard/src/explainer/columnState.ts"
     },
     {
-      "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+      "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
       "kind": "file",
       "path": "dashboard/src/cockpit/Cockpit.tsx"
     },
@@ -261,7 +261,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+      "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-31T23:11:16+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "260715-CFGUI-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

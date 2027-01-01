@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "cd2ed0c56659b7d57f31c4ed2e4351ca8fad39bc",
+    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
     "role": "curator",
-    "statement": "Verified docs/guides/cost-aware-bootstrap.md remains accurate after cli/paseo_catalog.py updated only its internal resolve_pipeline_choice import to cli/pipeline/options.py.",
-    "task": "261112-BUG-L110",
+    "statement": "The guide's account of how global and repo-local agentic settings are read and merged still holds: `load_agentic_settings(coordination_root, repo_root)` remains the on-disk entry point, still validates each present layer's `orchestration` block individually so errors name the offending file, still refuses repository-layer role authority and repo-local `gateDelegation`, and still returns the strictly merged typed settings with defaults for absent files. The refactor only extracted the in-memory merge seam (`validate_agentic_settings_layers`) so the settings page can validate candidate documents without re-reading disk; the bootstrap cost/behaviour claims in this document are unaffected.",
+    "task": "260715-CFGUI-L1",
     "uncommitted": true
   },
   "document": "docs/guides/cost-aware-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,20 +76,23 @@
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
     },
     {
-      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+      "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-31T14:58:20+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "260715-CFGUI-L1",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
-    "task": "261112-BUG"
+    "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+    "task": "260715-CFGUI",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

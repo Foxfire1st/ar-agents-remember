@@ -81,5 +81,5 @@ the fixture it is pinned against lives in this repository.
 
 
 
-- The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json. [25]
+- The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json. The consumer lines now occur three times in the catalog, so the citation names the whole file rather than one ambiguous line. [25]
 

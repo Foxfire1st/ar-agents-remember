@@ -656,12 +656,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:fdcdb9033e970815e15397034c79750afd89d5897393474c5cf7ab584ee74728",
             "locator": {
-              "end": 659,
+              "end": 680,
               "kind": "line_range",
-              "start": 635
+              "start": 656
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -1453,16 +1453,15 @@
       ]
     },
     "164": {
-      "note": "Four product destinations, Chats default and retained Operations/File/Knowledge composition Family-center order shares the outline ranking while retaining the semantic revision roster.",
+      "note": "Five product destinations (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`), Chats default and retained Operations/File/Knowledge/Settings composition; family-center order shares the outline ranking while retaining the semantic revision roster.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:29d3d4539fa8862f31ceefba386db2c2bb6805610e1898aeb18a22f4b2ab535f",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
             "locator": {
-              "end": 76,
-              "kind": "line_range",
-              "start": 71
+              "kind": "symbol",
+              "name": "VIEWS"
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -1470,12 +1469,11 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:632d8c0504d1039767c5561c2363427d4dd772f6e9f76a40df99bbd0aecd8f45",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:8c7fc8b904111437d20727f835c0dd584dc79d4ba8c7f86076e69b7b57515f65",
             "locator": {
-              "end": 693,
-              "kind": "line_range",
-              "start": 693
+              "kind": "symbol",
+              "name": "CockpitShell"
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -1483,12 +1481,12 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:1c33cac434aa55f75aea8509f3c0eb861bc9293dfcb368897af8f700018f9c66",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:f5e923bbe7f32477ef79b806d4110fd3ac9a2d2db481f9cb3c38039b52960acb",
             "locator": {
-              "end": 578,
+              "end": 603,
               "kind": "line_range",
-              "start": 551
+              "start": 587
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -2372,12 +2370,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:1eff69e5c56a21b35d68e856cfc14df01eb74c55b851910912f9e64261692075",
             "locator": {
-              "end": 647,
+              "end": 668,
               "kind": "line_range",
-              "start": 635
+              "start": 656
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -2482,12 +2480,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:9e29a6f39a93a440da8f1d2d92bd0a81f51c92296063aab804777b188d187de0",
             "locator": {
-              "end": 459,
+              "end": 476,
               "kind": "line_range",
-              "start": 410
+              "start": 427
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -2522,12 +2520,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:43a1c97bd022af137cd909968fba7bff200f95c7b44ae4c9dffd2703f21f5a5c",
             "locator": {
-              "end": 742,
+              "end": 763,
               "kind": "line_range",
-              "start": 736
+              "start": 757
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -3455,12 +3453,12 @@
       ]
     },
     "41": {
-      "note": "The `Cockpit` view map contains the declared view map.",
+      "note": "The `Cockpit` five-entry view map (`VIEWS`) contains the declared product bar (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`).",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:29d3d4539fa8862f31ceefba386db2c2bb6805610e1898aeb18a22f4b2ab535f",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
             "locator": {
               "kind": "symbol",
               "name": "VIEWS"
@@ -3476,12 +3474,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:0e083528be45ad099dc01a9c0c450064660ea4947830ae120697f07fd2b38969",
             "locator": {
-              "end": 582,
+              "end": 599,
               "kind": "line_range",
-              "start": 579
+              "start": 596
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -3494,12 +3492,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:0e083528be45ad099dc01a9c0c450064660ea4947830ae120697f07fd2b38969",
             "locator": {
-              "end": 582,
+              "end": 599,
               "kind": "line_range",
-              "start": 579
+              "start": 596
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -3512,8 +3510,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:c6f3f2966177305411eeff99d537a7f97c18ad607a2d33dc6ad239fc4d4ce1a8",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:94ae6912c6d8c014ba0695b7fb045f12fae48fb0bb2240615cc60fa338399cde",
             "locator": {
               "kind": "symbol",
               "name": "DashboardState"
@@ -3524,8 +3522,8 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
-            "content": "sha256:7d848921fbedbcb47a35a4619f64fd504a105dcf4386c364e35bccd9755eefb5",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
+            "content": "sha256:d0d3f7f97094a4dbc8b9e4cf489c464fd8b8a60c6b867ff4897fe7d6f88a9024",
             "locator": {
               "kind": "symbol",
               "name": "dashboardStore"
@@ -3536,7 +3534,7 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:c0420b2dd5bea4a4f594d8ed95ced8b024a0ed142835e84b314d6e1d298ec012",
             "locator": {
               "kind": "symbol",
@@ -3548,7 +3546,7 @@
         },
         {
           "anchor": {
-            "blob": "f4687b5092789e0a1d4182e803092af73f123537",
+            "blob": "bfd6a88fbe33ae7c00d251a74fc77a151d8ab140",
             "content": "sha256:fdbcca409a845b5ec0a408ab1849630b644e54948c9faeb6905fb090804f5d3d",
             "locator": {
               "end": 21,
@@ -3596,12 +3594,12 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:ab381fa39ef1b0eafc49c03f625ed3e711249682ff8ff69844f17ca13021aa90",
             "locator": {
-              "end": 129,
+              "end": 139,
               "kind": "line_range",
-              "start": 114
+              "start": 124
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -3610,16 +3608,15 @@
       ]
     },
     "47": {
-      "note": "`CockpitShell` defaults `initialView=\"chats\"`; `VIEWS` is the four-entry product bar.",
+      "note": "`CockpitShell` defaults `initialView=\"chats\"`; `VIEWS` is the five-entry product bar.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:29d3d4539fa8862f31ceefba386db2c2bb6805610e1898aeb18a22f4b2ab535f",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
             "locator": {
-              "end": 76,
-              "kind": "line_range",
-              "start": 71
+              "kind": "symbol",
+              "name": "VIEWS"
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },
@@ -3627,12 +3624,11 @@
         },
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
-            "content": "sha256:632d8c0504d1039767c5561c2363427d4dd772f6e9f76a40df99bbd0aecd8f45",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:8c7fc8b904111437d20727f835c0dd584dc79d4ba8c7f86076e69b7b57515f65",
             "locator": {
-              "end": 693,
-              "kind": "line_range",
-              "start": 693
+              "kind": "symbol",
+              "name": "CockpitShell"
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },

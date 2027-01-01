@@ -17,6 +17,8 @@ Knowledge is text in Git after MIK-R26. `knowledge_files/` owns the record, onbo
 
 role_capsules/contracts.py retains source-addressed needs/gives endpoints, validates marker shape before operation audience selection and removes valid markers from instruction text. CapsuleCapsule carries those endpoints separately. TaskDocResponse carries optional bounded alignmentSweep advice; these value objects establish neither actual endpoint delivery nor packet release or persisted task state.
 
+`models/settings/` adds the Dashboard Settings Page wire vocabulary: strict request and response DTOs plus a typed host port that `application.settings` consumes without importing `cli`. These declarations describe request, response and port shapes; they establish neither a performed settings write, a live host observation, nor acceptance.
+
 ## Hot Path Summary
 
 Direct landing can report a brief refresh advisory separately from ledger diagnostics and the exact commits.
@@ -131,6 +133,8 @@ Final-output receipt v2 binds the complete retained comparison and digest to req
 
 RoleMessageCall accepts wake text, optional full `body` text and optional attachment file paths. Message storage files the full body and attachment records separately from wake text; RoleMessageRefusal/response models carry named file/hash/limit/successor outcomes. The existing answer exception describes bounded returned reply text with complete reply-file retention, not loss of the complete native reply. These declarations are source contracts, not proof of installed host consumption.
 
+**Dashboard settings wire and host ports.** `models/settings/` declares the strict wire DTOs and host ports for the Dashboard Settings Page. `ports.py` carries frozen `HostLiveness` (an online flag with optional server id and detail), `CatalogSnapshot` (agents, discovery, origin, role profiles, read time, host-online flag and error) and the `SettingsHostPort` Protocol whose `check_liveness`, `read_catalog`, `read_model_options` and `read_role_profiles` methods let `application.settings` query liveness, catalog and profiles without importing `cli`. `requests.py` declares `SettingsPatchOperationDTO` with a closed `set`/`remove` op, non-empty path segments, a `set` that requires a non-null value and a `remove` that forbids one, plus `SettingsValidateRequestDTO`, `SettingsSaveRequestDTO` (no bypass flags) and `SettingsCatalogRequestDTO`. `responses.py` declares the allowlist-redacted projections (`AppSettingsProjectionDTO`, `AppSettingsDashboardDTO`, `AppSettingsToolLogDTO`, `AppSettingsPaseoRuntimeDTO`, `AppSettingsProviderDTO` and `AppSettingsEmbedEntryDTO`, each carrying `redacted` as a literal true), the read-only `SettingsProtectionDTO`, `ProtectionRestoreErrorDTO`, `SettingsIssueDTO`, `DeferredExtraArgsConflictDTO` and `DependentClearDTO`, and the state, validate, save and catalog answers with their optional etag, durability warning, protection-restore error and preserved-key fields. `__init__.py` re-exports the port and DTO names as one surface. These are declared shapes: they establish neither a performed save, a live host observation, nor acceptance.
+
 ## Invariants And Boundaries
 
 Preserve the inherited requirement that advertised tools, live registration and response-model ownership agree, including name-to-model assignment rather than mere set equality. `finalize_tool_response` directly indexes the registry, so a missing row is consequential. The present proposal compares source declarations only; `server_info` cannot independently prove roster completeness by repeating the roster itself. Worktree top-level next-tool guidance is validated against the public tuple. The earlier `session_retire` builder account is historical, not a current task-document response route or a reason to widen that tuple.
@@ -142,6 +146,8 @@ Proofs describe what a test demonstrates, not whether it passed or whether an in
 `knowledge/review_evidence.py`, `knowledge/review_evidence_read.py` and `knowledge/review_frame.py` declare the packet, read-receipt and frame shapes the application owners return: comparison binding and collections, finite limits and measurements, supplemental receipts, claims and coverage, frame manifest and atomic pointer, drafts, reclamation receipts, and the opening, staleness and regeneration answers. Model validation establishes the declared shape and the consistency checks it implements; it observes no execution, truth or acceptance.
 
 The role-message answer model carries the reset time a limited recipient's hold reports.
+
+A declared allowlist projection and its literal `redacted` field are shape declarations, not proof that a producer withheld a secret or that a save succeeded. The settings port is a Protocol: declaring it does not establish that a host adapter exists, is online, or answers within any bound.
 
 ## The one-call setup contracts
 

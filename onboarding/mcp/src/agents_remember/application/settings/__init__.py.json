@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The application settings package exports state, dry-run validation, catalog and curator validation, the dirfd writer, locks, provenance, and the read-only reader as one public surface.\n\nAnchor: `__all__`; `save_settings_patch`; `atomic_write_user_settings`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3cadddb618a8a04192646f71c3440661edd85bc9",
+            "content": "sha256:8af21998ee38a3589115f0ead693de0d53bd85e56306755bee799e93341e97ef",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,11 +3,11 @@
     "criteria": [
       "prevents_costly_mistake"
     ],
-    "justification": "A bar that keeps a page nobody can open, or opens on a page the developer did not choose, would keep dead surfaces in the product's way; the four-entry bar and the Chats opening prevent that."
+    "justification": "A bar that keeps a page nobody can open, or opens on a page the developer did not choose, would keep dead surfaces in the product's way; the five-entry bar and the Chats opening prevent that."
   },
   "applicability": "The dashboard's product tab bar and its opening view.",
   "conditions": [
-    "The bar holds Chats, Operations, Knowledge and File Viewer, in that order, and the dashboard opens on Chats.",
+    "The bar holds Chats, Operations, Knowledge, File Viewer and Settings, in that order, and the dashboard opens on Chats.",
     "Engine Room, Memory, Topology and Hangar leave the bar; their code and data stay, apart from the page-load mounting change."
   ],
   "exclusions": [
@@ -26,27 +26,20 @@
     "leaf": "260928-MIK-L79",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The bar is Chats, Operations, Knowledge and File Viewer, starts on Chats and does not mount pages outside the bar at ordinary page load.",
+  "statement": "The bar is Chats, Operations, Knowledge, File Viewer and Settings, starts on Chats and does not mount pages outside the bar at ordinary page load.",
   "supersedes": [],
+  "title": "Product tab bar opens on Chats and excludes hidden views",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L79",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-31T23:11:16+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071502-cf02-4000-8000-260715000202",
+    "task": "260715-CFGUI"
   }
 }

@@ -1,49 +1,49 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "Verified docs/reference/settings-json.md orchestration.qualityGate (masterFullCheck user-layer-only boolean toggle and memoryCapBytes) against kernel settings implementation; re-deferred untouched DFR-02A259 and DFR-W3TJPX onto candidate blob.",
-    "task": "261112-BUG-L92",
+    "statement": "Confirmed docs/reference/settings-json.md accurately documents the sole POST /api/settings/user dirfd transient unlock/relock carve-out, loopback trust boundary, and SIGKILL recovery while re-deferring untouched pre-base passages at updated post-edit line numbers.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/reference/settings-json.md",
-        "note": "Add structuredOutput (json_schema default, json_object, none) to the openai_compatible table (lines 949-959) and include response_format among the core request fields taking precedence over extraBody at line 957."
+        "note": "Add structuredOutput (json_schema default, json_object, none) to the openai_compatible table (lines 971-983, shifted from 949-959) and include response_format among the core request fields taking precedence over extraBody at line 982 (shifted from 957)."
       },
-      "createdAt": "2026-12-20T11:37:09.655900Z",
-      "createdByLeaf": "261112-BUG-L108",
-      "fileBlob": "857e137d65c9658f62a79d8bd285e7315476d00c",
-      "id": "DFR-3NGMFX",
+      "createdAt": "2027-01-01T00:49:19.983348Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "684bed36125b4dd52ccef31bd396917c8500b0eb",
+      "id": "DFR-KPEWYB",
       "owner": "261112-BUG",
-      "passage": "docs/reference/settings-json.md lines 949-959 (### orchestration.curatorPipeline openai_compatible key table omits structuredOutput, and line 957 states core request fields overriding extraBody are \"(model, messages, temperature, max_tokens)\", omitting response_format when structuredOutput is enabled).",
-      "reason": "261112-BUG-L108 added structuredOutput (\"json_schema\" default, \"json_object\", or \"none\") to KNOWN_CURATOR_PROFILE_FIELDS[\"openai_compatible\"] (_agentic_settings_core.py:45-46,115; _agentic_settings_curator.py:135,201-210; backends/factory.py:147-162) and made OpenAICompatBackend._payload inject core[\"response_format\"] overriding extraBody when expect_json and structuredOutput != \"none\" (backends/openai_compat.py:6-7,309-321); docs/reference/settings-json.md was outside L108's code edits and requires doc reconciliation."
+      "passage": "docs/reference/settings-json.md lines 971-983 (shifted from 949-959; ### orchestration.curatorPipeline openai_compatible key table omits structuredOutput, and line 982 [shifted from 957] states core request fields overriding extraBody are \"(model, messages, temperature, max_tokens)\", omitting response_format when structuredOutput is enabled).",
+      "reason": "Pre-existing deferred passage untouched by 260715-CFGUI-L3 (shifted from lines 949-959/957 to 971-983/982); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     },
     {
       "condition": {
         "file": "docs/reference/settings-json.md"
       },
-      "createdAt": "2026-12-14T05:27:01.928770Z",
-      "createdByLeaf": "261112-BUG-L92",
-      "fileBlob": "857e137d65c9658f62a79d8bd285e7315476d00c",
-      "id": "DFR-9EJQK2",
-      "owner": "261210-GCP-L3",
-      "passage": "docs/reference/settings-json.md lines 189-196 (cold-Bootstrap/hermes setup), lines 488-489 (shifted from 486-487; orchestration.roles.<role> list omitting consolidator), and lines 1224-1228 (shifted from 1202-1206; archiving & task-documents/ omitting Consolidator)",
-      "reason": "261112-BUG-L92 edited only the layer-enforcement table (lines 433-434) and added the orchestration.qualityGate section (lines 988-1007), leaving the three pre-base deferred passages untouched; re-deferring DFR-W3TJPX onto the candidate blob with owner 261210-GCP-L3 unchanged."
-    },
-    {
-      "condition": {
-        "file": "docs/reference/settings-json.md"
-      },
-      "createdAt": "2026-12-14T05:27:01.928674Z",
-      "createdByLeaf": "261112-BUG-L92",
-      "fileBlob": "857e137d65c9658f62a79d8bd285e7315476d00c",
-      "id": "DFR-K01K5S",
+      "createdAt": "2027-01-01T00:49:19.983478Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "684bed36125b4dd52ccef31bd396917c8500b0eb",
+      "id": "DFR-S8ZTT6",
       "owner": "261112-KNO",
-      "passage": "docs/reference/settings-json.md line 1038 (shifted from 1016; Language Configuration custom table) and lines 1052-1060 (shifted from 1030-1038; Bend2 example)",
-      "reason": "261112-BUG-L92 edited only the layer-enforcement table (lines 433-434) and added the orchestration.qualityGate section (lines 988-1007), leaving the deferred Language Configuration custom table and Bend2 example untouched; re-deferring DFR-02A259 onto the candidate blob with owner 261112-KNO unchanged."
+      "passage": "docs/reference/settings-json.md lines 1039, 1063 (shifted from 1038; Language Configuration custom table) and lines 1066-1074 (shifted from 1052-1060; Bend2 example)",
+      "reason": "Pre-existing deferred passages untouched by 260715-CFGUI-L3 (shifted to lines 1039/1063 and 1066-1074); re-deferred onto the candidate blob with owner 261112-KNO unchanged."
+    },
+    {
+      "condition": {
+        "file": "docs/reference/settings-json.md"
+      },
+      "createdAt": "2027-01-01T00:49:19.983450Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "684bed36125b4dd52ccef31bd396917c8500b0eb",
+      "id": "DFR-T2C17S",
+      "owner": "261210-GCP-L3",
+      "passage": "docs/reference/settings-json.md lines 189-196 (cold-Bootstrap/hermes setup), lines 513-514 (shifted from 488-489; orchestration.roles.<role> list omitting consolidator), and lines 1249-1253 (shifted from 1224-1228; archiving & task-documents/ omitting Consolidator)",
+      "reason": "Pre-existing deferred passages untouched by 260715-CFGUI-L3 (lines 189-196 unchanged; lines 488-489 shifted to 513-514; lines 1224-1228 shifted to 1249-1253); re-deferred onto the candidate blob with owner 261210-GCP-L3 unchanged."
     }
   ],
   "document": "docs/reference/settings-json.md",
@@ -56,7 +56,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "anchor": {
-        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+        "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
         "content": "sha256:d81e8d0780eacf3f25a62a721e9fd7b4be10b70f14c5b48ba710cc06b31e33dd",
         "locator": {
           "kind": "symbol",
@@ -123,7 +123,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/gate_policy.py"
     },
     {
-      "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+      "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -143,17 +143,17 @@
       "path": "mcp/src/agents_remember/application/tool_answer_log.py"
     },
     {
-      "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+      "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
     {
-      "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+      "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
     },
     {
-      "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+      "blob": "4e392c4dd38d56248b8e6d1883ed3aedfb078bd5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
     },
@@ -183,7 +183,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/host_environment.py"
     },
     {
-      "blob": "bd77dbe33f4a4d1ac2befce7e6727da1a0375ce2",
+      "blob": "72edcb79080af9a19fe3dd3b40d1d559ca6f4930",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/publication_admission.py"
     },
@@ -193,7 +193,7 @@
       "path": "mcp/src/agents_remember/worktrees/role_handover_locator.py"
     },
     {
-      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+      "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -203,13 +203,13 @@
       "path": "mcp/src/agents_remember/cli/tool_log_stats.py"
     },
     {
-      "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+      "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/integrity/check_missing_onboarding.py"
     },
     {
       "anchor": {
-        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+        "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
         "content": "sha256:543818d383a256d6780b610978bbb520b97aa3e0175af1855d9f94c99786e8f2",
         "locator": {
           "kind": "symbol",
@@ -221,7 +221,7 @@
     },
     {
       "anchor": {
-        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+        "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
         "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
         "locator": {
           "kind": "symbol",
@@ -257,7 +257,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:faba0990269151d16328f42510bfcf2e1e0d071b3ecb1e869ed6f0c1f3920a15",
         "locator": {
           "kind": "symbol",
@@ -278,39 +278,39 @@
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_config.py"
     },
     {
-      "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+      "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
       "heading": "orchestration.curatorPipeline",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
     },
     {
-      "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+      "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
       "heading": "orchestration.curatorPipeline",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
     },
     {
-      "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+      "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
       "heading": "orchestration.curatorPipeline",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
     },
     {
-      "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+      "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
       "heading": "orchestration.curatorPipeline",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
-    "task": "261112-BUG"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

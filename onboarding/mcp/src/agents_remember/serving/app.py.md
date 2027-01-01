@@ -165,3 +165,8 @@ call plus the import.
 - `create_app` registers the canvas host and the presenter surface through `register_canvas_routes` after the API routes and before the static mount, then installs `RefuseCrossOriginWrites` and `RefuseForeignHosts`, so both surfaces sit behind the origin and host guards. \[35] [35]
 
 - Typed409 refusal routes are registered before canvas routes, so first-match routing refuses old authoring while retained reads keep their owners; explainer routes are wired only through explicit collaborators. Anchor: `refuse_replaced_canvas_authoring` [36]
+
+## Replay-mode flag on app state
+
+`create_app` stamps `app.state.ar_replay_mode = replay.before_tick is not None or replay.now is not None` after the knowledge-reader and knowledge-bytes registrations and before the optional `extra_api_routes` callback. The flag is the one in-process signal that this app was composed for replay or simulation, so a route registrar that must never serve live state can decline to mount: `cli/dashboard.py` reads it when registering the settings routes, and the `--sim` build passes `include_settings_routes=False`, so the settings surface is absent in both replay and simulation composition. The stamp carries no authentication or security meaning; it is a composition fact, not a guard.
+- `create_app` stamps `app.state.ar_replay_mode` from the replay projection's `before_tick`/`now` hooks before optional extra routes run. [37]

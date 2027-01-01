@@ -77,12 +77,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
             "content": "sha256:4d23723268c3a9cd278fff9b81a13c978be1f47923c422b5a611ceb7f62d7970",
             "locator": {
-              "end": 745,
+              "end": 766,
               "kind": "line_range",
-              "start": 693
+              "start": 714
             },
             "path": "dashboard/src/cockpit/Cockpit.tsx"
           },

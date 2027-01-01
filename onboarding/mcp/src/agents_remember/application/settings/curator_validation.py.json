@@ -1,0 +1,52 @@
+{
+  "path": "mcp/src/agents_remember/application/settings/curator_validation.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Candidate curator profiles are validated in memory without re-reading the settings file.\n\nAnchor: `validate_candidate_curator_profiles`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b1f139452f7abc2c4ef27c11f5dea3ae6988ee2",
+            "content": "sha256:23cd17a142bef5995f7f9b69b500bec216c40e2790bf7a3f09aa181cb9de4b48",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Host-seat exclusion is refused when the harness is not the supported host-seat harness.\n\nAnchor: `_host_seat_error`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b1f139452f7abc2c4ef27c11f5dea3ae6988ee2",
+            "content": "sha256:23cd17a142bef5995f7f9b69b500bec216c40e2790bf7a3f09aa181cb9de4b48",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Harness overhead tokens count toward the budget only for host_seat profiles.\n\nAnchor: `_check_one_curator_profile`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b1f139452f7abc2c4ef27c11f5dea3ae6988ee2",
+            "content": "sha256:23cd17a142bef5995f7f9b69b500bec216c40e2790bf7a3f09aa181cb9de4b48",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

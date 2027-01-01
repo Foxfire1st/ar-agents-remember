@@ -130,15 +130,14 @@
       ]
     },
     "5": {
-      "note": "Composition: the app registers this surface.\n\nAnchor: `create_app`, `register_requirements_routes`",
+      "note": "Composition: the app registers this surface. `create_app` now also stamps `app.state.ar_replay_mode` from the replay hooks, which is the flag the settings routes consult before mounting; the requirements registration path is unchanged.\n\nAnchor: `create_app`",
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
-            "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:e99dc6821eaf4c95a957cc1b30cf049d6e96d4f49c748be06c21d16b534abe70",
             "locator": {
-              "kind": "symbol",
-              "name": "create_app"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },

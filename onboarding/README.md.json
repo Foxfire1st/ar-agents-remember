@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
-        "content": "sha256:9e1575c25bd53433c340d0313bfbdfd8448c8384e9ec382f1a9a494bb5643b7c",
+        "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
+        "content": "sha256:b27c07b6404587e10e8e8aaf8c56b8e6ae890168bd31ed002f929dc3d0ffa7a0",
         "locator": {
           "end": 187,
           "kind": "line_range",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+        "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
         "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
         "locator": {
           "end": 8,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+        "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
         "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
         "locator": {
           "end": 214,
@@ -65,7 +65,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
             "content": "sha256:b12b7a0d62b351726c4377249d0b5bf0b95cd984581059e373f6e52de355d867",
             "locator": {
               "end": 36,
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
             "content": "sha256:a7dd2f1db2a5663f0d50ab1d69dc32bbd97bf4ba40e533fe36bf190216a02752",
             "locator": {
               "end": 112,
@@ -95,12 +95,12 @@
       ]
     },
     "3": {
-      "note": "The four install steps keep the number, order, titles and command lines of the getting-started page.",
+      "note": "The four install steps keep the number, order, titles and command lines of the getting-started page.\n\nAnchor: `Install steps`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
-            "content": "sha256:337793b4eae7a67587b0c1050e146d2e5f1daff84df7e1237fc0846049bc2fd0",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
+            "content": "sha256:8e850a7d8eabf3b4498042cdad8e8e206569aed357534085373b29153b421600",
             "locator": {
               "kind": "file"
             }
@@ -110,12 +110,12 @@
       ]
     },
     "4": {
-      "note": "The Status section gives package version 3.8.4 and Python 3.14, then directs readers to the release notes before installation.",
+      "note": "The Status section gives package version 3.9.0 and Python 3.14, then directs readers to the release notes before installation.\n\nAnchor: `3.9.0`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
-            "content": "sha256:18bd61a9a85a8d5b476bb84bb4f3c24f81fae6c642401bebae5b9d813f07b0bc",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
+            "content": "sha256:c4c9eb453b42d598d8a8a68c521834fed54b831c9f5a1a542372273b587ff757",
             "locator": {
               "end": 193,
               "kind": "line_range",
@@ -164,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
             "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
             "locator": {
               "end": 8,
@@ -176,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
             "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
             "locator": {
               "end": 214,

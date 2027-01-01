@@ -1,16 +1,35 @@
 {
   "path": "mcp/tests/paseo_allowance_table.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
+        "content": "sha256:674e15f39b849a2d47e8325be4499eede4d069310daec878ab8154b4b68f8a56",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-GZJWQ7",
+      "invariant": "INV-482RJ7",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.3",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Counts the read-only display references to installPrefix and listen in settingsApi.ts (1) and InstallationSection.tsx (2) under the Paseo single-path ADDRESS scan.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Every allowance is a count and a written reason, per rule and per file, in the one table.",
+      "note": "Every allowance is a count and a written reason, per rule and per file, in the one table, including read-only Settings `ADDRESS` entries for backend projection and frontend Installation display.",
       "targets": [
         {
           "anchor": {
-            "blob": "a956e84f5f54db3affbfed061123c50c45224066",
-            "content": "sha256:35a6a4ecb385f80c4a7b4111c13e1c1b6aa8dace5c99dfa1de9f29cac2986739",
+            "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
+            "content": "sha256:1893a527ab0d66bbc58be1047f2f2b39b34955e104508123a8112e3d946fa22f",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "ALLOWED"
             }
           },
           "kind": "test"
@@ -22,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a956e84f5f54db3affbfed061123c50c45224066",
+            "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
             "content": "sha256:7a02734bc12b88ba9e81a1afe2ebd0bed49ad9c88676d66d1159233587cb779e",
             "locator": {
               "end": 29,

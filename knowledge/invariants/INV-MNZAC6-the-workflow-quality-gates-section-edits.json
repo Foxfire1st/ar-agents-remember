@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans kernel projection, response DTO, application service, and WorkflowQualitySection with pytest and Vitest proofs to prevent fake editable controls for inert/boot-cached keys and keep preserved disk keys visible."
+  },
+  "applicability": "Dashboard Settings Workflow & Quality Gates section and backend GET /api/settings/state preservedDeferredKeys projection.",
+  "conditions": [
+    "Edits only the five per-use runtime-read keys (loops.defaults.maxRounds, roleMessageLimit, landing.commitCheckTimeoutSeconds, qualityGate.masterFullCheck, qualityGate.memoryCapBytes) with lifted positive-integer validation.",
+    "Discloses preserved top-level, deferred orchestration, extraArgs, and unused on-disk keys read-only without fake editable knobs."
+  ],
+  "exclusions": [
+    "Deferred orchestration keys (concurrency, gateDelegation, loops.defaults.complexity/reviewerReuse, loops.perLevel/perMaster) and top-level languages, which remain read-only preserved disclosures in v1."
+  ],
+  "id": "INV-MNZAC6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "260715-CFGUI-L3-worker-freeze-2-expanded-evidence.md#cfgui-r03--v1--secondary-settings-sections-build-sync-docs-memory-alignment--v390-bump; pytest 358 unit + 8 HTTP integration PASS and Vitest 86/86 PASS on clean tree 2ef73fac0adb46f7e44481acc4e236aa843c7374"
+      ],
+      "path": "260715-CFGUI-L3-curator-handoff.json"
+    },
+    "handoffEntry": "CFGUI-R03@v1 §1.2",
+    "leaf": "260715-CFGUI-L3",
+    "task": "260715-CFGUI"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Workflow & Quality Gates section edits only per-use runtime-read orchestration keys (loops.defaults.maxRounds, roleMessageLimit, landing.commitCheckTimeoutSeconds, qualityGate.masterFullCheck, and qualityGate.memoryCapBytes with human-readable byte formatting) with lifted invalid-input gating preserved across switches and discloses preserved top-level, deferred orchestration, extraArgs, and unused keys read-only without fake editable knobs.",
+  "supersedes": [],
+  "title": "Workflow & Quality Gates edits runtime-read keys and discloses deferred",
+  "writer": {
+    "at": "2027-01-01T01:24:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "260715-CFGUI-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
+  }
+}

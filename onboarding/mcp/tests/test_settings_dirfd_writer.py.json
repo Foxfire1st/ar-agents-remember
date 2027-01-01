@@ -1,0 +1,196 @@
+{
+  "path": "mcp/tests/test_settings_dirfd_writer.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+        "content": "sha256:bfe095d96378babdb774d2382e315816ff5b116b324111b20b9d358685d2ba21",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dirfd_writer_updates_closed_file_with_zero_chmod_on_existing_file"
+        }
+      },
+      "facet": "Verifies closed 444/555 updates never chmod settings.json (0 ms writable window) and restore exact 555 directory permissions.",
+      "id": "PRF-DG08FM",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+        "content": "sha256:fb3a7d5a7f25f7be3898f4d876414736fe944f322e4ec3a9b07b234bfb18de46",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dirfd_writer_reports_protection_restore_error_without_hiding_save"
+        }
+      },
+      "facet": "Verifies post-publication directory relock OSError returns saved outcome with explicit protectionRestoreError and closeCommand.",
+      "id": "PRF-KKPTSZ",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "On an existing closed settings file the writer performs no `chmod` on the file, publishes atomically, leaves no temp file and restores the directory mode.\n\nAnchor: `test_dirfd_writer_updates_closed_file_with_zero_chmod_on_existing_file`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "The read-only reader opens the directory with `O_NOFOLLOW` and never mutates bytes or permissions.\n\nAnchor: `read_user_settings_readonly`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d49562f0315eceedb63263bc20c0e63c7c95190",
+            "content": "sha256:b8780aecedab4e73146d61b5b92752171047ca41e5d359ba57a45de7ae123ac8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/readonly_reader.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A failed replace unlinks the staged temp file before the directory is re-locked, preserving the original bytes and inode.\n\nAnchor: `test_dirfd_writer_unlinks_temp_before_relocking_on_replace_error`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A post-publication re-lock failure is reported as `protectionRestoreError` without hiding the completed save.\n\nAnchor: `test_dirfd_writer_reports_protection_restore_error_without_hiding_save`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Symlinked directories, symlinked settings files, non-regular targets, corrupt JSON and non-owner directory or file are all refused with typed codes and without clobbering bytes.\n\nAnchor: `test_dirfd_writer_refuses_non_owner_symlink_non_regular_and_corrupt`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Absent-file creation modes, no-clobber concurrent appearance, unwritable-ancestor refusal and stale-etag refusal are pinned.\n\nAnchor: `test_dirfd_writer_absent_creation_no_clobber_and_unwritable_ancestor`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The write lock lives in the state home outside the configuration folder and serializes concurrent writers.\n\nAnchor: `test_external_settings_lock_lives_in_state_home_and_serializes_threads`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Read-only state and validation are chmod-free, and the legacy settings location is refused on both surfaces.\n\nAnchor: `test_read_only_surfaces_are_chmod_free_and_legacy_location_is_refused`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+            "content": "sha256:a211e592e0bb8e3d42dbb8801bd08288965c7b7c0351501846a4bb4428997373",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The writer pins an owner-verified directory descriptor, stages a pre-moded temp file and publishes via `os.replace` or a no-clobber link.\n\nAnchor: `atomic_write_user_settings`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+            "content": "sha256:3fea5738b8000cb73979470817acae74993a023af1a6039518ba1e689b3585a0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The external POSIX flock paired with an in-process mutex serializes settings writes from the state home.\n\nAnchor: `settings_write_lock`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+            "content": "sha256:e9610ee5057ee99cf3259db8fd21f3df98aaf0cae193fb65305b6fb2d6e77217",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/settings/locks.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,2776 @@
+{
+  "closed": true,
+  "leaf": "260715-CFGUI-L3",
+  "review": {
+    "handedOverBy": {
+      "at": "2027-01-01T02:09:23+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "260715-CFGUI-L3",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26071503-cf03-4000-8000-260715000305",
+      "task": "260715-CFGUI"
+    },
+    "reviewer": {
+      "at": "2027-01-01T02:09:23+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "260715-CFGUI-L3",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26071503-cf03-4000-8000-260715000304",
+      "task": "260715-CFGUI"
+    },
+    "round": 2,
+    "tree": "d26d10f8e6856653a179a6b07013e91ab5d380d0",
+    "verdictRef": "notes/reports/reviewer/26071503-cf03-4000-8000-260715000304/role-launch/260715-CFGUI-L3-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-11C0ZT",
+      "items": [
+        "sha256:19b10854077b17b4415a26cfcfddf67915e1fefa1d4e1f15855d9950c25ef738"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:19b10854077b17b4415a26cfcfddf67915e1fefa1d4e1f15855d9950c25ef738"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1ABJBP",
+      "items": [
+        "sha256:330d363f8c9ad74ce2c807ac734d0787bd040332d1db78d9058f5d0d7b016a94"
+      ],
+      "reason": "Reviewed root overview.md: adding a Settings tab E2E test in cockpit.spec.ts does not change repository-level architecture.",
+      "sources": [
+        {
+          "blob": "64c961c2eb7156e0453230a3a5475877ac37e21e",
+          "path": "dashboard/e2e/cockpit.spec.ts"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:788dbd025c9f1fd4001c470bf2e90abda8f0ac2cb59032412c510c6e43e992b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:4d1ae9b93095fe40f98a631f210424971615184c9a8774f04433cf65bd662f00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1Q4GW3",
+      "items": [
+        "sha256:937c9a6168766724bc10815207c3a92e859e4199df575978cf58e90da521ccaf"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed lockDigest and profileDigest solely for the CFGUI-R03@v1 §5 v3.9.0 mcp/uv.lock bump; Curator ingestion doctrine budget and REPOSITORY_TEST_INPUT_CONSUMERS registration remain unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1XARQJ",
+      "items": [
+        "sha256:1f13a95adee795faa510e8d669ecee2a146966db008898bd4563a000285e526f"
+      ],
+      "reason": "Updated card and sidecar for CuratorProfileSettings, AppSettingsProjection, preservedDeferredKeys, and Paseo address allowance count.",
+      "sources": [
+        {
+          "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
+          "path": "dashboard/src/data/settingsApi.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/settingsApi.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-23MYVZ",
+      "items": [
+        "sha256:a33ca12f853144ded93e525d896dddf8cb5ee95fb5c957d0112065e811b17913"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:a33ca12f853144ded93e525d896dddf8cb5ee95fb5c957d0112065e811b17913"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2V5WHA",
+      "items": [
+        "sha256:67fd448e3e21002e2e95bf4ad83b23e3a39b8ab6c5f038455740f49bb2bbc760",
+        "sha256:74a7d21ba8cf62873bbea0353f4833595a28dfbd1586dba3e73b9b1c0cb8d1c9"
+      ],
+      "reason": "Authored new file card and sidecar for Podracer OKLCH secondary Settings styles and <=40rem definition-grid collapse.",
+      "sources": [
+        {
+          "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+          "path": "dashboard/src/panels/settings/secondaryStyles.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/secondaryStyles.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:bb4b00f0d571544c43737f122dfd220bf12c2df5d77cf47373540eb6e163aebd",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:ac5687e3d4428dee4d39a1d3e7ddec73885557a9ef59e265eafde04f7ee7f3e4",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:bf179fa5d809ecc5c5b63787d834fd6a148617f311f9130b88e2c659b3cb5fb5",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:52f98d4892e1283c9cdbff851d69711c701445645d1a2ceeacfea1791e5ec962",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2VEXPB",
+      "items": [
+        "sha256:a3639f7fd8b242343cae5a0f7690410f411e87e9b99164978b7e459fa973db47"
+      ],
+      "reason": "mcp/certification-profile-v1.json regenerated all 28 lockDigest values and outer profileDigest against the v3.9.0 mcp/uv.lock and unchanged dashboard/package-lock.json, preserving the invariant.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "deferralIds": [
+        "DFR-7MN2N4"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3PWQGP",
+      "items": [
+        "sha256:297ed14485ea930cdea4ad467b2d21ceec6f345c02e425a65b9351dab098b579"
+      ],
+      "reason": "Confirmed docs/features.md 5-tab and Settings Page updates and re-deferred untouched DFR-RG4Q2F.",
+      "revision": 56,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3TN76M",
+      "items": [
+        "sha256:a37e6afa50b8d2d100bc5cf283be6b17391792126a2c972b0bbb6df420ab7017"
+      ],
+      "reason": "Internal ActionBarButtons prop threading of canDiscard from SettingsActionBar; Discard enablement invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:a37e6afa50b8d2d100bc5cf283be6b17391792126a2c972b0bbb6df420ab7017"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:788dbd025c9f1fd4001c470bf2e90abda8f0ac2cb59032412c510c6e43e992b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:4d1ae9b93095fe40f98a631f210424971615184c9a8774f04433cf65bd662f00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3ZA1SM",
+      "items": [
+        "sha256:94a4a83c8f95cb421ad1d4d2be7cc3924291607b9609dc30dcf49bab48ba1875"
+      ],
+      "reason": "mcp/certification-profile-v1.json updated only v3.9.0 lockDigest and profileDigest values; Python 3.14 minor and uv minor-link verification without invoking uv remain unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-44DDGZ",
+      "items": [
+        "sha256:a3475c3fa90e006a3b40b09ea67009ea2a281a679c9716cf7d0f3d382818cc59",
+        "sha256:c3fdc09c11842357355e05fe3b4d9f707783ee1260263b6c4540fef87ceb4b6b"
+      ],
+      "reason": "Authored new file card and sidecar for strictly read-only redacted Installation summary, protection status, trust-boundary note, and copyable commands.",
+      "sources": [
+        {
+          "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
+          "path": "dashboard/src/panels/settings/InstallationSection.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/InstallationSection.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-47NWGC",
+      "items": [
+        "sha256:7ec04b76b03ebfc869deefd3a01bc0a3150e0aaac475e6e40464cbbf1f61eae4"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:7ec04b76b03ebfc869deefd3a01bc0a3150e0aaac475e6e40464cbbf1f61eae4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4H3BFJ",
+      "items": [
+        "sha256:70867c72cd3e282934bb706a4481395a1f376554162dea82c9174a6e8aeaa8e5"
+      ],
+      "reason": "Updated card prose to record the 5th Settings tab E2E test coverage across all four Settings sections.",
+      "sources": [
+        {
+          "blob": "64c961c2eb7156e0453230a3a5475877ac37e21e",
+          "path": "dashboard/e2e/cockpit.spec.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/e2e/cockpit.spec.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4HKFHD",
+      "items": [
+        "sha256:5bd1d59422990cbb0822b751bbceb32139657192b6cb5225514ebe60def70bca"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:5bd1d59422990cbb0822b751bbceb32139657192b6cb5225514ebe60def70bca"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4VJW6P",
+      "items": [
+        "sha256:9897e321302d6a6d1c9fe8612d834526149049df284b1f4b13f483c8a3d53490"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:9897e321302d6a6d1c9fe8612d834526149049df284b1f4b13f483c8a3d53490"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4WKPSG",
+      "items": [
+        "sha256:43623e39ad73e885ae0ac483a6f97e0922f2ce9d08be92b6de0aab4ad4895cf6"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:43623e39ad73e885ae0ac483a6f97e0922f2ce9d08be92b6de0aab4ad4895cf6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4XM89D",
+      "items": [
+        "sha256:c7e65578688412d76fe229530a82679ccc79e7d8e50b5e7487255f0b28f661c8"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:c7e65578688412d76fe229530a82679ccc79e7d8e50b5e7487255f0b28f661c8"
+    },
+    {
+      "deferralIds": [
+        "DFR-6CA6KK"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-50BQTA",
+      "items": [],
+      "reason": "Retained pre-base confirmation on unedited CONTRIBUTING.md and deferred line 15 (omits package_data/{citations,verification}) and lines 74, 91 (omits --ensure and 4th languages warm step in scripts/bootstrap-mcp-venv.sh).",
+      "revision": 85,
+      "subject": "DPD-78737N"
+    },
+    {
+      "because": [
+        "DEC-BGTT4Z"
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "weaken",
+      "id": "ROW-567WKR",
+      "items": [],
+      "reason": "CFGUI-R03@v1 §4 / MIK-R137 v2 aligns the settings-reference invariant with the sole carved-out Dashboard POST /api/settings/user dirfd transient unlock/relock surface and its loopback trust boundary and SIGKILL recovery.",
+      "revision": 3,
+      "subject": "INV-R34KP2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-59CB41",
+      "items": [
+        "sha256:1a4a011c4cc8ad05c9be63bf8538526bb42b92b7c3d6885ddee065c5b4298da7"
+      ],
+      "reason": "Updated card and sidecar to document the sole POST /api/settings/user dirfd transient unlock/relock carve-out in _close_user_settings_permissions.",
+      "sources": [
+        {
+          "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+          "path": "mcp/src/agents_remember/install/runtime.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/install/runtime.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5F6753",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed mcp/certification-profile-v1.json.md: v3.9.0 lockDigest and profileDigest refreshes are purely mechanical digest updates; card prose and boundaries remain accurate.",
+      "sources": [
+        {
+          "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6MSV12",
+      "items": [
+        "sha256:b607c85d3c7d8fe28e26a693977f9fcad4614bdb16bef69b8d02c2741cee5822"
+      ],
+      "reason": "Additive TypeScript wire interfaces and field types supporting CuratorProfileSettings, AppSettingsProjection, and preservedDeferredKeys; behavioral contracts are carried by CFGUI-R03@v1 §1.1-§1.3.",
+      "subject": "hunk:sha256:b607c85d3c7d8fe28e26a693977f9fcad4614bdb16bef69b8d02c2741cee5822"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6MXTAY",
+      "items": [
+        "sha256:7e97bd5e477ba2119296ff0470f38384382d1390620ba2ac939e11dfb8350f1e"
+      ],
+      "reason": "Additive TypeScript wire interfaces and field types supporting CuratorProfileSettings, AppSettingsProjection, and preservedDeferredKeys; behavioral contracts are carried by CFGUI-R03@v1 §1.1-§1.3.",
+      "subject": "hunk:sha256:7e97bd5e477ba2119296ff0470f38384382d1390620ba2ac939e11dfb8350f1e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6PATVC",
+      "items": [
+        "sha256:6707cd2f7b49f6f9e47404849ac6d29b337e806f07d05ad11c707d2e48ad887a"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:6707cd2f7b49f6f9e47404849ac6d29b337e806f07d05ad11c707d2e48ad887a"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 3
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 6
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 4
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 5
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 6
+        }
+      ],
+      "id": "ROW-6TPKK0",
+      "items": [],
+      "reason": "Examined all members after INV-0F6N9Y removed its obsolete exclusion of a Dashboard settings editor UI; the guided curation core transaction, promotion, and observer-routing guarantee is unchanged.",
+      "revision": 13,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6TQ03N",
+      "items": [
+        "sha256:e377782460df33d246172a37eeea1cbc6cc25fe899b012f6a6a9adfa6421a059"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:e377782460df33d246172a37eeea1cbc6cc25fe899b012f6a6a9adfa6421a059"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-789HNB",
+      "items": [
+        "sha256:cd6735f90402170fadc695ad0e3c5c2bd1277335a7e8cc4401032310fec5568d"
+      ],
+      "reason": "Updated card prose for mergeRevalidatedState preserving appSettings and preservedDeferredKeys during focus revalidation.",
+      "sources": [
+        {
+          "blob": "4e9a5c28812c4f5f78cc8499b7b68224b5d280f1",
+          "path": "dashboard/src/panels/settings/useSettingsController.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/useSettingsController.ts"
+    },
+    {
+      "deferralIds": [
+        "DFR-EQNJHV",
+        "DFR-WE6D0D",
+        "DFR-BTFT5P",
+        "DFR-GKE569",
+        "DFR-A7WZ05"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7B0TA7",
+      "items": [
+        "sha256:9a53be18943ff2db55f027b93cac5898e21646fa2776c9ecf6bf062b6b39a0c6"
+      ],
+      "reason": "Confirmed docs/dashboard.md 5-tab and Settings Page documentation, keeping DFR-A7WZ05 resolved and useShownModelOptions re-anchored, and updated shifted post-edit line numbers (line 133; lines 267-273) on the four re-deferred 261112-BUG deferrals.",
+      "revision": 18,
+      "subject": "DPD-23C91T"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7JKABF",
+      "items": [
+        "sha256:e20f983332bf192c40c33de1ea6d53bfebc017f73db0376af57a6fce4aeedc6e"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md: additive settings test assertions and two paseo_allowance_table.py entries do not change test-suite layout.",
+      "sources": [
+        {
+          "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        },
+        {
+          "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+          "path": "mcp/tests/test_settings_http_api.py"
+        },
+        {
+          "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+          "path": "mcp/tests/test_settings_kernel_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7V1E8Q",
+      "items": [
+        "sha256:0e5c36c29f1e9db7e33e73d10e1d424fe96b4ec06c34c22c7c21f234095ae281"
+      ],
+      "reason": "Internal import and helper functions (diffCuratorPipeline, diffWorkflowAndQualityGate) invoked solely by buildSettingsOperations; minimal null-free patch invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:0e5c36c29f1e9db7e33e73d10e1d424fe96b4ec06c34c22c7c21f234095ae281"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8W9FY2",
+      "items": [
+        "sha256:5c36f586203c3f95f6f32294318cbf34bf40bf54d94447ba63cb962441d026be"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:5c36f586203c3f95f6f32294318cbf34bf40bf54d94447ba63cb962441d026be"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-93A2ZA",
+      "items": [
+        "sha256:3fb6bcdc8862c1e85a23fa82ff505b4a5dac4f7a24a406e375678df3e0bd88e5"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:3fb6bcdc8862c1e85a23fa82ff505b4a5dac4f7a24a406e375678df3e0bd88e5"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-9MPPET",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members after docs/llms.txt changed only the Dashboard tab count (4 -> 5); consolidation role/operation counts and memory-only consolidation lifecycle guarantee are unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:1364ebefc7567a21676a67bf8c1d7c77cb4f3d4f451f53d2bc8286f502dfe60c",
+            "locator": {
+              "kind": "symbol",
+              "name": "MainLayers"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:1364ebefc7567a21676a67bf8c1d7c77cb4f3d4f451f53d2bc8286f502dfe60c",
+            "locator": {
+              "kind": "symbol",
+              "name": "MainLayers"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-4S029K"
+        },
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "VIEWS"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:9f8d108aeea17646bccdcbf862a35af2f6a86e5205172661ec7cff78bc79c0f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "VIEWS"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-51Q8P8"
+        },
+        {
+          "after": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:8c7fc8b904111437d20727f835c0dd584dc79d4ba8c7f86076e69b7b57515f65",
+            "locator": {
+              "kind": "symbol",
+              "name": "CockpitShell"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "8667a3deee191627b1a9fb6c92084157f29a8726",
+            "content": "sha256:8c7fc8b904111437d20727f835c0dd584dc79d4ba8c7f86076e69b7b57515f65",
+            "locator": {
+              "kind": "symbol",
+              "name": "CockpitShell"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-Z2FC1D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-A1GJFH",
+      "items": [],
+      "reason": "CFGUI-R03@v1 §4 aligns admission.justification ('five-entry bar') and Cockpit.tsx realization rationales (RLZ-4S029K, RLZ-51Q8P8, RLZ-Z2FC1D) with the 5-tab statement including Settings.",
+      "revision": 2,
+      "subject": "INV-XB45X4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A1M34F",
+      "items": [
+        "sha256:f1efef4862f2e68f300d6dbb75d59bc6d5729a29577ae9ad9e33ffb34bff1d28"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:f1efef4862f2e68f300d6dbb75d59bc6d5729a29577ae9ad9e33ffb34bff1d28"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BESD59",
+      "items": [
+        "sha256:41fb64b14ad66d957e9cfdf04f39342d9fa120fed1757b25b323842c61da01fc",
+        "sha256:6b55bdf624f2ff9fff1c44df5ce6cd3f94d9f6e47ac5b88b02f1391b2ce5c560"
+      ],
+      "reason": "Authored new file card and sidecar for Curator Pipeline profile list, defaultProfile picker, synchronous action-drawer reset, and profile editor.",
+      "sources": [
+        {
+          "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+          "path": "dashboard/src/panels/settings/CuratorPipelineSection.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/CuratorPipelineSection.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BSEZBB",
+      "items": [
+        "sha256:d78205f7fcdbf297eca3831129391fe0bfa36aec80df99860c9f3b3a0b364ee8"
+      ],
+      "reason": "Reviewed dashboard/src/data/overview.md: additive CuratorProfileSettings, AppSettingsProjection, and preservedDeferredKeys types in settingsApi.ts do not change the data-layer architecture.",
+      "sources": [
+        {
+          "blob": "b429aac6b4d93a8dd89355c81e99ed17d03f4ee0",
+          "path": "dashboard/src/data/settingsApi.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C0W5MN",
+      "items": [
+        "sha256:6bf19109a51b4b0cb7da98d2ce5a093563ae248a218ab6311608dbb8a5c2c22f"
+      ],
+      "reason": "Updated settings route overview for all four Settings sections, nine new files, and lifted local validation boundaries.",
+      "sources": [
+        {
+          "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+          "path": "dashboard/src/panels/settings/ActionBar.tsx"
+        },
+        {
+          "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+          "path": "dashboard/src/panels/settings/CuratorHostSeatFields.tsx"
+        },
+        {
+          "blob": "62e0a689182f1ecb19d008ce72fd52de4e0257d1",
+          "path": "dashboard/src/panels/settings/CuratorPipelineSection.tsx"
+        },
+        {
+          "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+          "path": "dashboard/src/panels/settings/CuratorProfileActionPanels.tsx"
+        },
+        {
+          "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+          "path": "dashboard/src/panels/settings/CuratorProfileFields.tsx"
+        },
+        {
+          "blob": "6161634e95e0072f2b2daefade795292cc2d7163",
+          "path": "dashboard/src/panels/settings/InstallationSection.tsx"
+        },
+        {
+          "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+          "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+        },
+        {
+          "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
+          "path": "dashboard/src/panels/settings/SettingsSecondarySections.test.tsx"
+        },
+        {
+          "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+          "path": "dashboard/src/panels/settings/WorkflowQualitySection.tsx"
+        },
+        {
+          "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+          "path": "dashboard/src/panels/settings/curatorPipelineModel.ts"
+        },
+        {
+          "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+          "path": "dashboard/src/panels/settings/draftOps.test.ts"
+        },
+        {
+          "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+          "path": "dashboard/src/panels/settings/draftOps.ts"
+        },
+        {
+          "blob": "26f520f631788ebf4401eeff5a8a1b4cbedad240",
+          "path": "dashboard/src/panels/settings/secondaryStyles.ts"
+        },
+        {
+          "blob": "4e9a5c28812c4f5f78cc8499b7b68224b5d280f1",
+          "path": "dashboard/src/panels/settings/useSettingsController.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:bb4b00f0d571544c43737f122dfd220bf12c2df5d77cf47373540eb6e163aebd",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:ac5687e3d4428dee4d39a1d3e7ddec73885557a9ef59e265eafde04f7ee7f3e4",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CDNKBF",
+      "items": [
+        "sha256:5d63dca5cda5f19cb345a2c30115715d951b68a9dcc067a3661aae1f1ce8d364"
+      ],
+      "reason": "mcp/certification-profile-v1.json recomputed canonical profileDigest for the v3.9.0 lockDigest update; declared test consumers and selector configurationDigest remain unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CS7EAW",
+      "items": [],
+      "reason": "Confirmed benchmarks/docs/benchmarks-methodology.md remains accurate after install/runtime.py docstring update.",
+      "revision": 7,
+      "subject": "DPD-VXKNMA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CT9T49",
+      "items": [
+        "sha256:25656c7d6d486eff56c1f69611bcd92abdc0972d34f6104cfc0e5a7b0a36d5cd",
+        "sha256:a01fff1ab21d6226959a9e7aa870c537ee36c68a4541e1a5b938035cfb060140",
+        "sha256:f74f320d6943330d4c13fea6f715678237eaf8794c86a6f4809a7033d9b7bfe1"
+      ],
+      "reason": "Updated card and sidecar to cover secondary-section patch diffs and Curator Pipeline helper unit cases.",
+      "sources": [
+        {
+          "blob": "889da794270fd132ca91314d5ce5a11c1c6250f5",
+          "path": "dashboard/src/panels/settings/draftOps.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/draftOps.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D9M80A",
+      "items": [
+        "sha256:44c56c63e4f54859cdefe4b78820db45d1f0dd304bbad4e976bd08daf7049dbf"
+      ],
+      "reason": "Internal mergeRevalidatedState helper preserving appSettings and preservedDeferredKeys across focus revalidation; contract is carried by CFGUI-R03@v1 §1.3.",
+      "subject": "hunk:sha256:44c56c63e4f54859cdefe4b78820db45d1f0dd304bbad4e976bd08daf7049dbf"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a7d859c19b587fd7c59e06414aadacd0ef1451d7",
+            "content": "sha256:b27c07b6404587e10e8e8aaf8c56b8e6ae890168bd31ed002f929dc3d0ffa7a0",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "2f5962ec0d987a2a2e2970a213759ff1b57a2dd1",
+            "content": "sha256:9e1575c25bd53433c340d0313bfbdfd8448c8384e9ec382f1a9a494bb5643b7c",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DE9B9M",
+      "items": [
+        "sha256:4a688ede0f8f69e288bbcbb59feb07f1db2c6cfe7b44f95aec74a6b1df88f877"
+      ],
+      "reason": "README.md Status line updated to 3.9.0 matching mcp/pyproject.toml, with no release-candidate wording.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "weaken",
+      "examined": [
+        {
+          "id": "INV-0XVSYN",
+          "revision": 1
+        },
+        {
+          "id": "INV-4GV8PF",
+          "revision": 2
+        },
+        {
+          "id": "INV-9E86TC",
+          "revision": 1
+        },
+        {
+          "id": "INV-R34KP2",
+          "revision": 3
+        },
+        {
+          "id": "INV-R4DZS7",
+          "revision": 1
+        },
+        {
+          "id": "INV-R4QNJW",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DK7JAF",
+      "items": [
+        "sha256:09e4bac1a73cc64c57f5d6454ff804a7c24d3bc24f0d03d371a9911ce361b0f5"
+      ],
+      "reason": "Examined all 6 members including the new Dashboard Settings writer invariant; updated guarantee and routes for the MIK-R137 v2 POST /api/settings/user dirfd carve-out while keeping install, user_settings_init, server_info, reads, and test guards intact.",
+      "revision": 4,
+      "subject": "FAM-23CS4N"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DRGSQQ",
+      "items": [
+        "sha256:e3017f56c3e71d46a2b172387d65c1f34aece405061e68c0817b977a2709ed0c"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:e3017f56c3e71d46a2b172387d65c1f34aece405061e68c0817b977a2709ed0c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E7R0P3",
+      "items": [
+        "sha256:3a2a7d0780abb27be8335eb10fd09a4761b45203a8811f23475b9f16f84e433b",
+        "sha256:9a2d7ab9d4636e52be88b9006e3a62cea792519388f17cc79c803250e017a4d8",
+        "sha256:fb7158f85ae498c0c4235964abaf24ad6b8a23e480ab59728d70bb3d74dd11b0"
+      ],
+      "reason": "Updated card and sidecar for test_extract_preserved_deferred_keys_lists_non_v1_orchestration_entries and exact symbol anchors.",
+      "sources": [
+        {
+          "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+          "path": "mcp/tests/test_settings_kernel_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_kernel_policy.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "684bed36125b4dd52ccef31bd396917c8500b0eb",
+            "content": "sha256:2071bd59b0bd48ea02518ac5ce6c642f513a44f1a698678d045ff643ac00d85a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/settings-json.md"
+          },
+          "before": {
+            "blob": "857e137d65c9658f62a79d8bd285e7315476d00c",
+            "content": "sha256:4745802b697db085bfcf771ef3df87450b1cd6c2ed2eb8e283f1d930bf3667ab",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/settings-json.md"
+          },
+          "id": "RLZ-B5AG32"
+        },
+        {
+          "after": {
+            "blob": "9cc28bdb0d04436ecac5fcf90773068c7f1686df",
+            "content": "sha256:0cde8363e5357706a66cad760724b9724fab0f0666311b260f54e2e3e3e99554",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
+            "content": "sha256:0adac7b97ebca1db12277a2d82acbb0fe102491063949fe7cd5b4d1330568dc6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-ER09WE"
+        },
+        {
+          "after": {
+            "blob": "b73693e9c5b963e6c1a05e1ebdcae788f8c0bc38",
+            "content": "sha256:3971b558b8d87a0f43a89006b0c4588b6761282327f4fd49afdd89bed8d859e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "af7e24797104f1907be33d981f8fcebfd6dbc420",
+            "content": "sha256:1bf890217f1168c705a1f73b2452f7240dda8738bc98f1afbef8d9520d42bf40",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-EAMWDS",
+      "items": [
+        "sha256:24f0035317417a16a0e00b076864fe9c43c1b2a849ac6d4f075869dbaaaa12c7"
+      ],
+      "reason": "Only Dashboard tab count and POST /api/settings/user protection passages changed in docs/architecture.md, docs/features.md, and docs/reference/settings-json.md; multi-language anchor documentation and check-public-docs 0-finding status remain unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EKQAM4",
+      "items": [
+        "sha256:1a1244802a61efe0d17dd612a9938f39bee83443f27804a58eebbb556d544c4e",
+        "sha256:7130f51993cfbab9786e7c7671ec75eec4263e5e711a635af688e11e4dca5b95"
+      ],
+      "reason": "Authored new file card and sidecar for pure Curator Pipeline budget math, env-var/extraBody validators, reference helpers, CLI quoting, and byte formatting.",
+      "sources": [
+        {
+          "blob": "d8ed37a3eebf673f48b5894cfef8e3eac52485d5",
+          "path": "dashboard/src/panels/settings/curatorPipelineModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/curatorPipelineModel.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EYRRYY",
+      "items": [
+        "sha256:69d866f7de49d3c32bb54a4e60c61735ff3632d565eadaa56f4c3c8217da5bf9"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:69d866f7de49d3c32bb54a4e60c61735ff3632d565eadaa56f4c3c8217da5bf9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FA2ARB",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Refreshed ref 14 anchor to exact SERVER_VERSION span in version.py after v3.9.0 bump.",
+      "sources": [
+        {
+          "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FSBYVJ",
+      "items": [
+        "sha256:878bc4ddb2e5c7ec94ef4169e131812e15dabf0a3c31cb62ef4bb3d3721bca85"
+      ],
+      "reason": "Internal ActionBarButtons prop threading of canDiscard from SettingsActionBar; Discard enablement invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:878bc4ddb2e5c7ec94ef4169e131812e15dabf0a3c31cb62ef4bb3d3721bca85"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FY5VCC",
+      "items": [
+        "sha256:8bcc86ddc467a28ff406e85e18b561a01acd1be1b4866a9473ca586c2f64c140"
+      ],
+      "reason": "Additive TypeScript wire interfaces and field types supporting CuratorProfileSettings, AppSettingsProjection, and preservedDeferredKeys; behavioral contracts are carried by CFGUI-R03@v1 §1.1-§1.3.",
+      "subject": "hunk:sha256:8bcc86ddc467a28ff406e85e18b561a01acd1be1b4866a9473ca586c2f64c140"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G6QD0J",
+      "items": [
+        "sha256:d39e6bd0a49824fb2b3001f15c7db281f613915bd16eaf5bc3a79016f2294469"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:d39e6bd0a49824fb2b3001f15c7db281f613915bd16eaf5bc3a79016f2294469"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GF3NXJ",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated card and sidecar source-checkout fallback version from 3.8.4 to 3.9.0.",
+      "sources": [
+        {
+          "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GXY6PF",
+      "items": [
+        "sha256:2b44f6cc83759896c86e6842a64b77a7fe59c7660ca800c8026d15beca75f1b7",
+        "sha256:435a0fd7265dd82402664208c829d6bf030eba0fabdc3f057a66249f461955b6"
+      ],
+      "reason": "Authored new file card and sidecar for the five per-use runtime-read workflow/quality-gate controls and read-only preserved-keys disclosure.",
+      "sources": [
+        {
+          "blob": "61be7f2584e1a824d716005e8f339359c873e57f",
+          "path": "dashboard/src/panels/settings/WorkflowQualitySection.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/WorkflowQualitySection.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+            "content": "sha256:fba007d40ecc71949ee5fa3fd3b20b382dbc27706e8f0ea16e709e37dbd8dde7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "content": "sha256:f6ac7e81cbc3774faee02441bc0099fa5bda2de06f8feeeef8ab6064b1ffe395",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+            "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "content": "sha256:5e87163699afd01e653a1bde2481a9a3e9015de60b5325c9afa4247a5d3b597f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+            "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "content": "sha256:5e87163699afd01e653a1bde2481a9a3e9015de60b5325c9afa4247a5d3b597f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GZWY1H",
+      "items": [
+        "sha256:f62b3dfcfd160038106e7da77517870e3e0df9fdeb0c4753bdef25621b25b6cf"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock changed only the package version (3.8.4 -> 3.9.0); the mcp>=2.3.0,<3 floor and MCPServer.remove_tool guarantee remain unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H7XD6F",
+      "items": [
+        "sha256:03422c32b4ea566fb00339062c95e30d6741d05f052ed5e900f3e64eb413c7b1",
+        "sha256:6eba416a36f0bd0203510ef58aa95ec66b6f0af3b21c2b61c303f2c988092f71",
+        "sha256:b6b09d0bc03201cea9210184c9732fd5689a9818302f14e1ddef19dd464dc4f0"
+      ],
+      "reason": "Updated card and sidecar for preservedDeferredKeys round-trip assertion and upgraded file locators to exact symbol anchors.",
+      "sources": [
+        {
+          "blob": "01b3381b0df619821a91fb194295aeb734afd656",
+          "path": "mcp/tests/test_settings_http_api.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_http_api.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HYZB0X",
+      "items": [
+        "sha256:3a8d8e6c6b7cb8ac69d03d7e90295eec6633f40c802f16050cd48605c3100dfe"
+      ],
+      "reason": "Internal import and helper functions (diffCuratorPipeline, diffWorkflowAndQualityGate) invoked solely by buildSettingsOperations; minimal null-free patch invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:3a8d8e6c6b7cb8ac69d03d7e90295eec6633f40c802f16050cd48605c3100dfe"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+            "content": "sha256:6e4d8714b893db78f564c4afe3e975eb41c52607b0f34239ddef7d314e13d06a",
+            "locator": {
+              "kind": "symbol",
+              "name": "buildSettingsOperations"
+            },
+            "path": "dashboard/src/panels/settings/draftOps.ts"
+          },
+          "before": {
+            "blob": "1c6ab6c1962a266adbdcef7a718640f08372bc72",
+            "content": "sha256:18d20357bab1c4b9397234e4aa1657e77bf818fbfcf47a913962dae933332350",
+            "locator": {
+              "kind": "symbol",
+              "name": "buildSettingsOperations"
+            },
+            "path": "dashboard/src/panels/settings/draftOps.ts"
+          },
+          "id": "RLZ-099WC8"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-J6ZAVS",
+      "items": [
+        "sha256:e07eecbefcccb071ed86e51b54b2120b0a754d93e4d5db884a3824f717ccbd02"
+      ],
+      "reason": "buildSettingsOperations appended diffCuratorPipeline and diffWorkflowAndQualityGate calls for secondary Settings sections without altering Agent Roles capability, provenance, or minimal-op behavior.",
+      "revision": 1,
+      "subject": "INV-N9W56A"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JABA0M",
+      "items": [
+        "sha256:3209387a2e4ba03c1a7050b7274036b0aeca31d84674db63c647c3002b992399"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:3209387a2e4ba03c1a7050b7274036b0aeca31d84674db63c647c3002b992399"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JJHW4B",
+      "items": [
+        "sha256:a1f4e48e628ef29e9f2f037972c053c9baecdbbe93e3508e73486c966d19cd80"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:a1f4e48e628ef29e9f2f037972c053c9baecdbbe93e3508e73486c966d19cd80"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K2D840",
+      "items": [
+        "sha256:94ae96868296b215e66ebaa3ca32b14c7b47ccbef6dd80188e11fa4355adcaeb"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:94ae96868296b215e66ebaa3ca32b14c7b47ccbef6dd80188e11fa4355adcaeb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K75BYD",
+      "items": [
+        "sha256:edcf58118131291f4698c5062a55ebc02217d368414be6ec7cb2403fa3bd67f8"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:edcf58118131291f4698c5062a55ebc02217d368414be6ec7cb2403fa3bd67f8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KTH902",
+      "items": [
+        "sha256:3fb49e11b6bab488b6126f197ff2bc6f5f7fcd8f4d8a1104826902c93b23e992"
+      ],
+      "reason": "Updated card and sidecar for four-section keyboard-navigable rail, lifted useLocalValidationDrafts and resetGeneration, and canDiscard gating.",
+      "sources": [
+        {
+          "blob": "2b2ca32cdee6dd3e56dc833465bedd733818d52a",
+          "path": "dashboard/src/panels/settings/SettingsPanel.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/SettingsPanel.tsx"
+    },
+    {
+      "deferralIds": [
+        "DFR-29SBNB"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-M168TE",
+      "items": [],
+      "reason": "Deferred docs/reference/runtime-layout.md line 227 because CFGUI-R03@v1 §3 left it unedited and the settings.json writer cell omits the Dashboard Settings tab (POST /api/settings/user).",
+      "revision": 32,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MEJRH9",
+      "items": [
+        "sha256:17a4751263252b59e99c00a43f76e2ee9b83835da9ed037f94ba99ba68722143",
+        "sha256:7e05fe3924776a330554b63027ea1390d3c461e0da2cda8b568d26f2b2eb593c"
+      ],
+      "reason": "Updated card and sidecar for extract_preserved_deferred_keys and exact symbol anchors.",
+      "sources": [
+        {
+          "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+          "path": "mcp/src/agents_remember/kernel/settings/projection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/projection.py"
+    },
+    {
+      "because": [
+        "DEC-BGTT4Z"
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MJX5X9",
+      "items": [],
+      "reason": "CFGUI-R03@v1 §4 removes the obsolete 'No Dashboard settings editor UI is added.' exclusion now that the Settings tab and Curator Pipeline CRUD UI are landed.",
+      "revision": 3,
+      "subject": "INV-0F6N9Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MNDVMD",
+      "items": [],
+      "reason": "Confirmed docs/benchmarks-methodology.md remains accurate after install/runtime.py docstring update.",
+      "revision": 8,
+      "subject": "DPD-F7QBDJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MNKW3X",
+      "items": [
+        "sha256:d690df97777fb91c97a2c313672209b37d258db974de07c9b3dc878d2143133e"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:d690df97777fb91c97a2c313672209b37d258db974de07c9b3dc878d2143133e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "849d405d39a6a601e8390e166b01dfaa6ac7c9c2",
+            "content": "sha256:2e9448bb661e0025b0431bf579556f54dc4408f14cde9d8823df6deb97c8e063",
+            "locator": {
+              "end": 203,
+              "kind": "line_range",
+              "start": 201
+            },
+            "path": "docs/dashboard.md"
+          },
+          "before": {
+            "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+            "content": "sha256:ddab2868457d4a8f0cfcb52006bd4ed1b1261f6d0486c3adb85c5584776ca7cf",
+            "locator": {
+              "end": 203,
+              "kind": "line_range",
+              "start": 201
+            },
+            "path": "docs/dashboard.md"
+          },
+          "id": "RLZ-ECNX51"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-N98TVQ",
+      "items": [
+        "sha256:282d0e617ca93229d7a109ad4d0039866ddda2eceaf110723c64ae1c59fb2e4b"
+      ],
+      "reason": "docs/dashboard.md line 204-206 updated prose to note shown-model option cache clears on Refresh or a save from the Settings tab, matching the existing invariant statement.",
+      "revision": 2,
+      "subject": "INV-J2SF5K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NCJH5Z",
+      "items": [
+        "sha256:97c599c1ff41481158bd91bd63c1068e9a2e566950ede3f70fa872a816a6167d"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:97c599c1ff41481158bd91bd63c1068e9a2e566950ede3f70fa872a816a6167d"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NMRCY4",
+      "items": [
+        "sha256:bdc9220c61fa1c2d96cc8523d1c98cf1709345cc5b6ed2078c864c84df235f62"
+      ],
+      "reason": "Reviewed mcp/overview.md: additive preservedDeferredKeys projection, v3.9.0 version bump, and _close_user_settings_permissions docstring update do not change MCP package topology.",
+      "sources": [
+        {
+          "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+          "path": "mcp/src/agents_remember/install/runtime.py"
+        },
+        {
+          "blob": "b6ef81fa730f7928e076cbd349d711a36c7f6dca",
+          "path": "mcp/src/agents_remember/kernel/settings/__init__.py"
+        },
+        {
+          "blob": "e910faedaef0e2c1d84b4f3c708001674fe220b1",
+          "path": "mcp/src/agents_remember/kernel/settings/projection.py"
+        },
+        {
+          "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NRCM32",
+      "items": [
+        "sha256:a418cf848070fa7c7f53da23bd909e75e76a91ae350c8160a46dc5e9c2f31735",
+        "sha256:ebe16b424049aedd35e50ed5258314e9682fb3c07e4f959e7285b429f42f4bc7",
+        "sha256:f2f5fc8bb380f218f8f038bd8ea4fe685efef63950775d80a68b6828d47e2f06"
+      ],
+      "reason": "Updated card and sidecar for preservedDeferredKeys population in get_settings_state and exact symbol anchors.",
+      "sources": [
+        {
+          "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+          "path": "mcp/src/agents_remember/application/settings/service.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/service.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PF62FS",
+      "items": [
+        "sha256:13d5292e1b03ed6276c8cab9576b5f8902c8e9ef24fbd92408fec9029883cb37"
+      ],
+      "reason": "Updated card and sidecar for diffCuratorPipeline and diffWorkflowAndQualityGate minimal null-free patch generation.",
+      "sources": [
+        {
+          "blob": "d07ec2facb8d4857156a435e6ec426e5c4d07445",
+          "path": "dashboard/src/panels/settings/draftOps.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/draftOps.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PJXQ1F",
+      "items": [
+        "sha256:595774a6f25c2e67594cedcecdc67edcdaa76d9975e464a37c83c33103cf026f"
+      ],
+      "reason": "Reviewed application/overview.md: adding preservedDeferredKeys to get_settings_state does not change application-layer ownership.",
+      "sources": [
+        {
+          "blob": "3a774aa2629c7ad23b6f6f285d57c46b3a7f72f3",
+          "path": "mcp/src/agents_remember/application/settings/service.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+            "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+            "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-PYN607"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PNB16D",
+      "items": [
+        "sha256:9c2ec882884713e6e66b78917554b43a7c6338dba91d379e29806b7fd569470b"
+      ],
+      "reason": "docs/llms.txt changed only the Dashboard tab list (four tabs -> five tabs with Settings); role, operation, and consolidation census declarations remain unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+            "content": "sha256:8e39619c5bdbf4569625b02d8e2fc268655e502a097e43a5f5b07c70d04f3eef",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "content": "sha256:4914158ee5d711213179ca1da6715e69373054647378e1316f71006caee4c295",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+            "content": "sha256:4fc268955f1ddcbd67690bdf776554ce5bc649f38e019992c0fd35eed2ef5c5b",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "content": "sha256:21a75e0f680c6c056104a2e6489aa78fbe137012e5e6883894824c570e604350",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "780c9a93fcb8e86d9d7b53729830c66445dfd805",
+            "content": "sha256:d150269d23b5fe8576e3cd9d66132be4d4fb4e5b3141eec9c51146378a054578",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "f343e40c65fa77733e219c8085f6568c8a35497e",
+            "content": "sha256:e0d5ecdc3a1079e7454e7b06dff129d89524d4ca715686cc22b491954307d0d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PNW4E1",
+      "items": [
+        "sha256:f85c25ed1ba5582ce2ea664a34f34ab54ff4c19952024eefbd15a710a0ba51d1"
+      ],
+      "reason": "Package version bumped consistently to 3.9.0 across mcp/pyproject.toml, mcp/uv.lock, and mcp/src/agents_remember/kernel/primitives/version.py, preserving single-version agreement.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PWACD7",
+      "items": [
+        "sha256:dc04cd740dadd6a407f44e0e04dbea12dc64a5e247a883d0cd01e1dd2d4d20fd"
+      ],
+      "reason": "Reviewed models/overview.md: adding optional preservedDeferredKeys to SettingsStateResponseDTO does not change models-layer contracts.",
+      "sources": [
+        {
+          "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+          "path": "mcp/src/agents_remember/models/settings/responses.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QRYAGS",
+      "items": [
+        "sha256:14c4ca7af18135e716b7831f09e653326d8c244df7f2a7fd291f7c685970fe24"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:14c4ca7af18135e716b7831f09e653326d8c244df7f2a7fd291f7c685970fe24"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R898DM",
+      "items": [
+        "sha256:db2bb23b6eab1fd8e0c20c2584d15054962800072d6bebed64efa6e0f98c21d1"
+      ],
+      "reason": "Internal import and helper functions (diffCuratorPipeline, diffWorkflowAndQualityGate) invoked solely by buildSettingsOperations; minimal null-free patch invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:db2bb23b6eab1fd8e0c20c2584d15054962800072d6bebed64efa6e0f98c21d1"
+    },
+    {
+      "deferralIds": [
+        "DFR-62M9ZX"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-RANE6X",
+      "items": [],
+      "reason": "Retained pre-base confirmation on unedited ROADMAP.md and deferred lines 141-142 ('Today a frontier model runs every curation turn') which contradict shipped local OpenAI-compatible curation pipeline.",
+      "revision": 16,
+      "subject": "DPD-3P9XTZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+            "content": "sha256:0e138f2c7f897cd3fdaf259ae50fb9b008bedeb11caa7a0861522b49496f24dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsActionBar"
+            },
+            "path": "dashboard/src/panels/settings/ActionBar.tsx"
+          },
+          "before": {
+            "blob": "9cf9829e204fc29f19b26994e799c768fcc118dd",
+            "content": "sha256:a53d93acecd3336aedd05398c9e277f90254a3a2f389e9bce3e6858e9f648d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SettingsActionBar"
+            },
+            "path": "dashboard/src/panels/settings/ActionBar.tsx"
+          },
+          "id": "RLZ-J5XXX4"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RGQA16",
+      "items": [
+        "sha256:7484731263734a29836767c4a3867b81892e9478c6790c2f4aedd9add37340d1"
+      ],
+      "reason": "SettingsActionBar gained additive canDiscard prop enabling Discard for lone local invalid drafts at dirtyCount === 0; safety chrome token, offline lock, inline diff, conflict, and restore guarantees remain unchanged.",
+      "revision": 1,
+      "subject": "INV-8ZSQEE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RZ83D5",
+      "items": [
+        "sha256:3cdb94490eb73da0ccb5ab75b3abdea3891a2de030dcd6153544b5d54d3df382",
+        "sha256:c9a21e2f29f247fc61a8f4b74bdf9a4169c614433a2603b4f319c928aaf83d86"
+      ],
+      "reason": "Updated card and sidecar to record read-only Settings ADDRESS allowance entries for settingsApi.ts (1) and InstallationSection.tsx (2).",
+      "sources": [
+        {
+          "blob": "d90b825d8d6bf90123e952ab18719398e81bc9e3",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/paseo_allowance_table.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8f099509eb80429d8d27e19cfae7f30ddec4263d",
+            "content": "sha256:3e48e36c0af0ce8e856a9dbb3be5edd8e4fc842f0c5be63708373b1dcb6e2e22",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "906d030e1c069c28edafc23712794d79befb69c3",
+            "content": "sha256:5e87163699afd01e653a1bde2481a9a3e9015de60b5325c9afa4247a5d3b597f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+            "content": "sha256:fba007d40ecc71949ee5fa3fd3b20b382dbc27706e8f0ea16e709e37dbd8dde7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "99ce68a24ce5ec44fceccd29238533cbd8039746",
+            "content": "sha256:f6ac7e81cbc3774faee02441bc0099fa5bda2de06f8feeeef8ab6064b1ffe395",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-S4PGXP",
+      "items": [
+        "sha256:8a974d8d16d66421e15b9a8b07e74a8de30ef1d8794e174ea08c7bc1cb96b7d6"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock changed only the package version (3.8.4 -> 3.9.0); declared dependency range constraints remain unchanged.",
+      "revision": 2,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "deferralIds": [
+        "DFR-R32FNB"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-S95X11",
+      "items": [
+        "sha256:9b6c37b869580abc89b3bc35b7a105cb1795a68a900add224a3f21314a80ddb5"
+      ],
+      "reason": "Confirmed docs/architecture.md 5-tab and Settings authoring updates and updated shifted post-edit line numbers (lines 175-176 and line 297) on the re-deferred DFR-N0EG1X passage.",
+      "revision": 46,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:788dbd025c9f1fd4001c470bf2e90abda8f0ac2cb59032412c510c6e43e992b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:4d1ae9b93095fe40f98a631f210424971615184c9a8774f04433cf65bd662f00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-S9J9CZ",
+      "items": [
+        "sha256:e4ebbce2ec84b7fb425bca1bebf310751cf2ca3a53606af96e118235c703159b"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed all 28 lockDigest values and profileDigest to match the v3.9.0 uv.lock bytes; Dagger Playwright image tag and lock-digest verification remain unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "deferralIds": [
+        "DFR-GZBGAC"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SZW0G5",
+      "items": [
+        "sha256:6e54f3f7f73920263b9f73317b5a6d2601d848592503432878918be04722a355"
+      ],
+      "reason": "Confirmed docs/llms.txt 5-tab update and v3.9.0 pyproject link and re-deferred untouched DFR-EH4H04.",
+      "revision": 32,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T53AMK",
+      "items": [
+        "sha256:5789b5b092ffee44da5603b1f68d22bcdc0705cfef31f135e5323b5acedcca44",
+        "sha256:7c659f1fcca66c3f5c64d7d777b7d5874a3763f4cb1e378db8aa905dc82a7d26"
+      ],
+      "reason": "Authored new file card and sidecar for openai_compatible fields, env-var apiKeyEnv validation, lifted extraBody editor, prompt budget readout, and CLI --check row.",
+      "sources": [
+        {
+          "blob": "4a55098cdb4faeb6e07fe651edee10eed5f8b9ec",
+          "path": "dashboard/src/panels/settings/CuratorProfileFields.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/CuratorProfileFields.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TA86B4",
+      "items": [
+        "sha256:5561e32e825c2cc7f5e889cac9cf26e1522c5dd9451b0f7d4c2bdb9cfd70f083"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:5561e32e825c2cc7f5e889cac9cf26e1522c5dd9451b0f7d4c2bdb9cfd70f083"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TH6DAV",
+      "items": [
+        "sha256:784426844f37782a5213fb5b005362e43dbe37b887d76036311443edf90f4797"
+      ],
+      "reason": "Additive TypeScript wire interfaces and field types supporting CuratorProfileSettings, AppSettingsProjection, and preservedDeferredKeys; behavioral contracts are carried by CFGUI-R03@v1 §1.1-§1.3.",
+      "subject": "hunk:sha256:784426844f37782a5213fb5b005362e43dbe37b887d76036311443edf90f4797"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TQCFPF",
+      "items": [
+        "sha256:8e47cb7c71e7d3d2f7823dc32b9978d930ff0315e96e825a56ec9c9b4e584547",
+        "sha256:d2c3e450069392e6a740002fae7336a9aa3988565dec1028e3996b1dc6c1703e"
+      ],
+      "reason": "Confirmed README.md accurately reports package version 3.9.0 at line 187 (removing the prior overbroad five-tab statement) and re-deferred untouched pre-base lines 80-82.",
+      "revision": 45,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TVWTFM",
+      "items": [
+        "sha256:623634395899eb86908d73b7920bd04b9b202bcd52fbb356e590b35455901eeb"
+      ],
+      "reason": "Updated card and sidecar for additive canDiscard prop enabling Discard on lone local invalid drafts.",
+      "sources": [
+        {
+          "blob": "e26f95c64d6302d28c545552b03e7ad9cd2ab2d3",
+          "path": "dashboard/src/panels/settings/ActionBar.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/ActionBar.tsx"
+    },
+    {
+      "deferralIds": [
+        "DFR-KPEWYB",
+        "DFR-T2C17S",
+        "DFR-S8ZTT6"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VCW5V1",
+      "items": [
+        "sha256:7acc857d380566b0acda0598b379f185346dc9c972eb79d6eeed9c167a647ccf"
+      ],
+      "reason": "Confirmed docs/reference/settings-json.md POST /api/settings/user dirfd carve-out and trust-boundary updates and updated shifted post-edit line numbers on all three re-deferred pre-base passages.",
+      "revision": 32,
+      "subject": "DPD-W0T9V9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VDC0BJ",
+      "items": [
+        "sha256:36351ed95ba41e8cfa3d43be91e810e0b2d86c4e29eb2fd72e3111a60e9d788f"
+      ],
+      "reason": "Internal ActionBarButtons prop threading of canDiscard from SettingsActionBar; Discard enablement invariant is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:36351ed95ba41e8cfa3d43be91e810e0b2d86c4e29eb2fd72e3111a60e9d788f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VRC2JC",
+      "items": [
+        "sha256:2496f12d3d225f6922f0b6fedd955f45852c297759be9d903330167940fcdb6b"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:2496f12d3d225f6922f0b6fedd955f45852c297759be9d903330167940fcdb6b"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VT1A85",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md remains accurate after v3.9.0 certification-profile digest refresh.",
+      "revision": 41,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W24WNJ",
+      "items": [
+        "sha256:ee59ef02f46f9dbc4e1805ac4ee2ca318020f2b90e9961b8c07f724bf8c7e91a"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:ee59ef02f46f9dbc4e1805ac4ee2ca318020f2b90e9961b8c07f724bf8c7e91a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W5QA91",
+      "items": [
+        "sha256:772ea7d0416b4c959a07d141491229573ab7c7441a8fea93d33b26d2a82e8f66",
+        "sha256:d5e7de83d9ab00c603001bf4b558517e65f116456414e3a02ea41da274166dfe"
+      ],
+      "reason": "Authored new file card and sidecar for host_seat Curator Pipeline fields, Paseo 0.17.4 claude guidance, and shared numeric inputs.",
+      "sources": [
+        {
+          "blob": "6b183d92df09cc1163d54205c3a546cb7de353bc",
+          "path": "dashboard/src/panels/settings/CuratorHostSeatFields.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/CuratorHostSeatFields.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "14b667638ee1d3d3bf7679fa8321b6292ffc7534",
+            "content": "sha256:c313eed01f9c17a47fc640b38519c1d3a697a5b227899dfe1988cf0b53352a66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+            "content": "sha256:c81508291881d1e0c88751be9da943b329f733892c9c4bedd56c233fb22d2fc8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-DDS22S"
+        },
+        {
+          "after": {
+            "blob": "b73693e9c5b963e6c1a05e1ebdcae788f8c0bc38",
+            "content": "sha256:3971b558b8d87a0f43a89006b0c4588b6761282327f4fd49afdd89bed8d859e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "af7e24797104f1907be33d981f8fcebfd6dbc420",
+            "content": "sha256:1bf890217f1168c705a1f73b2452f7240dda8738bc98f1afbef8d9520d42bf40",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "9cc28bdb0d04436ecac5fcf90773068c7f1686df",
+            "content": "sha256:0cde8363e5357706a66cad760724b9724fab0f0666311b260f54e2e3e3e99554",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
+            "content": "sha256:0adac7b97ebca1db12277a2d82acbb0fe102491063949fe7cd5b4d1330568dc6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-FBQJBC"
+        },
+        {
+          "after": {
+            "blob": "62935248292bb3c4a83486db20c57fda391687f7",
+            "content": "sha256:9b6ac16eefe6c11c365823ed32636d4670e784d9c1326902936c5234767c9118",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "f7ab013b0b312434a4913883d744702ffbb00cf8",
+            "content": "sha256:d6a821535853c198d85137d4329b5ff6eb087e9c858e95427037c77cdaed06ef",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-MXG2PQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-W8140R",
+      "items": [
+        "sha256:d3ba13f9b66b3250b0d4d5533dbdccca980a77dbbcb6710a1a41292ddd2a2a16"
+      ],
+      "reason": "Public docs updated only Dashboard tab counts and Settings Page descriptions; all twelve knowledge_read views and text-bearing reply documentation remain unchanged.",
+      "revision": 3,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WBMN6X",
+      "items": [
+        "sha256:50660a13fe02e70151ca92eb59a14e74ae75e9bfa1aaa9c25c2082ea201947f8",
+        "sha256:e4f609bc9c7f0cc994b11bc57ba9e6a3f10ab260f13adf38e929bef49d8e561e"
+      ],
+      "reason": "Authored new file card and sidecar for inline rename/delete referential integrity guards and atomic reference updates.",
+      "sources": [
+        {
+          "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+          "path": "dashboard/src/panels/settings/CuratorProfileActionPanels.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/CuratorProfileActionPanels.tsx"
+    },
+    {
+      "because": [
+        "DEC-BGTT4Z"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+            "content": "sha256:cba32f5e008c1e624e17bde27b2724781142040bb9dcef401e396d64dc308d59",
+            "locator": {
+              "kind": "symbol",
+              "name": "upgrade_user_settings"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "before": {
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "content": "sha256:cba32f5e008c1e624e17bde27b2724781142040bb9dcef401e396d64dc308d59",
+            "locator": {
+              "kind": "symbol",
+              "name": "upgrade_user_settings"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "id": "RLZ-AA7ZAW"
+        },
+        {
+          "after": {
+            "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
+            "content": "sha256:098be10cdfc288ba3a92b2c4e580fb0c126a6e1a7a564e2464ea0c6b4195986b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_close_user_settings_permissions"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "before": {
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "content": "sha256:3ddacb8bd5f0122befc3730a4c21219d9b5cee1a1ab9ae73fc27f26bb0dd1a2d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_close_user_settings_permissions"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "id": "RLZ-P87WJS"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "weaken",
+      "id": "ROW-WBPRP9",
+      "items": [
+        "sha256:719601d21ad7fe231ab4891a8b5f8742f96141c4e1ff56d16018318c74d2a138"
+      ],
+      "reason": "CFGUI-R03@v1 §4 / MIK-R137 v2 records POST /api/settings/user as the sole carved-out dirfd transient directory-only unlock/relock surface while keeping install, user_settings_init, server_info, and all read/validation paths chmod-free, and updates RLZ-AA7ZAW rationale so upgrade_user_settings is no longer described as the sole writer of settings.json.",
+      "revision": 2,
+      "subject": "INV-4GV8PF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:788dbd025c9f1fd4001c470bf2e90abda8f0ac2cb59032412c510c6e43e992b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:4d1ae9b93095fe40f98a631f210424971615184c9a8774f04433cf65bd662f00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WEW4DP",
+      "items": [
+        "sha256:9cae959d4d2b67c8f0241c78940b3167d42392b57ee5fc61a92070bed3647d6f"
+      ],
+      "reason": "mcp/certification-profile-v1.json renewed profileDigest and 28 lockDigest values for the v3.9.0 lockfile; surviving rail list and lane catalogs remain unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WJ0X7N",
+      "items": [
+        "sha256:4fd3f352b0530f9ff34eebc6b3405941f721e296c621e8b079f657864d6f2f12"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:4fd3f352b0530f9ff34eebc6b3405941f721e296c621e8b079f657864d6f2f12"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WWVG1C",
+      "items": [
+        "sha256:ccd8d4815bfdbe5144b3ca332a2a187c11f3c18e56f2e69763258c986dc4d55a"
+      ],
+      "reason": "Internal imports, section-rail constants/helpers, lifted local-draft state helpers, and JSX wiring inside SettingsPanel.tsx; behavioral contract is carried by CFGUI-R03@v1 §1.4.",
+      "subject": "hunk:sha256:ccd8d4815bfdbe5144b3ca332a2a187c11f3c18e56f2e69763258c986dc4d55a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X70VM3",
+      "items": [
+        "sha256:0966cae0553ecd63fa6c83d315021067f3864db269e11053429984de54f41c01",
+        "sha256:44b7ef170ac8babc973382a16bfc8d03d776d68125871ce4145138a243febb17",
+        "sha256:e6738480d8e4c0826d88ce0fc5cbd3cae10643268e13be71c7f9a839bf0f85d8"
+      ],
+      "reason": "Updated card and sidecar to include extract_preserved_deferred_keys re-export.",
+      "sources": [
+        {
+          "blob": "b6ef81fa730f7928e076cbd349d711a36c7f6dca",
+          "path": "mcp/src/agents_remember/kernel/settings/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/__init__.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
+            "content": "sha256:788dbd025c9f1fd4001c470bf2e90abda8f0ac2cb59032412c510c6e43e992b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+            "content": "sha256:4d1ae9b93095fe40f98a631f210424971615184c9a8774f04433cf65bd662f00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XNNY8Q",
+      "items": [
+        "sha256:04a55860ca6de37cb5a0af9d955368a496a920dcd2858fb88150c1a08c29aeba"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed only profileDigest and 28 lockDigest values for v3.9.0; python-typecheck Pyrefly configuration remains unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-XRGNH4",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all 4 members after mcp/certification-profile-v1.json refreshed v3.9.0 lockDigest and profileDigest values; Python 3.14 and uv runtime contract is unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XV5T2T",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated card and sidecar version citations from 3.8.4 to 3.9.0.",
+      "sources": [
+        {
+          "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "deferralIds": [
+        "DFR-Q08HRN",
+        "DFR-9Y0EM3"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y4YG6R",
+      "items": [
+        "sha256:34f16ae48da6792391210b893a009641fca7988718c738a2bb36782452dcf278",
+        "sha256:e863ba0959239f5f75e6a9052af44f43c333ebc9a6969307aa5d3dff395174a5"
+      ],
+      "reason": "Confirmed docs/concepts.md 5-tab edit at lines 126-127 keeping DFR-VYFX39 resolved, and deferred untouched pre-base Consolidator omissions (lines 258-261, 841) and unqualified Paseo-only claims (lines 103, 652).",
+      "revision": 51,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-482RJ7",
+          "revision": 1
+        },
+        {
+          "id": "INV-4ABXBW",
+          "revision": 1
+        },
+        {
+          "id": "INV-8M9RTX",
+          "revision": 1
+        },
+        {
+          "id": "INV-8ZSQEE",
+          "revision": 1
+        },
+        {
+          "id": "INV-DZ9G2K",
+          "revision": 1
+        },
+        {
+          "id": "INV-MNZAC6",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9W56A",
+          "revision": 1
+        },
+        {
+          "id": "INV-R0CWTB",
+          "revision": 1
+        },
+        {
+          "id": "INV-T3DSQY",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRYSZ3",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZDAJ6X",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZMPH44",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Y6A96M",
+      "items": [
+        "sha256:fe07b333ebe38edfdb7d73092cdeda36272cd754c332b2c90c46d82d5610dabf"
+      ],
+      "reason": "Examined all 12 members including the four new CFGUI-R03@v1 secondary Settings invariants; extended guarantee and routes to cover Curator Pipeline CRUD, Workflow & Quality Gates, strictly read-only Installation & Protection, lifted local validation gating, and Paseo single-path address accounting.",
+      "revision": 2,
+      "subject": "FAM-QRZBJP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y9RWX4",
+      "items": [
+        "sha256:6ff69d56fba5db0a43f9fffd77ddce642b27c7e1fa22c0e6aeb5555c92d631d2",
+        "sha256:939f0c893cc9c362eb357acc0deef333cf676e9c2b56c4ed2966ebb40059a049"
+      ],
+      "reason": "Updated card and sidecar for additive preservedDeferredKeys on SettingsStateResponseDTO and exact symbol anchors.",
+      "sources": [
+        {
+          "blob": "e1dbf94310c7e6f988c7b4d481a3fe656c023508",
+          "path": "mcp/src/agents_remember/models/settings/responses.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/settings/responses.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZN3XV3",
+      "items": [
+        "sha256:74d09bf59267c16e77df8f2909d57ce63d6b99a3bf59d66efe122b33671538e7",
+        "sha256:cdcc1acb1c069341198dbbc3aab10910c3adf73cbc2ae63cd551cc596c320f46"
+      ],
+      "reason": "Authored new file card and sidecar for secondary Settings Vitest, Testing Library, keyboard/responsive/offline, and axe-core test suite.",
+      "sources": [
+        {
+          "blob": "ef7a7ba48dd3c718d75bb9c3a978d01c1e7908b7",
+          "path": "dashboard/src/panels/settings/SettingsSecondarySections.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/settings/SettingsSecondarySections.test.tsx"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:65cee6a13a85dea702f9db401bc3d04951967146fad6ab389f2d040d7571d17a",
+      "record": "DEC-BGTT4Z",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:91c7157dd2e5e1cf25f7d8501ef6950fe9a916cded70c5ea88e4b1f2beccf286",
+      "record": "DPD-23C91T",
+      "revision": 18,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:16eed2ef1d04beeba39060fc5929d769e33294414e910e46550e47b01441e127",
+      "record": "DPD-327MNX",
+      "revision": 32,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:bc78b702f1aca8a2eeb04d58bd81aad49cd074b421199e6773ae133e764eac7b",
+      "record": "DPD-3P9XTZ",
+      "revision": 16,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:3f7651a53651ce50ed64acb45f279999566ffa43ee0c74bde4490af268f90fbb",
+      "record": "DPD-633P3W",
+      "revision": 32,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:a5eb18c54382fd49ff20aea6512aa7215d24f7049e28544bd2ccdb8fbf6756ef",
+      "record": "DPD-71WYH4",
+      "revision": 51,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:db4152483877ffac410a6662738f7702f745ed7c7fa47ce5ee2f7374f3afcf7e",
+      "record": "DPD-78737N",
+      "revision": 85,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:8efb1aa9defad20ac7d1a207bcf12016823648e56e4644e5b28dd8469816e73c",
+      "record": "DPD-86HJGF",
+      "revision": 46,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:cf0953bbb57252836745889790e017d370d281d140eb23112354443448b18b71",
+      "record": "DPD-CZBR1Q",
+      "revision": 45,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:2f3339c401f6c7be04df425d1ec712918c45a57f2a6e09285cb58a2ac13fb48e",
+      "record": "DPD-EG5TYT",
+      "revision": 56,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:ebfc665bd608ccd2e9a2727db01892e68a64f618f30566391eb3c7eeb47d7466",
+      "record": "DPD-F7QBDJ",
+      "revision": 8,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:0062a96909594e7134e7709899ced89030e3f8d3df3718495f053d9feae0fb8d",
+      "record": "DPD-FR0VZP",
+      "revision": 41,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:9b79c7857796c8403ab92c7243077a77fdad7cbda1dc8d697e6226c4d9bd1e48",
+      "record": "DPD-VXKNMA",
+      "revision": 7,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:c0a35c34c8d2772d16dd760ae5ceefdfa5031c66c0df4555ec743210cf5af891",
+      "record": "DPD-W0T9V9",
+      "revision": 32,
+      "writer": {
+        "at": "2027-01-01T01:49:15+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:f79d80e4406c2b6d0c2673887d6f5104f2e3db0f840f06ea1dcff46680be18f5",
+      "record": "FAM-23CS4N",
+      "revision": 4,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:6047885f07e77a38097650e830e2a43a8f2733c6c55f3a04f860c1087c4275cf",
+      "record": "FAM-QRZBJP",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:0e95cd5e6428cf037ad92cc2a386ecc31237a907ec3b81c5b390e06d0e85cbce",
+      "record": "INV-0F6N9Y",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:04ed18369febd791fa8234f7308c501642d026acbf158e1ead5262802e0b0780",
+      "record": "INV-0XVSYN",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:0fe61a222e612271de439db4fb24c3eba384f0f502e1f58c5c3f364a4f11f968",
+      "record": "INV-482RJ7",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:d6aa596db7a76563b560ec3022bc372e563000cf2bc0860b682ffbd42aa3a7e3",
+      "record": "INV-4GV8PF",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:cc2a00f6330edb9e061cfbcd5f41ec53cc26b0cb0ecdb55518ef123de1e9f3de",
+      "record": "INV-8M9RTX",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:a349e653bac750eaf90a0fa130db161b174428ce5eff7df07d83110b407e2c47",
+      "record": "INV-MNZAC6",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:57f995cfb70a32dd0cd6c80f7e0af555d5320bab668c57aa487a91c9cb13ffa2",
+      "record": "INV-R34KP2",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:f88b4c6c827ccf985e94c24ad1db38e4b57c09db8441473236b3433cf2fc6b58",
+      "record": "INV-ZDAJ6X",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T01:24:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071503-cf03-4000-8000-260715000305",
+        "task": "260715-CFGUI"
+      }
+    }
+  ]
+}

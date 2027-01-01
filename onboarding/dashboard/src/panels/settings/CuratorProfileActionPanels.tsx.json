@@ -1,0 +1,87 @@
+{
+  "path": "dashboard/src/panels/settings/CuratorProfileActionPanels.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+        "content": "sha256:eac6cb0d5d3a591f46f0779e9808ae030aba7071eab9ccce8d0eb617f139d015",
+        "locator": {
+          "kind": "symbol",
+          "name": "RenameProfilePanel"
+        }
+      },
+      "id": "RLZ-4HZNDC",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Enforces the inline referential integrity guard when renaming a referenced Curator profile and gates atomic reference updates behind explicit confirmation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+        "content": "sha256:08d6ab682d3c1f38b331c070820e1ce148ca9823f9df18a8d8492fef477120c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "DeleteProfilePanel"
+        }
+      },
+      "id": "RLZ-DVDQSQ",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §1.1",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Enforces the inline referential integrity guard when deleting a referenced Curator profile and allows explicit atomic reassignment or clearing.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`RenameProfilePanel` enforces duplicate-ID rejection and blocks renaming a referenced profile until atomic reference update is confirmed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+            "content": "sha256:eac6cb0d5d3a591f46f0779e9808ae030aba7071eab9ccce8d0eb617f139d015",
+            "locator": {
+              "kind": "symbol",
+              "name": "RenameProfilePanel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+            "content": "sha256:69951faa92017c83d0e96f20ced9db0fd93dc654288e20c91962fa93026cb4ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "RenameRefGuard"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`DeleteProfilePanel` lists active references and blocks deletion until the user selects reassignment or clearing and confirms atomic update.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e4b5766509177c26708a96f64752907f4c77709d",
+            "content": "sha256:08d6ab682d3c1f38b331c070820e1ce148ca9823f9df18a8d8492fef477120c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeleteProfilePanel"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

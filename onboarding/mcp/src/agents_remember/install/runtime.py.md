@@ -10,7 +10,7 @@ The current source facts below are the operative account. Original paragraphs, e
 - The `runtime_install` result carries `mcpSettings`: the one-time copy of the workspace's `.claude/mcp/agents-remember-settings.json` to the user's MCP settings file (`install/mcp_settings.py`), reported as `copied`, `would-copy`, `already-present`, `no-source`, `permission` or `refused`.
 - `install_runtime_from_config` also provisions the managed memory-repository `pre-push` hook (`kernel.memory_init.provision_memory_pre_push_hook`) for each configured repository whose external `memory_root/.git` exists, reporting per-repository outcomes under `memoryPrePushHooks` when non-empty.
 - `install_runtime_from_config` includes a compact read-only `verificationReady` summary (`{ready, status, resolutionId}`) directly via `_verification_readiness_summary()` calling `memory_quality.verification.check_readiness().to_compact_summary()` without creating a separate `install/verification.py` wrapper, downloading anything, or writing to disk.
-- The explicit upgrade copies the complete settings bytes and metadata to an exclusively created user file before removing the old file. R137 then closes file permissions to0444 and its folder to0555; permission bits are deliberately normalized, not preserved unchanged. Closure OSError leaves the completed move and a permissionsNote/protection report. Dry-run performs no transfer or closure. This read does not run an upgrade or edit the user file.
+- The explicit upgrade copies the complete settings bytes and metadata to an exclusively created user file before removing the old file. R137 then closes file permissions to 0444 and its folder to 0555; permission bits are deliberately normalized, not preserved unchanged. Closure OSError leaves the completed move and a permissionsNote/protection report. Dry-run performs no transfer or closure. `install`, `user_settings_init`, `server_info`, and all read/validation paths never change permissions; `POST /api/settings/user` is the sole carved-out surface permitted to transiently add owner-write on the verified owner directory file descriptor around a pre-moded atomic replace (0 ms writable window on `settings.json`) and restore the exact directory mode in `finally:`.
 
 - Every accepted install removes the three retired coordinator startup files. [19]
 
@@ -24,13 +24,13 @@ The current source facts below are the operative account. Original paragraphs, e
 
 - Whole-file exclusive transfer precedes old-file removal; permission closure and its OSError report follow it. [12]
 
-- File0444/folder0555 closure is attempted, and protection reporting reads modes with exact commands. [13]
+- File 0444 / folder 0555 closure is attempted, `POST /api/settings/user` is documented as the sole carved-out dirfd transient unlock/relock surface while install/init/server_info/reads stay chmod-free, and protection reporting reads modes with exact commands. [13]
 
 ### Source and authority bounds
 
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:244-288` (`upgrade_user_settings`).
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:591-668` (`_install_assets` / `_install_runtime`).
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:678-754` (`install_runtime_from_config`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:249-293` (`upgrade_user_settings`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:596-673` (`_install_assets` / `_install_runtime`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:682-758` (`install_runtime_from_config`).
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
 

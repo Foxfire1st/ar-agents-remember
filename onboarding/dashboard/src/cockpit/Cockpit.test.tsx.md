@@ -14,8 +14,7 @@ switches, the right-rail River/Chat toggle and its persistence, and the resizabl
 
 ### Logic
 
-- The suite mounts `CockpitShell`. The opening view is Chats, so cases
-  that need the railed Operations context mount `CockpitShell initialView="operations"`.
+- The suite mounts `CockpitShell`. The opening view is Chats, and the mode bar orders five tabs (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`); cases that need the railed Operations context mount `CockpitShell initialView="operations"`. The persistent-layer export check includes `SettingsPanel` alongside the other `React.memo` layers.
 - The full-bleed case switches to **File Viewer** and asserts the File Viewer pane is present;
   the Engine Room's removed dashboard entry is covered instead by the initial-view matrix, which
   mounts `memory`, `hangar`, `engine` and `topology` through `initialView` and asserts each page
@@ -105,15 +104,7 @@ No relevant domain documentation was found for this file.
 
 - The suite mounts the shell and switches views through the mode bar. [13]
 
-
-- The layout matrix sources the retained pages only through their injected views. [14]
-
-
-- The view list the bar renders. [15]
-
 - Direct/master/child/worktree-bound body hydration stays revision-owned through task deltas and late A-to-B responses. [31]
-
-- `CockpitShell` under test, and the `fullBleed` derivation the rails-hide cases exercise. [28]
 
 - `GALLERY` fixtures + the `applySnapshot` hydration pattern. [29]
 
@@ -144,6 +135,10 @@ No relevant domain documentation was found for this file.
 - The mounted shell and actual stylesheet omit the scanline layer while retaining pulse and the effects-off freeze. [42]
 
 - The initial-nonzero case asserts one notice and no works/paused wording; the separate transition case asserts initial figures, notice/no works at one, and only notice removal on return to zero. No restored figures or native host availability are asserted. [44]
+
+- The visible tab contract asserts five tabs (`Chats`, `Operations`, `Knowledge`, `File Viewer`, `Settings`), mounts retained pages only through injected `initialView`, and checks `SettingsPanel` is exported memoized. [14]
+- The five-entry view list the bar renders. [15]
+- `CockpitShell` under test, and the `fullBleed` derivation (`FULL_BLEED_VIEWS` including `settings`) the rails-hide cases exercise. [28]
 
 ### Cross-Repo References
 

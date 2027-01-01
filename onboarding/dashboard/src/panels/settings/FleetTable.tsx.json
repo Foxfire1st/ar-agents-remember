@@ -1,0 +1,76 @@
+{
+  "path": "dashboard/src/panels/settings/FleetTable.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+        "content": "sha256:63c6009763925a40a72ed68a790f5f6f26ae7413288f92e1622f33869838d56a",
+        "locator": {
+          "kind": "symbol",
+          "name": "GlobalRoleDefaultsStrip"
+        }
+      },
+      "id": "RLZ-29DTD7",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Provides orchestration.spawn.harness selection and orchestration.harnesses custom harness ID add/remove controls.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+        "content": "sha256:fa600b776d4eacfbd6d25f916e1db31bc29661569bfb1255327ef20451885945",
+        "locator": {
+          "kind": "symbol",
+          "name": "FleetOverviewTable"
+        }
+      },
+      "id": "RLZ-2K2G03",
+      "invariant": "INV-N9W56A",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §3.2",
+        "leaf": "260715-CFGUI-L2"
+      },
+      "rationale": "Renders the dense 11-role fleet overview table with provenance and dirty indicators and row selection into the editor.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`FleetOverviewTable` displays all 11 roles with harness/model/effort/mode/stepUp/provenance summary and row selection.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+            "content": "sha256:fa600b776d4eacfbd6d25f916e1db31bc29661569bfb1255327ef20451885945",
+            "locator": {
+              "kind": "symbol",
+              "name": "FleetOverviewTable"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`GlobalRoleDefaultsStrip` edits `orchestration.spawn.harness` and `orchestration.harnesses` custom IDs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44b0c37e308b7a1036e8803e691740a51658ae74",
+            "content": "sha256:63c6009763925a40a72ed68a790f5f6f26ae7413288f92e1622f33869838d56a",
+            "locator": {
+              "kind": "symbol",
+              "name": "GlobalRoleDefaultsStrip"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -33,6 +33,8 @@ Parser defaults remain loopback host, config-driven port, interval1.0 and option
 
 The composition root binds the projector's host-activity refresher to `RoleRegistryActivityReader`. Its attempt restores missing receipt-backed role records and evaluates reclaimable rows before a qualified boot can read the bridge activity snapshot. A later independent publication can retry an incomplete attempt.
 
+`serving_collaborators` now takes `include_settings_routes: bool = True` and, when that flag holds and `app.state.ar_replay_mode` is not set, registers the live settings transport through `register_settings_routes(app, config)`. `_build_app` passes `include_settings_routes=False` when building a `--sim` app, so simulation and replay compositions never mount the settings endpoints while live composition does. This is a mounting decision at the composition root, not a change to the settings policy itself.
+
 ## Invariants And Boundaries
 
 Configuration identity, admitted watch/reference roots, read availability, delivery and semantic approval remain distinct. Recorded questions may be reused only through their owner rules and exact inputs; working-view reads stay fresh.
@@ -49,7 +51,7 @@ Configuration identity, admitted watch/reference roots, read availability, deliv
 
 - Reload passes the same header/shutdown settings through its factory path. [70]
 
-- Live/sim composition and daemon supervision retain separate ownership and outcomes. [71]
+- Live/sim composition and daemon supervision retain separate ownership and outcomes: `_build_app` passes `include_settings_routes=False` for `--sim`, so simulation apps never mount the settings routes. [71]
 
 
 
@@ -72,6 +74,7 @@ Configuration identity, admitted watch/reference roots, read availability, deliv
 - The daemon, status and stop commands delegate to the dashboard daemon adapter with this module's host observe and host start. [73]
 
 
-- The dashboard binds a registry-aware activity reader. A qualifying attempt checks role records before reading the activity snapshot. [74]
+- The dashboard binds a registry-aware activity reader; a qualifying attempt checks role records before reading the activity snapshot. [74]
 
 - The composition root binds the process agent host with `bind_host_port(PaseoHost)` and wires the `host_port()` explainer adapter, application ports and the master contract locator into serving. Anchor: `bind_host_port` [72]
+- `serving_collaborators` registers the settings routes only when `include_settings_routes` is true and `app.state.ar_replay_mode` is not set. [76]

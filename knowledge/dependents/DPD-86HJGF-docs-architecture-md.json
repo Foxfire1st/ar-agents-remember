@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "2ef73fac0adb46f7e44481acc4e236aa843c7374",
+    "commit": "db28f650177d7e49c89d0c207827e79b4b744a0b",
     "role": "curator",
-    "statement": "Confirmed docs/architecture.md formal preflight and formal record-directory updates (lines 82-88, 205-209) and re-deferred unchanged pre-base DFR-Z7JF6F.",
-    "task": "261222-FV3-L6",
+    "statement": "Confirmed docs/architecture.md accurately reflects five Dashboard tabs and Dashboard Settings authoring of settings.json while re-deferring untouched pre-base Consolidator/knowledge_write passages at updated post-edit lines 175-176 and 297.",
+    "task": "260715-CFGUI-L3",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/architecture.md"
       },
-      "createdAt": "2026-12-28T10:39:19.811566Z",
-      "createdByLeaf": "261222-FV3-L6",
-      "fileBlob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
-      "id": "DFR-1KW3EG",
+      "createdAt": "2027-01-01T00:49:19.926050Z",
+      "createdByLeaf": "260715-CFGUI-L3",
+      "fileBlob": "9cc28bdb0d04436ecac5fcf90773068c7f1686df",
+      "id": "DFR-R32FNB",
       "owner": "261210-GCP-L1",
-      "passage": "docs/architecture.md lines 171-172 (enclosure-creating leaf roles omit Consolidator) and line 292 (shifted from 291; 'Only the Curator writes memory' contradicts ROLE_TOOL_ALLOWLISTS granting knowledge_write to consolidator and manager).",
-      "reason": "261222-FV3-L6 added read-only formal preflight refusal on agents-remember curate (lines 82-88) and proof-packages/formal-claims/formal-sources enumeration (lines 205-209) while leaving the pre-base deferred passages at lines 171-172 and 292 untouched; re-deferred onto the L6 candidate blob with owner 261210-GCP-L1 unchanged."
+      "passage": "docs/architecture.md lines 175-176 (shifted from 171-172; enclosure-creating leaf roles omit Consolidator) and line 297 (shifted from 292; 'Only the Curator writes memory' contradicts ROLE_TOOL_ALLOWLISTS granting knowledge_write to consolidator and manager).",
+      "reason": "Pre-existing deferred passages untouched by 260715-CFGUI-L3 (shifted from lines 171-172 to 175-176 and line 292 to 297); re-deferred onto the candidate blob with owner 261210-GCP-L1 unchanged."
     }
   ],
   "document": "docs/architecture.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 45,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+      "blob": "77ee5b0fae779728ed5e3c85fd33336006f8517e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -50,12 +50,12 @@
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+      "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
     {
-      "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+      "blob": "933ae6737b9b6c9d55bb14da998df231c5b5bb63",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -268,8 +268,8 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-        "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -406,14 +406,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2027-01-01T01:49:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "260715-CFGUI-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26071503-cf03-4000-8000-260715000305",
+    "task": "260715-CFGUI"
   }
 }

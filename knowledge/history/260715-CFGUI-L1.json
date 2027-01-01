@@ -1,0 +1,2511 @@
+{
+  "closed": true,
+  "leaf": "260715-CFGUI-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-31T16:03:58+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "260715-CFGUI-L1",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26071501-cf01-4000-8000-260715000103",
+      "task": "260715-CFGUI"
+    },
+    "reviewer": {
+      "at": "2026-12-31T16:03:58+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "260715-CFGUI-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "08ee528a-551e-51d9-bfcc-49963a62d0f8",
+      "task": "260715-CFGUI"
+    },
+    "round": 2,
+    "tree": "dc77147952d828c7dd1763fc6748077a66d31d85",
+    "verdictRef": "notes/reports/reviewer/08ee528a-551e-51d9-bfcc-49963a62d0f8/260715-CFGUI-L1-memory-review-round-2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-02P13E",
+      "items": [
+        "sha256:6c2e31812acc6a6d38dee81a9cfd95264ab2d28e3d57b69bea11252696dbf13d"
+      ],
+      "reason": "Adds the new `models/settings/` package (strict Dashboard Settings Page wire DTOs plus the typed `SettingsHostPort`) to the models overview's purpose, construction and boundary prose, keeping every claim at declared-shape level.; The new `models/settings/` wire vocabulary is already fully described on this card: the Purpose section states that `models/settings/` adds the Dashboard Settings Page wire vocabulary (strict request/response DTOs plus a typed host port consumed by `application.settings` without importing `cli`), and the Construction And Ownership section carries the dedicated \"Dashboard settings wire and host ports\" paragraph covering `ports.py` (`HostLiveness`, `CatalogSnapshot`, the `SettingsHostPort` Protocol with `check_liveness`, `read_catalog`, `read_model_options`, `read_role_profiles`), `requests.py` (`SettingsPatchOperationDTO` with the closed `set`/`remove` op, non-empty path segments, `set` requiring a non-null value and `remove` forbidding one, plus validate/save/catalog request DTOs with no bypass flags), `responses.py` (the allowlist-redacted projections each carrying a literal true `redacted`, `SettingsProtectionDTO`, `ProtectionRestoreErrorDTO`, `SettingsIssueDTO`, `DeferredExtraArgsConflictDTO`, `DependentClearDTO`, and the state/validate/save/catalog answers with optional etag, durability warning, protection-restore error and preserved-key fields), and the `__init__.py` re-export surface. The Invariants And Boundaries section already records that a declared allowlist projection and its literal `redacted` field are shape declarations rather than proof of withholding a secret or a successful save, and that the settings port is a Protocol whose declaration establishes no host adapter, online state, or bound. No `required_stale_refs` or `required_note_revisions` are listed for this card, and overview.md cards forbid new citations without an assigned reference number, so no citation work is emitted; the card is left unchanged.",
+      "sources": [
+        {
+          "blob": "c5dbc4e2959e4ac63418da2155f13629ecedd356",
+          "path": "mcp/src/agents_remember/models/settings/__init__.py"
+        },
+        {
+          "blob": "6e160a81357e29a51778538feaa8739d6240e17c",
+          "path": "mcp/src/agents_remember/models/settings/ports.py"
+        },
+        {
+          "blob": "b083ba7fc8f55aed89c3747d4aaaeb38522e9904",
+          "path": "mcp/src/agents_remember/models/settings/requests.py"
+        },
+        {
+          "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+          "path": "mcp/src/agents_remember/models/settings/responses.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-02VBA0",
+      "items": [],
+      "reason": "docs/llms.txt was not edited, yet its stands_on link to mcp/src/agents_remember/cli/dashboard.py is stale because the dashboard collaborator composition now conditionally registers settings routes and replay/sim mode excludes them. The llms.txt index still needs a pass over the new settings surface, so deferral DFR-EH4H04 is re-affirmed.",
+      "revision": 31,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-09HZMW",
+      "items": [
+        "sha256:a88b5076b0eb2388500a5980f14f26ff4f18dc2e0beeda27e7058a404c829462"
+      ],
+      "reason": "Pure import/`__all__` relocation in token_gate.py: the prompt-budget constants and formula move to the single-owned kernel/settings/prompt_budget.py module and are re-exported here. No new cross-module guarantee is stated; the existing budget rule is unchanged in substance, and no verified test nodeid is supplied to prove a new invariant.",
+      "subject": "hunk:sha256:a88b5076b0eb2388500a5980f14f26ff4f18dc2e0beeda27e7058a404c829462"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0CT3QY",
+      "items": [
+        "sha256:6ff69d56fba5db0a43f9fffd77ddce642b27c7e1fa22c0e6aeb5555c92d631d2",
+        "sha256:71406ac5e3200b25488efaf562d51c16f7621e55aaffc0706a9111617d41bcc0"
+      ],
+      "reason": "New card for the strict Pydantic response wire DTOs that define the Dashboard Settings Page payload contract: state, dry-run validation, atomic save, catalog, and the allowlisted app-settings projection.",
+      "sources": [
+        {
+          "blob": "d66c06aa805c6518907499c886ef053a588d8cee",
+          "path": "mcp/src/agents_remember/models/settings/responses.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/settings/responses.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0PRR1V",
+      "items": [
+        "sha256:03827bf30eb89eace649b783eeb8aa9bc1ba5f0089b810ee0ea45135e6984aad"
+      ],
+      "reason": "Both catalogs only gain consumer/lane entries for newly added settings test modules with no duplicates and no stale registrations, leaving the invariant's realization anchors unchanged in content.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0SPA1N",
+      "items": [],
+      "reason": "Re-author ref 2 against the changed `create_app` bytes; the file-route-before-static-mount ordering claim still stands and no files-API behavior changed.",
+      "sources": [
+        {
+          "blob": "99263f280e8bb48348645c606f50c4e4a93ef206",
+          "path": "mcp/src/agents_remember/serving/files.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/files.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1FPW9D",
+      "items": [],
+      "reason": "Re-author ref 9 against the changed whole-file identity of `cli/dashboard.py`; the reload entry's pacing-configuration claim still stands and the watcher's live-only wiring is untouched.",
+      "sources": [
+        {
+          "blob": "a924a0e1b3e80c66e02f4c12438a242dd7afac16",
+          "path": "mcp/src/agents_remember/serving/change_watcher.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/change_watcher.py"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-1PMFV7",
+      "items": [],
+      "reason": "docs/install/README.md was not edited in this task, but its stands_on link to mcp/src/agents_remember/cli/dashboard.py is stale: serving_collaborators now takes include_settings_routes and mounts register_settings_routes for live dashboards only. The install README's dashboard/settings narrative still needs a rewrite for the new Settings Page backend, so the existing deferral DFR-TQD8V2 is re-affirmed rather than confirmed or retired.",
+      "revision": 26,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1RFPDF",
+      "items": [
+        "sha256:140b4f38db841d489c98e74d25996a0b2a896a0542f80937cc254ffa41d70cc4",
+        "sha256:3c780dda8a040de6f28eecf1e0b7db27b3f5ac85e57a71b2ea2aab1511406f0b"
+      ],
+      "reason": "New application-layer settings package facade exporting state, dry-run validation, catalog and curator checks, the dirfd-hardened atomic writer, locks, provenance, and the read-only reader.",
+      "sources": [
+        {
+          "blob": "3cadddb618a8a04192646f71c3440661edd85bc9",
+          "path": "mcp/src/agents_remember/application/settings/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1ZX84K",
+      "items": [],
+      "reason": "Re-authors ref 24 to a single unambiguous home: the `unit-regression` lane membership in `mcp/tests/test-evidence-lanes.toml`, noting that the lifecycle catalog consumer entries for this module now occur in two identical ranges so no single line is named. No prose section is rewritten and no other citation is touched.",
+      "sources": [
+        {
+          "blob": "47f543e6f8938531a9b9d47338c21ac978a0c542",
+          "path": "mcp/tests/test_review_final_output_receipt.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_final_output_receipt.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-23DFQM",
+      "items": [
+        "sha256:0fa6ce491784ab270a33058fa08de13692af30d590179d937a645ba148df6a56",
+        "sha256:30ddd349e5cce01ff35dd641468fb0ed471e3d92deed20ba6b40c4a1e2cfc49e"
+      ],
+      "reason": "New module providing a write-free, chmod-free dirfd reader for user settings, plus the shared regular-file read and JSON-object parse helpers used by the atomic writer.",
+      "sources": [
+        {
+          "blob": "7d49562f0315eceedb63263bc20c0e63c7c95190",
+          "path": "mcp/src/agents_remember/application/settings/readonly_reader.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/readonly_reader.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-24K75X",
+      "items": [
+        "sha256:7f50350fa39c84b7f1c5f90264c9bf779eb0b42ad136670c231d36b6bc27ecb5",
+        "sha256:9a14ec9afa7b9e455a793eefac0517c6a2f04aa3dd2ef6471c8e16f5dc42693b",
+        "sha256:c9a21e2f29f247fc61a8f4b74bdf9a4169c614433a2603b4f319c928aaf83d86"
+      ],
+      "reason": "Recorded the two new counted read-only ADDRESS allowance entries (application/settings/app_projection.py at 2 calls and models/settings/responses.py at 1 call) in Code Commentary and re-authored ref 1 against A03 paseo_allowance_table.py.",
+      "sources": [
+        {
+          "blob": "25d5135e718b05c89bab0cabaca53d586c9396a1",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/paseo_allowance_table.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-XKDX4F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2AD3TJ",
+      "items": [
+        "sha256:af0f3a9d48b05a1f91448ee091ccd995d54d40f5eec54c1d166c849fede6b4fe"
+      ],
+      "reason": "serving_collaborators gained only a settings-route mount flag; the moved watcher's comparison, cooldown and shutdown-drain behaviour are unchanged.",
+      "revision": 1,
+      "subject": "INV-15M226"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2ADDDZ",
+      "items": [],
+      "reason": "Re-authored ref 2 against the whole lifecycle catalog file so the settings-guard and Node-lockfile consumer membership no longer rests on an ambiguous duplicated row; lane registration and consumer membership are unchanged by this leaf.",
+      "sources": [
+        {
+          "blob": "a572b04629b4782093b3c640a99dd97a1b4b4574",
+          "path": "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-36CWVT",
+      "items": [
+        "sha256:645a0ada251b812013fb9ecd983089b0fc0686f3e9d4477d3b2661446806d654"
+      ],
+      "reason": "Adds the new Dashboard Settings Page account: live loopback FastAPI settings routes in cli/settings/ (state, catalog, validate, save) with same-origin/runtime-token/content-type/body-size guards and a read-only scope-free Paseo catalog adapter, the pure user-settings policy owners in kernel/settings/ (allowlisted set/remove path operations, verbatim-preserving patcher, editable projection and diff, fail-closed curator prompt budget, candidate validation), and the new in-memory validate_agentic_settings_layers seam in kernel/agentic_settings.py that load_agentic_settings now delegates to. Records that replay/sim apps mount no settings routes and that these are dashboard HTTP routes, not MCP tools, so the public roster is unchanged.; Re-authored ref 193 against the current composition root: serving_collaborators now takes include_settings_routes and mounts the live settings routes only outside replay mode, while the review, entry-list, source-content, tree-view and knowledge-reader adapters remain bound to this configuration. No prose section is rewritten and no other reference is touched.",
+      "sources": [
+        {
+          "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+          "path": "mcp/src/agents_remember/cli/dashboard.py"
+        },
+        {
+          "blob": "5c3b90a03ddd624321c177c02f3b0ee9dce91212",
+          "path": "mcp/src/agents_remember/cli/settings/__init__.py"
+        },
+        {
+          "blob": "278ee67462a74a6898764039c4a8456f4caa094e",
+          "path": "mcp/src/agents_remember/cli/settings/catalog.py"
+        },
+        {
+          "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+          "path": "mcp/src/agents_remember/cli/settings/guards.py"
+        },
+        {
+          "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+          "path": "mcp/src/agents_remember/cli/settings/routes.py"
+        },
+        {
+          "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        },
+        {
+          "blob": "ff222fc690ae7605f389da7a7f93dfba7189f4a2",
+          "path": "mcp/src/agents_remember/kernel/settings/__init__.py"
+        },
+        {
+          "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+          "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
+        },
+        {
+          "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+          "path": "mcp/src/agents_remember/kernel/settings/patcher.py"
+        },
+        {
+          "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+          "path": "mcp/src/agents_remember/kernel/settings/projection.py"
+        },
+        {
+          "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+          "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+        },
+        {
+          "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+          "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-37G9CW",
+      "items": [],
+      "reason": "Re-authored ref 22 against the whole lifecycle catalog file, replacing the ambiguous duplicate line-range anchors; the claim remains a declaration of exact-scope consumer membership only, with no invocation or passing result inferred.",
+      "sources": [
+        {
+          "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
+          "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_one_sided_statements.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3A2119",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "The A03 delta only appends an unrelated application.settings.locks._IN_PROCESS_LOCKS reset row to PROCESS_MUTABLE_STATES; no language catalog, AR_LANGUAGE_CACHE, LanguageSet, tags.scm/tests.scm, or .lean scanner obligation is touched, so all nine members and the family guarantee stand unchanged.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3B7T5A",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Re-authored six stale whole-file references to the lane catalog and recorded the four new settings-page test modules' lane membership as selection evidence only.",
+      "sources": [
+        {
+          "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3JPHCT",
+      "items": [
+        "sha256:469f3ccbba0b8291b30e48e67c0c32ec579f8827eab6ef0ec3e8988bd48afa06",
+        "sha256:b1719c10a345af78ed5060e544b958e9e3e9a653c510db259943401399aa4083"
+      ],
+      "reason": "Noted the load-independent threading.Event, non-blocking fcntl.flock probe, and HANG_GUARD_SECONDS thread-serialization checks in Code Commentary and re-authored refs 1 through 7 against A03 test_settings_dirfd_writer.py.",
+      "sources": [
+        {
+          "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+          "path": "mcp/tests/test_settings_dirfd_writer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_dirfd_writer.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:dca6ad3d77407ba9e02c5c9825e4aeb97b5d3c0b2cf6bf79f34325fdb1c785a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:5de3f50d4d2e2c2d26a0242430b6836a3d7e5a109a287787e8ab9c7077a4d224",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-FXCVRG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3K7G6Z",
+      "items": [
+        "sha256:8af981dcb5da9297f52f71df94d320ce6f114b803c149b22afbd0528a4a68947"
+      ],
+      "reason": "PROCESS_MUTABLE_STATES gained only an unrelated application.settings.locks._IN_PROCESS_LOCKS reset row; mcp/pyproject.toml, mcp/uv.lock, grammar consumers, Dagger/bootstrap pre-warm, and AR_LANGUAGE_CACHE isolation are untouched, so the invariant stands unchanged with its realization re-anchored.",
+      "revision": 2,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:dca6ad3d77407ba9e02c5c9825e4aeb97b5d3c0b2cf6bf79f34325fdb1c785a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:5de3f50d4d2e2c2d26a0242430b6836a3d7e5a109a287787e8ab9c7077a4d224",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-CSYDPS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3SRX8X",
+      "items": [
+        "sha256:75f75797318d7daecab310c3e1fd51e1a0291f33636f1a378b43a4d506499a48"
+      ],
+      "reason": "PROCESS_MUTABLE_STATES gained only an unrelated application.settings.locks._IN_PROCESS_LOCKS reset row; LanguageSet ContextVar resolution, extractor_version derivation, provider-keyed cache isolation, and tags_engine.compile_query cleanup are untouched, so the invariant stands unchanged with its realization re-anchored.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-46ZHJX",
+      "items": [
+        "sha256:9119f767b750004c5b1958aba654bc8ab556e6588efecd521066ccfd1a054bae",
+        "sha256:b38fad44a73628678753b330cabb50c20bca310e59d4f33943df2d2cf4e92e4b"
+      ],
+      "reason": "New strict request DTOs for the settings endpoints: patch operations, validate, save, and catalog requests, all forbidding extra fields and bypass flags.",
+      "sources": [
+        {
+          "blob": "b083ba7fc8f55aed89c3747d4aaaeb38522e9904",
+          "path": "mcp/src/agents_remember/models/settings/requests.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/settings/requests.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4E717T",
+      "items": [],
+      "reason": "Withdraw ref 31: the unit-regression lane and lifecycle-catalog exact-consumer declarations are now anchored by eight identical same-length ranges in mcp/tests/evidence-lifecycle.toml after the settings-test additions, so the cited line ranges are ambiguous and no single home can be named.",
+      "sources": [
+        {
+          "blob": "08c6a57293dca2a8883c2fc89c3ecdd1acf81782",
+          "path": "mcp/tests/test_knowledge_diff_attribution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_diff_attribution.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-3HQNH1",
+          "revision": 2
+        },
+        {
+          "id": "INV-B7D1WM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-4NVG4M",
+      "items": [
+        "sha256:e6aa07414ca7ec7fd358142a446d7303969f49cbf4de86701a515bbbedd25e91"
+      ],
+      "reason": "The new settings service, read-only reader, catalog adapter, and dirfd writer all resolve the user settings file through require_user_settings_path and refuse the legacy <coordinationRoot>/system/settings.json with 409 settings-location-upgrade-required on both state and validate; they are additional current-line consumers of the existing location guard, so the guarantee, members, and routes stand unchanged.",
+      "revision": 2,
+      "subject": "FAM-6M4B49"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4TK3QM",
+      "items": [],
+      "reason": "Re-authored ref 3 against the refactored settings loader and noted that per-use loading now delegates to the in-memory layer validator.",
+      "sources": [
+        {
+          "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+          "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_defaults.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-560P2B",
+      "items": [],
+      "reason": "Re-authored ref 42 against the whole lifecycle catalog file, preserving the unit-regression lane and exact-consumer membership claim while removing reliance on ambiguous duplicated consumer rows.",
+      "sources": [
+        {
+          "blob": "590cec5f16048fe5583eb197ca96f6ed2e29a709",
+          "path": "mcp/tests/test_review_bounded_pagination.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_bounded_pagination.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5CHZ4M",
+      "items": [],
+      "reason": "Withdraw ref 8: the lifecycle-catalog exact-consumer declaration is now anchored by three identical same-length ranges in mcp/tests/evidence-lifecycle.toml after the settings-test additions, so the cited line ranges are ambiguous and no single home can be named.",
+      "sources": [
+        {
+          "blob": "e9081d1feee2f1cc6ff2a175072156f58e5b9253",
+          "path": "mcp/tests/test_curator_review_assessment_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_review_assessment_publication.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5KX16X",
+      "items": [
+        "sha256:3a2a7d0780abb27be8335eb10fd09a4761b45203a8811f23475b9f16f84e433b",
+        "sha256:9018fa4e20685552e92b2bc6a18104a7ad46f6bcbd4af715d306a3ba65c8aa8e"
+      ],
+      "reason": "New card for the pure settings policy cases: editable allowlist and effective role levels against the identity registry, path-operation refusals, verbatim-preserving patching with null-free pruning, alias normalization, deferred extraArgs conflicts, curator profile referential integrity, strict merge validation, and single-owned prompt budget.",
+      "sources": [
+        {
+          "blob": "0c6b1b64752369df3a0147517db200d74e724160",
+          "path": "mcp/tests/test_settings_kernel_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_kernel_policy.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:062b821a9d148073ae1fd3dad03b9cf4b74eb2935f965cef44259feb097528e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-05H2FX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5VDKXQ",
+      "items": [
+        "sha256:2a4bcfd4a9eb96533444bd1f7c9ad189ce1ffbebf91c33ad4fa9fd1db66eb329"
+      ],
+      "reason": "The added replay-mode flag inside `create_app` does not touch the change-set read pool teardown path, so the stored invariant stands with its realization re-anchored.",
+      "revision": 1,
+      "subject": "INV-K7E4TT"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-6EENPE",
+      "items": [],
+      "reason": "README.md is deferred and unedited, but its stands_on link to mcp/src/agents_remember/cli/dashboard.py is now stale because that file gained settings-route registration and an include_settings_routes parameter; the deferral is re-examined and kept in force rather than skipped, since the dashboard composition surface the README describes has materially changed.",
+      "revision": 43,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6NT6MV",
+      "items": [
+        "sha256:8b518d8808dcb498cf5cf8d6f412fa533553044c5329ea6d511f86db0214220b"
+      ],
+      "reason": "token_gate now re-exports the single-owned prompt-budget constants and delegates compute_prompt_budget to kernel.settings.prompt_budget.compute_curator_prompt_budget, keeping the fail-closed 8,192-token floor and 4,096-token protocol margin while removing duplicated arithmetic.",
+      "sources": [
+        {
+          "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6S31V9",
+      "items": [],
+      "reason": "The stale link at mcp/src/agents_remember/kernel/agentic_settings.py was re-anchored after the file changed: `load_agentic_settings` was split so its body now delegates to the new `validate_agentic_settings_layers` in-memory seam, while its documented read-and-merge behaviour for bootstrap is unchanged. The dependent record is confirmed against the current blob and its stands-on set is kept unchanged.",
+      "revision": 21,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6TXDE2",
+      "items": [],
+      "reason": "Re-authored the ambiguous lifecycle-catalog consumer reference against the whole file after the settings-module insertions made the duplicated consumer lines three-way ambiguous.",
+      "sources": [
+        {
+          "blob": "b18e57337b3833e796714b31fa9e79f295a125ca",
+          "path": "mcp/tests/test_capsule_launch_wiring.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_launch_wiring.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-70FEGW",
+      "items": [
+        "sha256:718718300c8d15700449313bef0d15a1ba1c3f9488bce391e7efbe38de555db7",
+        "sha256:d9ff69e7c38c8f0a36f3e2ca9e3e2d60ed4b683fe173bcd5a5c9c85381a42f6d"
+      ],
+      "reason": "New application-layer module that checks candidate user settings against the live host catalog, emitting structured catalog errors, non-blocking warnings, and dependent clears for harness/model/effort/feature selections.",
+      "sources": [
+        {
+          "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+          "path": "mcp/src/agents_remember/application/settings/catalog_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/catalog_validation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-72J37N",
+      "items": [
+        "sha256:889fd363c38bdd69e6d3edfc8ed4e469d8234edde25ac3ef6c228db0a266bcff"
+      ],
+      "reason": "Re-authored refs 71, 73 and 74 against the changed composition root and recorded the new settings-route gating in `serving_collaborators`, which `_build_app` disables for sim.",
+      "sources": [
+        {
+          "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+          "path": "mcp/src/agents_remember/cli/dashboard.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/dashboard.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-73544V",
+      "items": [
+        "sha256:803dab3ee7f1ebdb5ec67a40364128483fc9ff57ee2bedaf9d5b6df7e2a10411",
+        "sha256:a418cf848070fa7c7f53da23bd909e75e76a91ae350c8160a46dc5e9c2f31735"
+      ],
+      "reason": "New application service behind the settings endpoints: write-free state and dry-run validation, and a locked, host-gated, strictly validated atomic save.",
+      "sources": [
+        {
+          "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+          "path": "mcp/src/agents_remember/application/settings/service.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/service.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7MXZP3",
+      "items": [
+        "sha256:be28d7bd15544bcc3582b258b44744f78fccc8bc9dc61e680dd3aa682cf1681d"
+      ],
+      "reason": "Recorded the new application.settings.locks._IN_PROCESS_LOCKS reset row in Code Commentary and re-authored refs 3 and 14 against the A03 global_state.py file.",
+      "sources": [
+        {
+          "blob": "7d336f627f972031850384cc4f748413a52b2703",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/global_state.py"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-7NR09P",
+      "items": [],
+      "reason": "docs/install/hermes.md was not edited, but its stands_on link to mcp/src/agents_remember/kernel/agentic_settings.py is stale after the extraction of validate_agentic_settings_layers and the new in-memory layer validation path. Hermes install guidance still needs reconciliation with the settings-page backend, so deferral DFR-M307E3 is re-affirmed.",
+      "revision": 37,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7NVC9W",
+      "items": [
+        "sha256:1ac6cfb73e7934c0b0a2c604f5d8f70846b728abcb5c8ae42c0a4f9b157e3559"
+      ],
+      "reason": "Re-author ref 33 against the changed `create_app` bytes and record the new `app.state.ar_replay_mode` stamp that lets replay/simulation composition decline live settings routes.",
+      "sources": [
+        {
+          "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/app.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7RV621",
+      "items": [],
+      "reason": "Withdraw ref 4: the unit-regression lane and lifecycle-catalog consumer declarations are now anchored by four identical same-length ranges in mcp/tests/evidence-lifecycle.toml after the settings-test additions, so the cited line ranges are ambiguous and no single home can be named.",
+      "sources": [
+        {
+          "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+          "path": "mcp/tests/test_family_row_writer_gate_alignment.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_family_row_writer_gate_alignment.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8QE2B7",
+      "items": [
+        "sha256:2ac354d8152676bb4d292033e395ff7d8b3a7331064b03ca85d297b1eb4e105b",
+        "sha256:96e6d7bce124d83325eba1bea51995671cdb419be434351cee73ab0b45566fa7"
+      ],
+      "reason": "New module owning the settings write lock: an in-process mutex plus an external POSIX flock stored under the AR state home, so serialization survives closed (0o555) settings folders and multiple threads.",
+      "sources": [
+        {
+          "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+          "path": "mcp/src/agents_remember/application/settings/locks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/locks.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9FJ8W9",
+      "items": [
+        "sha256:780ccc8020df5830fd901ccdc3a6294035f2e9bd2ea0642611149e3c873202ea"
+      ],
+      "reason": "Re-authored the two stale citations (ref 84 and ref 138) against the current dashboard composition root and serving app factory, and appended the new composition facts: the dashboard's extra API routes now also register the user-settings routes unless the app is in replay mode, `serving_collaborators` carries an `include_settings_routes` keyword that the simulation app sets to false, and `create_app` stamps `app.state.ar_replay_mode` from the supplied replay before the extra API routes run.",
+      "sources": [
+        {
+          "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9MB3AN",
+      "items": [
+        "sha256:73416f418d92d3e9fcd098fb65667fda3230c7415515beba6fc5265880759854",
+        "sha256:cc8f340a8ea7f74af705518a0a147a0e9579a35361654df1920dfb3ad5806f7c"
+      ],
+      "reason": "New pure kernel module owning the v1 editable-settings vocabulary: EDITABLE_ROLES, EFFECTIVE_ROLE_LEVELS, per-role and stepUp field allowlists, WORKFLOW_ALLOWED_PATHS, the PatchOperation type, and structural admission checks that refuse duplicate, overlapping, null-valued, non-allowlisted, capability stepUp, and curator-pipeline misuse before any patch is applied.",
+      "sources": [
+        {
+          "blob": "46273330c48daab1a50debc6746e2b2bf5917b72",
+          "path": "mcp/src/agents_remember/kernel/settings/allowlist.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/allowlist.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A8Y0KE",
+      "items": [
+        "sha256:e33a1dd0ba626f236d322ab7a09f8e1f6b593fcb38ca2d95438f1ba22e4332aa"
+      ],
+      "reason": "The loader now exposes an in-memory validation seam: `validate_agentic_settings_layers` validates and merges already-read user and repository layers, and `load_agentic_settings` becomes a thin disk-reading wrapper over it. Stale whole-file citations are re-authored against the current file.",
+      "sources": [
+        {
+          "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/agentic_settings.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:062b821a9d148073ae1fd3dad03b9cf4b74eb2935f965cef44259feb097528e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-5YRHHQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ACBRQ6",
+      "items": [
+        "sha256:ae0f67ee6685f6de98b2dd81f2fcd5385153754fc247644df70181f4cc6df9a5"
+      ],
+      "reason": "The touched `create_app` hunk only records the replay-mode flag on app state; the request guards and host/port answering it describes are unchanged, so the stored invariant stands with its existing realization re-anchored.",
+      "revision": 1,
+      "subject": "INV-HDXPMA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ARZ5WX",
+      "items": [],
+      "reason": "Re-authored ref 14 from the ambiguous 5256 line range to the whole-file lifecycle catalog, because this leaf's consumer-list additions shifted the three identical same-length ranges and no single line home can be named.",
+      "sources": [
+        {
+          "blob": "4510eb09db2a5f95a8b33ba5a8d0de15dc079129",
+          "path": "mcp/tests/test_unexplained_change_disposition.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_unexplained_change_disposition.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:dca6ad3d77407ba9e02c5c9825e4aeb97b5d3c0b2cf6bf79f34325fdb1c785a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:5de3f50d4d2e2c2d26a0242430b6836a3d7e5a109a287787e8ab9c7077a4d224",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1M348V"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ASA5N2",
+      "items": [
+        "sha256:5d7dd59e5a16e896f87d83aef971bd2f3c5d470eb1fa79a5ab3fc8ce2ff4dfaf"
+      ],
+      "reason": "PROCESS_MUTABLE_STATES gained only an unrelated application.settings.locks._IN_PROCESS_LOCKS reset row; language_cache.select_platform_wheel memoized helpers, tuple keys, and dynamic resolve_language_cache_root are untouched, so the invariant stands unchanged with its realization re-anchored.",
+      "revision": 1,
+      "subject": "INV-9DNP9J"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B38KEE",
+      "items": [
+        "sha256:7aec4aaf58c5c49935860f8f307c65e5a575f7c46b6423a5d5c98e863ca5d653",
+        "sha256:ccc428ae86e5a24255e5e93d452b2291d39674897b6c32dbd059720527ab5b10"
+      ],
+      "reason": "New transport-guard module for the Dashboard Settings routes: positive same-origin proof, a per-daemon in-memory UI write token, JSON Content-Type enforcement, a hard 256 KiB streamed body ceiling, and mandatory Cache-Control: no-store responses.",
+      "sources": [
+        {
+          "blob": "770246c58dccfb90eaea702ca3ea7a0bf5cb375e",
+          "path": "mcp/src/agents_remember/cli/settings/guards.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/settings/guards.py"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-BBX232",
+      "items": [],
+      "reason": "SECURITY.md is deferred and unedited, but two of its stands_on links moved: mcp/src/agents_remember/serving/app.py now sets app.state.ar_replay_mode and mcp/src/agents_remember/cli/dashboard.py now mounts live-only settings routes with same-origin, token, and body-size guards. The deferral is refreshed rather than skipped because the local-serving security surface this document scopes has changed.",
+      "revision": 34,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 4
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 4
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 3
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 4
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-K78K4Z",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-BCC5SH",
+      "items": [
+        "sha256:ba3c3cdd7ace3eb9fdd74b7296988a8410ebfe10012c7fd48025acd7bbf15ad9"
+      ],
+      "reason": "The fail-closed prompt budget is no longer owned inside the curation backend: kernel/settings/prompt_budget.py now single-owns compute_curator_prompt_budget plus the 4,096 protocol margin and 8,192 minimum, token_gate.py imports and delegates to it (re-exporting both constants), and the same owned formula is reused by kernel/settings/validation.py and application/settings/curator_validation.py to refuse candidate curator profiles whose budget is too tight. The guarantee is strengthened to name the single owner and the settings-validation reuse; members, routes, and title are unchanged.",
+      "revision": 6,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BM8ENG",
+      "items": [],
+      "reason": "Re-authors ref 35 against the whole lifecycle catalog file: the consumer block this module appears in now occurs at six identical line ranges, so the previous single-line anchor is ambiguous. The consumer membership claim itself is unchanged by this leaf's diff, which only appends new settings test modules to other consumer lists.",
+      "sources": [
+        {
+          "blob": "2624f6a91df5eda68266647ac063ce45c8b8bb6f",
+          "path": "mcp/tests/test_review_family_member_sources.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_family_member_sources.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BRR1JJ",
+      "items": [
+        "sha256:528c93b3cbb63e97d50be152e8ed6ef80cedc591568ae07d0a60484c751ab04f",
+        "sha256:c007f29436377f9ed12c399773b34271f46e3aad69df4e5dabb48e1c824490ec"
+      ],
+      "reason": "New application-layer module that validates candidate curator pipeline profiles in memory, refusing host-seat exclusions and prompt budgets below the fail-closed minimum without ever re-reading disk.",
+      "sources": [
+        {
+          "blob": "8b1f139452f7abc2c4ef27c11f5dea3ae6988ee2",
+          "path": "mcp/src/agents_remember/application/settings/curator_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/curator_validation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CED9S3",
+      "items": [],
+      "reason": "Re-authored ref 26 against the whole lifecycle catalog file so the ambiguous duplicate line ranges are no longer the anchor; the unit-regression lane and exact-scope consumer membership remain declarations only, with no execution or passing result claimed.",
+      "sources": [
+        {
+          "blob": "311e58a2b77c5b2fe0036ebbb98a88798cc389ed",
+          "path": "mcp/tests/test_knowledge_review_source_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_source_content.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CMJCZ7",
+      "items": [
+        "sha256:a5bd04bac82d03d4ae1161dadb996399ce6031441f5bdd01c6d951a3eeeaa94c"
+      ],
+      "reason": "Records the new application/settings service package (write-free state, dry-run validation, locked dirfd-hardened atomic save, allowlisted projection, provenance, live-catalog row checks and in-memory curator profile validation) beside the existing one-call user-settings write, and notes that token_gate now delegates its fail-closed prompt-budget arithmetic to the kernel owner shared with that validation.; Re-authored ref 550 so its finding matches the current bytes of `mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py`: the module keeps the vendored `o200k_base` counting, the deterministic 4-char/token fallback and `profile_fingerprint_with_digest`, while `compute_prompt_budget` now delegates its fail-closed arithmetic to `kernel/settings/prompt_budget.py::compute_curator_prompt_budget` and re-exports `MIN_PROMPT_BUDGET_TOKENS` and `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS` from that owner. The companion targets (`openai_compat.py`, `json_extract.py`, `factory.py`) keep their described roles. No prose section was rewritten and no other reference was withdrawn.",
+      "sources": [
+        {
+          "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+        },
+        {
+          "blob": "3cadddb618a8a04192646f71c3440661edd85bc9",
+          "path": "mcp/src/agents_remember/application/settings/__init__.py"
+        },
+        {
+          "blob": "51d4652be75c737f468f71a58a255b758ff221f3",
+          "path": "mcp/src/agents_remember/application/settings/app_projection.py"
+        },
+        {
+          "blob": "3ed6fc2a19cddbe81e786a9beff7febb4780f5cb",
+          "path": "mcp/src/agents_remember/application/settings/catalog_row_checks.py"
+        },
+        {
+          "blob": "1a22d2db78a9c368173b7b128054d71db79f6acc",
+          "path": "mcp/src/agents_remember/application/settings/catalog_validation.py"
+        },
+        {
+          "blob": "8b1f139452f7abc2c4ef27c11f5dea3ae6988ee2",
+          "path": "mcp/src/agents_remember/application/settings/curator_validation.py"
+        },
+        {
+          "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+          "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py"
+        },
+        {
+          "blob": "e35c8877a682f6b7a58ee3199454213448eb6833",
+          "path": "mcp/src/agents_remember/application/settings/errors.py"
+        },
+        {
+          "blob": "e1e4df5ceffbf630c08256ca25af338a05ab2b2e",
+          "path": "mcp/src/agents_remember/application/settings/locks.py"
+        },
+        {
+          "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+          "path": "mcp/src/agents_remember/application/settings/provenance.py"
+        },
+        {
+          "blob": "7d49562f0315eceedb63263bc20c0e63c7c95190",
+          "path": "mcp/src/agents_remember/application/settings/readonly_reader.py"
+        },
+        {
+          "blob": "428fd6453c8326bddfa20a58fb7a05c670c8bb1b",
+          "path": "mcp/src/agents_remember/application/settings/service.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CZVYGF",
+      "items": [
+        "sha256:d5684207956e1f0310b75b425298f9add23fd7f83ff4b6d194fb55ef40b8cfd1"
+      ],
+      "reason": "Lane manifests only list new settings test files; the silent turn-end wake policy and its proofs are unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-9D25GS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-E7QZ0Q",
+      "items": [
+        "sha256:275a568d684d890a6c7b61fd1e976b9af87d1e5de0ef802d0a2d759b5f15482e"
+      ],
+      "reason": "The `serving_collaborators` edit only adds settings-route composition; child lifetime teardown, deadlines and shutdown behaviour are untouched, so the invariant stands unchanged.",
+      "revision": 1,
+      "subject": "INV-HHZP57"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E9C1Y1",
+      "items": [
+        "sha256:33f5429111b671c8390be9461f398606904208cfe1a78a7f0d7ded0faf217da2",
+        "sha256:bb69431ac60d2944d9580d49941cd4fa5f6ae78fcf0f6d8a40b89d6651986be2"
+      ],
+      "reason": "Per-row live catalog checks for role, per-level, and step-up rows plus a per-request selected-model memo, emitting errors, non-blocking warnings, and dependent clears.",
+      "sources": [
+        {
+          "blob": "3ed6fc2a19cddbe81e786a9beff7febb4780f5cb",
+          "path": "mcp/src/agents_remember/application/settings/catalog_row_checks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/catalog_row_checks.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F10ZHD",
+      "items": [
+        "sha256:2e0d41ffb8ae701f7a28a893c32b28006cf8bd4b8e84f268e08fdf66de0311b0",
+        "sha256:a6e3d2a6b50ded458b94600e5b19c2fbd152a8421e0c7309b09e6d247a728d14"
+      ],
+      "reason": "New pure kernel module that validates a candidate user-settings document in memory: deferred extraArgs conflicts, Curator profile referential integrity, capability stepUp bans, strict layer merge, and launch-time invariants (empty overwrite, conflicting service tier, prompt budget, curator profile existence).",
+      "sources": [
+        {
+          "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+          "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/validation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F2G278",
+      "items": [],
+      "reason": "Re-authored ref 43 against the whole lifecycle catalog file so the exact-consumer membership claim no longer depends on a duplicated consumer row; the settings-test consumer additions in this leaf do not change this module's membership.",
+      "sources": [
+        {
+          "blob": "c1df7dc9c76ce0a5dc7de8f59a775a80d48db33b",
+          "path": "mcp/tests/test_knowledge_worklist_leaf.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_worklist_leaf.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:dca6ad3d77407ba9e02c5c9825e4aeb97b5d3c0b2cf6bf79f34325fdb1c785a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:5de3f50d4d2e2c2d26a0242430b6836a3d7e5a109a287787e8ab9c7077a4d224",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1563PY"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-G3TGM4",
+      "items": [
+        "sha256:970d56e7602f9d48b0732d23b225e73bc2871e4bb75ec44e88ee4742e57d03b0"
+      ],
+      "reason": "The added application.settings.locks._IN_PROCESS_LOCKS row declares a reset treatment and reason inside the existing PROCESS_MUTABLE_STATES census realization (RLZ-1563PY), satisfying the closed-census rule without changing the invariant's statement or scope.",
+      "revision": 2,
+      "subject": "INV-KE2ZHT"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 6
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 4
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 5
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 6
+        }
+      ],
+      "id": "ROW-GJ2RYC",
+      "items": [
+        "sha256:e7e8cd52d3bcf43a7f06a443cad865b78623ac5aa300536bcf141382369041e2"
+      ],
+      "reason": "The A03 delta only adds an unrelated application.settings.locks._IN_PROCESS_LOCKS reset row to PROCESS_MUTABLE_STATES plus three settings test/allowance files and never touches DeliveryLedger, _IN_FLIGHT_INTENTS, MemoryTransaction, Publisher, PipelineSeatStore, or Stage 0-3 guided curation; all 28 members and the family guarantee stand unchanged.",
+      "revision": 12,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GWA3Y4",
+      "items": [
+        "sha256:214b27d4e1d1dd1d062de0f9e1e58371661535e89f5c5b84f0567dae6d14544d",
+        "sha256:7eaccc3eed3be3cc6ca220936a71a995d1a13ee90db743d6604a403f34937b62"
+      ],
+      "reason": "New module pinning inherited-model catalog validation across per-level and step-up rows, corrupt repository settings layers, selected-model bridge failure reporting, and the narrow exception boundary around host profile reads.",
+      "sources": [
+        {
+          "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+          "path": "mcp/tests/test_settings_catalog_and_repo_edges.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_catalog_and_repo_edges.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:8780c489c1332f815ec2a02b5014d9cfac861a5b308760e867b430e69a3ee636",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-0941ZP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JBV7R0",
+      "items": [
+        "sha256:492ce72caffbf62c26b060df375ad367742a18278d6ed0d1de56ec5185f1caef"
+      ],
+      "reason": "Refactor extracts the same layer validation into validate_agentic_settings_layers; extraArgs layering and refusal rules are preserved.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JH3H15",
+      "items": [
+        "sha256:5dc34e8d041714c974155a91357ff4d26e624b3e952bded9bdb4f517dfe5fd92",
+        "sha256:b73070651455361b5e38643cc964b1ebe8afbf0c18ba4ca968c757e0aa624666"
+      ],
+      "reason": "New pure kernel patcher that applies allowlisted set/remove operations to a deep copy of the settings document while preserving every untouched key verbatim, normalizing the system-specialist alias only in edited mappings, keeping serviceTier and featureValues.service_tier single-keyed, admitting extraArgs removal only off Claude harnesses, and pruning emptied ancestors without ever writing null.",
+      "sources": [
+        {
+          "blob": "61a52d6bc3b71eea2126628f7c37076069113bf4",
+          "path": "mcp/src/agents_remember/kernel/settings/patcher.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/patcher.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JMJWSA",
+      "items": [
+        "sha256:7d0c7eb0c58fbc09434cf6fafd4f592ebf39b8ab019ac9a1bfe58bcd3bdf76b8"
+      ],
+      "reason": "Delete-only hunk removing the locally declared PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS and MIN_PROMPT_BUDGET_TOKENS from token_gate.py after they were relocated to kernel/settings/prompt_budget.py. Mechanical constant relocation with identical values; no invariant content added or withdrawn.",
+      "subject": "hunk:sha256:7d0c7eb0c58fbc09434cf6fafd4f592ebf39b8ab019ac9a1bfe58bcd3bdf76b8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JQNG90",
+      "items": [],
+      "reason": "Re-authored ref 21 against the whole lifecycle catalog file, dropping the ambiguous duplicate line-range anchors; the claim stays at declaration level for lane selection and exact-scope consumer membership, with no execution or passing result inferred.",
+      "sources": [
+        {
+          "blob": "08bea4f9b3ca380cc4c3bb5a101b29d3db8479d2",
+          "path": "mcp/tests/test_knowledge_review_surface.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_surface.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JS6QP4",
+      "items": [],
+      "reason": "Re-authored the stale composition reference to `create_app` in the serving app after the replay-mode marker was added; the requirements surface itself is unchanged.",
+      "sources": [
+        {
+          "blob": "b85a3a02973b34672c800d8f87ddcf93e990c245",
+          "path": "mcp/src/agents_remember/serving/requirements.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/requirements.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K3RWP9",
+      "items": [
+        "sha256:53148817fe460e7998bfe2dc1c6f622f90540ad1ccc35de514c426b4d7df9dd2"
+      ],
+      "reason": "Same token_gate.py header refactor hunk (import swap plus `__all__` export list) with no behavioral rule change; the fail-closed budget computation is delegated to the shared kernel helper. Refactoring/plumbing only, so no invariant is attached or authored.",
+      "subject": "hunk:sha256:53148817fe460e7998bfe2dc1c6f622f90540ad1ccc35de514c426b4d7df9dd2"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K483HZ",
+      "items": [],
+      "reason": "The dependent was flagged stale because its recorded blob for mcp/tests/test-evidence-lanes.toml (cfef99b2e) no longer matches the observed blob (29133345b) after this task appended the four new settings test files to the unit-regression and integration lane lists. The link path is unchanged and no bootstrap, lane-resolution, or coverage behaviour was altered, so the dependent's guidance is confirmed and its statement is clarified to note that lane membership is extended by additive test-file entries rather than restructured.",
+      "revision": 85,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "changed",
+      "effect": "introduce",
+      "id": "ROW-KH5125",
+      "items": [],
+      "reason": "The stale stands_on link on mcp/src/agents_remember/cli/dashboard.py is confirmed and extended: the dashboard now composes the new live-only settings route registration, so the dependent record gains a link to the new settings routes module while its existing claims remain valid.",
+      "revision": 59,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KKZY47",
+      "items": [
+        "sha256:029795eabe83e697bd93376f109bee898fee63ccb4c2a938da681ef2111d59ec",
+        "sha256:f6461371cf8e802e8b51cf24bfffb987c4d4bb089e435d242d65202281db6f27"
+      ],
+      "reason": "New single-owner kernel module holding the curator prompt-budget constants and the fail-closed budget formula, now shared by the curation backend token gate and by candidate settings validation so both paths report identical refusals.",
+      "sources": [
+        {
+          "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+          "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KTRARG",
+      "items": [
+        "sha256:bcfe756f41f3060c0b0d1831dd0fd2bcb4369dd5e047fcb34cb1ef95bd3c96c2",
+        "sha256:f02ab75aca9b274f8fb57805710338f593d7b617bc6f0275ae2e61e8d6493b1a"
+      ],
+      "reason": "New module that assembles per-field provenance for the settings page: which repository layer overrides each orchestration leaf, and which host role profile supplied each field.",
+      "sources": [
+        {
+          "blob": "7568be8559949ad0201c54d59c385064fa9c3369",
+          "path": "mcp/src/agents_remember/application/settings/provenance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/provenance.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:dca6ad3d77407ba9e02c5c9825e4aeb97b5d3c0b2cf6bf79f34325fdb1c785a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:5de3f50d4d2e2c2d26a0242430b6836a3d7e5a109a287787e8ab9c7077a4d224",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-C7MAGV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M16TPZ",
+      "items": [
+        "sha256:434e155f1ef0b7d441ad0c3d072c52ffbd47481f90ac6caabe3c3461a2e99cb9"
+      ],
+      "reason": "PROCESS_MUTABLE_STATES adds only a reset row for application.settings.locks._IN_PROCESS_LOCKS, satisfying the existing test-isolation reset-owner rule without altering INV-7AAS8F's statement or scope; RLZ-C7MAGV is re-anchored at the current file.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-M2HQ7J",
+      "items": [],
+      "reason": "The stale stands_on link on mcp/src/agents_remember/kernel/agentic_settings.py is confirmed: the refactor extracts validate_agentic_settings_layers without changing the documented harness-id semantics, and the new kernel settings allowlist adds explicit editable-path constraints on harness ids that reinforce the reference document.",
+      "revision": 23,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M339RD",
+      "items": [],
+      "reason": "Withdraw ref 14: the lifecycle-catalog consumer declaration for this module is now anchored by four identical same-length ranges in mcp/tests/evidence-lifecycle.toml (the settings-test additions shifted and duplicated the block), so no single home can be named; the anchor no longer stands.",
+      "sources": [
+        {
+          "blob": "8782b8087fda99980b7af7701739e7ff9a3541f3",
+          "path": "mcp/tests/test_closeout_projection_source_classification.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_closeout_projection_source_classification.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5YPFVJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-KE2ZHT",
+          "revision": 2
+        },
+        {
+          "id": "INV-KJN5GP",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-MAWHT0",
+      "items": [
+        "sha256:a17458178fa776633f5cfdd5c23d35e50721e6c04675a22cc927ff831237d185"
+      ],
+      "reason": "The A03 delta only appends one reset row for application.settings.locks._IN_PROCESS_LOCKS to PROCESS_MUTABLE_STATES in global_state.py, matching the closed-register treatment rule for scanner-visible process state; all three members and the family's joint isolation guarantee stand unchanged.",
+      "revision": 5,
+      "subject": "FAM-3FTGSA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-HPJZAR"
+        },
+        {
+          "after": {
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:e99dc6821eaf4c95a957cc1b30cf049d6e96d4f49c748be06c21d16b534abe70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "content": "sha256:2c73fd0de10a1ef8aa6c2e276e0e8957662810e2f00400009611ffce12050b9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-Y1MRCM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MFAKFB",
+      "items": [
+        "sha256:74162324c6c02dad1c1cac6a0417c56d712279081a32c06bcbb52efa338854ba"
+      ],
+      "reason": "Dashboard/serving hunks only register settings routes and set an ar_replay_mode flag; no provider-limit reader, locked file pair, or suppression logic is touched, so the invariant's realization anchors stand unchanged.",
+      "revision": 3,
+      "subject": "INV-BCXFH9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MXQ69Q",
+      "items": [
+        "sha256:c000025b06e052cc75c5784191d9e3f335ee898a8df77eb2244653ffdc3f988a"
+      ],
+      "reason": "Added the two counted read-only paseo_allowance_table.py ADDRESS allowance declarations alongside the four settings regression modules and bound the current A03 blobs across mcp/tests/.",
+      "sources": [
+        {
+          "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "25d5135e718b05c89bab0cabaca53d586c9396a1",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        },
+        {
+          "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "b519b0fa3318200b7e29e562d25db1392aed1fb7",
+          "path": "mcp/tests/test_settings_catalog_and_repo_edges.py"
+        },
+        {
+          "blob": "4900e7bb4edf18ed2f7efafd03210c7f000ae9c8",
+          "path": "mcp/tests/test_settings_dirfd_writer.py"
+        },
+        {
+          "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+          "path": "mcp/tests/test_settings_http_api.py"
+        },
+        {
+          "blob": "0c6b1b64752369df3a0147517db200d74e724160",
+          "path": "mcp/tests/test_settings_kernel_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N37CAC",
+      "items": [],
+      "reason": "Re-authored ref 60 against the whole lifecycle catalog file so the ambiguous duplicate line ranges no longer carry the claim; the note still states only that the integration lane and the exact-scope consumer lists name this module, with no execution or passing result inferred.",
+      "sources": [
+        {
+          "blob": "31f8d765a2b7c2e7a01d5db4312a67116ce378ab",
+          "path": "mcp/tests/test_knowledge_diff_boundaries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_diff_boundaries.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+            "content": "sha256:4c818ba694e5c42128d3a1dde733925ef731ed3bdbdfc2e94f3d12b660a8fd80",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "72e497bba2233618bed71b60616e8af0cedd91e9",
+            "content": "sha256:4d2c772ab459b9ca0699c71a5ee977e180ddb7e9a9b8a30280290ffce2530c54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NQHQT7",
+      "items": [
+        "sha256:df60648a77a22e8994d61a383ea5f0d946ceb58eec5db8e63125bddab1af7331"
+      ],
+      "reason": "The leaf's edits to the evidence manifests only register new settings-page test modules in existing lane and consumer lists; the outside-scratch-root invariant, its conditions and its existing realizations are untouched, so no new target or proof is recorded.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PVRJY1",
+      "items": [
+        "sha256:78c20d623f3526719bb66cd39277502e81e255af33daddee5a71cb4a9224edf2",
+        "sha256:c2c9f62409ee1ee0f469452fc7a1316b936326b4c0545cf08ac6180c9c37ea8a"
+      ],
+      "reason": "Live loopback FastAPI route registration for the Dashboard Settings Page: state, catalog, dry-run validate, and atomic save endpoints, each wrapped in transport guards, bounded body reads, and client-disconnect-aware execution.",
+      "sources": [
+        {
+          "blob": "12434aad25f7b904e9af045d36718e461e9ad04f",
+          "path": "mcp/src/agents_remember/cli/settings/routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/settings/routes.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QADXTS",
+      "items": [],
+      "reason": "Re-authored the ambiguous lifecycle-catalog consumer reference against the whole file, since the settings-module insertions shifted the duplicated consumer lines.",
+      "sources": [
+        {
+          "blob": "78651bc2d50b9841df2038fb897149ae1ff7e0a5",
+          "path": "mcp/tests/test_capsule_experiment_install.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_experiment_install.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-DDMK3M"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QBR012",
+      "items": [
+        "sha256:f9c3c49bbe3e91db94f571bc0bb39c06a6e91f3349babd7a2c6129378116e546"
+      ],
+      "reason": "The dashboard edits add only a same-layer cli import and a composition-root keyword; no upward import or new layer edge is introduced, so the layering invariant stands unchanged.",
+      "revision": 1,
+      "subject": "INV-QBWBNV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QHAGP2",
+      "items": [
+        "sha256:5bf4606c825734a7fb3e4362a78d7a1961b49905550e4934dd49ca3361170798",
+        "sha256:937ca327fc73ef8c5ffbdb06c934e31d21c39c84ef7449fb9c4390cf6ee5ce8f"
+      ],
+      "reason": "New models-layer barrel that re-exports the strict settings wire DTOs and the host-adapter port so callers import one package instead of three modules.",
+      "sources": [
+        {
+          "blob": "c5dbc4e2959e4ac63418da2155f13629ecedd356",
+          "path": "mcp/src/agents_remember/models/settings/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/settings/__init__.py"
+    },
+    {
+      "disposition": "re_deferred",
+      "id": "ROW-RDFS6A",
+      "items": [],
+      "reason": "docs/install/claude-code.md was not edited, yet its stands_on link to mcp/src/agents_remember/kernel/agentic_settings.py is stale because load_agentic_settings now delegates to the new validate_agentic_settings_layers seam with emit_alias_warnings. The harness/settings guidance in this document still requires updating against the new settings policy layer, so deferral DFR-0PG761 is re-affirmed.",
+      "revision": 25,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RKV6YV",
+      "items": [
+        "sha256:6eba416a36f0bd0203510ef58aa95ec66b6f0af3b21c2b61c303f2c988092f71",
+        "sha256:f639dcd71b6b6be3fd7e0e52dc71ad83e249dca939828ff92a91388dbafe5b97"
+      ],
+      "reason": "Verified all card claims remain accurate after replacing asyncio.sleep(0.01) with asyncio.sleep(0) in the disconnect-reap case, and re-authored refs 3 through 12 against A03 test_settings_http_api.py.",
+      "sources": [
+        {
+          "blob": "e053b34d942a1f3f498f6ba0ae6e1830c4955d63",
+          "path": "mcp/tests/test_settings_http_api.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_settings_http_api.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S3RN7K",
+      "items": [
+        "sha256:86e1aab468842477c8d271cd8b1476822fc45502461bb3f295e04867f2d26a58",
+        "sha256:d97563622831c2f71ed799bfe25e8c60eccaa09ab64a2ecba12e57cb45a0b949"
+      ],
+      "reason": "New read-only, scope-free Paseo catalog and host-liveness adapter behind the settings routes.",
+      "sources": [
+        {
+          "blob": "278ee67462a74a6898764039c4a8456f4caa094e",
+          "path": "mcp/src/agents_remember/cli/settings/catalog.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/settings/catalog.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SDNV40",
+      "items": [
+        "sha256:a4a7be8b45b4799598f7f6e6c6003e8115c0b621d0957d41f1a92481d11e0406"
+      ],
+      "reason": "Recorded application.settings.locks._IN_PROCESS_LOCKS in Construction And Operating Model and re-authored refs 19 and 28 against the A03 global_state.py file.",
+      "sources": [
+        {
+          "blob": "7d336f627f972031850384cc4f748413a52b2703",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SDXKJK",
+      "items": [],
+      "reason": "The stale link at mcp/src/agents_remember/kernel/agentic_settings.py (position 49) was refreshed after the settings-page backend refactor split `load_agentic_settings` into a thin on-disk wrapper over the new `validate_agentic_settings_layers` seam. The dependent's described behaviour is unchanged, so the record is confirmed with its stands-on set kept unchanged.",
+      "revision": 45,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SPVYV9",
+      "items": [
+        "sha256:0d811fd1a1efe25ad986241d366ac4d727ce2a79ae4d31ba725254c60180a8ba",
+        "sha256:df9aeab5e25dd9ce2b21505955dfe8e49ab8408455d8862e0083cf3baf760be7"
+      ],
+      "reason": "New module defining SettingsServiceError, the typed refusal carrying an explicit HTTP status code, stable error code, detail message, and optional payload for the settings read, validate, and save flows.",
+      "sources": [
+        {
+          "blob": "e35c8877a682f6b7a58ee3199454213448eb6833",
+          "path": "mcp/src/agents_remember/application/settings/errors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/errors.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T10DYJ",
+      "items": [
+        "sha256:3a43d2e28977d1b5b15bd5ad7769c8b34fbaf28440b3da3730867194d14a32eb",
+        "sha256:7e05fe3924776a330554b63027ea1390d3c461e0da2cda8b568d26f2b2eb593c"
+      ],
+      "reason": "New pure kernel projection module that renders the deterministic unified diff between current and candidate settings documents, projects only v1-editable fields for read-only display, extracts preserved extraArgs flag names and preserved top-level keys, and normalizes the investigator alias in projections only.",
+      "sources": [
+        {
+          "blob": "d2ee2dba2489ad7ec08cdfc03487a2870db5c976",
+          "path": "mcp/src/agents_remember/kernel/settings/projection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/projection.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-19P897",
+          "revision": 1
+        },
+        {
+          "id": "INV-BBPPS5",
+          "revision": 3
+        },
+        {
+          "id": "INV-HHZP57",
+          "revision": 1
+        },
+        {
+          "id": "INV-PKBCZ0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z2HVKA",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-T483E2",
+      "items": [
+        "sha256:f61af7cf7dd3a7fdc8e9e555bf6e44bc8509928792b4b30ab95b1597620081a5"
+      ],
+      "reason": "No child-process worklist computation, comparison capture, shared-computation deduplication, or child-reaping code changed; the touched serving and dashboard edits only set ar_replay_mode and gate settings route mounting in replay/sim mode, leaving the leaf-wide worklist guarantee untouched.",
+      "revision": 1,
+      "subject": "FAM-TYKA3T"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T5H5GW",
+      "items": [
+        "sha256:f32a484542e802e75d4098f2e09547ff3c73b8ffd7f7de4ff7ae0ee527784358"
+      ],
+      "reason": "Whole-document re-confirmation of docs/README.md (all 121 lines) against final code tree 9756513043546d30bd92959daeadbf3e37499513: docs/README.md has no direct citation to mcp/src/agents_remember/cli/dashboard.py (it names the 'agents-remember dashboard' install step and links dashboard.md as part of the docs index). The live-only settings-route wiring in cli/dashboard.py does not invalidate any part of docs/README.md, so DPD-06057Y is confirmed with stands_on unchanged and bound to final code tree 9756513043546d30bd92959daeadbf3e37499513.",
+      "revision": 28,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "29133345baa522567f86ef935f619c9339e5c25a",
+            "content": "sha256:b856f93b26a84fff9944caeffa5849e060276c96aa72fe1849e1981460228846",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
+            "content": "sha256:fde4af659633ffaf771035b6eee8697effd25deb3b990cc3f28d05ed78cc5227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TWRGMZ",
+      "items": [
+        "sha256:d25bf0221776f41fb81695b06a911a1c39bd669989a0c6a4d07391e44966d6ab"
+      ],
+      "reason": "Lane catalog additions name only test modules that exist on this tree and no rail list or measured digest changed, so the invariant's realization stands without content change.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V8SM38",
+      "items": [],
+      "reason": "Re-authored ref 28 against the current whole-file identity of the lifecycle catalog after this leaf added settings test modules to three consumer lists; the twelve-row consumer count for this module is unchanged, so only the anchor identity needed refreshing.",
+      "sources": [
+        {
+          "blob": "4154ad1215e039072285c5074d7423316d222927",
+          "path": "mcp/tests/test_terminal_blocker_reasons.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_terminal_blocker_reasons.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VDMFSW",
+      "items": [
+        "sha256:0966cae0553ecd63fa6c83d315021067f3864db269e11053429984de54f41c01",
+        "sha256:2d87543cc5a9a834b4920d5d39f6641854eca30191369e33f06b463bf8cc8fd5"
+      ],
+      "reason": "New kernel facade for the pure user-settings policy stack: allowlisted path-operation vocabulary, the verbatim-preserving patcher, read-only projections and diff rendering, the single-owned prompt-budget formula, and candidate validation with launch-time invariants.",
+      "sources": [
+        {
+          "blob": "ff222fc690ae7605f389da7a7f93dfba7189f4a2",
+          "path": "mcp/src/agents_remember/kernel/settings/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/settings/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VDZTQ2",
+      "items": [],
+      "reason": "Re-authored ref 20 against the whole lifecycle catalog file, keeping the exact-consumer membership claim while dropping the ambiguous duplicate consumer-row line selectors introduced by the settings-test consumer additions.",
+      "sources": [
+        {
+          "blob": "2752814792df538b1f2af5dc080ab27db3712ade",
+          "path": "mcp/tests/test_lifecycle_playthrough_end_to_end.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_lifecycle_playthrough_end_to_end.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7TMGB0",
+          "revision": 2
+        },
+        {
+          "id": "INV-BRGWKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-C1RTSG",
+          "revision": 3
+        },
+        {
+          "id": "INV-GDWJKR",
+          "revision": 1
+        },
+        {
+          "id": "INV-K7E4TT",
+          "revision": 1
+        },
+        {
+          "id": "INV-M46Y3E",
+          "revision": 1
+        },
+        {
+          "id": "INV-NPEQB1",
+          "revision": 1
+        },
+        {
+          "id": "INV-QK8XNM",
+          "revision": 2
+        },
+        {
+          "id": "INV-WNHAWD",
+          "revision": 2
+        },
+        {
+          "id": "INV-YTPBCF",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZNXX7H",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-VEST5X",
+      "items": [
+        "sha256:93b7ea456e24246b2a2364b00f5ecffa8728ed131f2d91bd0e13184217a81b8a"
+      ],
+      "reason": "The settings page's sha256 file etag and expectedEtag 409 settings-modified-externally conflict are an optimistic-concurrency check on the settings file, not the dashboard change-set reuse pool; no generation qualification, retention limit, read-pool lifetime, or unchanged-body reuse guarantee is altered by this backend-only change.",
+      "revision": 6,
+      "subject": "FAM-EASWS6"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-VY937C",
+      "items": [],
+      "reason": "Both stands-on manifests were edited to register the new settings test suites as evidence consumers and lane members, so the design document's lane/lifecycle admission rules are confirmed and their coverage is strengthened; every other stands-on link is unchanged.",
+      "revision": 74,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W3FX3B",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Re-author the 24 stale catalog references (ref 343, 346, 347, 515-528, 533-539) against the current whole-file evidence-lifecycle catalog, and record this leaf's consumer-only change: the four new settings-page test modules join existing exact consumer lists and the lane manifest, with no contract, artifact or non-consumer field change.; Re-author the 24 stale whole-file and line-range citations on this card against the current lifecycle catalog, keeping each note's dependency-reachability claim (consumer membership is accounting, not execution) and adding no new reference numbers. The card's existing account of this leaf's four new settings test modules on the shared consumer rows and the separate lane manifest stands unchanged.; Re-author the fourteen stale whole-file and line-range citations on this card (refs 569, 571, 572, 573, 575, 576, 585, 587, 588, 593, 594, 598, 599 and 600) against the current mcp/tests/evidence-lifecycle.toml bytes, which this leaf extended by naming the four new settings-page test modules on the existing exact consumer lists. Each re-authored citation keeps its original claim scope: consumer membership and catalog population are dependency-reachability declarations, not invocation or acceptance evidence.",
+      "sources": [
+        {
+          "blob": "27659c3c2fe88899c747e58747c360a87d6e6ea0",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8ed6afe92a1b0686a942240d8abbbd3648a5b0e5",
+            "content": "sha256:51d832ea751d30f186f88375764305c716b43d0c96945fd458a9f29714d3845e",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_agentic_settings"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:0d103e02ed985c3879d828d8cba6b80a800b5ab7b0f1de2956169db41fb0e785",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_agentic_settings"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-140T5P"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-W4R6F4",
+      "items": [
+        "sha256:0565dac0ee81f73ef9a658afb4c2ab303f2007d024576f47ecc2d20e667d520a"
+      ],
+      "reason": "The touched reader still uses the shared user-settings location guard; no compatibility reader was added and the guarantee stands.",
+      "revision": 1,
+      "subject": "INV-B7D1WM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W8XH61",
+      "items": [
+        "sha256:21aaa87924864a35abbe8d25a3974202de6ed35695cadfaa35e081b9bf38f418",
+        "sha256:5a940efe914defa260169b24da54d649ad8b9c8c03e6a5110cc0415f1e35dd76"
+      ],
+      "reason": "Allowlist-only read-only projection of agents-remember-settings.json that never lets provider env values, commands, headers, or extra fields leave the backend.",
+      "sources": [
+        {
+          "blob": "51d4652be75c737f468f71a58a255b758ff221f3",
+          "path": "mcp/src/agents_remember/application/settings/app_projection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/app_projection.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WYRJ9F",
+      "items": [
+        "sha256:3847fdc003c0a164190002877823d34e6e678a158329ff264c8c2938023e6d00",
+        "sha256:6061bcd197e9326e4f1e3bda0bc5cfd34da0d31cd1622c3bb3f3e7033c314ef6"
+      ],
+      "reason": "New dirfd-hardened atomic writer for user settings that never chmods an existing settings file, stages a private fsync'd temp file inside a pinned owner-verified directory descriptor, and surfaces protection-restore failures without hiding a completed save.",
+      "sources": [
+        {
+          "blob": "b782eecc0e81645fd37b9b108af60be4336ef7b1",
+          "path": "mcp/src/agents_remember/application/settings/dirfd_writer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/settings/dirfd_writer.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+            "content": "sha256:1a200709450b4709bfed5ec1831e4a75ff038c9cde0533d143f44c2423b1b725",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_curator_prompt_budget"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py"
+          },
+          "before": "absent",
+          "id": "RLZ-M4XERS"
+        },
+        {
+          "after": {
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:a19780e598f85dd7ead6ed66a94871a52a8a93427803b78f5651886f6e1352aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_prompt_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "before": {
+            "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+            "content": "sha256:9d0550b4e2493cb690115fc0caec980cd124fa445d5dcb2ad9d5ec9b853496b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_prompt_budget"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "id": "RLZ-SSM7AT"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-XV7HNG",
+      "items": [
+        "sha256:8c2d8cb2a4c84c63a804e260d926829e290b484cd58f5413f7900c6218ca0c28"
+      ],
+      "reason": "The budget formula and its two constants moved out of token_gate.py into kernel/settings/prompt_budget.py, which token_gate.compute_prompt_budget now delegates to; the existing token_gate realization is re-anchored via covers and the new single-owned authority is added as a realization entry, with the stored statement unchanged.",
+      "revision": 4,
+      "subject": "INV-BP59VR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y8D62X",
+      "items": [
+        "sha256:0c74ae267125ead3b3e4e84d999c32d39c4b7798cc0b8079a3aa13c541445b23",
+        "sha256:a227c69ace968a4ae982202be199d20a9521d43011b314f1615396e868015b9f"
+      ],
+      "reason": "New port module defining the read-only host-adapter protocol the settings application layer depends on, so it never imports the CLI.",
+      "sources": [
+        {
+          "blob": "6e160a81357e29a51778538feaa8739d6240e17c",
+          "path": "mcp/src/agents_remember/models/settings/ports.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/settings/ports.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YD0SWT",
+      "items": [],
+      "reason": "Dependent is stale only because mcp/src/agents_remember/serving/app.py was edited; the edit adds app.state.ar_replay_mode so settings routes mount in live mode only, which clarifies rather than alters the canvas host composition this document describes. Confirmed with all existing stands-on links kept unchanged.",
+      "revision": 18,
+      "subject": "DPD-7YCJ2B"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:95d5efaa92cbe94d97e1069ec23b7123522d082b719a0e1d07c6d4c383c072fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "content": "sha256:de04823bd2c36034217bcee92f3d5f5836d5826b1c637ad92e05a305d8e141ed",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-5E9ZBW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YGW5YW",
+      "items": [
+        "sha256:acf06a5bd592fe5a2450289be1b66ba999e514c2b31a8f2ca43cdeefb95e0bfa"
+      ],
+      "reason": "global_state.py adds only a reset row for application.settings.locks._IN_PROCESS_LOCKS; _IN_FLIGHT_INTENTS, DeliveryLedger recipient pinning, journal suppression, retention debt, and recovery-index CAS clauses are untouched, so the invariant stands unchanged with its realization re-anchored.",
+      "revision": 1,
+      "subject": "INV-3MWC9J"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z2F5Q7",
+      "items": [
+        "sha256:ca329804861e8c07398f398e1e608196f7a2679566cf29502411dc274e8c76ec"
+      ],
+      "reason": "Corrected DPD-78737N confirmation against CONTRIBUTING.md lines 242-245 and bound it to final code tree 9756513043546d30bd92959daeadbf3e37499513: mcp/tests/test-evidence-lanes.toml assigns every test file to exactly one of seven lanes (unit-regression, public-contract, integration, architecture-fitness, provider-conformance, stress-durability, migration), and this leaf only appended four settings test modules to unit-regression (3) and integration (1), keeping stands_on unchanged.",
+      "revision": 83,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZP81Q4",
+      "items": [
+        "sha256:942fa9ed2863ba9d97cdf341fb31f46945410fac0f7b13fb3b86838037024bcd",
+        "sha256:cfe9e7676064f329183b2153b5a1a1ac1506d6f779e3c0d2923b6ff06326efb6"
+      ],
+      "reason": "New re-export seam for the live settings transport: catalog adapter, guards, and route registration.",
+      "sources": [
+        {
+          "blob": "5c3b90a03ddd624321c177c02f3b0ee9dce91212",
+          "path": "mcp/src/agents_remember/cli/settings/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/settings/__init__.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:cc08d3e53b7868cb9a6dc9e245a032fae7125eb8bf50a6124e84ec53bfdbbeff",
+      "record": "DPD-06057Y",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-31T15:58:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071501-cf01-4000-8000-260715000103",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:7956142a7543f69457c8214b4e2ea68c3690be0150aca181c1395389354f447d",
+      "record": "DPD-1DXK6Q",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f7a438b18aa316397880b9889e7f56b45ac5c30b4f6809ee4135ed31fd78df22",
+      "record": "DPD-78737N",
+      "revision": 83,
+      "writer": {
+        "at": "2026-12-31T15:58:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071501-cf01-4000-8000-260715000103",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:ca74659e477dc991847f29ddceae17a24e2a800809b557e6da5361981ed8b302",
+      "record": "DPD-7YCJ2B",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ad7119a3196efcff37fd6a31a3b62bb796d3240132900977fe23c46db6a1328c",
+      "record": "DPD-PMZ21Z",
+      "revision": 45,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:1d445db4141c0237e4341a3bff7b239a433e428724966a40c92f1864f71a4da7",
+      "record": "DPD-PYMM5P",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e795e9f5bf7dee3dbba0f372110e792e1fd9b6ebda89519d02ca4728b69f0008",
+      "record": "DPD-Q4APMS",
+      "revision": 59,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:55a41822df99f02a6247106379d695ef2765bfd862bfcc31745e9bebfc3671e2",
+      "record": "DPD-ZMQ523",
+      "revision": 74,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a1a392e90c95684df89c3515665048183a009dfb069de08c77df6cde45b39aa1",
+      "record": "DPD-ZT8YY7",
+      "revision": 85,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:531584e97ab3bd60bae2440472566d1ba2060b81dd82a4d1ad09646c605ae7c3",
+      "record": "FAM-KF97NV",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-31T14:58:20+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "260715-CFGUI-L1",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "dd52cdeb-a3dd-51ee-8c43-b8508b8a77cb",
+        "task": "260715-CFGUI",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

@@ -101,7 +101,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:8aa0d623bf09d6d8867d3fc30c2e039e4e6ee1290780be0be1be6b4cdd0db345",
             "locator": {
               "end": 211,
@@ -448,51 +448,12 @@
       ]
     },
     "138": {
-      "note": "The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots.",
+      "note": "The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots; `create_app` also stamps `app.state.ar_replay_mode` from the supplied replay before it invokes the collaborators' extra API routes.\n\nAnchor: create_app",
       "targets": [
         {
           "anchor": {
-            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
-            "content": "sha256:8440ee8c645419e3962e90e50ba5464b148cfafdea00d3739f2876da36fbac8a",
-            "locator": {
-              "end": 253,
-              "kind": "line_range",
-              "start": 249
-            },
-            "path": "mcp/src/agents_remember/serving/_app_common.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
-            "content": "sha256:3948eeaa86ab0651bbb97038cbcc4d41b564de1734d427f3acd38803d1f974c2",
-            "locator": {
-              "end": 347,
-              "kind": "line_range",
-              "start": 330
-            },
-            "path": "mcp/src/agents_remember/serving/_app_common.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
-            "content": "sha256:f177971480770f22af2470e9e915a6123bfd74ef65ea2f61c965068f0d553a89",
-            "locator": {
-              "end": 366,
-              "kind": "line_range",
-              "start": 330
-            },
-            "path": "mcp/src/agents_remember/serving/_app_common.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
-            "content": "sha256:2c73fd0de10a1ef8aa6c2e276e0e8957662810e2f00400009611ffce12050b9c",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
+            "content": "sha256:e99dc6821eaf4c95a957cc1b30cf049d6e96d4f49c748be06c21d16b534abe70",
             "locator": {
               "kind": "file"
             },
@@ -654,7 +615,7 @@
         },
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:594e15b9b4fbc0139d61473bf108a57d9edcf8058d3d535c0c2ff0e90e8b6d51",
             "locator": {
               "end": 191,
@@ -1356,12 +1317,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:7ea9c545483648d870ab687a1d98d43c51d66dd72d29f1cabd089da7a0c1c134",
             "locator": {
-              "end": 250,
+              "end": 251,
               "kind": "line_range",
-              "start": 250
+              "start": 251
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -1374,7 +1335,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:eea35ea031971c3730cd82b103cc44ac7572411657452a4300e42dab6de4e5ad",
             "locator": {
               "end": 195,
@@ -1561,7 +1522,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:eea35ea031971c3730cd82b103cc44ac7572411657452a4300e42dab6de4e5ad",
             "locator": {
               "end": 195,
@@ -2223,7 +2184,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:2a408a54335d394efb8f83c97206bda2d92a8428d7c04a27222edf51094218de",
             "locator": {
               "end": 191,
@@ -2236,7 +2197,7 @@
         },
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:6c9f0b508c6761d91dc59b44c289511fb9a5a67eecd54aa2ff8d11addefa7801",
             "locator": {
               "end": 241,
@@ -2254,12 +2215,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:07a9ae9b329c050c8b413bd1b7a773428e7e1405bad0dae4dd1dcafcc2b53c1c",
             "locator": {
-              "end": 351,
+              "end": 354,
               "kind": "line_range",
-              "start": 341
+              "start": 344
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2267,12 +2228,12 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:14b5262c837d857baf356888a7eb27a796635f0c27d9c90ddb014fae99fb24e8",
             "locator": {
-              "end": 355,
+              "end": 358,
               "kind": "line_range",
-              "start": 345
+              "start": 348
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2455,15 +2416,14 @@
       ]
     },
     "84": {
-      "note": "The dashboard composition root registers the native role-launch routes, then the developer chat/tray routes, as the app's extra API routes beside the retained review/read ports.",
+      "note": "The dashboard composition root registers the native role-launch routes, then the developer chat/tray routes, and then the user-settings routes when `include_settings_routes` is true and the app is not in replay mode, as the app's extra API routes beside the retained review/read ports; `serving_collaborators` takes that keyword (default true) and the simulation app passes `include_settings_routes=False`.\n\nAnchor: api_routes",
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:307e3408785c8695c9f67245e4f509609475552c72121ffa430684a886b3241d",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
             "locator": {
-              "kind": "symbol",
-              "name": "api_routes"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2510,7 +2470,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:3e43035bd152ccea9442fd4671ffad7e6a60b2733e46014253331c69699a0877",
             "locator": {
               "end": 139,
@@ -2523,7 +2483,7 @@
         },
         {
           "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "blob": "effece68766a3ea3b2f6562df8886802a31189d8",
             "content": "sha256:7d96f5bd3c97b9cf620d7ae7ce4f4a5b331a4d813018e8bd6b769e4456804dd2",
             "locator": {
               "end": 146,
@@ -2559,12 +2519,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:bb5508e7cf2d2237a680cc620ec52065da74da6660643ab007755cecda84506b",
             "locator": {
-              "end": 426,
+              "end": 431,
               "kind": "line_range",
-              "start": 426
+              "start": 431
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2572,12 +2532,12 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:877aa536d3b04674fff41070bb0164e99e2f79107ce8e8f2ac02dc1f7fd6de99",
             "locator": {
-              "end": 446,
+              "end": 451,
               "kind": "line_range",
-              "start": 446
+              "start": 451
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },

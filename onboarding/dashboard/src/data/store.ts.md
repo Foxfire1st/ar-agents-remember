@@ -12,7 +12,7 @@ projection split into tasks keyed by entry.key and enclosures keyed by `enclosur
 scope), projected `closeoutQueues`, `metrics`, `analytics`, the boot-time `servingBuild` stamp, the
 live `buildCurrentness` of the serving process's Python files and its `servingProcessId`, a bounded
 sliding window of raw Event-River events (`EVENT_WINDOW`) retained client-side until reset/reload,
-the event-stream hydration flag, and optimistic attention suppression ids. `useDashboard` is the
+the event-stream hydration flag, optimistic attention suppression ids, and a monotonic `settingsRevision` counter bumped when the Settings tab saves user settings. `useDashboard` is the
 React selector hook every cockpit component reads through. This store also owns bounded body/preparation and conditional HTTP resources across navigation; cache records do not retain React handlers. Budgets bound history, not active render size. Both apply paths are
 **identity-preserving and change-gated**: a payload that stable-equals what is stored (volatile
 ages ignored — `data/servedAges.ts`) performs NO store write and keeps every object identity, the
@@ -53,6 +53,7 @@ in `useStore` for React subscribers. State mutates through these actions:
 - `suppressAttention` / `releaseAttention` — optimistically hide queue rows while dismiss/clear POSTs
   are in flight, and restore failed dismissals. Analytics replacement prunes suppression ids that no
   longer exist in the server-computed queue.
+- `bumpSettingsRevision` — increments the monotonic `settingsRevision` counter (`emptyWorkspace` initializes it to `0` and `reset()` clears it) so mounted `RoleChatsPane` instances invalidate retained launcher options and selected-model options caches after a Settings save.
 
 The store holds a `gen` number field (init `0`) and a `reset()` action. `reset()` is the one
 full dashboard-projection reset: one Zustand update increments `gen` exactly once and restores every
@@ -120,11 +121,11 @@ No configured Domain Documentation source exists for this file.
 
 - Store state initializes every projected collection, including `closeoutQueues`, and the canonical reset restores them together while incrementing `gen` once. [4]
 
-- `pushEvent` keeps a bounded `EVENT_WINDOW` sliding window (oldest dropped); `reset` clears event/suppression state. [5]
-
 - `EventRiver` virtualizes this window, so the store bound is memory-only, not a display cap. [6]
 - `ScenarioPlayer` invokes the one store reset when a development scenario changes. [9]
 - The mounted queue consumer reads `closeoutQueues` directly, scopes by sprint, and renders nothing when no matching queue remains. [10]
+
+- `pushEvent` keeps a bounded `EVENT_WINDOW` sliding window (oldest dropped); `reset` clears event, suppression, and `settingsRevision` state. [5]
 
 ### Cross-Repo References
 

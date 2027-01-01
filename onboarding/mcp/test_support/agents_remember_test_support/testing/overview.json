@@ -165,12 +165,12 @@
       ]
     },
     "19": {
-      "note": "The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`, `language_cache` platform-tag/wheel memoization (`_supported_platform_tags`, `_select_platform_wheel_cached`), and `token_gate._encoding`.\n\nAnchor: `PROCESS_MUTABLE_STATES`",
+      "note": "The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`, `language_cache` platform-tag/wheel memoization (`_supported_platform_tags`, `_select_platform_wheel_cached`), `application.settings.locks._IN_PROCESS_LOCKS`, and `token_gate._encoding`.\n\nAnchor: `PROCESS_MUTABLE_STATES`",
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
-            "content": "sha256:de04823bd2c36034217bcee92f3d5f5836d5826b1c637ad92e05a305d8e141ed",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:95d5efaa92cbe94d97e1069ec23b7123522d082b719a0e1d07c6d4c383c072fd",
             "locator": {
               "kind": "file"
             },
@@ -367,12 +367,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:160292d7e4c42d854fe0ec5cfa5a617f4f20673493f839da4b8dabfa25fdec6c",
             "locator": {
-              "end": 319,
+              "end": 324,
               "kind": "line_range",
-              "start": 315
+              "start": 320
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -385,12 +385,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:b22de22be79a13546d249e67b5de979ef176fc6d9cb061cbee98ef62c40ffdad",
             "locator": {
-              "end": 501,
+              "end": 506,
               "kind": "line_range",
-              "start": 497
+              "start": 502
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -398,12 +398,12 @@
         },
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:870b458e5b8c769edd514627c968c6a5289200ab58d444152ebb2f4cc9e0629f",
             "locator": {
-              "end": 537,
+              "end": 542,
               "kind": "line_range",
-              "start": 528
+              "start": 533
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -416,8 +416,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
-            "content": "sha256:de04823bd2c36034217bcee92f3d5f5836d5826b1c637ad92e05a305d8e141ed",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
+            "content": "sha256:95d5efaa92cbe94d97e1069ec23b7123522d082b719a0e1d07c6d4c383c072fd",
             "locator": {
               "kind": "file"
             },
@@ -432,12 +432,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:19c6e6c7e29f33c8d15fab937469b8310dcf0edb768fd10fdefd8da3d56f5884",
             "locator": {
-              "end": 265,
+              "end": 270,
               "kind": "line_range",
-              "start": 242
+              "start": 247
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -445,12 +445,12 @@
         },
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:a29c11eb2f4bbfd563f3f47e204c9476a2f69c46715c5414b189234884110a20",
             "locator": {
-              "end": 470,
+              "end": 475,
               "kind": "line_range",
-              "start": 466
+              "start": 471
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -765,7 +765,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:9e8d79cb5c41698e2d07de2222f1acea06881bb5c6ae34d802b64f9e53e47ac2",
             "locator": {
               "kind": "symbol",
@@ -777,7 +777,7 @@
         },
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
             "locator": {
               "kind": "symbol",
@@ -789,12 +789,12 @@
         },
         {
           "anchor": {
-            "blob": "b709d1acd09de46aca0c7d7284f71678e6965e2a",
+            "blob": "7d336f627f972031850384cc4f748413a52b2703",
             "content": "sha256:ec19772bf8d7129883d686dcbe9e7c91fb68eef0ca01c27fd99b213095b956a8",
             "locator": {
-              "end": 336,
+              "end": 341,
               "kind": "line_range",
-              "start": 325
+              "start": 330
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },

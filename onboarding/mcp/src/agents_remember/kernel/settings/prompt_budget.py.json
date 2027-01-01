@@ -1,0 +1,105 @@
+{
+  "path": "mcp/src/agents_remember/kernel/settings/prompt_budget.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+        "content": "sha256:1a200709450b4709bfed5ec1831e4a75ff038c9cde0533d143f44c2423b1b725",
+        "locator": {
+          "kind": "symbol",
+          "name": "compute_curator_prompt_budget"
+        }
+      },
+      "id": "RLZ-M4XERS",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "s2-0001",
+        "leaf": "260715-CFGUI-L1"
+      },
+      "rationale": "Single-owned fail-closed prompt-budget formula: max_context - max_tokens - overhead_tokens - PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS (4,096), refusing budgets below MIN_PROMPT_BUDGET_TOKENS (8,192) with CurationBackendError; token_gate.compute_prompt_budget delegates here so the curation backends and settings validation share one authority.",
+      "role": "unclassified"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The protocol margin and minimum budget constants are declared once in the kernel.\n\nAnchor: `PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS`, `MIN_PROMPT_BUDGET_TOKENS`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+            "content": "sha256:bc4ffc13787d05ef9688ff57f67b6dc94656b7517c972c20557018a3821f8461",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The budget formula subtracts max tokens, overhead, and the protocol margin, failing closed below the floor with a message naming every term.\n\nAnchor: `compute_curator_prompt_budget`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab3426d3a3faf08af75d0b1cba5374599acc8f5c",
+            "content": "sha256:bc4ffc13787d05ef9688ff57f67b6dc94656b7517c972c20557018a3821f8461",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The curation backend token gate re-exports the constants and delegates the arithmetic to the kernel owner.\n\nAnchor: `compute_prompt_budget`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4a3607ce4e4ec83876ee9448c7ca7b005cae707c",
+            "content": "sha256:7db3e36fb67fce48552cd7122b57485cda0ceed55fd431c0487d7c5ead86768d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Candidate Curator profiles are checked against the shared budget during validation and save.\n\nAnchor: `_check_candidate_curator_pipeline`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3425cce23091326d7b9023f4685d6c2c0114bfb8",
+            "content": "sha256:e0a49597b810d84befab79f67dae0558b39a727a1d128b8ba05cbf4e634d68c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/settings/validation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "A test asserts the constants and formula are single-owned and both entry points raise identical errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d34d5da767e16720d666923fcf32e08b8285d82",
+            "content": "sha256:061f023e606601ea65652c901b582cc31e6267f85781bb0bb1189f9795de3e11",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curator_prompt_budget_constants_and_formula_are_single_owned"
+            },
+            "path": "mcp/tests/test_settings_kernel_policy.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:7f9795c08a58dbc483d329ba03055d5ad9977924dabc8184f56fe59f6386e023",
         "locator": {
-          "end": 730,
+          "end": 735,
           "kind": "line_range",
-          "start": 730
+          "start": 735
         }
       },
       "id": "RLZ-218HC3",
@@ -23,12 +23,12 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:35c7d85a100fc70bfe223393ba98313f517361ad5eeee3d5bd3844a75552d196",
         "locator": {
-          "end": 838,
+          "end": 843,
           "kind": "line_range",
-          "start": 836
+          "start": 841
         }
       },
       "id": "RLZ-4SKB8D",
@@ -42,7 +42,25 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_collaborators"
+        }
+      },
+      "id": "RLZ-86AVT2",
+      "invariant": "INV-0XVSYN",
+      "origin": {
+        "handoffEntry": "CFGUI-R03@v1 §4-writer",
+        "leaf": "260715-CFGUI-L3"
+      },
+      "rationale": "Excludes /api/settings/* routes from replay and simulation dashboard apps by gating register_settings_routes on include_settings_routes and not ar_replay_mode.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:a7f0444539d054ffe7a5df3ba0979aaf81a45d9fec197dbc5b75e66166a50c65",
         "locator": {
           "kind": "symbol",
@@ -60,7 +78,7 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:546ea7474b3aabc5a306b727cd920bae7cbb8ade50f3933383bb467317127e93",
         "locator": {
           "kind": "symbol",
@@ -78,8 +96,8 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-        "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -96,12 +114,12 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:c95c3e91d64438425c730a0ed849858ecf0e1742975c22b815c1b9beea36bcc4",
         "locator": {
-          "end": 803,
+          "end": 808,
           "kind": "line_range",
-          "start": 801
+          "start": 806
         }
       },
       "id": "RLZ-AFAE3X",
@@ -115,8 +133,8 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-        "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
         "locator": {
           "kind": "file"
         }
@@ -132,12 +150,12 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:c233018d6eb0b24616c32a67cf4ed520bfcb81313f598e4304bbedb695b0acae",
         "locator": {
-          "end": 329,
+          "end": 332,
           "kind": "line_range",
-          "start": 326
+          "start": 329
         }
       },
       "id": "RLZ-HM528R",
@@ -151,8 +169,8 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-        "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
         "locator": {
           "kind": "file"
         }
@@ -168,7 +186,7 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:68c39032936acb084a7f7726584ae2c3e17bfd05ae0ded5595a3d98cefc55f4d",
         "locator": {
           "kind": "symbol",
@@ -186,7 +204,7 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
         "locator": {
           "kind": "symbol",
@@ -204,7 +222,7 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
         "locator": {
           "kind": "symbol",
@@ -222,12 +240,12 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
         "content": "sha256:8d66b5055a4f3bd0eeb942f0ec5344db643d55f008aefb038c41dbb08fa5c6d7",
         "locator": {
-          "end": 743,
+          "end": 748,
           "kind": "line_range",
-          "start": 708
+          "start": 713
         }
       },
       "id": "RLZ-V8EXDR",
@@ -241,8 +259,8 @@
     },
     {
       "anchor": {
-        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-        "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
+        "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+        "content": "sha256:455689d439a57e1420ebf7e72647467b5107858ecc2ccc63821b22b57041f002",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -264,24 +282,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:0646fa469573ee43c8513cae3562d1583576da52dc0603c63ac09499fcf165d4",
             "locator": {
-              "end": 89,
+              "end": 90,
               "kind": "line_range",
-              "start": 83
+              "start": 84
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:da448e8e235301bc52d4004a9bd1f379a175c63b8c18150f248b12d532eed742",
             "locator": {
-              "end": 93,
+              "end": 94,
               "kind": "line_range",
-              "start": 87
+              "start": 88
             }
           },
           "kind": "code"
@@ -293,24 +311,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
             "locator": {
-              "end": 184,
+              "end": 185,
               "kind": "line_range",
-              "start": 150
+              "start": 151
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
             "locator": {
-              "end": 184,
+              "end": 185,
               "kind": "line_range",
-              "start": 150
+              "start": 151
             }
           },
           "kind": "code"
@@ -322,12 +340,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:b75cc646f53bc1b2b24ca8a4f0ac2e42fb2a9c2dae2b3ca4de3906703f4fe627",
             "locator": {
-              "end": 733,
+              "end": 738,
               "kind": "line_range",
-              "start": 699
+              "start": 704
             }
           },
           "kind": "code"
@@ -339,7 +357,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:b9a6cc9215f7f9530085fb0b484040ee81cd65026bb45ee98b2aba277cb3a97e",
             "locator": {
               "kind": "symbol",
@@ -350,12 +368,12 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:35d482a97592d2b20a25f6bf7030845c233a4234aa54091fc2bbd68427eac336",
             "locator": {
-              "end": 869,
+              "end": 874,
               "kind": "line_range",
-              "start": 848
+              "start": 853
             }
           },
           "kind": "code"
@@ -367,36 +385,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 907,
+              "end": 912,
               "kind": "line_range",
-              "start": 884
+              "start": 889
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 907,
+              "end": 912,
               "kind": "line_range",
-              "start": 884
+              "start": 889
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 907,
+              "end": 912,
               "kind": "line_range",
-              "start": 884
+              "start": 889
             }
           },
           "kind": "code"
@@ -404,15 +422,14 @@
       ]
     },
     "71": {
-      "note": "Live/sim composition and daemon supervision retain separate ownership and outcomes.",
+      "note": "Live/sim composition and daemon supervision retain separate ownership and outcomes: `_build_app` passes `include_settings_routes=False` for `--sim`, so simulation apps never mount the settings routes.\n\nAnchor: `_build_app`",
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:f31095c7cabe1708f5e51a6406950dea50fd8f1d223da054b022c3e17b7c2ff9",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
             "locator": {
-              "kind": "symbol",
-              "name": "_build_app"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -424,24 +441,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:873e8bc849c9e3955dcd659020e097a02fa74ec8f765c6581697b241ab4ae611",
             "locator": {
-              "end": 734,
+              "end": 739,
               "kind": "line_range",
-              "start": 722
+              "start": 727
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:e3a636dd28a57c95e78e2c65b8cc6137f62804c10176e03f16fba360cbed31a7",
             "locator": {
-              "end": 438,
+              "end": 443,
               "kind": "line_range",
-              "start": 424
+              "start": 429
             }
           },
           "kind": "code"
@@ -453,8 +470,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
             "locator": {
               "kind": "file"
             }
@@ -464,26 +481,15 @@
       ]
     },
     "74": {
-      "note": "The dashboard binds a registry-aware activity reader. A qualifying attempt checks role records before reading the activity snapshot.",
+      "note": "The dashboard binds a registry-aware activity reader; a qualifying attempt checks role records before reading the activity snapshot.",
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
-            "content": "sha256:8037147f245a78e788bfe1d5c19eb95aa2e66d60d437ad8b132e15667b0e340b",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
             "locator": {
               "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
-            "content": "sha256:69d67b89d4ba4e2de6ad4e0208b1ec51139ce256938d2701fccb9bb3546cb8c8",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
           },
           "kind": "code"
         }
@@ -494,7 +500,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:546ea7474b3aabc5a306b727cd920bae7cbb8ade50f3933383bb467317127e93",
             "locator": {
               "kind": "symbol",
@@ -505,7 +511,7 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:a7f0444539d054ffe7a5df3ba0979aaf81a45d9fec197dbc5b75e66166a50c65",
             "locator": {
               "kind": "symbol",
@@ -516,11 +522,26 @@
         },
         {
           "anchor": {
-            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
             "content": "sha256:68c39032936acb084a7f7726584ae2c3e17bfd05ae0ded5595a3d98cefc55f4d",
             "locator": {
               "kind": "symbol",
               "name": "dashboard_log_config"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "76": {
+      "note": "`serving_collaborators` registers the settings routes only when `include_settings_routes` is true and `app.state.ar_replay_mode` is not set.\n\nAnchor: `serving_collaborators`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "94e698f3e6c4bc4db538d7b064dbddb4f1dc34c2",
+            "content": "sha256:d56c4f1f36cbd6794a3323ca5ff882f765b05891384f284bf2e1a41e9299fb0d",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,0 +1,60 @@
+{
+  "path": "dashboard/src/cockpit/Cockpit.settingsInvalidation.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "1219ca0c2de74d7c634679d39e1052df864e1232",
+        "content": "sha256:a48d6e85dc7e30588b44f0e33f424613832d50849b03b09262efe390618925ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings save cross-tab RoleChatsPane invalidation > preserves Settings drafts across tab switches, saves, invalidates remembered defaults, and refreshes Chats without reload"
+        }
+      },
+      "facet": "Proves Settings drafts survive tab switches, save invalidates remembered defaults and bumps settingsRevision, and Chats refreshes defaults without browser reload.",
+      "id": "PRF-7CXYQB",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1219ca0c2de74d7c634679d39e1052df864e1232",
+        "content": "sha256:40daf293eff4561f5769f35fba1ff4e67e7537bf3084451c28db47f9f9a0907c",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings save cross-tab RoleChatsPane invalidation > drops stale in-flight options replies across settingsRevision while preserving user overrides, active requests, and receipts"
+        }
+      },
+      "facet": "Proves pre-save in-flight options replies are dropped by generation while user overrides, active requests, and receipts stay intact.",
+      "id": "PRF-BQZSST",
+      "invariant": "INV-4ABXBW",
+      "origin": {
+        "handoffEntry": "CFGUI-R02@v1 §2.2",
+        "leaf": "260715-CFGUI-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies draft retention across tab switches, Settings save invalidation into Chats without reload, and stale in-flight reply rejection preserving overrides and receipts.\n\nAnchor: `Settings save cross-tab RoleChatsPane invalidation`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1219ca0c2de74d7c634679d39e1052df864e1232",
+            "content": "sha256:af3daab62b1bd5740664e30159fab39e1a32beb4760b75db20125a4c7984012e",
+            "locator": {
+              "end": 339,
+              "kind": "line_range",
+              "start": 87
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,430 @@
+{
+  "closed": true,
+  "leaf": "260715-CFGUI-L4",
+  "review": {
+    "handedOverBy": {
+      "at": "2027-01-01T03:33:27+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "260715-CFGUI-L4",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26071504-cf04-4000-8000-260715000403",
+      "task": "260715-CFGUI"
+    },
+    "reviewer": {
+      "at": "2027-01-01T03:33:27+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "260715-CFGUI-L4",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26071504-cf04-4000-8000-260715000402",
+      "task": "260715-CFGUI"
+    },
+    "round": 1,
+    "tree": "61de91aa433ebd413d3adb23a7a74a483844d0b0",
+    "verdictRef": "notes/reports/reviewer/26071504-cf04-4000-8000-260715000402/role-launch/260715-CFGUI-L4-memory-review-verdict-round-1.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-29SBNB"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AVNARZ",
+      "items": [
+        "sha256:27b6193a32d8c3fc93b1b35b70ea96474516e2ab25daa6f7b58a633400f9f57c"
+      ],
+      "reason": "Confirmed DPD-327MNX onto L4 R2 candidate tree ef2897d94a18 after docs/reference/runtime-layout.md:227 documented both user_settings_init (create-only) and Dashboard Settings tab (POST /api/settings/user) under the 444/555 dirfd contract and host-offline lock; refreshed stands_on (including install/runtime.py, adding dirfd_writer.py and cli/settings/routes.py) and resolved DFR-29SBNB.",
+      "revision": 33,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:084b90168db2b972f36243663cf5fd8fa09d72657b4f9995c8cdc32a4395036a",
+            "locator": {
+              "end": 399,
+              "kind": "line_range",
+              "start": 346
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "content": "sha256:084b90168db2b972f36243663cf5fd8fa09d72657b4f9995c8cdc32a4395036a",
+            "locator": {
+              "end": 394,
+              "kind": "line_range",
+              "start": 341
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-3NCW5Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AYTR80",
+      "items": [],
+      "reason": "Re-anchored RLZ-3NCW5Y from CONTRIBUTING.md lines 341-394 to 346-399 (identical slice content) after lines 74-96 grew by 5 lines; hook timing and bounded sync commit-check documentation are unchanged.",
+      "revision": 1,
+      "subject": "INV-RXGZM9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-CQ8QDQ",
+      "items": [],
+      "reason": "ROADMAP.md has no file card and needs none; lines 141-144 local curation pipeline alignment is tracked on DPD-3P9XTZ.",
+      "sources": [
+        {
+          "blob": "cff00e715d1cc28f7e0c90d2a1d428dd9d325c0a",
+          "path": "ROADMAP.md"
+        }
+      ],
+      "subject": "onboarding:ROADMAP.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4KH8C5",
+          "revision": 1
+        },
+        {
+          "id": "INV-AF465E",
+          "revision": 1
+        },
+        {
+          "id": "INV-E989ZH",
+          "revision": 1
+        },
+        {
+          "id": "INV-FJFPQ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-NSE31F",
+          "revision": 1
+        },
+        {
+          "id": "INV-NZYC8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-RWDM6W",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFNN71",
+          "revision": 1
+        },
+        {
+          "id": "INV-VKVXRA",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-D0QWAM",
+      "items": [
+        "sha256:f1ec4fe074388aea4d23e3444b68a4767935c0836f3310db4c20a2b22f862afe"
+      ],
+      "reason": "Examined all 9 members after docs/reference/runtime-layout.md changed only line 227 (settings.json writers); Bend2 + Lean bendtt verification toolchain guarantee and routes are unchanged.",
+      "revision": 1,
+      "subject": "FAM-R7BN6J"
+    },
+    {
+      "deferralIds": [
+        "DFR-6CA6KK"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-D3QDX2",
+      "items": [
+        "sha256:5ee307ba63870135e1b281125bccfaf6f8f5bdbe6ebeeb0a0d51b35d3ea28d34"
+      ],
+      "reason": "Confirmed DPD-78737N onto L4 R2 candidate tree ef2897d94a18 after CONTRIBUTING.md updated line 15 (package_data/{citations,verification}) and lines 74-96 (scripts/bootstrap-mcp-venv.sh four steps including languages warm plus --ensure); refreshed stands_on (including mcp/certification-profile-v1.json) and resolved DFR-6CA6KK.",
+      "revision": 86,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+            "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-6K9201"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-D8GT00",
+      "items": [
+        "sha256:3e7baae63b9555ad2d1f90d517522a88eaf6ed476663c066499c0c63b1b5956a"
+      ],
+      "reason": "docs/reference/runtime-layout.md edited only line 227 (settings.json writers); multi-language anchoring, AR_LANGUAGE_CACHE, and check-public-docs rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-E3JW4K",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members after docs/reference/runtime-layout.md changed only line 227 (settings.json writers); early limit resets and window-scoped suppression guarantees and routes are unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+            "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-AHFJXT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FHSG30",
+      "items": [
+        "sha256:dba0dd6d7d7e42152492cee3a74b0dab97d826d84f266b8ec5f5c5188198475d"
+      ],
+      "reason": "docs/reference/runtime-layout.md edited only line 227 (settings.json writers); five-minute recheck, provider-limit-suppressions.json, and early release documentation are unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KVCB71",
+      "items": [],
+      "reason": "Updated card commentary and added evidence ref 4 to document package_data/{citations,verification} and scripts/bootstrap-mcp-venv.sh's four steps (including post-transaction languages warm) plus --replace/--ensure.",
+      "sources": [
+        {
+          "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "subject": "onboarding:CONTRIBUTING.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MS8V6C",
+      "items": [],
+      "reason": "Updated card commentary and evidence ref 3 (narrowed to lines 198-238) to document ~/.config/agents-remember/settings.json dual writers (user_settings_init create-only and Dashboard Settings tab POST /api/settings/user under 444/555 dirfd protection and host-offline lock).",
+      "sources": [
+        {
+          "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+          "path": "docs/reference/runtime-layout.md"
+        }
+      ],
+      "subject": "onboarding:docs/reference/runtime-layout.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c23c45385d373e22054ecda2f0e1db9aaaa1272a",
+            "content": "sha256:b42e237eda8acfe26c25ff798fee1736070c50c080b1498e3b30912a8519e60d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-HWSHH1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QJX6GA",
+      "items": [
+        "sha256:f9a78016d179cfc87b04026bdb979d30a6a574dc3440b66e35ac262b18ffbffd"
+      ],
+      "reason": "docs/reference/runtime-layout.md edited only line 227 (settings.json writers); verification cache, operator verification subcommands, and commands.md budget rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-NSE31F"
+    },
+    {
+      "deferralIds": [
+        "DFR-62M9ZX"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T3SA4K",
+      "items": [
+        "sha256:fb3f38e99d4cf73b8b002e726f89d501589ed428bb92167c801b5ed9dc47fa97"
+      ],
+      "reason": "Confirmed DPD-3P9XTZ onto L4 R2 candidate tree ef2897d94a18 after ROADMAP.md lines 141-144 reflected shipped local OpenAI-compatible orchestration.curatorPipeline with frontier step-up/fallback while leaving lines 145-156 untouched; refreshed stands_on (including docs/concepts.md) and resolved DFR-62M9ZX.",
+      "revision": 17,
+      "subject": "DPD-3P9XTZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f4e7e0d9c9d88514059cdddf93f924c29be30c7b",
+            "content": "sha256:0cfce803f3c055e73d925860e8423f8ac2c9835206837fec20e809a7016863e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "content": "sha256:92132786f0d87e567307fb3a0b5428ee36a207e747b2719cd29d4dad8fdfa8af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XQN0S2",
+      "items": [
+        "sha256:e19902994c25413d9d2827dcdffcd6548236ca3cc6c8661890ef83ebd016f7f7"
+      ],
+      "reason": "CONTRIBUTING.md edited only line 15 (package_data/) and lines 74-96 (scripts/bootstrap-mcp-venv.sh); timing-sensitive test wait and clock rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ced4894a05ddde55feef4a8af97004ff7ac18b5039aa99cb39de199813f71c32",
+      "record": "DPD-327MNX",
+      "revision": 33,
+      "writer": {
+        "at": "2027-01-01T03:21:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071504-cf04-4000-8000-260715000403",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:9ab1cce7fcd154f46216b94890abee89ec4e97ae34f5a19799f1837aad63f10b",
+      "record": "DPD-3P9XTZ",
+      "revision": 17,
+      "writer": {
+        "at": "2027-01-01T03:21:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071504-cf04-4000-8000-260715000403",
+        "task": "260715-CFGUI"
+      }
+    },
+    {
+      "contentDigest": "sha256:80ea6e4e25ad28502582481286bd8a83531c0660a03ea8ec4f689bc636ce0c92",
+      "record": "DPD-78737N",
+      "revision": 86,
+      "writer": {
+        "at": "2027-01-01T03:21:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "260715-CFGUI-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26071504-cf04-4000-8000-260715000403",
+        "task": "260715-CFGUI"
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e59b1f45802f62d53ea9809f3478964751a9ee11",
-    "commit": "b59d3f254ae29f4d73544f5a49b1f5d31683e653",
+    "codeTree": "ef2897d94a18a9961cc939c7c6c3c4d3ad22225b",
+    "commit": "0a1932ca545f11257396c00113612a820891b5e4",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate after L115 registered mcp/tests/test_dpd_removal_policy.py and mcp/tests/test_dpd_removal_end_to_end_integration.py in test-evidence-lanes.toml and refreshed certification-profile-v1.json digests.",
-    "task": "261112-BUG-L115",
+    "statement": "Confirmed CONTRIBUTING.md against candidate tree ef2897d94a18a9961cc939c7c6c3c4d3ad22225b: line 15 now lists shipped package_data/citations/ and verification/, lines 74-96 now document all four steps of scripts/bootstrap-mcp-venv.sh (including post-transaction languages warm) plus --ensure alongside --replace, resolving DFR-6CA6KK, and L3's v3.9.0 mcp/certification-profile-v1.json digest refresh leaves the seven-lane registry, commit-check, and certification rules unchanged.",
+    "task": "260715-CFGUI-L4",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 83,
+  "revision": 86,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "3729401cea45c0f178a69fe9a2ae7b3a2325ec73",
+      "blob": "c4ba97b736ad58c1893402f21edaa880724931a4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "06a58ebec7eedae8e21d4e513209ee641586e201",
+      "blob": "4b4190ca81d23edda0e5583a54ea15eb5b19479a",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-31T17:25:05+01:00",
+    "at": "2027-01-01T03:21:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L115",
+    "leaf": "260715-CFGUI-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123115-0003-4000-8000-261112000115",
-    "task": "261112-BUG"
+    "seat": "26071504-cf04-4000-8000-260715000403",
+    "task": "260715-CFGUI"
   }
 }
