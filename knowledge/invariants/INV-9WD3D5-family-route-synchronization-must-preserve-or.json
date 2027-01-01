@@ -9,7 +9,7 @@
   "applicability": "Every Stage 2B and Stage 3 pre-write sync_family_member_routes and _flip_family_history call in application/curation_pipeline/.",
   "conditions": [
     "Eligible rerouted family rows union known_ex, stored members, and INV-* draft family members (defaulting to [] for empty families) while existing changed rows never receive backfilled examined lists.",
-    "Synthesized family record and history provenance bind strictly to the triggering member entry call (recording multi-entry parent_call_ids and preserving existing family provenance) rather than the tail ledger entry."
+    "Synthesized family record and history provenance bind strictly to the triggering member entry call (inspecting top-level entry.path fallbacks when target is absent and merging deduplicated non-self triggering member call IDs into parent_call_ids across newly created, opposite-kind, and already-present both-kinds family provenance while preserving source_call_id) rather than the tail ledger entry."
   ],
   "exclusions": [
     "Retired families or families whose members already lie under their stored routes."
@@ -26,20 +26,20 @@
     "leaf": "261112-BUG-L121",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Family route synchronization must preserve or populate complete examined member lists only for synthesized or flipped rerouted rows (never backfilling blocked changed rows) and bind synthesized family record and history provenance strictly to the triggering member entry call rather than the last ledger entry.",
   "supersedes": [],
   "title": "Family route closure preserves examined on rerouted rows with trigger lineage",
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T16:58:29+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

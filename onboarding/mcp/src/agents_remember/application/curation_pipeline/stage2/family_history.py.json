@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:c7a35651399c3792ae634a531b92655a77bbb8e50056ba45151664e20f294fab",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:f5af84bfca891394bc32cd544b14527d89ff8dfabc2706605bb86df160ea56f7",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:46d01b6a9631489d9103d4941eb90389a23ec79fdd73ddb92c0657cb8da7ffb5",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
-        "content": "sha256:3508d3a16039935910b005a3eede5dcf32aecfd36207c5d7a849bfc54deb3bf1",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+        "content": "sha256:c53f0506fe236f417ae6c1a77d5c99ce66e8f2a6fde2c95c8b5ddda3f2dfc136",
         "locator": {
           "kind": "symbol",
           "name": "sync_family_member_routes"
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
         "locator": {
           "kind": "symbol",
@@ -129,8 +129,44 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
-        "content": "sha256:3508d3a16039935910b005a3eede5dcf32aecfd36207c5d7a849bfc54deb3bf1",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+        "content": "sha256:8ae54a3178e351553a1a6c64380c2063256586cf532a27508bb05f6704cd9b73",
+        "locator": {
+          "kind": "symbol",
+          "name": "_record_synthesized_family_prov"
+        }
+      },
+      "id": "RLZ-PQHF84",
+      "invariant": "INV-P5AWNZ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.5",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Merges deduplicated non-self triggering member provenance call IDs into parent_call_ids whether the family provenance item is newly created, opposite-kind, or already present in both kinds.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+        "content": "sha256:0bad8bef1c7afd1bd5d6196d8087456fa5fe6e2c3c58aec551e98abde7cef353",
+        "locator": {
+          "kind": "symbol",
+          "name": "_collect_member_path_entries"
+        }
+      },
+      "id": "RLZ-TB48E0",
+      "invariant": "INV-P5AWNZ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.5",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Falls back to top-level entry['path'] when structured target entries yield no paths so family route widening still discovers those files.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+        "content": "sha256:c53f0506fe236f417ae6c1a77d5c99ce66e8f2a6fde2c95c8b5ddda3f2dfc136",
         "locator": {
           "kind": "symbol",
           "name": "sync_family_member_routes"
@@ -147,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
         "content": "sha256:46d01b6a9631489d9103d4941eb90389a23ec79fdd73ddb92c0657cb8da7ffb5",
         "locator": {
           "kind": "symbol",
@@ -170,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:33d2baf6e4495f4bb6a873cf0752fe6672d3cc81770b002debedc1cbfdc06d30",
             "locator": {
               "kind": "symbol",
@@ -181,7 +217,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
             "locator": {
               "kind": "symbol",
@@ -192,7 +228,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
             "locator": {
               "kind": "symbol",
@@ -203,7 +239,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:68d2eebb810292b3a7e1beca8f1cec0eed2266f05b6ade70410a05e592af7d17",
             "locator": {
               "kind": "symbol",
@@ -215,12 +251,12 @@
       ]
     },
     "2": {
-      "note": "`_is_unchanged_family_restatement` and `check_changed_family_record` require `not recs` plus fail-closed integer-revision and member-set equality for history-only `changed` family restatements and require matching `FAM-*` records (`id == tid`, `kind in (\"\", \"family\")`) otherwise.\n\nAnchor: `_is_unchanged_family_restatement`; `check_changed_family_record`",
+      "note": "`_is_unchanged_family_restatement` and `check_changed_family_record` require `not recs` plus fail-closed integer-revision and member-set equality for history-only `changed` family restatements and require matching `FAM-*` records (`id == tid`, `kind in (\"\", \"family\")`) otherwise.",
       "targets": [
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
-            "content": "sha256:abdf29feef4e6e861bccd09db60411003a9284feb87f4fac3059d73834785c83",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+            "content": "sha256:33a28c1ac1afe7530319448715ca6171738ad5c957b5ee905a0d378f7f98d066",
             "locator": {
               "kind": "file"
             }
@@ -234,7 +270,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:522249a16dda235e08ee08d4cc1482279459c84e22fdd9b7a0f8993fe59eeaef",
             "locator": {
               "kind": "symbol",
@@ -245,7 +281,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:4504daec57055ea655ac379798357568514dc85ae21dee1e8c0219eb3d985338",
             "locator": {
               "kind": "symbol",
@@ -256,7 +292,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
             "locator": {
               "kind": "symbol",
@@ -267,7 +303,7 @@
         },
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
             "content": "sha256:0dec510a4061b3a8957eb7e4e3a60e8104d61d376e2dd52ba0a310c4fe7114f6",
             "locator": {
               "kind": "symbol",
@@ -279,12 +315,12 @@
       ]
     },
     "4": {
-      "note": "`sync_family_member_routes`, `_flip_family_history`, `_reroute_row_in_place`, `_apply_stored_family_routes`, and `_record_synthesized_family_prov` close uncovered family routes, populate `examined` strictly on eligible `rerouted` rows (never backfilling `changed` rows), and bind synthesized record and history provenance to triggering member entry calls.\n\nAnchor: `sync_family_member_routes`; `_flip_family_history`; `_reroute_row_in_place`; `_apply_stored_family_routes`; `_record_synthesized_family_prov`",
+      "note": "`sync_family_member_routes`, `_collect_member_path_entries`, `_flip_family_history`, `_reroute_row_in_place`, `_apply_stored_family_routes`, and `_record_synthesized_family_prov` close uncovered family routes (falling back to top-level `entry.path`), populate `examined` strictly on eligible `rerouted` rows, and merge deduplicated trigger member call IDs into `parent_call_ids` across new, opposite-kind, and existing both-kinds family provenance.",
       "targets": [
         {
           "anchor": {
-            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
-            "content": "sha256:abdf29feef4e6e861bccd09db60411003a9284feb87f4fac3059d73834785c83",
+            "blob": "1b9b6d2b936a3d54b18054a4aa8db12066cbcbe4",
+            "content": "sha256:33a28c1ac1afe7530319448715ca6171738ad5c957b5ee905a0d378f7f98d066",
             "locator": {
               "kind": "file"
             }

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8631a69f5734a1a0502b1b8ca08744ca4b32bfb6",
-    "commit": "1979eda8e6af5c9fdef561f4c52c953ca24aae89",
+    "codeTree": "1c4295e4c0e3b02d85bd998f378b2e1b41dc0940",
+    "commit": "937295fab0d2e4e74a0b64fb725dab2e1d2b232f",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate after registering the four new BUG-R121 unit-regression curation_pipeline test modules in mcp/tests/test-evidence-lanes.toml.",
-    "task": "261112-BUG-L121",
+    "statement": "Confirmed CONTRIBUTING.md remains accurate after BUG-R122@v1 registered six new unit-regression curation_pipeline test modules in mcp/tests/test-evidence-lanes.toml.",
+    "task": "261112-BUG-L122",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 91,
+  "revision": 92,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+      "blob": "b8485013a43bc98f2784698eebd758a8264d989c",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T16:58:29+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

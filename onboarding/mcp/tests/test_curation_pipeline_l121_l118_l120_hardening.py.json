@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+        "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
         "content": "sha256:552b1caab59c8ff4d7d378422ca5344593ae7b94e0e4bd227f736bc86f8fa024",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+        "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
         "content": "sha256:48368e78aabab63141dfee952481af3b506652bd64ba18768161edbe24ba325d",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+        "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
         "content": "sha256:f90ff2491f64e00a9fb7cb7e1affc5836b1cfd95f67a6253f20dcf9658e67a2d",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+        "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
         "content": "sha256:0304b307b04b6a5467281c7c689799ebdc6817209e3ad42543c7b8051534d23c",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+        "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
         "content": "sha256:20e5eca199649cf4cea00ada1a17e0dd7e99970590fa3a5ff2b62e58b9c2b333",
         "locator": {
           "kind": "symbol",
@@ -90,12 +90,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Dependent removal hardening, canonical Stage 0 diff context, recreated-diff header/EOF-newline preservation, strict hunk extraction, and early `redefer` disposition parity tests pass hermetically.\n\nAnchor: `test_l118_1_l118_2_and_c07_aliases_ancestor_and_key_only_retire`; `test_l118_3_l118_5_and_c08_strict_dpd_filename_unreadable_and_contract_fail_closed`; `test_l118_4_reverse_retarget_checkpoint_and_live_recheck`; `test_l120_1_c09_c10_canonical_diff_interhunk_recreate_headers_and_strict_hunk`; `test_l120_3_early_redefer_disposition_parity`",
+      "note": "Dependent removal hardening, canonical Stage 0 diff context, recreated-diff header/EOF-newline preservation, strict hunk extraction, and early `redefer` disposition parity tests pass hermetically.",
       "targets": [
         {
           "anchor": {
-            "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
-            "content": "sha256:3abb2d306a7de4c33a654666d84d216304c0fee92bffd20e28afd4811f04989d",
+            "blob": "a83eccb79182f8439751aedf9b77918684c512d1",
+            "content": "sha256:120829c0328d648b7d50013e4f01d8996cd0275fa6096f05b159b06a4af84785",
             "locator": {
               "kind": "file"
             }

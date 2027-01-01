@@ -8,8 +8,8 @@
   },
   "applicability": "Every Stage 2A and Stage 3 invariant payload preparation and history row merge in stage2/knowledge.py, draft.py, and stage3/rejudge.py.",
   "conditions": [
-    "prepare_invariant_payload downgrades ungrounded changed/extended verdicts to moved only when required_cover_ids is non-empty and every required cover is preserved without remove:true, otherwise downgrading to no_impact.",
-    "Moved and no_impact rows strip handoff and remove:true cover edits via _strip_entry_set_cover_edits, and draft.py::merge_history_rows deduplicates merged covers by semantic id/handoff identity."
+    "stage2/candidate_briefs.py::downgrade_incompatibility_reason (re-exported by stage2/knowledge.py) aborts or rejects incompatible ungrounded changed/extended verdicts unless every required cover individually is in reanchored_cover_ids or carries its own resolvable non-removing path cover under code_root with >= 1 real reanchor and candidate-memory presence; compatible replies downgrade to moved when required_cover_ids is non-empty (else no_impact).",
+    "clean_downgraded_covers strips handoff and remove:true cover edits while preserving required covers on moved, stage2/dtos.py::_check_one_cover rejects remove=True on moved and no_impact, and draft.py::_merge_cover_items returns only the winning representation whenever either merged cover carries remove=True."
   ],
   "exclusions": [
     "Grounded changed/extended verdicts whose diff and record quotes validate against the paired diff and corpus."
@@ -26,20 +26,20 @@
     "leaf": "261112-BUG-L121",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Ungrounded Stage 2 invariant quote downgrades must emit moved only when required_cover_ids is non-empty and preserved without remove:true in history_row.covers, strip handoff and remove:true cover edits on moved/no_impact, and deduplicate string versus object cover forms in merge_history_rows.",
+  "statement": "Ungrounded Stage 2 invariant quote downgrades validate every required cover individually via downgrade_incompatibility_reason (requiring reanchor membership or its own resolvable non-removing path cover under code_root plus at least one real reanchor and no conflicting entry-set changes) before emitting moved (stripping remove:true and handoff cover edits via clean_downgraded_covers while preserving required covers on moved), reject remove:true on moved/no_impact in _check_one_cover, and forbid path+remove merges or weaker remove:true overrides in draft._merge_cover_items.",
   "supersedes": [],
   "title": "Ungrounded invariant downgrades require preserved non-removed covers",
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T16:58:29+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans lease.py, post_mqc_checkpoint.py, and orchestrator.py and is guarded by three failure-injection tests preventing promoted live memory from ever being stranded without a verified Round-1 checkpoint."
+  },
+  "applicability": "Every Round-1 and repair transactional checkpoint write and SIGTERM commit window across lease.py, post_mqc_checkpoint.py, and orchestrator.py.",
+  "conditions": [
+    "defer_sigterm_during_commit tracks commit nesting depth so deferred SIGTERM fires only on outermost exit without masking primary exceptions, while shield_sigterm protects short rename/bookkeeping/rollback windows.",
+    "orchestrator._execute_stages pre-verifies stageable Round-1 checkpoint material before live writes, writes and SHA-256-verifies both checkpoint_refs.json and post_mqc_checkpoint.json inside one rollback block during after_finalize, and rolls back promotion and prior checkpoints on failure."
+  ],
+  "exclusions": [
+    "Unit-test stub bridges running without a live Git-backed MemoryTransaction."
+  ],
+  "id": "INV-2QVQQV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_checkpoint_and_outcome.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §2.1",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Round-1 curation pre-validates and writes its verified post-MQC checkpoint (verifying SHA-256 of both refs and primary checkpoint bytes inside one rollback block) inside the transactional commit under nested SIGTERM deferral and critical-section shielding, rolling back promotion and both checkpoint files on failure without masking primary errors.",
+  "supersedes": [],
+  "title": "Pre-exit Round-1 checkpoint persistence with dual SHA check and SIGTERM guard",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

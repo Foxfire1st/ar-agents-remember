@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans open_questions.py and publication_gates.py and is guarded by four failure-injection tests preventing stranded live task openQuestions, peer-question clobbering, and silent uncompensated external effects."
+  },
+  "applicability": "Every transactional staged openQuestions flush and rollback compensation across open_questions.py and publication_gates.py.",
+  "conditions": [
+    "TaskDocOpenQuestions._edit records _written and _owned_changes immediately upon task_doc ok=True before fallible post-write digest capture, and flush_staged_questions_for_coherence shields flush and registration even on BaseException.",
+    "refresh_evidence_digests_for_written fails closed whenever locked pre_sha != judged sha (including None), and compensate_flushed_open_questions reverts strictly owned edits via TaskDocOpenQuestions.revert_owned or emits a durable PartialExternalEffects receipt."
+  ],
+  "exclusions": [
+    "Non-transactional direct knowledge-ingest CLI raises outside curation_pipeline promotion."
+  ],
+  "id": "INV-525TCQ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_publication_atomicity.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §1.2b",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Staged openQuestions flush records committed ownership immediately upon task_doc ok=True under SIGTERM shielding (registering committed writes even if post-write digest capture raises), fails closed on missing or drifted preimage digests, compensates strictly owned question edits via locked task_doc CAS on rollback, and emits durable PartialExternalEffects receipts whenever compensation fails or the port does not certify ownership.",
+  "supersedes": [],
+  "title": "SIGTERM-shielded openQuestions flush, locked preimage, and CAS revert",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

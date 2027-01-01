@@ -1,0 +1,70 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_tx_gates_and_confinement.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5bceef81f4920678123ba82aad86fa604a32c68c",
+        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMemoryTransactionGatesAndConfinement.test_zero_live_writes_on_failures_and_shared_publisher"
+        }
+      },
+      "facet": "Proves canonical exact_curator_judgments and publish_curator_coherence refuse evidence byte drift after prepare when expected_evidence_digests are supplied.",
+      "id": "PRF-PDTPC6",
+      "invariant": "INV-VXA7SZ0Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-VXA7SZ0Z",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5bceef81f4920678123ba82aad86fa604a32c68c",
+        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMemoryTransactionGatesAndConfinement.test_zero_live_writes_on_failures_and_shared_publisher"
+        }
+      },
+      "facet": "Proves zero live writes on scratch-phase MQC/KIC/confinement failures, shared Publisher per-path promotion and rollback on post-promote MQC/coherence refusal (delegating to _assert_shared_publisher), scratch MQC isolation, evidence-drift rejection, leaf admission, Round-1 confinement, and partial-brief manifest persistence.",
+      "id": "PRF-XSWZ3G",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-7SXCCJ",
+        "leaf": "261112-BUG-L110"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`TestMemoryTransactionGatesAndConfinement.test_zero_live_writes_on_failures_and_shared_publisher` verifies scratch MQC/coherence drift isolation, Round-1 and `citation_fix` confinement, partial briefs, and zero live writes on scratch-phase failures.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5bceef81f4920678123ba82aad86fa604a32c68c",
+            "content": "sha256:41d019d9eec09c4640718c4965dbb1a0d884cad4a8025fe8e871039087a98a28",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMemoryTransactionGatesAndConfinement"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5bceef81f4920678123ba82aad86fa604a32c68c",
+            "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_zero_live_writes_on_failures_and_shared_publisher"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

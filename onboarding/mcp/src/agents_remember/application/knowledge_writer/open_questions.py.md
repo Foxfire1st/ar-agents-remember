@@ -23,11 +23,7 @@ can be reached (no MCP authority settings): every question is refused with that 
 - **Keyed publication.** The key (`question_key`, `[<subject> raised by <leaf>]`) identifies the existing
   string question. Repeating identical text is idempotent; rewording the reason replaces that question
   instead of silently keeping the old wording or appending a duplicate.
-- **Modify-write** (`_edit`): strict lookup selects the slug, then `task_doc_tool(put_open_question)` receives
-  `{key, text}`, repository and contract. The task owner reads its current `openQuestions` and appends or
-  replaces inside its own publication, preserving concurrent unrelated questions. The adapter does not
-  replace the whole list with a stale caller-side copy. The question still asks the developer to answer;
-  `check` passes `dry_run=True`, so the same owner validation runs without publication.
+- **Modify-write and ownership tracking** (`_edit`, `revert_owned`): `_edit` clears prior tracking lists up front, executes inside the repository task-document lock (`run_task_doc_call`), snapshots pre-write file digests (`_snapshot_task_doc_digests`), and calls `task_doc_tool(put_open_question)` with `{key, text}`, repository, and contract. Immediately upon `task_doc_tool` returning `ok=True` — before fallible `_capture_post_write_digests` — it assigns `self._written[:]` and `self._owned_changes[:]` (`OwnedOpenQuestionWrite` via `_compute_owned_writes`) so rollback compensation never loses committed ownership if post-write digest capture raises; `tracks_ownership` certifies ownership tracking (`True`), and `revert_owned` reverts strictly owned text writes via locked `task_doc` CAS while preserving concurrent peer questions and typed acceptance-obligation entries. `check` passes `dry_run=True` via `_edit_dry_run` without publication.
 - **Batch and rollback boundary.** `append_many` sends every keyed question in one `put_open_question` call using the `questions` list; the owner validates the batch before publishing any member. The adapter’s early lookup selects the slug, but its returned question list is discarded: the authoritative read/prepare occurs inside the task owner’s repository-root file lock. The central publisher re-enters that lock and refuses same-call nested publication through its active marker. Failed copy refresh restores the pre-batch task sources before releasing the lock; a different thread/process then prepares and publishes its question against the restored source. No per-key inverse is used.
 - **Destination.** The `destination` property names the resolved task-document path for writer reporting.
 - **Refusals are returned, never raised.** An `AgentsRememberError`, `ValueError` or `OSError` from the task owner
@@ -74,11 +70,9 @@ No configured live documentation source was available for this pass.
 
 - The task owner publishes a keyed append or replacement and preserves intervening questions. [1]
 
-- The port over `task_doc`: `check` is the dry run, `append` the publication. [2]
-
+- The port over `task_doc`: `check` is the dry run, `append` and `append_many` publish under lock with immediate ownership tracking, and `revert_owned` compensates strictly owned writes via locked CAS. [2]
 - The leaf's one document found strictly, with its questions. [3]
-
-- The adapter submits put_open_question with key and text; dry-run and refusal-return behavior remain explicit. [4]
+- The adapter submits `put_open_question` under `run_task_doc_call`, records `_written` and `_owned_changes` immediately upon `ok=True` before `_capture_post_write_digests`, and keeps dry-run and refusal-return behavior explicit. [4]
 
 
 
@@ -88,7 +82,7 @@ No configured live documentation source was available for this pass.
 - Task-owner entry acquires the task-root file lock before preparation; active nested publication refuses before invoking the edit body. [12]
 
 
-- No task owner: every question refused with the reason. [5]
+- No task owner: every question refused with the reason (`UnavailableOpenQuestions`, `tracks_ownership=False`). [5]
 
 
 
@@ -108,8 +102,8 @@ The task document lives under the coordination root (`tasks/<repository>/<task>/
 repositories; this module reaches it only through `task_doc`.
 
 
-- The edit is addressed by repository, contract path and slug. [9]
+- The edit is addressed by repository, contract path, and slug inside `TaskDocOpenQuestions._edit` and `_edit_dry_run`. [9]
 
 - The task owner's tool entry point. Anchor: `task_doc_tool` [7]
 
-- `TaskDocOpenQuestions` exposes destination paths for `WriteManifest.external_written` tracking. [13]
+- `TaskDocOpenQuestions` exposes destination paths, `written_paths`, `last_owned_changes`, `last_written_digests`, `tracks_ownership`, and `revert_owned` for `WriteManifest.external_written` tracking and CAS rollback compensation. [13]

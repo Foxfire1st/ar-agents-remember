@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/cli/pipeline/curate_outcome.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "11eab332ed29ca4dcbdeae0c1bbb566cd6a026dc",
+        "content": "sha256:65c072cf529e26202ffb4467f5cc30c0dae95f5e4b62182facecf78bb39eb0b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_outcome_surviving_work"
+        }
+      },
+      "id": "RLZ-JSVSMM",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Reads surviving modified, created, and deleted paths strictly from phases['publication'] through a type-safe sequence filter and surfaces partialExternalEffects and rollbackErrors on both completed and exception outcomes.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` commit terminal state and delivery intents atomically through `PipelineSeatStore` (deferring `authority_mismatch` to supervisor reconciliation without child notices or drain), emit `run_terminal`, write reports non-fatally, and drain other intents outside locks.",
+      "note": "`_outcome_surviving_work`, `_build_completed_outcome`, `_exception_failure_outcome`, `_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` derive surviving paths strictly from `phases[\"publication\"]` via `_str_paths`, surface `partialExternalEffects`/`rollbackErrors`, commit terminal state and delivery intents atomically through `PipelineSeatStore`, emit `run_terminal`, write reports non-fatally, and drain other intents outside locks.",
       "targets": [
         {
           "anchor": {
-            "blob": "cc5bc4eefa1991737aff5f44d2655e65e1de194b",
-            "content": "sha256:4f5d0d9a26cfd44e51833eaa19cd60d54152c82384b0019febed82af17ac716f",
+            "blob": "11eab332ed29ca4dcbdeae0c1bbb566cd6a026dc",
+            "content": "sha256:ceb9cdd8a02d438013cacea5b6b7461986759aac10c4ca6f8d9f5eda3e834e62",
             "locator": {
               "kind": "file"
             }

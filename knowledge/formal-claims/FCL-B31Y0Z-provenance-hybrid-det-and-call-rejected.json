@@ -10,12 +10,13 @@
   "covers": {
     "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that provenance_item_admitted returns False whenever both hasDeterministicOrigin and hasSourceCallId are True.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 11,
+    "targetRevision": 12,
     "uncoveredClauses": [
       "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
       "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof).",
       "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
-      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
+      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), hardened draft.py, runner.py, post_mqc_checkpoint.py, and Stage 2/3 publication/scope/coherence paths without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, ProvenanceAdmissionObs, deterministic_provenance_exempt, or provenance_item_admitted (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:a45182a5d796683e9c48221a2d324b79f8521a1362a77b4fe2f7304fc93a2a0c",
@@ -31,18 +32,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-formal-claim/v1",
   "title": "Hybrid provenance items carrying both deterministicOrigin and source_call_id are rejected",
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T17:06:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

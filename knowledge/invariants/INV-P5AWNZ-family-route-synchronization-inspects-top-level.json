@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by a regression test preventing causal trigger-call provenance loss when family provenance already exists across record/history kinds or member entries use top-level path."
+  },
+  "applicability": "Every Stage 2B and Stage 3 family route synchronization and synthesized family provenance update in stage2/family_history.py.",
+  "conditions": [
+    "_collect_member_path_entries falls back to top-level entry['path'] whenever structured target entries yield no paths.",
+    "_record_synthesized_family_prov merges deduplicated non-self triggering member call IDs into parent_call_ids across newly created, opposite-kind, and already-present both-kinds family provenance items while preserving source_call_id."
+  ],
+  "exclusions": [
+    "Retired families or families whose members already lie under their stored routes."
+  ],
+  "id": "INV-P5AWNZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_scope_and_evidence_hardening.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §4.5",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Family route synchronization inspects top-level entry.path fallbacks when target is absent and merges deduplicated triggering member call IDs into parent_call_ids even when an opposite-kind or same-kind family provenance item already exists.",
+  "supersedes": [],
+  "title": "Family route sync inspects entry.path and merges trigger parent_call_ids",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

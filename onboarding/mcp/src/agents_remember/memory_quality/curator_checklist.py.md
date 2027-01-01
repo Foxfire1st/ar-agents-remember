@@ -19,22 +19,20 @@ replaced at `reports/curator-memory-quality.md`.
 repairable findings from the one truthful closeout-only class: missing citation provenance on a
 new, still-untracked onboarding card. It obtains the tracked set from the memory worktree rather
 than treating every missing-provenance row as harmless historical debt
-cit:([`report_path_for`, `split_commit_owned_findings`, `_tracked_onboarding_paths`], mcp/src/agents_remember/memory_quality/curator_checklist.py:95-97; mcp/src/agents_remember/memory_quality/curator_checklist.py:100-118; mcp/src/agents_remember/memory_quality/curator_checklist.py:232-238).
+(`report_path_for`, `split_commit_owned_findings`, `_tracked_onboarding_paths`).
 
 `write_curator_checklist` sorts repair rows, missing sidecars, stale indexes, actionable drift
 candidates, closeout-owned provenance, and noteworthy report-only rows before it derives the
-zeroable curator count. It writes through `atomic_write_text`, so a reader sees the previous
-complete checklist or the next complete checklist, never a partial report
-cit:([`write_curator_checklist`], mcp/src/agents_remember/memory_quality/curator_checklist.py:134-229).
+zeroable curator count. It resolves only the parent directory (`checklist.report_path.parent.resolve() / checklist.report_path.name`) so leaf symlinks are never dereferenced before `O_NOFOLLOW` enforcement, and delegates publication to `write_quality_pair_files`, which serializes report and attestation writes under `quality_pair_lock` (placing the per-enclosure lock sibling outside `reports/` at `resolved.parent.parent / f".{resolved.parent.name}-{resolved.name}"`, with a root-directory `tempfile.gettempdir()` fallback, so `reports/` retains only its two shipped files) and caller-supplied SIGTERM shielding (`record_checklist_writes` / `_ChecklistWriteRecorder`), fails closed on leaf symlinks or non-regular targets (`_read_existing_regular_strict`), and records a `ChecklistWriteReceipt` inside `_write_tracked_quality_file`'s `finally` block whenever live bytes changed (including on post-replace `_fsync_directory` `OSError`) so transactional rollback restores strictly proven own writes via CAS.
 The renderer preserves the important distinction between a zeroable pre-closeout gate and dirty
 source/real-commit evidence that must remain visible until governed closeout supplies a real
-commit cit:([`_render`, `_append_drift`], mcp/src/agents_remember/memory_quality/curator_checklist.py:253-323; mcp/src/agents_remember/memory_quality/curator_checklist.py:411-442).
+commit (`_render`, `_append_drift`).
 
-Under CCR-R03@v1 `CuratorChecklist` now carries the exact `code_candidate_tree` and
+Under CCR-R03@v1 `CuratorChecklist` carries the exact `code_candidate_tree` and
 `memory_candidate_tree`, and the attestation embeds the `memory-quality-attestation/v1` dependency
 declaration built from the pair, both trees, and the rendered-report SHA-256 — so the checklist
 attestation content-addresses exactly the candidate trees it inspected
-cit:([`CuratorChecklist`, `write_curator_checklist`], mcp/src/agents_remember/memory_quality/curator_checklist.py:40-72; mcp/src/agents_remember/memory_quality/curator_checklist.py:134-229).
+(`CuratorChecklist`, `write_curator_checklist`).
 
 ### Conventions
 
@@ -175,7 +173,7 @@ answer is that the formula now has exactly one definition with a name. The inlin
 `len(repair) + len(missing) + len(stale)` expression `write_curator_checklist` used to compute is
 extracted into `curator_actionable_count(repair, missing, stale)`, and the writer's one call site now
 calls it. **The value and the behaviour are unchanged** — the function is the same sum over the same
-three terms, and `curator_checklist.py:134` is still the only place the count is derived. What changed is
+three terms, and `write_curator_checklist` is still the only place the count is derived. What changed is
 that a second consumer can *consume* the formula instead of restating it: the family-integrity pipeline's
 routing report calls this function, so the report cannot drift from the checklist it reports into, and
 "gains no fourth term" is a property of one function rather than a convention each caller re-implements.
@@ -189,4 +187,4 @@ The `knowledgeReview` section remains outside it, for the same reason as before.
 - A leaf scope derives the report path from the contract's worktree group; only a full scoped check requests rows and writes the checklist, and since MIK-R28 it also hands the checklist the "without proof" list (`None` for an unconverted tree).  Anchor: `resolve_leaf_memory_scope` `_resolve_execution` `_execute_memory_quality` `_attach_curator_checklist` [7]
 
 - The proof-coverage count is informational in the summary; after normalizing that count and artifact paths, actionable count still stays zero. [3]
-- The checklist writer owns the enclosure report projection; deleted regression fixtures do not supply a current pass. [9]
+- The checklist writer owns the enclosure report projection, locked SIGTERM-shielded write-boundary receipt recording (`write_quality_pair_files`, `record_checklist_writes`, `quality_pair_lock` outside `reports/`), and parent-only resolve preserving leaf-symlink `O_NOFOLLOW` refusal; deleted regression fixtures do not supply a current pass. [9]

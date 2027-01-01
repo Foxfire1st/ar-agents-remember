@@ -1,0 +1,244 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_checkpoint_and_outcome.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:92730266087999bc1383e57372c0e7e158d6413be85e36435d2540774fe67fa0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_preflight_verifies_verdict_sha_once_and_binds_cfg"
+        }
+      },
+      "facet": "Proves tampered verdict SHA fails before formal preflight runs and valid verdicts are read once and bound onto PipelineConfig.verified_repair_verdict.",
+      "id": "PRF-3775CN",
+      "invariant": "INV-MKDH5Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:ea981a01de3a1f6d23731892faf6dcde107604a3b0de0dc144c499f4eac8b03f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_write_post_mqc_checkpoint_verifies_primary_bytes_and_rolls_back_both"
+        }
+      },
+      "facet": "Proves write_post_mqc_checkpoint verifies SHA-256 of both refs and primary checkpoint bytes and restores both prior files on failure.",
+      "id": "PRF-4MD0SV",
+      "invariant": "INV-2QVQQV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:326a800dbbc1b9a880ed881246e74c99f9aea63d1ba4d80288e692f6a480e4dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_round1_checkpoint_failure_rolls_back_promotion_and_sigterm_persists_checkpoint"
+        }
+      },
+      "facet": "Proves Round-1 checkpoint write failure rolls back live promotion and deferred SIGTERM persists the Round-1 checkpoint cleanly.",
+      "id": "PRF-6C3HEY",
+      "invariant": "INV-2QVQQV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:2aba3a879cf9881b6d00c68f80ec1caf95aad74dfc0880498395c67c3d7cffdc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_checkpoint_identity_strict_rounds_and_managed_round2_receipt_binding"
+        }
+      },
+      "facet": "Proves checkpoint leaf/contract/receipt/prior-round mismatches refuse with CHECKPOINT_DRIFT and managed round-2+ receipts without --repair-verdict are refused.",
+      "id": "PRF-B6N88T",
+      "invariant": "INV-MKDH5Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:c2b88b5c1e9b2b492c5444bb586e62f082d327a42e89f21e8368cba1b72f2ef6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_semantic_coherence_prepare_detects_intent_topology_and_predecessor_drift"
+        }
+      },
+      "facet": "Proves live coherence prepare detects and refuses taskIntent, taskTopologyFingerprint, and predecessorAuthorityDigest drift.",
+      "id": "PRF-BKJWTQ",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:7601405da6a6fb055bfb27c2c36b4b60a6284ebbb0e6863edf25534137d33b23",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sigterm_nesting_shield_and_primary_error_preservation"
+        }
+      },
+      "facet": "Proves nested defer_sigterm_during_commit fires only on outermost exit, shield_sigterm protects critical sections, and primary exceptions are never masked.",
+      "id": "PRF-BKNSBQ",
+      "invariant": "INV-2QVQQV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:819cd867ecc423c51b5576aa9b4d29caf7c49e48c469982f585589dcf26e63ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_coherence_fail_closed_on_missing_predecessor_and_pre_promote_none_bindings"
+        }
+      },
+      "facet": "Proves missing/None predecessorAuthorityDigest fails closed instead of coercing to empty string and None semantic bindings abort pre-promote before live mutation.",
+      "id": "PRF-BW84BG",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:5db07059885326bf9fced3f6b0d534e45bd65504bfa305cf870596292f23d926",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_late_sigterm_in_finalize_and_tree_capture_preserves_publication_evidence"
+        }
+      },
+      "facet": "Proves late TerminationRequested during _finalize_run or tree capture preserves publication and checkpoint_path in terminal outcomes.",
+      "id": "PRF-DAAA1W",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:c4a07ebea9cff7aa2793b2028267a2cdb2bcd367a3c37336f97c6027892d35e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_terminal_outcome_surviving_work_int_safe_and_scratch_wording"
+        }
+      },
+      "facet": "Proves _outcome_surviving_work never crashes on int counts, derives survivingWork solely from promoted publication deltas, and formats scratch failures as scratch_edits.",
+      "id": "PRF-XTFPC1",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+        "content": "sha256:f946beaaf63d30c5688255d21f9fbcdffeb6480e0b5f8e95608b4eb03e93e6a0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_round_finished_sink_sigterm_preserves_completed_dimensions_and_evidence"
+        }
+      },
+      "facet": "Proves TerminationRequested raised inside the round_finished event sink preserves computation_ok, evidence_flushed, inner_seats_archived, checkpoint_path, and publication.",
+      "id": "PRF-Y3CSCA",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Failure-injection tests verify SIGTERM nesting/primary-error preservation, dual-file checkpoint SHA verification and Round-1 rollback, semantic coherence prepare drift/fail-closed `None` bindings, and strict checkpoint/verdict identity with single-read preflight SHA binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+            "content": "sha256:7601405da6a6fb055bfb27c2c36b4b60a6284ebbb0e6863edf25534137d33b23",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sigterm_nesting_shield_and_primary_error_preservation"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+            "content": "sha256:326a800dbbc1b9a880ed881246e74c99f9aea63d1ba4d80288e692f6a480e4dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_round1_checkpoint_failure_rolls_back_promotion_and_sigterm_persists_checkpoint"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+            "content": "sha256:92730266087999bc1383e57372c0e7e158d6413be85e36435d2540774fe67fa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_preflight_verifies_verdict_sha_once_and_binds_cfg"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Terminal-outcome tests verify promoted-only int-safe `survivingWork` and `scratch_edits` wording, plus preservation of `computation_ok`, `evidence_flushed`, `inner_seats_archived`, `checkpoint_path`, and `publication` across late SIGTERM including at the `round_finished` sink.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+            "content": "sha256:c4a07ebea9cff7aa2793b2028267a2cdb2bcd367a3c37336f97c6027892d35e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_terminal_outcome_surviving_work_int_safe_and_scratch_wording"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5ad9cab939074db6f7ddfea148e42e0eb657c638",
+            "content": "sha256:f946beaaf63d30c5688255d21f9fbcdffeb6480e0b5f8e95608b4eb03e93e6a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_round_finished_sink_sigterm_preserves_completed_dimensions_and_evidence"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

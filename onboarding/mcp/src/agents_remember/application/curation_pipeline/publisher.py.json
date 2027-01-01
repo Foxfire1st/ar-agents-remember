@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-        "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
+        "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+        "content": "sha256:a81d2a175c84f767420e8385ba438512e34f426c8719996e2c1f2572df9f7fc8",
         "locator": {
           "kind": "symbol",
           "name": "apply_delta_checked"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-        "content": "sha256:372f604da51a10b92531b249df1a11a4a17e8ca0299eb747fae1dada534cccfa",
+        "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+        "content": "sha256:9e83c9fd3d85e035ec416ca972f65025c4cb54578c033ff2517574b985c2c41c",
         "locator": {
           "kind": "symbol",
           "name": "Publisher.promote_and_finalize"
@@ -39,31 +39,49 @@
     },
     {
       "anchor": {
-        "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-        "content": "sha256:a295d82d3810d4570367c6db31d5dd4c86f7370339c95bb4b8fab8d6acd70303",
+        "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+        "content": "sha256:a81d2a175c84f767420e8385ba438512e34f426c8719996e2c1f2572df9f7fc8",
         "locator": {
           "kind": "symbol",
-          "name": "_refresh_live_route_indexes"
+          "name": "apply_delta_checked"
         }
       },
-      "id": "RLZ-VGMFCG",
-      "invariant": "INV-7SXCCJ",
+      "id": "RLZ-KFA6A5",
+      "invariant": "INV-XVNJNJ",
       "origin": {
-        "handoffEntry": "BUG-R108-isolated-tx",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
       },
-      "rationale": "Refreshes stale live route indexes before live MQC even when a dirty onboarding card predates the promoted delta.",
+      "rationale": "Rejects non-regular Git tree modes before mutating live memory, writes verified candidate buffers through the single-buffer writer, records committed blob entries at the atomic commit point, and prunes empty directories on failed new-file creation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+        "content": "sha256:af6437fdab4d25c3caf523aa9bcbb3192908ea31c928a69f35d379d65d99feec",
+        "locator": {
+          "kind": "symbol",
+          "name": "_restore_applied_paths"
+        }
+      },
+      "id": "RLZ-KFXDNT",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Restores committed paths with per-path isolation and raise_io_error=True so unreadable EIO targets are reported in rollback errors rather than silently skipped.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`PublicationResult` and `_PromotionState` capture CAS promotion outcomes, briefs/route-index refresh status, live gate results, `questionsPublished`/`externalWritten` outputs, and rollback-tracked path manifests without holding file bytes in RAM.",
+      "note": "`PublicationResult` and `_PromotionState` capture CAS promotion outcomes, briefs/route-index refresh status, live gate results, `questionsPublished`/`externalWritten` outputs, write-boundary `quality_pair_writes`, flushed questions, and rollback-tracked path manifests without holding file bytes in RAM.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:eaaca55b262e071b14882809203817e493a02690edf84e2fb570c01270787046",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:f704640b3725762c4450b57960a87030d7d020ed19c62f13ae00e4b9ac463b74",
             "locator": {
               "kind": "symbol",
               "name": "PublicationResult"
@@ -73,8 +91,8 @@
         },
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:28bae91dfc733f7f2d5e3e7294446552f09b35e3c09b7579974b983f28c7d1ce",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:f6181d32fee32a1121d0f8c9c285b37326ca63a64a8fdb90337f19c79c609622",
             "locator": {
               "kind": "symbol",
               "name": "_PromotionState"
@@ -85,67 +103,34 @@
       ]
     },
     "2": {
-      "note": "`_renameat2`, `_install_new_checked`, `_exchange_existing_checked`, `_delete_existing_checked`, `write_atomic_bytes`, and `apply_delta_checked` enforce per-path `pre_tree` CAS, atomic `fsync` + `renameat2` swaps, and post-copy `candidate_tree` verification.",
+      "note": "`_read_verified_candidate_bytes`, `_require_regular_delta_modes`, and `apply_delta_checked` reject non-regular Git modes pre-write, verify single-read candidate buffers against pinned Git blobs before atomic installation through `publication_fs.py` primitives, and verify post-copy `candidate_tree`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:0ca5d1ccc10ba9db7c4b2ae88fb1b2782bb3522b0c3ba17eb628985d38da6707",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:cd3ffea5d3779961c101da8dd15ba55e3fd0c3af5d007ca499a7640868408158",
             "locator": {
               "kind": "symbol",
-              "name": "_renameat2"
+              "name": "_read_verified_candidate_bytes"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:11b6d6088e7d59b88c3fce37ae9c7e5f23b7d4c3c3564aaef1f41c9de0a86fff",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:20f1f2737d88071280d5b763cf3cbabc53021cd888a9905e7396f0d049aa5cd6",
             "locator": {
               "kind": "symbol",
-              "name": "_install_new_checked"
+              "name": "_require_regular_delta_modes"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:49d2a1573063e17659e69d4183b2e6d163ace232478f7561ec6f2fc804278c6e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_exchange_existing_checked"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:d40f5dd1b1ddb90ea5ef1e16419948464e337b804e69de9b4a4703e381941260",
-            "locator": {
-              "kind": "symbol",
-              "name": "_delete_existing_checked"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:10f387c131bc6c36a468362ffe03e025882c66ea74ea4cd1cf38084a16a4939f",
-            "locator": {
-              "kind": "symbol",
-              "name": "write_atomic_bytes"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:a81d2a175c84f767420e8385ba438512e34f426c8719996e2c1f2572df9f7fc8",
             "locator": {
               "kind": "symbol",
               "name": "apply_delta_checked"
@@ -156,14 +141,48 @@
       ]
     },
     "3": {
-      "note": "`rollback_live_promotion`, `_run_live_gates`, `Publisher`, and `_mqc_passed` run zero-LLM post-promote route-index/brief refresh, live MQC, pre-coherence staged `openQuestions` flush (`flush_staged_questions_for_coherence`), and live coherence under SIGTERM deferral, retaining completed publications on post-commit deferred SIGTERM and rolling back owned `pre_tree` paths, derived caches, binding state, and the quality pair on pre-completion failure (preserving outside edits, excluding secondary storage failures).",
+      "note": "`_restore_one_applied_written`, `_restore_applied_paths`, `rollback_live_promotion`, `_run_isolated_rollback`, `_annotate_rollback_failure`, and `Publisher` run zero-LLM post-promote finalization under SIGTERM deferral and isolate per-step live, quality-pair CAS, and `openQuestions` rollback while reporting `EIO` unresolved paths, `partialExternalEffects`, and `rollback_errors` and always resetting `tx.mark_promoted(False)`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a982a6ceeeaf798a0e664b3ee572b217d3567d",
-            "content": "sha256:5cae666de9ad30829a190ad6b995e10d6734cf2055b5e0463e566ea0e88dd126",
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:af6437fdab4d25c3caf523aa9bcbb3192908ea31c928a69f35d379d65d99feec",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_restore_applied_paths"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:bedd04eba34e0b6ed2bb0b902c74c5fc430c38f8cce5b7ddfad138cd2429e181",
+            "locator": {
+              "kind": "symbol",
+              "name": "rollback_live_promotion"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:d65e6491722a38a7299796204de289344786656854e5005b7c2208e938468441",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_isolated_rollback"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "377b20ddbcd83ea61a8455069ca702b9ad694360",
+            "content": "sha256:e4275ffd239934fd9b1b5a669bb5749defd962aeb220cfdb93eb3215534dd17f",
+            "locator": {
+              "kind": "symbol",
+              "name": "Publisher"
             }
           },
           "kind": "code"

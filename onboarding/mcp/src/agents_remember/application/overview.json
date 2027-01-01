@@ -4543,12 +4543,12 @@
       ]
     },
     "353": {
-      "note": "The question through `task_doc`.",
+      "note": "The question through `task_doc` (`TaskDocOpenQuestions`, including locked ownership tracking and `revert_owned` CAS compensation).",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:53f7ec5534a14ceb1a5d5267d53abd6c3317b693c08c0b97ecd7bf89c9e14485",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
             "locator": {
               "kind": "symbol",
               "name": "TaskDocOpenQuestions"
@@ -7777,7 +7777,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
+            "blob": "3a20faed72140371827dd24b2a5e4d674de889cd",
             "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
             "locator": {
               "end": 199,
@@ -7790,12 +7790,12 @@
         },
         {
           "anchor": {
-            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
+            "blob": "3a20faed72140371827dd24b2a5e4d674de889cd",
             "content": "sha256:8548bece7cb5fc6c7a9ee1a70c2d0c5ee95c1b6d9cc2c84556e85be73f5f00e9",
             "locator": {
-              "end": 435,
+              "end": 454,
               "kind": "line_range",
-              "start": 369
+              "start": 388
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -8046,12 +8046,12 @@
       ]
     },
     "551": {
-      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with fail-closed bundle completeness gating (`require_complete_bundle`) and isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.",
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with fail-closed bundle completeness gating (`require_complete_bundle`), isolated transactions, pre-exit Round-1 checkpoint persistence under nested SIGTERM deferral, semantic coherence prepare verification, and `_finalize_run` preserving publication, checkpoint, and completed dimensions across errors and late SIGTERM.",
       "targets": [
         {
           "anchor": {
-            "blob": "f2a69452d722b2d8443e5a177b90a49dd416b1a4",
-            "content": "sha256:07fba78c92032b0c92417878ea2573b0732283a11f8b82de184e5d2b8f51003c",
+            "blob": "5e7a1466d97552f7e4a2fa97c3f351c2db899b4d",
+            "content": "sha256:8191407ebe2ee0b8d761e8068cd43e2e3354d8c90376a033bfe483bc7f3576fe",
             "locator": {
               "kind": "file"
             },
@@ -8061,8 +8061,8 @@
         },
         {
           "anchor": {
-            "blob": "41ddf7663804543dcaadca3b795e4f3900c9d0f6",
-            "content": "sha256:2fd59f237e3de0ec73d7811113eeb1001d4c7f566c33531e10cb3418dd4f7534",
+            "blob": "471a587d1cfe6ef63bd1547db96b96988b520464",
+            "content": "sha256:69df1ccd2abebb58339bcc0f90c26058d6df66ab0402aa7f594db498898e66ba",
             "locator": {
               "kind": "file"
             },
@@ -8073,7 +8073,7 @@
       ]
     },
     "552": {
-      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, nested `onboarding/` keying, unconditional zero-call provenance coverage with narrow deterministic allowlist, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch`, deferral-only hygiene, and dependent-removal sanitization, last-write-wins dependent bounds, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
+      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, atomic `delete_card_pair` rollback, nested `onboarding/` keying, unconditional zero-call provenance coverage, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, canonical `stands_on_patch`, deferral-only hygiene, and dependent-removal sanitization, last-write-wins dependent bounds, isolated-transaction MQC repair, and single-read SHA-verified `RepairDirective` scoped repair.",
       "targets": [
         {
           "anchor": {
@@ -8088,8 +8088,8 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
-            "content": "sha256:7933a8cdd2185a462cce8ceb78042ecf79927cab581aa62ecaab82aa6514edd1",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+            "content": "sha256:e4671709a7827d1449dd42f3f0c5b9a7af4522ff1e00db1ac2c0b9da5640ffa0",
             "locator": {
               "kind": "file"
             },
@@ -8099,8 +8099,8 @@
         },
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
-            "content": "sha256:c8cddbc121d92ff24922831d0f4f8d884e65900afa4b46b9e5c8006238688194",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
+            "content": "sha256:e2c33226ef6211e98ca5d64d97bca1efc5be4778b7fcd7ab5ae525cca94f2b78",
             "locator": {
               "kind": "file"
             },
@@ -8110,8 +8110,8 @@
         },
         {
           "anchor": {
-            "blob": "4d925d7ca82892a578ffec6883c4de929f3f2f3d",
-            "content": "sha256:695ca29062d8ba52e3f47f507560891d8c9570e5d72fd2744f5fe6ccece052f1",
+            "blob": "d2abf368e288677603c14cdbe46ed655d8505e6d",
+            "content": "sha256:901477957b27c30e4f8e2d8758d7ce8632a694e68d010db8df922216ef510db7",
             "locator": {
               "kind": "file"
             },
@@ -8132,8 +8132,8 @@
         },
         {
           "anchor": {
-            "blob": "09d4955ee3e9fb04bf809d2f37d554c70efda34a",
-            "content": "sha256:4622061185c10e5a4aca59f6c3aa6606c6adf8a367f6e054609047c265724426",
+            "blob": "36ff5b3f3dcd9d0932b609ae153e513ed915070f",
+            "content": "sha256:1ce9cc755d543f774e97ec12c3ad7a636380b0711e86178b6dba0c7280b754ec",
             "locator": {
               "kind": "file"
             },
@@ -8154,8 +8154,8 @@
         },
         {
           "anchor": {
-            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
-            "content": "sha256:077a1f0253bde4d7423be344d82b759bf1f2e7674c5160e9d55db304aec92da3",
+            "blob": "a16ec2caf4655a9d606e09faca55530863f4cd51",
+            "content": "sha256:c78a1674a8fc0df0aa17e69da29bfc92bd2cf5b6ca4663f9b87f771f340b3436",
             "locator": {
               "kind": "file"
             },
@@ -8221,12 +8221,12 @@
         },
         {
           "anchor": {
-            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
+            "blob": "3a20faed72140371827dd24b2a5e4d674de889cd",
             "content": "sha256:8548bece7cb5fc6c7a9ee1a70c2d0c5ee95c1b6d9cc2c84556e85be73f5f00e9",
             "locator": {
-              "end": 435,
+              "end": 454,
               "kind": "line_range",
-              "start": 369
+              "start": 388
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },

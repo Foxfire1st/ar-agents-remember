@@ -240,10 +240,10 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Retained reference account (no fresh execution or acceptance inferred): The application surface projects readiness with no affected-closure plan. [16]
 - Interactive catalog projection supplies no affected-closure plan and does not claim certification eligibility. [89]
 
-- The curator checklist renderer owns deterministic grouping, closeout-provenance separation and atomic publication. [7]
+- The curator checklist renderer owns deterministic grouping, closeout-provenance separation, locked write-boundary receipt recording, leaf-symlink `O_NOFOLLOW` refusal, and atomic publication. [7]
 - The defaulted without-proof input, row shape and informational rendering. [47]
 - The checklist's defaulted worklist inputs. [49]
-- Checklist actionability has three terms; operational report and attestation receive separate atomic writes and exact bindings, and the returned whole result retains the three blocking populations. [84]
+- Checklist actionability has three terms; operational report and attestation receive locked SIGTERM-shielded atomic writes (with `quality_pair_lock` outside `reports/`) and write-boundary receipts, and the returned whole result retains the three blocking populations. [84]
 
 - MCP dispatch enters one definition scope before tool validation and handler execution. [101]
 

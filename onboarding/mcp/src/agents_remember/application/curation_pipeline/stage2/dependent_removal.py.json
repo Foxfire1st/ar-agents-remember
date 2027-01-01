@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:98c260cf0cfa0cd3095eb47c8d91011eb0cade6f4aba68b23346dc5cff0c0b9a",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-        "content": "sha256:c198b43075a01f3473ce12993d9af52cb0eee75f9fa22ee04f2eb0b5940bf4b8",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:88a6cbc8a6a5b87d66f308cf5a1398dcba6d55bd5e57882bd2feca4e5b956cfb",
         "locator": {
           "kind": "symbol",
           "name": "dependent_handoff_handles"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-        "content": "sha256:b9d94ef3af9087597a5165574273b5d3bd978ca6887279e46084ccadcaea3286",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cc04dd18e99db4e65d3962c9f55491b1e14bf2b34a21cb2d3db324c8567cd6ff",
         "locator": {
           "kind": "symbol",
           "name": "effective_dependent_handoff_aliases"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-        "content": "sha256:92220ff189ffb68e722dd526ac6efde8105eb86299ca8afd98dfcfbe2cad40e1",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:6036469c6611d9513d966ad0d813f218994e7b5ebcd1d4c7cdfa069bc11bd1de",
         "locator": {
           "kind": "symbol",
           "name": "validate_outgoing_draft_dependent_removals"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:8465eaf3b882b51565116513d366cce68941b8d19c6db0bf528d22b5ee508149",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:65363e831e41bcbdea23d655cfaea6808540b19ebd3c9e5c98a2575a373605c1",
         "locator": {
           "kind": "symbol",
@@ -147,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-        "content": "sha256:274b35b957bd1c7fc29953ef8dee2de3dce0e47c65d708e33efae661b274ea0a",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:5a50f6a6ddacf79428cf385ab8518485f44fb4f0c0f14805e83b49b78bb480fe",
         "locator": {
           "kind": "symbol",
           "name": "merge_obligation_deferrals"
@@ -165,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
         "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
         "locator": {
           "kind": "symbol",
@@ -180,6 +180,42 @@
       },
       "rationale": "Implements the total 80-state pure finite Stage 2B dependent action decision table (Bend2 proof target) admitting retire exclusively for deleted documents.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cc04dd18e99db4e65d3962c9f55491b1e14bf2b34a21cb2d3db324c8567cd6ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "effective_dependent_handoff_aliases"
+        }
+      },
+      "id": "RLZ-VFN6SY",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Evicts any stored alias whenever a current draft or patch record binds that normalized key without a canonical DPD-* id, including key-only kind=='dependent' records.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+        "content": "sha256:cf9f53ad5297065faca9e75dba4c64b4cd4d02e0e26a972990b979fade884f83",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_ambiguous_unreadable_handoff_subject"
+        }
+      },
+      "id": "RLZ-Z8XHVA",
+      "invariant": "INV-9N8A1W",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Fails closed on retiring handoff handles not owned by the current draft whenever stored dependent alias scanning was unreadable.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -188,8 +224,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-            "content": "sha256:04565ccb87a01cbc6b241962d581c87a7d054855189680f11e7647f24ddf15dc",
+            "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+            "content": "sha256:1169fc6fa276ecc9360f1f6cd98ff1f80173fae4dccf9cd2eee2125142711421",
             "locator": {
               "kind": "file"
             }
@@ -199,12 +235,12 @@
       ]
     },
     "2": {
-      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `effective_dependent_handoff_aliases`, `dependent_handoff_handles`, `is_dependent_subject`, `parse_dpd_filename_id`, `has_spoofed_remove`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `deferral_record_allows_lift`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce canonical removal shape, stored-alias and key-only handle bounds, strict `split_record_filename` parsing, cross-channel `remove` blocking, early `redefer` disposition parity, and blocking due-deferral guards.",
+      "note": "`canonical_dependent_removal`, `effective_dependent_handoff_aliases`, `dependent_handoff_handles`, `is_ambiguous_unreadable_handoff_subject`, `parse_dpd_filename_id`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce canonical removal shape, key-only alias shadowing, `aliases_unreadable` fail-closed retirement bounds, strict `split_record_filename` parsing, and blocking due-deferral guards.",
       "targets": [
         {
           "anchor": {
-            "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
-            "content": "sha256:04565ccb87a01cbc6b241962d581c87a7d054855189680f11e7647f24ddf15dc",
+            "blob": "b64567eef195517c09c8c34423222e8b43a77db3",
+            "content": "sha256:1169fc6fa276ecc9360f1f6cd98ff1f80173fae4dccf9cd2eee2125142711421",
             "locator": {
               "kind": "file"
             }

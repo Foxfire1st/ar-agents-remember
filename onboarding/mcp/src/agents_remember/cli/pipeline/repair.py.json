@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
         "content": "sha256:d4c2df515c261e62f7e935ef7abbdebce505bb1d9d21cd2c90e4cf91bca75584",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
+        "content": "sha256:55c095ba5bb4d1c180e48fa2ac9d55ec8dad2488ac2503bc4c09269b599a9f0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_write_repair_verdict_artifact"
+        }
+      },
+      "id": "RLZ-KWQTXE",
+      "invariant": "INV-MKDH5Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Stamps leafId, contractPath, receiptRequestId, and receiptAgentId into immutable repair_verdict.json artifacts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+            "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
             "content": "sha256:d4c2df515c261e62f7e935ef7abbdebce505bb1d9d21cd2c90e4cf91bca75584",
             "locator": {
               "kind": "symbol",
@@ -110,12 +128,12 @@
       ]
     },
     "2": {
-      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.",
+      "note": "`_write_repair_verdict_artifact` and `handle_pipeline_block_message` stamp `leafId`, `contractPath`, `receiptRequestId`, and `receiptAgentId` into immutable `repair_verdict.json`, re-confirm the observer outside the receipt lock, admit the repair trigger under `PipelineSeatStore`, and launch via `spawn_pipeline_worker`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
-            "content": "sha256:251b1e8b5d9f798e58e49750dadc7505d613def3e69c94c5cdec7f5dedc95039",
+            "blob": "6bd1041825da8b0cef3aa3e0807362217955dafc",
+            "content": "sha256:ad4bd3763bba2bc939480d828b9c320855cb4635534243738fed161b98fe78a5",
             "locator": {
               "kind": "file"
             }

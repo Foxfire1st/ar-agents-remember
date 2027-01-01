@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+        "blob": "e2eee833e1776f99535f5241824213623230ab74",
         "content": "sha256:de88e59f2dc1da0a325143b25deca9c174b86046d525bf6a10a948a79a93d9e0",
         "locator": {
           "kind": "symbol",
@@ -18,16 +18,34 @@
       },
       "rationale": "Settles formal-refusal receipts strictly through PipelineSeatStore.transition and drains Manager and Reviewer step-up notices through delivery_intents.py.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e2eee833e1776f99535f5241824213623230ab74",
+        "content": "sha256:2317d6566226b66cc50089cf3f932cc3866b4c32398f3f5f05b5588bb7d12aef",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_and_verify_bound_repair_verdict"
+        }
+      },
+      "id": "RLZ-YXPEXC",
+      "invariant": "INV-MKDH5Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Reads, SHA-verifies, parses, and receipt-binds repair_verdict.json once before check_formal_preflight_for_receipt so preflight and repair execution consume the exact same verified spec.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`commit_and_route_formal_refusal` and its intake/open/repair helpers settle formal refusals through `PipelineSeatStore.transition` and drain step-up notices through `delivery_intents.py`.\n\nAnchor: `commit_and_route_formal_refusal`; `held_preflight_refusal`; `refuse_held_open_if_formal`",
+      "note": "`load_and_verify_bound_repair_verdict`, `directives_from_verdict_spec`, `commit_and_route_formal_refusal`, and its intake/open/repair helpers verify repair verdicts once before preflight, settle formal refusals through `PipelineSeatStore.transition`, and drain step-up notices through `delivery_intents.py`.\n\nAnchor: `load_and_verify_bound_repair_verdict`; `commit_and_route_formal_refusal`; `held_preflight_refusal`; `refuse_held_open_if_formal`",
       "targets": [
         {
           "anchor": {
-            "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
-            "content": "sha256:0a858db7a38b9bf62ccff6659927ec2b92719ee542fff380844fde9cebc67d67",
+            "blob": "e2eee833e1776f99535f5241824213623230ab74",
+            "content": "sha256:22897d6a24025d5c1f34bbd685865f272526c7de647ecdbecec77887be8aa471",
             "locator": {
               "kind": "file"
             }
@@ -41,8 +59,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
-            "content": "sha256:ab068efc971e48a07fa48b2eb6ce453c3c9da01cfd6afac7b45c2d5ac2f83fc1",
+            "blob": "d723cc8c3ec1fc5c62b54d327d423bd2f9744e22",
+            "content": "sha256:c857333020c15225a71d3c0206909657ed5b7abc2f0835603c0be4cf891edf3b",
             "locator": {
               "kind": "file"
             },

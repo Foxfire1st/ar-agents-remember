@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans draft.py, stage2/candidate_briefs.py, and stage2/dtos.py and is guarded by four tests (including real write_knowledge validation) preventing invalid cover shapes and un-writable downgraded moved rows."
+  },
+  "applicability": "Every history cover merge, Stage 2/3 cover validation, and ungrounded invariant quote downgrade across draft.py, stage2/candidate_briefs.py, stage2/knowledge.py, and stage2/dtos.py.",
+  "conditions": [
+    "draft._merge_cover_items returns only the winning representation whenever either cover carries remove=True, preventing invalid {id, path, remove: true} merges and weaker remove=True overrides of bare IDs.",
+    "downgrade_incompatibility_reason verifies every required cover individually against added/retired entry-set changes, candidate-memory presence, reanchor membership or own resolvable non-removing path cover under code_root, plus at least one real reanchor before permitting moved downgrade, while _check_one_cover rejects remove=True on moved/no_impact."
+  ],
+  "exclusions": [
+    "Grounded changed/extended verdicts whose diff and record quotes validate verbatim."
+  ],
+  "id": "INV-MJZ6V8",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_scope_and_evidence_hardening.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §4.2",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "History cover merging never combines removing and moving cover shapes or lets weaker remove=true overwrite a stronger bare ID, and ungrounded invariant replies downgrade to moved only when every required cover individually has a reanchor or its own resolvable non-removing path cover with at least one real reanchor.",
+  "supersedes": [],
+  "title": "Cover merges forbid path+remove and ungrounded downgrades verify every cover",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

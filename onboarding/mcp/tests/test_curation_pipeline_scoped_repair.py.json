@@ -3,58 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "19e74e7ed2dd68b6898a5569d0c415c46eb11289",
-        "content": "sha256:a73d6c6b68cab49efee7ab3f699b5ccdc74995baba76aa419d79a9b1cafa6fd3",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestMemoryTransactionAndPublisher.test_transaction_parity_id_preservation_cas_pruning_and_guards"
-        }
-      },
-      "facet": "Proves dirty/untracked worktree parity, randomized ID preservation, CAS external-edit preservation, dead-PID pruning, renameat2 race & ENOSYS fail-closed protection, SIGTERM deferral, and dirty onboarding live route-index refresh/rollback.",
-      "id": "PRF-7CTN8K",
-      "invariant": "INV-7SXCCJ",
-      "origin": {
-        "handoffEntry": "BUG-R108-isolated-tx",
-        "leaf": "261112-BUG-L108"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "19e74e7ed2dd68b6898a5569d0c415c46eb11289",
-        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
-        }
-      },
-      "facet": "Proves canonical exact_curator_judgments and publish_curator_coherence refuse evidence byte drift after prepare when expected_evidence_digests are supplied.",
-      "id": "PRF-PDTPC6",
-      "invariant": "INV-VXA7SZ0Z",
-      "origin": {
-        "handoffEntry": "BUG-R108-upd-VXA7SZ0Z",
-        "leaf": "261112-BUG-L108"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "19e74e7ed2dd68b6898a5569d0c415c46eb11289",
-        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
-        }
-      },
-      "facet": "Proves zero live writes on scratch-phase MQC/KIC/confinement failures, shared Publisher per-path promotion and rollback on post-promote MQC/coherence refusal (delegating to _assert_shared_publisher), scratch MQC isolation, evidence-drift rejection, leaf admission, Round-1 confinement, and partial-brief manifest persistence.",
-      "id": "PRF-XSWZ3G",
-      "invariant": "INV-7SXCCJ",
-      "origin": {
-        "handoffEntry": "L110-R2-PRF-7SXCCJ",
-        "leaf": "261112-BUG-L110"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "19e74e7ed2dd68b6898a5569d0c415c46eb11289",
+        "blob": "a908ab186615a575463099f297d711971a58be9f",
         "content": "sha256:6942e9b8b2316f6cabba9b7666651aa576ad808fc6170955761808b709b0385b",
         "locator": {
           "kind": "symbol",
@@ -73,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineScopedRepairTests` and `TestMemoryTransactionAndPublisher` prove typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, scoped `remove_history_subjects` authorization, target confinement, in-process KIC delta enforcement, `MemoryTransaction` scratch isolation/CAS/promotion/route-index/evidence-drift guards, zero live writes on scratch-phase failures, and shared `Publisher` finalization with rollback on post-promote live gate refusal.",
+      "note": "`CurationPipelineScopedRepairTests` proves typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, scoped `remove_history_subjects` authorization, target confinement, scratch-isolated rollback, and in-process KIC delta enforcement.",
       "targets": [
         {
           "anchor": {
-            "blob": "19e74e7ed2dd68b6898a5569d0c415c46eb11289",
-            "content": "sha256:9e60c16d60102d53ae836f552e6a69cc76bd04522b407660877afe3e2e14dc6b",
+            "blob": "a908ab186615a575463099f297d711971a58be9f",
+            "content": "sha256:94746d2ae787813b7bb0728f85e9d9964b5facbed8fd3e9944040a3877d18e8e",
             "locator": {
               "kind": "file"
             }

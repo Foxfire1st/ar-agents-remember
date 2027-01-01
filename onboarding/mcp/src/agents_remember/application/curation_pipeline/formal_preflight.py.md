@@ -26,4 +26,5 @@ Refusals use `FORMAL_VERIFICATION_REQUIRED` (`StopReason.FORMAL_VERIFICATION_REQ
 ## Evidence
 
 - `evaluate_formal_preflight` enforces all three deterministic read-only triggers (`proofRequiredTargets`, `TreeFormalGraphView` active `FCL-`/`PPK-` surface and incompleteness, and `PPK-`/`FCL-` repair directives) without SQLite or regexes. [1]
+
 - Unit tests prove all three triggers refuse read-only without mutating memory while clean untouched formal records remain admitted. [2]

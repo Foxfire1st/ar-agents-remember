@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/dependent_removal.py and stage2/dtos.py and is guarded by tests preventing a new key-only dependent or unreadable dependent directory from borrowing a stored DPD-* record's removal authority."
+  },
+  "applicability": "Every Stage 3 outgoing-draft and repair-patch dependent removal bound check in stage2/dependent_removal.py and stage2/dtos.py.",
+  "conditions": [
+    "effective_dependent_handoff_aliases evicts any stored alias whenever a current draft or patch record binds that normalized key without a canonical DPD-* id (including key-only kind=='dependent' records).",
+    "is_ambiguous_unreadable_handoff_subject and _effective_patch_dep_bounds fail closed on retiring unowned handoff handles whenever aliases_unreadable=True."
+  ],
+  "exclusions": [
+    "Records carrying an explicit canonical DPD-* id."
+  ],
+  "id": "INV-9N8A1W",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_scope_and_evidence_hardening.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §4.3",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A current key-only dependent record shadows any stored handoff alias on that same key, and unreadable stored dependent directories fail closed against ambiguous handoff retirement subjects.",
+  "supersedes": [],
+  "title": "Key-only dependent records shadow stored aliases; unreadable dirs fail closed",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

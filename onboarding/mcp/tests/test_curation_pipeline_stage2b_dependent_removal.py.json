@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+        "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
         "content": "sha256:c4cf37e1e5e8d5ffd74cd7c0c3f4645214a860a931e3fb8e1ada679427443ad9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+        "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
         "content": "sha256:2ed720b537b454ceaee8a0426294f1c1ac4fdb83507affba307b481ac44e1485",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+        "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
         "content": "sha256:120de1af366557164cd966bcee622c420ab05434131682190ac2834342cbb17e",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+        "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
         "content": "sha256:6723fbaeaf2d16722dd6e8ca5ee215affbd320b9780f9feb5ad50e8ae900897a",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
+        "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
         "content": "sha256:3e7360589f36f73506cff157824164f9414d88360dcd732789c0e7739c02d686",
         "locator": {
           "kind": "symbol",
@@ -90,12 +90,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Exhaustive 80-state policy parity, canonical removal shape, fail-closed Git/confined-`lstat`/sparse classification, marks/gate deleted-document handling, and Stage 2B/3 dependent removal unit regressions.\n\nAnchor: `test_decide_dependent_action_exhaustive_80_states`; `test_classify_dependent_document_deletions_live_and_rename`; `test_classify_dependent_document_symlinks_dirs_and_escapes`; `test_marks_and_gate_predicate_deleted_vs_renamed_vs_directory_shadow`",
+      "note": "Exhaustive 80-state policy parity, canonical removal shape, fail-closed Git/confined-`lstat`/sparse classification, marks/gate deleted-document handling, and Stage 2B/3 dependent removal unit regressions.",
       "targets": [
         {
           "anchor": {
-            "blob": "a2833afd9e9c8a655c7e3aa26c52b75483a3ccb3",
-            "content": "sha256:3a5ff2d2c14eb245d66252bf742411112d3f25814c7d99ddfdea8ccb5cc4f321",
+            "blob": "59372d7b59182c7a9f50fcbec52780c69056d6bd",
+            "content": "sha256:2a2f7b0926450d0d516086c9166a2374267d50cbcd4a1999edcb16ae7b60f1b1",
             "locator": {
               "kind": "file"
             }

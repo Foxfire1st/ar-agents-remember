@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+        "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
         "content": "sha256:08c4c93b1709bbbc7ca402ca368faa2210238f62dd304739b46243afe3a0bfd6",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+        "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
         "content": "sha256:0b41a712e1d9ab95de498f9c26e9e6c42a2ae40cefa70871bcdf847944569ea2",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
-        "content": "sha256:772d4427c9f3e4709848869eacf795976ff82ad46883a1290ebfc4fb2e8bb39b",
+        "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+        "content": "sha256:0afad4616c47e88aecbb4ac09b0d2bb98794deae4c208fd7aa2b63bd27b0fb9c",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+        "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
         "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
         "locator": {
           "kind": "symbol",
@@ -72,15 +72,33 @@
       },
       "rationale": "Enforces Git root and leaf writer admission and binds isolated scratch bridge and strip roots for initial and repair runs.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+        "content": "sha256:edc87872dda83945199916e67a567f6bf12c99418c192e03af096604e58cbda9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_write_candidate_bytes"
+        }
+      },
+      "id": "RLZ-G5VY1T",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Replaces the double-read file copy helper with a direct verified-buffer atomic writer that never re-reads mutable scratch paths.",
+      "role": "support"
     }
   ],
   "references": {
     "1": {
-      "note": "`TransactionConfig`, `TreeDelta`, `ScratchCoherenceBinding`, and `AuthorizedEffects` define isolated transaction configuration, Git tree deltas, coherence bindings, and authorized writer effects.",
+      "note": "`TransactionConfig`, `TreeDelta`, `ScratchCoherenceBinding` (with semantic prepare fields), and `AuthorizedEffects` define isolated transaction configuration, Git tree deltas, coherence bindings, and authorized writer effects.",
       "targets": [
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:e44039bbf755a837029ed8b05470fc04b0d4ae40decb7011b4650da6603515b6",
             "locator": {
               "kind": "symbol",
@@ -91,8 +109,8 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
-            "content": "sha256:e36129400d889fe99afbc4f74b413dfc3bb5b8192309a7a26c142f64f480d4f3",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+            "content": "sha256:1625a9ab965bcf67afd54675925f8f650d86f243d90f0ab12839ae2240daa874",
             "locator": {
               "kind": "symbol",
               "name": "TreeDelta"
@@ -102,8 +120,8 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
-            "content": "sha256:a2f79bc544e2a91244c90798b48f95d8185cede4f7b263dd2c8dc17ced690357",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+            "content": "sha256:ec16daf8ad2b611d9110ff066ce85f9e01f0a1ce0845036cfe357c4076ec19fb",
             "locator": {
               "kind": "symbol",
               "name": "ScratchCoherenceBinding"
@@ -113,7 +131,7 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:3955571b902e26878da9128c238a5d14a3aa30bf0567cdd1f5f8375d5f415691",
             "locator": {
               "kind": "symbol",
@@ -125,11 +143,11 @@
       ]
     },
     "2": {
-      "note": "`prune_dead_pid_scratches`, `capture_memory_tree`, `diff_tree_delta`, and `_check_shared_json_rows` prune orphaned scratch trees, capture exact dirty+untracked Git trees without mutating the index, compute file deltas, and enforce sub-file history and shared-JSON confinement.",
+      "note": "`prune_dead_pid_scratches`, `capture_memory_tree`, `diff_tree_delta`, `_check_shared_json_rows`, and `_write_candidate_bytes` prune orphaned scratch trees, capture exact dirty+untracked Git trees without mutating the index, compute file deltas, enforce sub-file history and shared-JSON confinement, and write single-read verified buffers directly without re-reading scratch paths.",
       "targets": [
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:f952f981985bc026d38d549ad8889b50e30047406ad735d3a95c90fd7c8001ff",
             "locator": {
               "kind": "symbol",
@@ -140,7 +158,7 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:e474a65d3d38540e2beb776832da7c0fb21ee80baa18f27dc765d2ac2aa2019b",
             "locator": {
               "kind": "symbol",
@@ -151,8 +169,8 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
-            "content": "sha256:a42a577e154e22a5733c11ddba98aa78c071c069a14ae35f595120369ca0044b",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+            "content": "sha256:7c0ef9cc45887dec64a80e12c857792722f981dc33a7480b791caa3e0d1bebdc",
             "locator": {
               "kind": "symbol",
               "name": "diff_tree_delta"
@@ -162,7 +180,7 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:f818a7bd3e42497aa07014340a2547fa610ec1d113d10f4b05a6354c64738d7a",
             "locator": {
               "kind": "symbol",
@@ -170,16 +188,27 @@
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+            "content": "sha256:edc87872dda83945199916e67a567f6bf12c99418c192e03af096604e58cbda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_write_candidate_bytes"
+            }
+          },
+          "kind": "code"
         }
       ]
     },
     "3": {
-      "note": "`MemoryTransaction` and `enter_scratch_transaction` manage detached scratch worktree lifecycle, lease ownership, staged `openQuestions` port binding, authorized-effect and target-scope confinement validation, frozen delta promotion, and scratch bridge/strip-root binding.",
+      "note": "`MemoryTransaction` and `enter_scratch_transaction` manage detached scratch worktree lifecycle, lease ownership, staged `openQuestions` port binding, rollback `partial_external_effects`/`rollback_errors` state, authorized-effect and target-scope confinement validation, frozen delta promotion, and scratch bridge/strip-root binding.",
       "targets": [
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
-            "content": "sha256:772d4427c9f3e4709848869eacf795976ff82ad46883a1290ebfc4fb2e8bb39b",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
+            "content": "sha256:0afad4616c47e88aecbb4ac09b0d2bb98794deae4c208fd7aa2b63bd27b0fb9c",
             "locator": {
               "kind": "symbol",
               "name": "MemoryTransaction"
@@ -189,7 +218,7 @@
         },
         {
           "anchor": {
-            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "blob": "cc44782f3e4028637693fb1b85e8674441e181e9",
             "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
             "locator": {
               "kind": "symbol",

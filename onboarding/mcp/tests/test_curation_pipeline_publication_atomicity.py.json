@@ -1,0 +1,323 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_publication_atomicity.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:19f5b5ab022ad4db1c26def67d2fb5c463b3d8dc438552f787c5051c5e06e907",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_quality_pair_post_replace_fsync_error_rolls_back_and_checklist_refuses_symlink"
+        }
+      },
+      "facet": "Proves post-replace _fsync_directory EIO on report or attestation still rolls back cleanly and write_curator_checklist refuses leaf symlinks via O_NOFOLLOW.",
+      "id": "PRF-0A8ZCW",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:42c29c633d60050ed766e6adc0cd797f25999c99a7b9c3b90bbae7dd6007b6fe",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_isolated_rollback_cascade_route_index_flag_and_non_abort_partial_effects"
+        }
+      },
+      "facet": "Proves isolated rollback steps survive secondary failures, mark route_indexes_refreshed early, reset tx.promoted, and preserve partialExternalEffects on non-HarnessAbort exceptions.",
+      "id": "PRF-4TCB6R",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:5c830b2767cd1dcf555668df1650a08d58a8c87f41801cdc76ba9f6cc155815d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_delete_card_pair_rolls_back_on_partial_unlink_sigterm_and_normalizes_plan"
+        }
+      },
+      "facet": "Proves partial unlink errors and SIGTERM restore the already-unlinked half without leaving a torn pair and _apply_delete_plan normalizes card_rel.",
+      "id": "PRF-BRKH92",
+      "invariant": "INV-YSWVNV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.3",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:76f0ad796e3e300d8eeb512707bd2209aa1a6116f25b6ae6da2dead45764ef81",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_open_questions_sigterm_shield_and_locked_preimage_digests"
+        }
+      },
+      "facet": "Proves SIGTERM shielding protects flush registration and locked preimage digests detect concurrent task edits.",
+      "id": "PRF-CGRRCA",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:c9f27d0c606d02c9195404fca1c577f95579eab0995e121d1d2205e2ebdca674",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_open_questions_post_commit_digest_failure_compensates_and_missing_preimage_fails"
+        }
+      },
+      "facet": "Proves post-commit digest-capture EIO still compensates the committed question and pre_sha=None fails closed with CHECKPOINT_DRIFT.",
+      "id": "PRF-GA8990",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:150ef7ed36daee3f7c4d3a0ea5944b013b68c3833ea755e1aca26361ee9a1078",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_non_regular_git_tree_mode_aborts_before_any_live_write"
+        }
+      },
+      "facet": "Proves non-regular Git tree modes abort before mutating any live memory path.",
+      "id": "PRF-GWRGZQ",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:843ec19357de996f0f5bf6f7af02f64fec4276d524b7a9e9352e1f89a0e755bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_same_tree_peer_quality_not_claimed_and_snapshot_io_error_fails_closed"
+        }
+      },
+      "facet": "Proves a concurrent same-tree peer quality write is never claimed as ours and snapshot I/O errors fail closed.",
+      "id": "PRF-HBXW8H",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:7197172c7ddcd621aa3df49c960d14f968b01b2c35c5f0b320f501b865e7f17d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_unreadable_eio_in_rollback_and_exchange_reports_unresolved_paths"
+        }
+      },
+      "facet": "Proves errno.EIO during rollback and post-exchange verification reports exact unresolved paths while preserving both candidate and displaced temp files.",
+      "id": "PRF-HJQYS8",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:82d750b5758a4e1a35c8f3660c410da39b80fec3bb0c6b90b15e19672035609d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_open_questions_uncertified_port_emits_partial_effect_receipt"
+        }
+      },
+      "facet": "Proves an uncertified port emits a durable PartialExternalEffects receipt instead of silently claiming clean rollback.",
+      "id": "PRF-Q0AFN3",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:1e48adc23ef2e17f9bccd8060d39958dfce10962c1ff65778362b30f4b054d7a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_read_failure_has_no_ebadf_and_exchange_reversal_preserves_peer2"
+        }
+      },
+      "facet": "Proves read failure causes no EBADF double-close and exchange reversal preserves a concurrent peer2 replacement.",
+      "id": "PRF-T1MDEX",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:86f54e8394a2c4049e6e010d49ebecc888dc7ebc83132346be9a0fd7d1f9ff96",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_quality_pair_cas_rollback_protects_peer_on_initial_cas_and_late_failure"
+        }
+      },
+      "facet": "Proves initial CAS refusal performs zero quality-pair restoration, late failure restores only own writes without clobbering a peer report, and quality_pair_lock places its .lock sibling in the parent directory so reports/ retains only its two shipped files.",
+      "id": "PRF-TD887G",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:30f6c8d2df48733a759a70427a016b36cf9631e0fcb9c02b6afe1c61c021ee3d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_fault_drifted_own_write_rolls_back_and_empty_dirs_pruned"
+        }
+      },
+      "facet": "Proves drifted own writes roll back cleanly and failed new-file creation prunes empty parent directories.",
+      "id": "PRF-WBWWEG",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:8212268389ccf797a7579305b88fb56b6dff40862ae57ee86756f74e545b787d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_late_coherence_refusal_compensates_owned_open_questions_and_preserves_peer"
+        }
+      },
+      "facet": "Proves late coherence refusal reverts strictly owned openQuestions via locked CAS while preserving concurrent peer questions.",
+      "id": "PRF-WTT07E",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+        "content": "sha256:e184828874562d6dc9c30ca8b24496274b7839011dbafa15715c5d33bc953c19",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_single_buffer_promote_reads_scratch_once_and_falls_back_on_symlink"
+        }
+      },
+      "facet": "Proves candidate scratch files are read once without TOCTOU double-read and symlinks fall back safely to Git blob bytes.",
+      "id": "PRF-ZPJD5X",
+      "invariant": "INV-XVNJNJ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.1",
+        "leaf": "261112-BUG-L122"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Publication atomicity tests verify single-buffer promotion, non-regular mode abort, drift rollback, `EBADF`-free read failure, `peer2`-preserving exchange reversal, isolated rollback cascades, and `EIO` unresolved-path reporting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:e184828874562d6dc9c30ca8b24496274b7839011dbafa15715c5d33bc953c19",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_single_buffer_promote_reads_scratch_once_and_falls_back_on_symlink"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:1e48adc23ef2e17f9bccd8060d39958dfce10962c1ff65778362b30f4b054d7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_read_failure_has_no_ebadf_and_exchange_reversal_preserves_peer2"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:7197172c7ddcd621aa3df49c960d14f968b01b2c35c5f0b320f501b865e7f17d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unreadable_eio_in_rollback_and_exchange_reports_unresolved_paths"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Quality-pair, `openQuestions`, and card-delete tests verify write-boundary CAS rollback (including post-replace fsync `EIO` and leaf-symlink refusal), SIGTERM-shielded `openQuestions` compensation and `PartialExternalEffects`, and atomic `delete_card_pair` rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:19f5b5ab022ad4db1c26def67d2fb5c463b3d8dc438552f787c5051c5e06e907",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_quality_pair_post_replace_fsync_error_rolls_back_and_checklist_refuses_symlink"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:c9f27d0c606d02c9195404fca1c577f95579eab0995e121d1d2205e2ebdca674",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_open_questions_post_commit_digest_failure_compensates_and_missing_preimage_fails"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "02f6ffa5e1a8b5c8b3176094853494d2499ab65a",
+            "content": "sha256:5c830b2767cd1dcf555668df1650a08d58a8c87f41801cdc76ba9f6cc155815d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_delete_card_pair_rolls_back_on_partial_unlink_sigterm_and_normalizes_plan"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+        "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
+        "content": "sha256:f75e52feb96ab0615d7450f7e19640f961b45637a7330716d1f12bb7dc7b0cae",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_cover_items"
+        }
+      },
+      "id": "RLZ-HNEPF0",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Returns only the winning representation whenever either cover item carries remove=true, preventing invalid {id, path, remove: true} merges and preserving stronger winning cover shapes.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
         "content": "sha256:40cd5ceb4d2822611c3928f1949fc5e1f2b19d19c9f96b602b7124bf97e4afc9",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+        "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
         "content": "sha256:6f73f6e01fab6db9e6bdc5cda582af575f0504d087c7e2e1364df1edf096a618",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+        "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
         "content": "sha256:1df9c39cc685dd23d0095affcb0a124d3b7b0eb09fe6aa8cd8ed1380777e127a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+        "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
         "content": "sha256:4afac36c99020230de2ed380a8b9162b4c165318533e0592ee6df3785149a68c",
         "locator": {
           "kind": "symbol",
@@ -76,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and supports strength-ranked `merge_same_pass` history merges with semantic cover deduplication (`_cover_identity`, `_merge_cover_items`, `merge_history_rows`) without semantic disposition flip-ban vetoes.\n\nAnchor: `HandoffDraft`; `_cover_identity`; `_merge_cover_items`; `merge_history_rows`",
+      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and supports strength-ranked `merge_same_pass` history merges with semantic cover deduplication (`_cover_identity`, `_merge_cover_items`, `merge_history_rows`) forbidding `{id, path, remove: true}` merges and weaker `remove=True` overrides without semantic disposition flip-ban vetoes.",
       "targets": [
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
-            "content": "sha256:c8cddbc121d92ff24922831d0f4f8d884e65900afa4b46b9e5c8006238688194",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
+            "content": "sha256:e2c33226ef6211e98ca5d64d97bca1efc5be4778b7fcd7ab5ae525cca94f2b78",
             "locator": {
               "kind": "file"
             }
@@ -95,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
             "content": "sha256:6b49b121e7d21d8047b27a687f80d6992b9bb38ceead9f3c5d938efa3a4f39f1",
             "locator": {
               "kind": "symbol",
@@ -151,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
             "content": "sha256:df7e76bb1d9e1939220c4fcab3d4f0bcfa9a737bfc8b00c81db97169617aec6e",
             "locator": {
               "kind": "symbol",
@@ -162,7 +180,7 @@
         },
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
             "content": "sha256:a28f0142a26a5fd7e2ed96c71a43832c65108765706572bb7c619d52d5cca700",
             "locator": {
               "kind": "symbol",
@@ -173,7 +191,7 @@
         },
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
             "content": "sha256:23d5acb3f13e3a5649eb9c64d4792692d262b8388e737d868bf1b0906142c071",
             "locator": {
               "kind": "symbol",
@@ -184,7 +202,7 @@
         },
         {
           "anchor": {
-            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "blob": "1b48fc3eab29a3f37a6963be28637a0d2d65db21",
             "content": "sha256:6cad754901660992f4354d91f12e9175066ad0de187dfea317cc6b983d969d59",
             "locator": {
               "kind": "symbol",

@@ -10,14 +10,15 @@
   "covers": {
     "clauseSummary": "Proves over all Stage1TargetObs inputs that should_short_circuit_deleted_uncarded returns False whenever sidecarAbsent is False (blocking orphan or non-regular sidecars).",
     "targetId": "INV-YAWCR1",
-    "targetRevision": 7,
+    "targetRevision": 8,
     "uncoveredClauses": [
       "Imperative projection of real bundle fields, captured Git trees, base memory trees, and confined os.lstat walks into Stage1TargetObs (covered by ASM stage1-finite-projection-faithfulness and Python unit/E2E tests).",
       "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests).",
       "Stage 2A/2B/3 prompt guidance in prompts.py outside the finite Stage 1 target/action policy table (verified by pytest).",
       "Stage 2B document_deleted/action='retire' prompt guidance in prompts.py and Stage 2B dependent removal policy added in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this Stage 1 policy proof).",
       "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
-      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
+      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), hardened draft.py, runner.py, post_mqc_checkpoint.py, and Stage 2/3 publication/scope/coherence paths without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, ProvenanceAdmissionObs, deterministic_provenance_exempt, or provenance_item_admitted (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:72e06b528c555433f314ba057123412d763c29b5f35ed9d6d96c0afa9d1bc818",
@@ -33,18 +34,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-formal-claim/v1",
   "title": "Stage 1 short-circuit requires strict absent sidecar state",
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T17:06:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

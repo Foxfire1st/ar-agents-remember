@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -54,24 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
-        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
-        }
-      },
-      "facet": "Proves real late-gate coherence evidence-drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves committed brief manifests under deferred post-commit SIGTERM.",
-      "id": "PRF-CT08BK",
-      "invariant": "INV-7SXCCJ",
-      "origin": {
-        "handoffEntry": "L110-R2-PRF-7SXCCJ",
-        "leaf": "261112-BUG-L110"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -88,24 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
-        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
-        }
-      },
-      "facet": "Proves real-authority late-gate drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves repair publication manifests under deferred post-commit SIGTERM.",
-      "id": "PRF-G0J1YS",
-      "invariant": "INV-AJHPRF",
-      "origin": {
-        "handoffEntry": "L110-R2-PRF-AJHPRF",
-        "leaf": "261112-BUG-L110"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -122,41 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
-        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
-        }
-      },
-      "facet": "Proves Claude-only host_seat exclusion on pinned Paseo 0.17.4 and verifies isolated pin-only and exclusion-only impact reads surface both INV-ZKEF8F and FAM-QDEPNF.",
-      "id": "PRF-NA5GC6",
-      "invariant": "INV-ZKEF8F",
-      "origin": {
-        "handoffEntry": "E-ZKEF8F-paseo-0174",
-        "leaf": "261210-GCP-L5"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
-        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
-        }
-      },
-      "facet": "Proves non-Claude host_seat refusal wording delegates through preflight.unsupported_host_seat_reason while remaining fail-closed on pinned Paseo 0.17.4.",
-      "id": "PRF-RXNV6W",
-      "invariant": "INV-TYCH7W",
-      "origin": {
-        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
-        "leaf": "261112-BUG-L112"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+        "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -175,12 +107,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication (leaving round-budget policy to `review_history.py`), canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication (leaving round-budget policy to `review_history.py`), canonical `reviewState`/`memoryReviewState` handling including same-round corrections, observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift), and deferred-SIGTERM publication preservation.",
       "targets": [
         {
           "anchor": {
-            "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
-            "content": "sha256:76cefedcff978c12f3fd2bec6403b482ba361ac79cff31de0e661e5635ba78fa",
+            "blob": "7a52dbafbb23ef9db2c1a024f0536fc88c952506",
+            "content": "sha256:0eec547c5042b86fa575c9d42bffaeb3f63d473f4b59b743e64a387268b7ddb2",
             "locator": {
               "kind": "file"
             }

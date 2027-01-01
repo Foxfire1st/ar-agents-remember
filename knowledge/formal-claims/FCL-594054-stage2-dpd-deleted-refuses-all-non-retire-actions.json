@@ -10,18 +10,20 @@
   "covers": {
     "clauseSummary": "Proves over all deferred x stale inputs that StateDeleted refuses ActConfirm, ActSkipDeferredUnedited, and ActReDefer regardless of deferred or stale state.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 11,
+    "targetRevision": 12,
     "uncoveredClauses": [
       "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
       "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
       "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
       "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest).",
       "Stage 2B blocking due-deferral joining (merge_obligation_deferrals), redefer/lift target and confirmation-field validation (validate_blocking_deferral_reply, deferral_record_allows_lift), and deferral-only sanitize_dependent_record hygiene added in 261112-BUG-L120 leave the 80-state decide_dependent_action table untouched and are verified by pytest outside this proof.",
-      "261112-BUG-L121 hardened Stage 2B/3 dependent alias resolution, key-only handle checks, strict split_record_filename parsing, fail-closed unreadable/contract/bridge bounds, persisted reverse-retarget docs, and early redefer disposition parity while leaving the 80-state decide_dependent_action table untouched (verified by pytest outside this proof)."
+      "261112-BUG-L121 hardened Stage 2B/3 dependent alias resolution, key-only handle checks, strict split_record_filename parsing, fail-closed unreadable/contract/bridge bounds, persisted reverse-retarget docs, and early redefer disposition parity while leaving the 80-state decide_dependent_action table untouched (verified by pytest outside this proof).",
+      "261112-BUG-L122 moved pipeline publication onto confined staging/rollback and post-MQC checkpoint ordering (publication_fs.py, publication_gates.py, coherence_binding.py), tightened Stage 2B key-only alias shadowing, unreadable-handoff fail-closed handling (aliases_unreadable, is_ambiguous_unreadable_handoff_subject), and merge_obligation_deferrals in dependent_removal.py without modifying DocumentState, DependentAction, RequiredDisposition, DependentActionObs, DependentActionDecision, or decide_dependent_action (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:4b33f3d5b52899122f2931a5cda2bf0a86e0d9b46daef662bc89d8c3067b29da",
   "declarationName": "claim_3_deleted_refuses_all_non_retire_actions",
+  "dependsOnClaims": [],
   "id": "FCL-594054",
   "origin": {
     "handoff": {
@@ -32,18 +34,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J1Z84Y",
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-formal-claim/v1",
   "title": "Verified deleted dependent documents refuse confirm, redefer, and skip_deferred_unedited",
   "writer": {
-    "at": "2027-01-01T12:54:04+01:00",
+    "at": "2027-01-01T17:06:02+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L121",
+    "leaf": "261112-BUG-L122",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010109-0003-4000-8000-261112000121",
+    "seat": "27010112-0003-4000-8000-261112000122",
     "task": "261112-BUG"
   }
 }

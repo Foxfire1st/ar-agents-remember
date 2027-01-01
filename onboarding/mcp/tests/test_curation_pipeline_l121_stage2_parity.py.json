@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
-        "content": "sha256:683a488575a7b9faa0ef88ffb39d11033a5d07a33b81181561211aa96de020e9",
+        "blob": "053316152a5649fc327c25df537c8b802935656b",
+        "content": "sha256:42641cf033e66789c42d07f25a579ca4c2a372987c66e433d7b92e1688bbdc65",
         "locator": {
           "kind": "symbol",
           "name": "test_stage2_p1_and_c06_ungrounded_downgrade_remove_covers_and_merge"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "blob": "053316152a5649fc327c25df537c8b802935656b",
         "content": "sha256:5f59c83ac98bc5953e839d67e7d2301a6558e85b0431c256871c369fb14289d6",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "blob": "053316152a5649fc327c25df537c8b802935656b",
         "content": "sha256:c92e17d92eea4a503fc8442ac3c16bb458faaa9c12a7ae3108efb4067601bd63",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "blob": "053316152a5649fc327c25df537c8b802935656b",
         "content": "sha256:b6442496164db997cc4a1a9cfb10411672433ae0879b9d64b32e029a19f435f0",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "blob": "053316152a5649fc327c25df537c8b802935656b",
         "content": "sha256:5f59c83ac98bc5953e839d67e7d2301a6558e85b0431c256871c369fb14289d6",
         "locator": {
           "kind": "symbol",
@@ -90,12 +90,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2 parity tests verify required-cover ungrounded downgrades, `remove: true` cover stripping and semantic merge deduplication, duplicate `INV-*` stale-precedence merge, same-file unioned-owned validation and rank guards, covered delete-only `no_invariant` admissions, and route-matched Tier-1 family briefs.\n\nAnchor: `test_stage2_p1_and_c06_ungrounded_downgrade_remove_covers_and_merge`; `test_stage2_p1_duplicate_iid_merge_preserves_stale_precedence`; `test_stage2_p1_same_file_unions_owned_and_rank_guards_outcomes`; `test_stage2_p1_delete_only_hunks_and_route_matched_family_briefs`",
+      "note": "Stage 2 parity tests verify required-cover ungrounded downgrades (stripping `remove: true` while preserving required covers on `moved`), semantic merge deduplication, duplicate `INV-*` stale-precedence merge, same-file unioned-owned validation and rank guards, covered delete-only `no_invariant` admissions, and route-matched Tier-1 family briefs.",
       "targets": [
         {
           "anchor": {
-            "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
-            "content": "sha256:79aca9c0b3b21ba206a60d8832e79e2746df28a813dbe0875d130f2f948eb992",
+            "blob": "053316152a5649fc327c25df537c8b802935656b",
+            "content": "sha256:9a5714c59402d1f7f869b11f0b611c1a27e0f9e4b129d231fde6db3d1a4d2553",
             "locator": {
               "kind": "file"
             }

@@ -1,0 +1,104 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_paseo_revisit.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+        "content": "sha256:29478cfd80c3403723a9db3d56b679523e0088f56c65bfe54bc6d58dc06353b3",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelinePaseoRevisitTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves real late-gate coherence evidence-drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves committed brief manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-CT08BK",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-7SXCCJ",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+        "content": "sha256:29478cfd80c3403723a9db3d56b679523e0088f56c65bfe54bc6d58dc06353b3",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelinePaseoRevisitTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves real-authority late-gate drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves repair publication manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-G0J1YS",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-AJHPRF",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+        "content": "sha256:29478cfd80c3403723a9db3d56b679523e0088f56c65bfe54bc6d58dc06353b3",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelinePaseoRevisitTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves Claude-only host_seat exclusion on pinned Paseo 0.17.4 and verifies isolated pin-only and exclusion-only impact reads surface both INV-ZKEF8F and FAM-QDEPNF.",
+      "id": "PRF-NA5GC6",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+        "content": "sha256:29478cfd80c3403723a9db3d56b679523e0088f56c65bfe54bc6d58dc06353b3",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelinePaseoRevisitTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves non-Claude host_seat refusal wording delegates through preflight.unsupported_host_seat_reason while remaining fail-closed on pinned Paseo 0.17.4.",
+      "id": "PRF-RXNV6W",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CurationPipelinePaseoRevisitTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads` verifies Paseo 0.17.4 per-launch exclusion revisit triggers, isolated impact reads, and `BatchModelClient` abort branches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+            "content": "sha256:8bec6d1855d2a66856ebf4c4596d8a6eb217cccbfbf156596368b1ec49687ea9",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelinePaseoRevisitTests"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7b0013af636f1478f71bf312f8435d29c671e31f",
+            "content": "sha256:29478cfd80c3403723a9db3d56b679523e0088f56c65bfe54bc6d58dc06353b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

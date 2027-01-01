@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by a direct build_repair_patch_scope test preventing record-only allowed_recs handles from silently granting new-entry edit authority."
+  },
+  "applicability": "Every build_repair_patch_scope call in stage3/mqc.py computing PatchScope.allowed_entry_ids for scoped Stage 3 MQC or reviewer repair patches.",
+  "conditions": [
+    "_entry_allowed_in_repair_scope authorizes omitted-invariant_id and handoff:-linked draft entries strictly when handoff:<id> is present in allowed_hist (never from record-only allowed_recs).",
+    "Canonical INV-* linked draft entries retain authorization from allowed_recs."
+  ],
+  "exclusions": [
+    "Unscoped apply_repair_patch calls with patch_scope=None."
+  ],
+  "id": "INV-F7YP79",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_scope_and_evidence_hardening.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §4.1",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Repair patch scope grants entry-edit authority for omitted-invariant_id draft entries strictly from allowed_hist handoff handles while retaining canonical INV-* permissions from allowed_recs for linked entries.",
+  "supersedes": [],
+  "title": "Repair patch scope derives omitted-invariant_id entries solely from allowed_hist",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}

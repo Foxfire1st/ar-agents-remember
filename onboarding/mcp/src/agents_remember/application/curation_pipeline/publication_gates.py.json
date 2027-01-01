@@ -1,0 +1,192 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/publication_gates.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:eb6193e9b42b379051ce005ef2216a4d999b1054a636d1ef923f2f06bacc0fbf",
+        "locator": {
+          "kind": "symbol",
+          "name": "flush_staged_questions_for_coherence"
+        }
+      },
+      "id": "RLZ-89HFY1",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Shields openQuestions flush and state.flushed_questions registration (including on exception after commit) and refreshes cited evidence digests strictly when locked pre_sha == judged sha.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:892510d7da02df0c620ea43bf3da861d36dc669eea1015a0d10d0bbf42130696",
+        "locator": {
+          "kind": "symbol",
+          "name": "restore_owned_quality_pair_cas"
+        }
+      },
+      "id": "RLZ-DQJSFJ",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Acquires quality_pair_lock and restores or deletes only proven own quality-pair writes through atomic compare-and-swap so concurrent peer writes survive rollback untouched.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:28c378adfb77b5ada53eed1c657fcd47f7f97bc0088077734626be8eb7670c7e",
+        "locator": {
+          "kind": "symbol",
+          "name": "owned_quality_writes_from_receipts"
+        }
+      },
+      "id": "RLZ-RXC4Z9",
+      "invariant": "INV-FREQ7Q",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Builds rollback ownership strictly from write-boundary ChecklistWriteReceipt proofs captured inside run_live_gates rather than before/after directory diffs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:b59e0fba40dee8d145e8a1c880432d4ecbb8a4686bd202d59edbea31e3a31626",
+        "locator": {
+          "kind": "symbol",
+          "name": "refresh_live_route_indexes"
+        }
+      },
+      "id": "RLZ-VGMFCG",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Refreshes stale live route indexes before live MQC even when a dirty onboarding card predates the promoted delta.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:b475f4e215074d6b02a3400bdcdf1a85147be185a0a416479b7123d76b0b7b9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_pre_promote_coherence_binding"
+        }
+      },
+      "id": "RLZ-VNZCE3",
+      "invariant": "INV-5P8NXY",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §2.2a",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Rejects None semantic prepare bindings before apply_delta_checked mutates live memory whenever live coherence publication is bound.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+        "content": "sha256:1ec7cf1aa41bb25494ef53f8ddc1aa025c61c333a0d64c3a4769b4e450c9ca1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "compensate_flushed_open_questions"
+        }
+      },
+      "id": "RLZ-W7PRQX",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Invokes owned openQuestions compensation during promotion rollback and emits a PartialExternalEffects receipt on failure or whenever an uncertified port cannot certify owned changes.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`owned_quality_writes_from_receipts`, `restore_owned_quality_pair_cas`, `refresh_live_route_indexes`, and `verify_pre_promote_coherence_binding` enforce pre-promote semantic binding checks, early route-index rollback marking, and locked write-boundary quality-pair CAS rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:28c378adfb77b5ada53eed1c657fcd47f7f97bc0088077734626be8eb7670c7e",
+            "locator": {
+              "kind": "symbol",
+              "name": "owned_quality_writes_from_receipts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:892510d7da02df0c620ea43bf3da861d36dc669eea1015a0d10d0bbf42130696",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_owned_quality_pair_cas"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:b475f4e215074d6b02a3400bdcdf1a85147be185a0a416479b7123d76b0b7b9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_promote_coherence_binding"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`refresh_evidence_digests_for_written`, `flush_staged_questions_for_coherence`, `compensate_flushed_open_questions`, and `run_live_gates` shield `openQuestions` flush and registration, enforce locked preimage digest equality, compensate strictly owned edits, and emit `PartialExternalEffects` on uncertified or failed rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:2c593f6dffc6236451543e072ce9a3a7285a22a3c66012ded1226ecb5045785d",
+            "locator": {
+              "kind": "symbol",
+              "name": "refresh_evidence_digests_for_written"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:eb6193e9b42b379051ce005ef2216a4d999b1054a636d1ef923f2f06bacc0fbf",
+            "locator": {
+              "kind": "symbol",
+              "name": "flush_staged_questions_for_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fdbf200f027daff0111175f4db35d0aefff7c652",
+            "content": "sha256:1ec7cf1aa41bb25494ef53f8ddc1aa025c61c333a0d64c3a4769b4e450c9ca1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "compensate_flushed_open_questions"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
         "content": "sha256:9ceb72a31b2cf923c4d8a564277981dffcf7936b562582c6b4104b799731fe9a",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-        "content": "sha256:0e40a03ba0fb2a16f1838b3211233b0680983ff2b5d12a84b0bad4baa493977b",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+        "content": "sha256:0fe7a6063e8ae8c0068ee94b47f66bcf8a69ed65de07e4f6b643baeb165342d3",
         "locator": {
           "kind": "symbol",
           "name": "prepare_invariant_payload"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-        "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+        "content": "sha256:168a9fce261f65d75e8a2b1ad95d9d073d0b95ea910047f11184cadf937ab67b",
         "locator": {
           "kind": "symbol",
           "name": "_collect_invariant_rows"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
         "content": "sha256:9ceb72a31b2cf923c4d8a564277981dffcf7936b562582c6b4104b799731fe9a",
         "locator": {
           "kind": "symbol",
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-        "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+        "content": "sha256:168a9fce261f65d75e8a2b1ad95d9d073d0b95ea910047f11184cadf937ab67b",
         "locator": {
           "kind": "symbol",
           "name": "_collect_invariant_rows"
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
         "content": "sha256:4f3f9978e393ed299289ab559b8a2543fefc000e8aadf9d741e72ebab333c3e5",
         "locator": {
           "kind": "symbol",
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-        "content": "sha256:65565683e309666b86a53a42aa1524d7ce03b221c90a231a6a41148380e644b0",
+        "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+        "content": "sha256:a85e6224f38e2a70faf4481926102ff616fbe90b9f01fcb44c80bfb414c4c2d6",
         "locator": {
           "kind": "symbol",
           "name": "validate_invariant_reply"
@@ -130,12 +130,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `Stage2Inputs`, `InvariantPrepContext`, `_preserved_required_covers`, `_strip_entry_set_cover_edits`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` merge duplicate `stale_invariant` + `touched_invariant` rows, require preserved non-removed required covers on ungrounded downgrades, validate same-file replies against unioned owned IDs with `verdict_strength` rank guards, persist `deleted_dependent_docs_by_id`, and hand off to `run_stage2b`.",
+      "note": "`Stage2Result`, `Stage2Inputs`, `InvariantPrepContext`, `prepare_invariant_payload`, `validate_invariant_reply`, `_collect_invariant_rows`, `_run_invariants`, `_run_same_file`, and `run_stage2` merge duplicate `stale_invariant` + `touched_invariant` rows, enforce fail-closed per-required-cover ungrounded downgrade validation via `DowngradeGuard`/`downgrade_incompatibility_reason`/`_clean_downgraded_covers`, validate same-file replies against unioned owned IDs with `verdict_strength` rank guards, persist `deleted_dependent_docs_by_id`, and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-            "content": "sha256:01d40d419d4b7f4e3ee6512bb9b8a6e5038b288f61dbdc587103051fd1321a9b",
+            "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+            "content": "sha256:2004df47799428d62a2e74b47fd216457a9face0bc9ccf11231e0ba315e57e2c",
             "locator": {
               "kind": "file"
             }
@@ -145,12 +145,12 @@
       ]
     },
     "2": {
-      "note": "`_run_unexplained` enforces `_allowed_unexplained_decisions` and delegates unexplained collection, validation, and attach grounding to `stage2/unexplained.py` (re-exported by `stage2/knowledge.py`).\n\nAnchor: `_run_unexplained`",
+      "note": "`_run_unexplained` enforces `_allowed_unexplained_decisions` and delegates unexplained collection, validation, and attach grounding to `stage2/unexplained.py` (re-exported by `stage2/knowledge.py`).",
       "targets": [
         {
           "anchor": {
-            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
-            "content": "sha256:01d40d419d4b7f4e3ee6512bb9b8a6e5038b288f61dbdc587103051fd1321a9b",
+            "blob": "638a203f000db9e2e642e7fb3f03c94961c6a5c3",
+            "content": "sha256:2004df47799428d62a2e74b47fd216457a9face0bc9ccf11231e0ba315e57e2c",
             "locator": {
               "kind": "file"
             }

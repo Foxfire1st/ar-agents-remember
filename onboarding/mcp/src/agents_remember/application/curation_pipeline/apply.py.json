@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+        "content": "sha256:5cd2861602bc82c64419720c57cb4d73ba05e640dac25495e61b960e3b567db0",
+        "locator": {
+          "kind": "symbol",
+          "name": "delete_card_pair"
+        }
+      },
+      "id": "RLZ-9FHARG",
+      "invariant": "INV-YSWVNV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Validates symlink-free confinement, reads both card halves via O_NOFOLLOW before unlinking under shield_sigterm(), atomically restores already-unlinked halves on BaseException, and defers authorized-effect recording until all unlinks complete.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
         "content": "sha256:2e029a9d8bbceb71b9e8058c402f1ca60edc975344c206afa553a3d606a953f7",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
-        "content": "sha256:7787e30733f6da46aaaba888971ff36e0681b1bf06cb8442453b1def9879c65e",
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+        "content": "sha256:14ced335cb1b908d27889d4d92851fcb49b5adfff63ffff1e86d35738dfbd49b",
         "locator": {
           "kind": "symbol",
           "name": "apply_card_plan"
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+        "content": "sha256:30b0dddf2498794cd030b3e223b1792fe5c550544acc0c22cf3f3ad827f54fde",
+        "locator": {
+          "kind": "symbol",
+          "name": "format_card_failures_detail"
+        }
+      },
+      "id": "RLZ-HKXTKN",
+      "invariant": "INV-QH7T2G",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Formats unpromoted scratch card edits using 'scratch_edits' rather than 'surviving' wording.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
         "content": "sha256:abf7ad0df57906edb2d04fa72768e49951dc05d43c4eecb2d4ee8730dfc7d932",
         "locator": {
           "kind": "symbol",
@@ -54,16 +90,34 @@
       },
       "rationale": "Wraps author_structured_references in card_authoring.protected_note_refs and delegates note revisions directly to card_authoring.revise_reference_note without duplicate note-confinement checks.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+        "content": "sha256:0c3eed0c4600705e3ca8f69c7e2a9dff6992e54f5ff263efa9858911eb83b232",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_delete_plan"
+        }
+      },
+      "id": "RLZ-Y6ZQ2P",
+      "invariant": "INV-YSWVNV",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.3",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Normalizes plan.card_rel via canonical_card_paths and translates delete_card_pair ValueError and OSError failures into structured CardApplyResult failures.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`apply_card_plan` delegates `delete` sequentially to `delete_card_pair` before snapshotting, and for `create`/`update` snapshots card and sidecar bytes and unresolved targets, runs `_run_card_writes` with `card_authoring.protected_note_refs`, and restores individual files via `restore_card_pair_bytes` on specified errors or new unresolved targets.",
+      "note": "`apply_card_plan` delegates `delete` to `_apply_delete_plan`/`delete_card_pair` with pre-unlink snapshotting and `BaseException` rollback, and for `create`/`update` snapshots card and sidecar bytes and unresolved targets, runs `_run_card_writes` with `card_authoring.protected_note_refs`, and restores individual files via `restore_card_pair_bytes` on specified errors or new unresolved targets.",
       "targets": [
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
-            "content": "sha256:7787e30733f6da46aaaba888971ff36e0681b1bf06cb8442453b1def9879c65e",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+            "content": "sha256:14ced335cb1b908d27889d4d92851fcb49b5adfff63ffff1e86d35738dfbd49b",
             "locator": {
               "kind": "symbol",
               "name": "apply_card_plan"
@@ -73,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:e7c4d1d2dccf6e4bc20365e2e12a66c48caeca5e04961555f74e0237c24d3831",
             "locator": {
               "kind": "symbol",
@@ -84,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:8dbedc6f78e51bcfbc9ce0c7a44a85c0b31f71125cfba80a4768e7036865b575",
             "locator": {
               "kind": "symbol",
@@ -95,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:2d0a13af6e5b21c8bb136282305dda9df42769c4259341a04a18686658c25539",
             "locator": {
               "kind": "symbol",
@@ -111,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:50437a346c64eaad9b4a423d5e8a96310feeef849eac14a8aef7a42b6ea64301",
             "locator": {
               "kind": "symbol",
@@ -127,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:abf7ad0df57906edb2d04fa72768e49951dc05d43c4eecb2d4ee8730dfc7d932",
             "locator": {
               "kind": "symbol",
@@ -138,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:ee7b644395a2396770cf22cd96f4056b0ab06ff8a88dfefa57b4817982632889",
             "locator": {
               "kind": "symbol",
@@ -149,7 +203,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:2e029a9d8bbceb71b9e8058c402f1ca60edc975344c206afa553a3d606a953f7",
             "locator": {
               "kind": "symbol",
@@ -160,7 +214,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:1b5d7674205ecf7d42cbeac64503af3ee49d1ced160ee254d2d38c1c49d90eed",
             "locator": {
               "kind": "symbol",
@@ -171,7 +225,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:f89a90cd303148e2ee944d41147a245048faa31a7c40addc9775358b3382b442",
             "locator": {
               "kind": "symbol",
@@ -183,11 +237,11 @@
       ]
     },
     "4": {
-      "note": "`shared_card_authoring_scope`, `write_card_markdown`, and `delete_card_pair` share one lazy `authoring_code_scope` inventory and execute confined atomic Markdown writes and sequential pair unlinks in scratch with transaction effect recording.",
+      "note": "`shared_card_authoring_scope`, `write_card_markdown`, and `delete_card_pair` share one lazy `authoring_code_scope` inventory and execute confined atomic Markdown writes and `O_NOFOLLOW`-snapshotted SIGTERM-shielded pair deletions with `BaseException` rollback and post-unlink transaction effect recording.",
       "targets": [
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:6c034d8bf7b1e360c09e1e1a30ae3488210aca19b362c1c2cb24a5020c2b01d8",
             "locator": {
               "kind": "symbol",
@@ -198,7 +252,7 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
             "content": "sha256:a171fc6a1db07d472917f162010db8a51380c987b0a1c28a698fc55ff6534cfe",
             "locator": {
               "kind": "symbol",
@@ -209,8 +263,8 @@
         },
         {
           "anchor": {
-            "blob": "1a6da96c8a0416277f03c9280d75c1526c5b1e63",
-            "content": "sha256:5281a6f3611295f6a74731fbc7e85e4cae04c330b5633239cf8c3d530875ff68",
+            "blob": "d4d881b57a2e4a6cc9bdb1b74343dfb62e151110",
+            "content": "sha256:5cd2861602bc82c64419720c57cb4d73ba05e640dac25495e61b960e3b567db0",
             "locator": {
               "kind": "symbol",
               "name": "delete_card_pair"

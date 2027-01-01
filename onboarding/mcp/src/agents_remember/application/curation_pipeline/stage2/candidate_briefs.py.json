@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+        "content": "sha256:a4bd6e2df5a8f2884e0a824672192c752021867f89d1903b10d9f65dff4be4e6",
+        "locator": {
+          "kind": "symbol",
+          "name": "downgrade_incompatibility_reason"
+        }
+      },
+      "id": "RLZ-38GB9E",
+      "invariant": "INV-MJZ6V8",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.2",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Verifies every required cover individually against added/retired entry-set changes, candidate-memory presence, reanchor membership or own resolvable non-removing path cover, and at least one real reanchor before permitting moved downgrade.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:083ef6022743e7fc9ffcbcbb1f17435f0177befc44a1cf95165573b201f812fb",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:768e42ee645921f752361ad8454628da0ad11174eabf8b994527c5a1c8b7f22d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:792a500fd8fc4725df9473e16f7a1a0251b3db08aea20f2848a8158d0a428561",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:e428c81a09626c71f7ebcf496158bc38f12cd6965bd6aeb6447583fe1f76b390",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+        "blob": "7345f19930375a015c32efe6b214eef2654b1110",
         "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
         "locator": {
           "kind": "symbol",
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:9daf85e9059383277a8fa3021fa47076dd5627fec4f93f07ce13ccd00eb37233",
             "locator": {
               "kind": "symbol",
@@ -127,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:ad64ebcd23dacc4252ae69852cef3283ab1c4d553d7a0486b96ebde2bc930b71",
             "locator": {
               "kind": "symbol",
@@ -143,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:3b6110c6268bcad0f20f8632b1fe493d4a839bda47c55dfb6b107a9c73716f27",
             "locator": {
               "kind": "symbol",
@@ -154,7 +172,7 @@
         },
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:cb4b4a8261cc8932f37e128984d6de49262375c16ff26016a37f4b63d155c481",
             "locator": {
               "kind": "symbol",
@@ -165,7 +183,7 @@
         },
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
             "locator": {
               "kind": "symbol",
@@ -177,12 +195,12 @@
       ]
     },
     "3": {
-      "note": "`build_family_candidate_briefs` expands `touched_routes` via `_route_prefixes` (plus root route `\".\"`) to promote families with active invariant members or touched routes to Tier 1 with full guarantees and trims Tier-2 guarantees.\n\nAnchor: `build_family_candidate_briefs`",
+      "note": "`build_family_candidate_briefs` expands `touched_routes` via `_route_prefixes` (plus root route `\".\"`) to promote families with active invariant members or touched routes to Tier 1 with full guarantees and trims Tier-2 guarantees.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
-            "content": "sha256:167e1460d25f359b7c6514f7f76680f6a60297ffae26678965e5e484e0561079",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+            "content": "sha256:f22269dd9ffeb0a3bd0225f3183d8fd244cd8f253f79b71b4d961327b08e2981",
             "locator": {
               "kind": "file"
             }
@@ -196,7 +214,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:530084ab2d5be70f9dd267186dd6b01542af47032a3d748870d2e4ddea915259",
             "locator": {
               "kind": "symbol",
@@ -207,7 +225,7 @@
         },
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:c9ac317a29f07fcee4a30fb415462381017ec1160a6ea23ed1c4e57a4e393431",
             "locator": {
               "kind": "symbol",
@@ -218,7 +236,7 @@
         },
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
             "content": "sha256:df5afe926e841aef55687a2c82da0c16ec01630c24c5ee1c050d16c43b4f0670",
             "locator": {
               "kind": "symbol",
@@ -230,12 +248,12 @@
       ]
     },
     "5": {
-      "note": "`load_same_file_live_invariants` reads onboarding sidecars through `bundle_gate.load_confined_onboarding_sidecar_json`, while `strip_stage2_internal`, `build_same_file_items`, `_merge_into_bucket`, and `merge_invariant_source_rows` build same-file items and merge duplicate `stale_invariant` + `touched_invariant` rows per `INV-*` preserving `stale_invariant` precedence in 1:1 parity with `knowledge_gate.predicates.required_covers`.\n\nAnchor: `load_same_file_live_invariants`; `strip_stage2_internal`; `build_same_file_items`; `_merge_into_bucket`; `merge_invariant_source_rows`",
+      "note": "`load_same_file_live_invariants`, `strip_stage2_internal`, `build_same_file_items`, `merge_invariant_source_rows`, `DowngradeGuard`, `downgrade_incompatibility_reason`, and `clean_downgraded_covers` merge duplicate invariant rows preserving `stale_invariant` precedence and verify every required cover individually (reanchor or own resolvable non-removing `path` cover under `code_root`, plus `>= 1` real reanchor) before permitting ungrounded `moved` downgrades.",
       "targets": [
         {
           "anchor": {
-            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
-            "content": "sha256:167e1460d25f359b7c6514f7f76680f6a60297ffae26678965e5e484e0561079",
+            "blob": "7345f19930375a015c32efe6b214eef2654b1110",
+            "content": "sha256:f22269dd9ffeb0a3bd0225f3183d8fd244cd8f253f79b71b4d961327b08e2981",
             "locator": {
               "kind": "file"
             }

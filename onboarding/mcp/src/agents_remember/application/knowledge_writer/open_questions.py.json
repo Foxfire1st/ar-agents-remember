@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-        "content": "sha256:53f7ec5534a14ceb1a5d5267d53abd6c3317b693c08c0b97ecd7bf89c9e14485",
+        "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+        "content": "sha256:6f3493bc4abbca5f1ce496525746413430af45e5af1e49bc7d3af19779d01426",
+        "locator": {
+          "kind": "symbol",
+          "name": "TaskDocOpenQuestions.revert_owned"
+        }
+      },
+      "id": "RLZ-Q3FM22",
+      "invariant": "INV-525TCQ",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §1.2b",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Reverts only exact text writes owned by the current flush under the repository task-document lock while preserving concurrent peer questions and typed acceptance-obligation entries, and records written paths/ownership immediately on ok=True before post-write digest capture.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+        "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
         "locator": {
           "kind": "symbol",
           "name": "TaskDocOpenQuestions"
@@ -27,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
             "content": "sha256:27d5e31e24a89e45033d38e6d98e8db5a282555323493634665fabdc95ab0f38",
             "locator": {
               "end": 10,
@@ -60,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
             "content": "sha256:2f12ba99b01942744acdc8db9e0dd7cd77e389e00c42acbf3db4a303920a5853",
             "locator": {
-              "end": 61,
+              "end": 91,
               "kind": "line_range",
-              "start": 58
+              "start": 88
             }
           },
           "kind": "code"
@@ -90,12 +108,12 @@
       ]
     },
     "13": {
-      "note": "`TaskDocOpenQuestions` exposes destination paths for `WriteManifest.external_written` tracking.",
+      "note": "`TaskDocOpenQuestions` exposes destination paths, `written_paths`, `last_owned_changes`, `last_written_digests`, `tracks_ownership`, and `revert_owned` for `WriteManifest.external_written` tracking and CAS rollback compensation.",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:53f7ec5534a14ceb1a5d5267d53abd6c3317b693c08c0b97ecd7bf89c9e14485",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
             "locator": {
               "kind": "symbol",
               "name": "TaskDocOpenQuestions"
@@ -106,14 +124,26 @@
       ]
     },
     "2": {
-      "note": "The port over `task_doc`: `check` is the dry run, `append` the publication.",
+      "note": "The port over `task_doc`: `check` is the dry run, `append` and `append_many` publish under lock with immediate ownership tracking, and `revert_owned` compensates strictly owned writes via locked CAS.",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:ac6aed86d0dc3de0f7f917cfc04fd12f3e59c889f8551f4b094844d6cd73ef01",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:51040a6b1a2b2aa5400bf99b82b89c9218884a8042ec21e2d38f59f51b0f01b3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "OwnedOpenQuestionWrite"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocOpenQuestions"
             }
           },
           "kind": "code"
@@ -121,15 +151,16 @@
       ]
     },
     "3": {
-      "note": "The leaf's one document found strictly, with its questions.\n\nAnchor: \"found = strict_leaf_doc(self.task_root, self.leaf)\"",
+      "note": "The leaf's one document found strictly, with its questions.\n\nAnchor: `strict_leaf_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:164b13c2a9874a99273a73eadb08c95dac73ea6a73f6f3b87cd38b80425f6446",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:dfe9f470efda9ab02867ab7c92d1835bbb1d17d6437760d1d23b2e5132a89366",
             "locator": {
-              "kind": "symbol",
-              "name": "_current"
+              "end": 155,
+              "kind": "line_range",
+              "start": 135
             }
           },
           "kind": "code"
@@ -137,16 +168,15 @@
       ]
     },
     "4": {
-      "note": "The adapter submits put_open_question with key and text; dry-run and refusal-return behavior remain explicit.",
+      "note": "The adapter submits `put_open_question` under `run_task_doc_call`, records `_written` and `_owned_changes` immediately upon `ok=True` before `_capture_post_write_digests`, and keeps dry-run and refusal-return behavior explicit.",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:1780f1410c86cde4c1c7292e7a4d84ea194f4dfe89aa4f93a69fc45e21bbb44a",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
             "locator": {
-              "end": 89,
-              "kind": "line_range",
-              "start": 74
+              "kind": "symbol",
+              "name": "TaskDocOpenQuestions"
             }
           },
           "kind": "code"
@@ -154,14 +184,15 @@
       ]
     },
     "5": {
-      "note": "No task owner: every question refused with the reason.",
+      "note": "No task owner: every question refused with the reason (`UnavailableOpenQuestions`, `tracks_ownership=False`).",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:ac6aed86d0dc3de0f7f917cfc04fd12f3e59c889f8551f4b094844d6cd73ef01",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:77c9e64d66befe83769bb0df8562b67a8a3b7a753f52c23519e4a71e78f165a7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "UnavailableOpenQuestions"
             }
           },
           "kind": "code"
@@ -218,16 +249,15 @@
       ]
     },
     "9": {
-      "note": "The edit is addressed by repository, contract path and slug.",
+      "note": "The edit is addressed by repository, contract path, and slug inside `TaskDocOpenQuestions._edit` and `_edit_dry_run`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
-            "content": "sha256:47229adb9bfcf9e862f9a331e7402c7433f19e125b4a06a8af05166c08950a3f",
+            "blob": "5e55bcca6db302cc7250d96c0c789c2b8dd6012b",
+            "content": "sha256:25cfdf7668e12c76bacc49249a7482fea79455956f2e667c1b5ff56f3eed9c94",
             "locator": {
-              "end": 89,
-              "kind": "line_range",
-              "start": 83
+              "kind": "symbol",
+              "name": "TaskDocOpenQuestions"
             }
           },
           "kind": "code"

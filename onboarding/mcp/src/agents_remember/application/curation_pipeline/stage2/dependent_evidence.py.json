@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:01fde492c4eab6a0b409e9a19eb7f6a7d3551c6574c46a2d709f9fcad8c64457",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:9c00d7e23975a3fbc06f401d064aab76fcc46f06c468fd4edd81fa4b9767b7dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_memory_base_ref"
+        }
+      },
+      "id": "RLZ-1CF8W4",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Evaluates contract_error and explicit contract_path via _load_ws_contract before falling back to cached gitMeta memoryBase references.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:be946ebd736abfdc282896df3b96710fa94e7e5de3de0bbd206036c079ecaf54",
         "locator": {
           "kind": "symbol",
           "name": "classify_dependent_document"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:d06e7c07a57b5ccd1707638e4ac041d7124f64b58160348b362945f7b16c5cf8",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:91db299d8c0a238553945be04a7e881a160204875b465e265224cad7d51078c4",
         "locator": {
           "kind": "symbol",
           "name": "stage3_dep_removal_bounds"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:80ea975903c40288d59cbf24d188d400e2ec2f73c5fbfbdb3330f273d0b405d1",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:7ac665d8b80b11d189e3335b7a66e5a20880253e368755d785bfae7d5c86610f",
         "locator": {
           "kind": "symbol",
           "name": "guard_outgoing_draft_dependent_removals"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:d06e7c07a57b5ccd1707638e4ac041d7124f64b58160348b362945f7b16c5cf8",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:91db299d8c0a238553945be04a7e881a160204875b465e265224cad7d51078c4",
         "locator": {
           "kind": "symbol",
           "name": "stage3_dep_removal_bounds"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:104ed8f70087c98ec9bfa59a9cabde84d7857315cead0e82abf4b093556d757c",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:29860149881dee62bfdb646407e9005a060b33ae844e3c623b4866c88cfe4eb1",
         "locator": {
           "kind": "symbol",
           "name": "collect_dependent_candidates"
@@ -93,8 +111,44 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:ace38adccc3eb3514e0fd48169b75528529688f42f05bf276465476712b2fdab",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:4d02bfe2f4edbcf5525d7ca22a0010256e07d2910351468f4693e612e32bd10c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ctx_contract"
+        }
+      },
+      "id": "RLZ-B5Y24V",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Returns a contract error whenever a present bridge exposes a non-WorktreeContract value instead of falling open.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:848b4564afe2f5c33e6deb7a6eb430e4b528d6d380f7e9b30243a168cd9209d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scan_dpd_json_paths"
+        }
+      },
+      "id": "RLZ-FMQS3B",
+      "invariant": "INV-DBAYB4",
+      "origin": {
+        "handoffEntry": "BUG-R122@v1 §4.4",
+        "leaf": "261112-BUG-L122"
+      },
+      "rationale": "Distinguishes genuinely absent knowledge/dependents from non-directory entries, post-lstat FileNotFoundError races, and scandir PermissionError or OSError so unreadable directories fail closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:9c00d7e23975a3fbc06f401d064aab76fcc46f06c468fd4edd81fa4b9767b7dd",
         "locator": {
           "kind": "symbol",
           "name": "_resolve_memory_base_ref"
@@ -111,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:93eec347e50300a735c84069ef20e7af15c76d18794ebbf7626690b1e850c58b",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:13fd83da18959f0bf3834e5b7308714dacc4871e7c237cdbe98158a62ba4aa6d",
         "locator": {
           "kind": "symbol",
           "name": "scan_code_deletion_evidence"
@@ -129,8 +183,8 @@
     },
     {
       "anchor": {
-        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-        "content": "sha256:05ef1382a65a6748954fad79914dad39914918078cd9fa9455e12a0d9d4b692b",
+        "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+        "content": "sha256:7bcbce6fb7c7a4b90accf16ba6c1254401b872bf7f200720eaa141c42b07d121",
         "locator": {
           "kind": "symbol",
           "name": "verify_dependent_removal_authority"
@@ -152,8 +206,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-            "content": "sha256:658f4590495ad2318948f64004f8ef10c886021e1cbc8fe59ed66682372f6d36",
+            "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+            "content": "sha256:299e764386d634d4b4c4b7213dd8ee463a64f16658b46dc98486e9f2948e57bd",
             "locator": {
               "kind": "file"
             }
@@ -163,12 +217,12 @@
       ]
     },
     "2": {
-      "note": "`collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` join blocking due deferrals, surface fresh-link deleted `DPD-*` records, separate malformed/unreadable DPD files fail-closed (`unreadable_unknown`), fail closed on missing/corrupt contracts, raising `bridge.contract`, or failed `recorded_memory_base`, persist verified reverse-retarget deleted docs, propagate stored same-owner `handoff:` aliases, and guard Stage 3 dry-run/commit drafts fail-closed.",
+      "note": "`_scan_dpd_json_paths`, `_resolve_memory_base_ref`, `_ctx_contract`, `collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` enumerate `knowledge/dependents` via split `os.lstat`/`os.scandir` fail-closed, check `contract_error`/explicit `contract_path`/non-`WorktreeContract` before cached `gitMeta`, propagate `aliases_unreadable`, and guard Stage 3 dry-run/commit drafts fail-closed.",
       "targets": [
         {
           "anchor": {
-            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
-            "content": "sha256:658f4590495ad2318948f64004f8ef10c886021e1cbc8fe59ed66682372f6d36",
+            "blob": "3056b44ed691a5ae2d0ee19c33d9ad000212bcd8",
+            "content": "sha256:299e764386d634d4b4c4b7213dd8ee463a64f16658b46dc98486e9f2948e57bd",
             "locator": {
               "kind": "file"
             }

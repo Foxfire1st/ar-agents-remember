@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans orchestrator.py, apply.py, and cli/pipeline/curate_outcome.py and is guarded by three tests preventing TypeError list(int) crashes, false surviving-path reports on scratch failures, and late-SIGTERM evidence loss."
+  },
+  "applicability": "Every guided-pipeline Stage 1 phase summary, finalization boundary, and detached terminal outcome construction across orchestrator.py, apply.py, and cli/pipeline/curate_outcome.py.",
+  "conditions": [
+    "orchestrator._populate_round1_stage_phases keeps stage1_cards editedCards/createdCards/deletedCards as path lists, apply.format_card_failures_detail uses scratch_edits wording, and curate_outcome._outcome_surviving_work derives surviving paths strictly from phases['publication'] via type-safe _str_paths.",
+    "orchestrator._finalize_run catches TerminationRequested across the entire finalization boundary including round_finished sink emission, preserving publication, checkpoint_path, completed dimensions, and partialExternalEffects/rollbackErrors into terminal outcomes."
+  ],
+  "exclusions": [
+    "Unpromoted scratch-only card edits when promotion did not commit."
+  ],
+  "id": "INV-QH7T2G",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_checkpoint_and_outcome.py (tree 1c4295e4c0e3b02d85bd998f378b2e1b41dc0940)"
+      ],
+      "path": "261112-BUG-L122-main.json"
+    },
+    "handoffEntry": "BUG-R122@v1 §3",
+    "leaf": "261112-BUG-L122",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Terminal outcome reporting keeps stage1 card phase fields as path lists, derives survivingWork strictly from promoted publication deltas without crashing on ints or calling scratch-only edits surviving, and preserves publication, checkpoint, completed dimensions, and partial-effect evidence across non-HarnessAbort errors and late SIGTERM including at the round_finished event sink.",
+  "supersedes": [],
+  "title": "Int-safe promoted survivingWork and late-SIGTERM terminal evidence retention",
+  "writer": {
+    "at": "2027-01-01T16:58:29+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L122",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010112-0003-4000-8000-261112000122",
+    "task": "261112-BUG"
+  }
+}
