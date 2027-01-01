@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+        "content": "sha256:ab4f0f81831bf63ccdc278b7e89bd518466456271c93e40bbb6002f9d0aee64e",
+        "locator": {
+          "kind": "symbol",
+          "name": "capture_file_diffs"
+        }
+      },
+      "id": "RLZ-7ASKC7",
+      "invariant": "INV-N0WQ0D",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.7",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Derives canonical diff flags from BLOB_DIFF_ARGS with --unified=3, -c diff.context=3, --literal-pathspecs, and cleared GIT_DIFF_OPTS so user git config such as diff.interHunkContext never coalesces neighboring hunks.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
         "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
         "content": "sha256:fa13c14f5d532dfe6eb0119e8d57cc98f399b518f267498dc86f10983b84e0b4",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+        "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
         "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-        "content": "sha256:06821eeb8a425d566852366275179bc3ea09fe6c03888cf51568507f639bef05",
+        "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+        "content": "sha256:ab4f0f81831bf63ccdc278b7e89bd518466456271c93e40bbb6002f9d0aee64e",
         "locator": {
           "kind": "symbol",
           "name": "capture_file_diffs"
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
             "content": "sha256:19f2b27d3fe9d9f1939553968d1b77e39ce81a5493ee792aef00a79f51be58a6",
             "locator": {
               "kind": "symbol",
@@ -91,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
             "content": "sha256:4b10816589405b5663b434a7a036a6b7f0c12455e9f6e3f18d4424374f8418a7",
             "locator": {
               "kind": "symbol",
@@ -103,70 +121,14 @@
       ]
     },
     "2": {
-      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, NUL-delimited `--literal-pathspecs` and confined `lstat` diff capture (including staged-deleted/recreated files without following symlinks), and symlink-safe static Python AST / TS-JS test discovery.",
+      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, canonical `BLOB_DIFF_ARGS`-derived `--unified=3` / `--literal-pathspecs` / cleared `GIT_DIFF_OPTS` and confined `lstat` diff capture (including staged-deleted/recreated files without following symlinks), and symlink-safe static Python AST / TS-JS test discovery.\n\nAnchor: `STAGE_PROMPT_HEADROOM_TOKENS`; `build_shared_prefix_if_fits`; `capture_file_diffs`; `scan_test_files`; `scan_python_tests`; `scan_ts_js_tests`",
       "targets": [
         {
           "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:e27fe33b4885a7defc9416c5807c3caa6ef72642fbcc2ca5ec2ee88d1b4394ef",
+            "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+            "content": "sha256:c650556b4c86eafcab9edc84feeb89b7d6193f958a79bb0f4f6957cfdb2b228f",
             "locator": {
-              "kind": "symbol",
-              "name": "STAGE_PROMPT_HEADROOM_TOKENS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:a69e9c18efd07b5b40afb9a3105f0ba16373166abceeaa87413f760a5c06b51c",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_shared_prefix_if_fits"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:06821eeb8a425d566852366275179bc3ea09fe6c03888cf51568507f639bef05",
-            "locator": {
-              "kind": "symbol",
-              "name": "capture_file_diffs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:fa13c14f5d532dfe6eb0119e8d57cc98f399b518f267498dc86f10983b84e0b4",
-            "locator": {
-              "kind": "symbol",
-              "name": "scan_test_files"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:36eff0d0e2cd2042573d8f1a5bce549d5d40f8ddbbc9013365c4ea4cd4d527fb",
-            "locator": {
-              "kind": "symbol",
-              "name": "scan_python_tests"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
-            "content": "sha256:176392cbaa4193b6625baf3467ffce1e878798c8e6ebd6908ec7e9cdff8311bd",
-            "locator": {
-              "kind": "symbol",
-              "name": "scan_ts_js_tests"
+              "kind": "file"
             }
           },
           "kind": "code"

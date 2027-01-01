@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/knowledge.py, draft.py, and stage3/rejudge.py and is guarded by regression tests preventing empty-cover moved refusals and duplicate string/object covers."
+  },
+  "applicability": "Every Stage 2A and Stage 3 invariant payload preparation and history row merge in stage2/knowledge.py, draft.py, and stage3/rejudge.py.",
+  "conditions": [
+    "prepare_invariant_payload downgrades ungrounded changed/extended verdicts to moved only when required_cover_ids is non-empty and every required cover is preserved without remove:true, otherwise downgrading to no_impact.",
+    "Moved and no_impact rows strip handoff and remove:true cover edits via _strip_entry_set_cover_edits, and draft.py::merge_history_rows deduplicates merged covers by semantic id/handoff identity."
+  ],
+  "exclusions": [
+    "Grounded changed/extended verdicts whose diff and record quotes validate against the paired diff and corpus."
+  ],
+  "id": "INV-1D7XBW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.1",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Ungrounded Stage 2 invariant quote downgrades must emit moved only when required_cover_ids is non-empty and preserved without remove:true in history_row.covers, strip handoff and remove:true cover edits on moved/no_impact, and deduplicate string versus object cover forms in merge_history_rows.",
+  "supersedes": [],
+  "title": "Ungrounded invariant downgrades require preserved non-removed covers",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

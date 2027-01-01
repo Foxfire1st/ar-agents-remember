@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/family_history.py and stage3/mqc.py and is guarded by regression tests preventing writer examined refusals, missing provenance aborts, and stale-examined backfills."
+  },
+  "applicability": "Every Stage 2B and Stage 3 pre-write sync_family_member_routes and _flip_family_history call in application/curation_pipeline/.",
+  "conditions": [
+    "Eligible rerouted family rows union known_ex, stored members, and INV-* draft family members (defaulting to [] for empty families) while existing changed rows never receive backfilled examined lists.",
+    "Synthesized family record and history provenance bind strictly to the triggering member entry call (recording multi-entry parent_call_ids and preserving existing family provenance) rather than the tail ledger entry."
+  ],
+  "exclusions": [
+    "Retired families or families whose members already lie under their stored routes."
+  ],
+  "id": "INV-9WD3D5",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §1.1",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Family route synchronization must preserve or populate complete examined member lists only for synthesized or flipped rerouted rows (never backfilling blocked changed rows) and bind synthesized family record and history provenance strictly to the triggering member entry call rather than the last ledger entry.",
+  "supersedes": [],
+  "title": "Family route closure preserves examined on rerouted rows with trigger lineage",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

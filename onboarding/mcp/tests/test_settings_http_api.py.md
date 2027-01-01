@@ -57,7 +57,9 @@ Eight cases drive the routes through `fastapi.testclient.TestClient` over `_guar
 
 
 
+
 - The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
 
 
 

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:3bf03bb6114088dee50f7a472db658e78182e9eb7bea55aacb7c309e5e2a8a91",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:719ee962caa63a264a16e9ccea60f54e3248e3a381acab0383118e072452f33d",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:180d747f336263e18da665405eef3c75fa8fcdd63bd173678635efe4c250237f",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:575e859a8b83584254ffb9c5b4d87ded0ccfd06431257b322f1847d4e1dd9d2f",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:946eba6bcfaec2ed0976a8b6af93eb968e98199eb64db95993c69e4ab1729c5e",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+        "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
         "content": "sha256:060838e38c45bb8c8750a2dddecbd5f407dd03e29adbcf49627c4bb8f957bed6",
         "locator": {
           "kind": "symbol",
@@ -134,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:c3ba354946acf982308426d933021c90c3475a4c2fa3017d50b7d9f2a30eba1f",
             "locator": {
               "kind": "symbol",
@@ -145,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
             "locator": {
               "kind": "symbol",
@@ -156,7 +156,7 @@
         },
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
             "locator": {
               "kind": "symbol",
@@ -168,92 +168,14 @@
       ]
     },
     "2": {
-      "note": "`extract_bundle_cover_maps`, `merge_checkpoint_cover_maps`, `draft_entry_paths_for_subject`, `_confined_sidecar_path`, `_scan_sidecars_by_invariant`, `sidecar_owned_entry_ids`, `resolve_subject_cover_evidence`, and `collect_stage3_owned_map` derive authoritative Stage 3 cover ownership (including prior-pass `knowledge_change_anchor_ids`), canonical required covers, fail-closed confined scratch sidecar IDs via `bundle_gate.load_confined_onboarding_sidecar_json`, retained draft target/proof paths, and `require_sidecar=True` handoff handles with zero mutable `ex.covers` fallback.",
+      "note": "`extract_bundle_cover_maps`, `merge_checkpoint_cover_maps`, `draft_entry_paths_for_subject`, `_scan_sidecars_by_invariant`, `sidecar_owned_entry_ids`, `resolve_subject_cover_evidence`, and `collect_stage3_owned_map` derive authoritative Stage 3 cover ownership (including prior-pass `knowledge_change_anchor_ids`), canonical required covers, fail-closed confined scratch sidecar IDs via `bundle_gate.load_confined_onboarding_sidecar_json`, retained draft target/proof paths, and `require_sidecar=True` handoff handles with zero mutable `ex.covers` fallback.\n\nAnchor: `extract_bundle_cover_maps`; `merge_checkpoint_cover_maps`; `draft_entry_paths_for_subject`; `_scan_sidecars_by_invariant`; `sidecar_owned_entry_ids`; `resolve_subject_cover_evidence`; `collect_stage3_owned_map`",
       "targets": [
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:3bf03bb6114088dee50f7a472db658e78182e9eb7bea55aacb7c309e5e2a8a91",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+            "content": "sha256:789ded7ea26f9fc6afba686321fb1249ba400891809e4fdbde6db176c7645f1f",
             "locator": {
-              "kind": "symbol",
-              "name": "extract_bundle_cover_maps"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:575e859a8b83584254ffb9c5b4d87ded0ccfd06431257b322f1847d4e1dd9d2f",
-            "locator": {
-              "kind": "symbol",
-              "name": "merge_checkpoint_cover_maps"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:64820e05dc1f264430cae1d15470e7f362437f29fb61f6a947bc96da088061af",
-            "locator": {
-              "kind": "symbol",
-              "name": "draft_entry_paths_for_subject"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:6792b54a84e54154b0adca9178ec8cea77b7a3de71da4eee50723eb9f1ab4281",
-            "locator": {
-              "kind": "symbol",
-              "name": "_confined_sidecar_path"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:719ee962caa63a264a16e9ccea60f54e3248e3a381acab0383118e072452f33d",
-            "locator": {
-              "kind": "symbol",
-              "name": "_scan_sidecars_by_invariant"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:946eba6bcfaec2ed0976a8b6af93eb968e98199eb64db95993c69e4ab1729c5e",
-            "locator": {
-              "kind": "symbol",
-              "name": "sidecar_owned_entry_ids"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:060838e38c45bb8c8750a2dddecbd5f407dd03e29adbcf49627c4bb8f957bed6",
-            "locator": {
-              "kind": "symbol",
-              "name": "resolve_subject_cover_evidence"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
-            "content": "sha256:180d747f336263e18da665405eef3c75fa8fcdd63bd173678635efe4c250237f",
-            "locator": {
-              "kind": "symbol",
-              "name": "collect_stage3_owned_map"
+              "kind": "file"
             }
           },
           "kind": "code"

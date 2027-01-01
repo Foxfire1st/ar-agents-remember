@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
         "content": "sha256:a62d288c3d21852fa8353d53269e4b57fc0e6a1512e15672d33ccc1b68801c61",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
         "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
         "locator": {
           "kind": "symbol",
@@ -39,25 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-        "content": "sha256:7733299691c8a06787df02c09f4c627aa89be98a4010f390328a767a85cda012",
-        "locator": {
-          "kind": "symbol",
-          "name": "_apply_stored_family_routes"
-        }
-      },
-      "id": "RLZ-A7YSJC",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Synthesizes route patches and provenance for stored non-retired families without conflicting keep/routes fields.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
         "content": "sha256:a62d288c3d21852fa8353d53269e4b57fc0e6a1512e15672d33ccc1b68801c61",
         "locator": {
           "kind": "symbol",
@@ -75,25 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-        "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
-        "locator": {
-          "kind": "symbol",
-          "name": "sync_family_member_routes"
-        }
-      },
-      "id": "RLZ-J08PAE",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Normalizes family examined lists and closes uncovered member routes across both draft records and stored FAM-*.json files.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+        "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
         "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
         "locator": {
           "kind": "symbol",
@@ -116,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-            "content": "sha256:e7d5e67434db6777c119d2a8e98d75a6205a17c4a1ba28c713906313700666e4",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
+            "content": "sha256:9e4db57e19d2a51d7bce5ef1893b410aeefcf2a6b2e3e573cb893015660aa356",
             "locator": {
               "kind": "file"
             }
@@ -131,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
             "content": "sha256:e0807105f504828c74c3ac930ca3f3292ec996f999710976c09e0f33cc81e649",
             "locator": {
               "kind": "symbol",
@@ -142,7 +106,7 @@
         },
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
             "content": "sha256:8eb3acaa32a16f514e8a2049e491bf381f93e86e05fc2ed97bd06fa20b5b604e",
             "locator": {
               "kind": "symbol",
@@ -154,27 +118,14 @@
       ]
     },
     "3": {
-      "note": "`sync_attached_invariant_covers` restricts `by_inv` to entries with `target` or `proofs`, filters foreign or non-sidecar `handoff` covers via `owned_handoff_handles_for_subject(..., require_sidecar=True)`, retains owned sibling handles across incremental slices, appends attached entry handles, and gates `moved`/`no_impact` -> `extended` promotion on `allow_disposition_flip`.",
+      "note": "`sync_attached_invariant_covers` restricts `by_inv` to entries with `target` or `proofs`, filters foreign or non-sidecar `handoff` covers via `owned_handoff_handles_for_subject(..., require_sidecar=True)`, retains owned sibling handles across incremental slices, appends attached entry handles, and gates `moved`/`no_impact` -> `extended` promotion on `allow_disposition_flip`.\n\nAnchor: `sync_attached_invariant_covers`",
       "targets": [
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-            "content": "sha256:c135cb003982b1dc89b4bcfc1ed6a00b56a5c590c0eb621d73d4670a9ebdaa60",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
+            "content": "sha256:9e4db57e19d2a51d7bce5ef1893b410aeefcf2a6b2e3e573cb893015660aa356",
             "locator": {
-              "kind": "symbol",
-              "name": "sync_attached_invariant_covers"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-            "content": "sha256:bfd3b57f6a228aff0ad36c3bf505c35b3d1dbd8c2fb250f4b4038c3aadfdd663",
-            "locator": {
-              "end": 210,
-              "kind": "line_range",
-              "start": 170
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -182,12 +133,12 @@
       ]
     },
     "4": {
-      "note": "`sync_family_member_routes`, `required_cover_ids`, and `compact_invariant_facts` normalize `FAM-*` `examined[]`, extend uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), delegate required-cover calculation to `bundle_gate.required_cover_ids_from_anchors`, and strip clamped `diffText` via `bundle_gate.compact_clamped_hunks`.",
+      "note": "`required_cover_ids` and `compact_invariant_facts` delegate required-cover calculation and clamped `diffText` stripping to `bundle_gate`, while `stage2/closure.py` re-exports `sync_family_member_routes`, `_flip_family_history`, `_apply_stored_family_routes`, and `_stored_member_ids` from `stage2/family_history.py`.\n\nAnchor: `required_cover_ids`; `compact_invariant_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
-            "content": "sha256:e7d5e67434db6777c119d2a8e98d75a6205a17c4a1ba28c713906313700666e4",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
+            "content": "sha256:9e4db57e19d2a51d7bce5ef1893b410aeefcf2a6b2e3e573cb893015660aa356",
             "locator": {
               "kind": "file"
             }
@@ -201,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
             "content": "sha256:b7a9ddef313bc785187e5ac4e45ca9d15395cd73f0c460b60233a7e202771ce7",
             "locator": {
               "kind": "symbol",
@@ -212,7 +163,7 @@
         },
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
             "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
             "locator": {
               "kind": "symbol",
@@ -223,7 +174,7 @@
         },
         {
           "anchor": {
-            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
             "content": "sha256:5219d2dadfe68259dbef0826a60427916aba880a8ef3ed2b2e63297a4349a594",
             "locator": {
               "kind": "symbol",

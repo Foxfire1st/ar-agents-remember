@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
-        "content": "sha256:9b51ac16f1636a54414f895675ed0d06ab9aab25becdde3d18879cceed17fc39",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+        "content": "sha256:78745a6c010bad945ed5c46f4bd2089d70c424e7a9557ca4bd176ad5c9ed1055",
         "locator": {
           "kind": "symbol",
           "name": "PostMqcCheckpoint"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
-        "content": "sha256:99eb76d70100ea5cdb87bffe8149afda0ee55b673562618216cd683dc535b78f",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+        "content": "sha256:8fc232ad67a1736ed96ea8f2b7c88fdadec5b4faf501aea840a79fa3fd93fac7",
         "locator": {
           "kind": "symbol",
           "name": "restore_stage_objects"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
-        "content": "sha256:6c5506c0232b91b1ebd5098b6689ffe81e5c363ad7a8864ffc34995b2b58d2af",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+        "content": "sha256:af8337094223f3556b8bf9c6b5dde5e88ed976d7f39f2375807264c9e3378960",
         "locator": {
           "kind": "symbol",
           "name": "load_post_mqc_checkpoint"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
         "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
         "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
         "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
         "locator": {
           "kind": "symbol",
@@ -111,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
-        "content": "sha256:8d13147ad13e2cd320fdd2c4988a6edc774757866a699880116f3ec82b0aac57",
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+        "content": "sha256:8fc232ad67a1736ed96ea8f2b7c88fdadec5b4faf501aea840a79fa3fd93fac7",
+        "locator": {
+          "kind": "symbol",
+          "name": "restore_stage_objects"
+        }
+      },
+      "id": "RLZ-WF7MBY",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Persists and restores verified deleted_dependent_docs bindings on PostMqcCheckpoint so reverse-retargeted DPD removals retain verified deleted-doc authority across rounds.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+        "content": "sha256:251308062b0570f3dabd483909ebe6a79c023884a8ac9120093aaa8f24163644",
         "locator": {
           "kind": "symbol",
           "name": "build_post_mqc_checkpoint"
@@ -130,12 +148,12 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` (including `memoryBaseCommit`) and `checkpoint_refs.json` (including `ownedEntryIdsByInv`/`requiredCoverIdsByInv`, `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests`, and `deterministicOrigin` round-trip with legacy `None` fallback) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.\n\nAnchor: `PostMqcCheckpoint`; `write_post_mqc_checkpoint`; `load_post_mqc_checkpoint`; `verify_checkpoint_live_trees`; `verify_canonical_review_directives`; `restore_stage_objects`",
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` (including `memoryBaseCommit`) and `checkpoint_refs.json` (including `ownedEntryIdsByInv`/`requiredCoverIdsByInv`, `deletedDependentDocs`, `sharedPrefix`/`sharedDiffFiles`/`sharedHasVerifiedTests`, and `deterministicOrigin` round-trip with legacy `None` fallback) in two separate file writes with SHA-256 verification and fail closed on live-tree or canonical-directive drift.",
       "targets": [
         {
           "anchor": {
-            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
-            "content": "sha256:6ff461a55855f324fe274ee913b0002b49af1c41f2f8e19f5c9f267b6f21517a",
+            "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+            "content": "sha256:116edd30475220a2003d0a9dbbf3a0de09b81cd8f8136a05ae79a386fcb87978",
             "locator": {
               "kind": "file"
             }

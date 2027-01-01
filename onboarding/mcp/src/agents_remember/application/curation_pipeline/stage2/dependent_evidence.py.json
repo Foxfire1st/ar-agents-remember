@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
         "content": "sha256:01fde492c4eab6a0b409e9a19eb7f6a7d3551c6574c46a2d709f9fcad8c64457",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
-        "content": "sha256:e1f674b20f712d1c1a7f0a9964889120d8ba57079afd875d3b45fc1ff4f64973",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+        "content": "sha256:d06e7c07a57b5ccd1707638e4ac041d7124f64b58160348b362945f7b16c5cf8",
         "locator": {
           "kind": "symbol",
           "name": "stage3_dep_removal_bounds"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
-        "content": "sha256:7de4b8153c466b041d99ca182c6f4be1bc1ceeada62cac8063e9a43a22d3107d",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+        "content": "sha256:80ea975903c40288d59cbf24d188d400e2ec2f73c5fbfbdb3330f273d0b405d1",
         "locator": {
           "kind": "symbol",
           "name": "guard_outgoing_draft_dependent_removals"
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+        "content": "sha256:d06e7c07a57b5ccd1707638e4ac041d7124f64b58160348b362945f7b16c5cf8",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage3_dep_removal_bounds"
+        }
+      },
+      "id": "RLZ-8SGN3C",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Computes fail-closed dependent removal bounds honoring unreadable_unknown, directory scan OSError, bridge.contract failures, persisted reverse-retarget bindings, and stored same-owner DPD-* aliases.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
         "content": "sha256:104ed8f70087c98ec9bfa59a9cabde84d7857315cead0e82abf4b093556d757c",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,25 @@
     },
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+        "content": "sha256:ace38adccc3eb3514e0fd48169b75528529688f42f05bf276465476712b2fdab",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_memory_base_ref"
+        }
+      },
+      "id": "RLZ-RM07GN",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Fails closed whenever an explicit contract_path is missing/unreadable, bridge.contract raises, or recorded_memory_base verification fails.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
         "content": "sha256:93eec347e50300a735c84069ef20e7af15c76d18794ebbf7626690b1e850c58b",
         "locator": {
           "kind": "symbol",
@@ -93,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+        "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
         "content": "sha256:05ef1382a65a6748954fad79914dad39914918078cd9fa9455e12a0d9d4b692b",
         "locator": {
           "kind": "symbol",
@@ -116,8 +152,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
-            "content": "sha256:2a8ab6b7d1c2ce7382f6139e7280e0e635580a9e4ff545be1dbf20a3f8864cf7",
+            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+            "content": "sha256:658f4590495ad2318948f64004f8ef10c886021e1cbc8fe59ed66682372f6d36",
             "locator": {
               "kind": "file"
             }
@@ -127,12 +163,12 @@
       ]
     },
     "2": {
-      "note": "`collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` join blocking due deferrals (`merge_obligation_deferrals`, exposing `blocking_deferral_ids` and `has_blocking_deferral`), surface fresh-link deleted `DPD-*` records, bind to stored candidate current documents, preserve canonical memory base across checkpoints/last-DPD removals, and guard Stage 3 dry-run/commit drafts fail-closed.",
+      "note": "`collect_dependent_candidates`, `verify_dependent_removal_authority`, `authorized_deleted_dependent_ids`, `stage3_dep_removal_bounds`, and `guard_outgoing_draft_dependent_removals` join blocking due deferrals, surface fresh-link deleted `DPD-*` records, separate malformed/unreadable DPD files fail-closed (`unreadable_unknown`), fail closed on missing/corrupt contracts, raising `bridge.contract`, or failed `recorded_memory_base`, persist verified reverse-retarget deleted docs, propagate stored same-owner `handoff:` aliases, and guard Stage 3 dry-run/commit drafts fail-closed.",
       "targets": [
         {
           "anchor": {
-            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
-            "content": "sha256:2a8ab6b7d1c2ce7382f6139e7280e0e635580a9e4ff545be1dbf20a3f8864cf7",
+            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+            "content": "sha256:658f4590495ad2318948f64004f8ef10c886021e1cbc8fe59ed66682372f6d36",
             "locator": {
               "kind": "file"
             }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-        "content": "sha256:23372c4918bad396b77d0ad510692410de95037c9b876d35f58e0fa4202755c7",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+        "content": "sha256:0d14e727ebce4ea04d7df4569944ccda704cac252c0cebbb25b818bd2eefbee0",
         "locator": {
           "kind": "symbol",
           "name": "build_repair_patch_scope"
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+        "content": "sha256:1e2e13250993cf69be1c07b7ec78cdc947af08003f43268b8b27d2fdbc51cdb3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bind_scoped_patch"
+        }
+      },
+      "id": "RLZ-BKVY6S",
+      "invariant": "INV-4706Q5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.2",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Validates scoped omitted-invariant_id raw entry IDs before handle allocation and requires bound handle identity preservation so unauthorized raw IDs cannot be minted into authorized handles.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
         "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
         "content": "sha256:28328d7cc1aa16b6cc41d3394b92e788b933af9275ca174aecaf310f051523a3",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-        "content": "sha256:e2049fca9b0c5a532312dcee6d509f94e6c9cfcc6be7321a31c046cae45d6bc6",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+        "content": "sha256:d2cfb47100ec4c26140a8fe132725acc5fdda1cb53791610a3b74065c9c4d48d",
         "locator": {
           "kind": "symbol",
           "name": "_stage_and_commit_mqc_patch"
@@ -75,43 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-        "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
-        "locator": {
-          "kind": "symbol",
-          "name": "extract_open_worklist_items"
-        }
-      },
-      "id": "RLZ-NJYX5V",
-      "invariant": "INV-4C4TPB",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-4C4TPB",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Selects distinct open non-advisory worklist item IDs directly from structured MQC payloads.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-        "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
-        "locator": {
-          "kind": "symbol",
-          "name": "extract_structured_mqc_findings"
-        }
-      },
-      "id": "RLZ-PPVA08",
-      "invariant": "INV-4C4TPB",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-4C4TPB",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Reads structured MQC gate findings and worklist dicts directly with zero regexes or Markdown table scraping.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
         "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
         "locator": {
           "kind": "symbol",
@@ -129,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+        "content": "sha256:0d14e727ebce4ea04d7df4569944ccda704cac252c0cebbb25b818bd2eefbee0",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_repair_patch_scope"
+        }
+      },
+      "id": "RLZ-TKWPC5",
+      "invariant": "INV-4706Q5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.2",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Populates PatchScope.allowed_entry_ids with newly authored draft entries referenced via handoff:<id> or allowed record/history bounds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
         "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
         "locator": {
           "kind": "symbol",
@@ -144,41 +144,36 @@
       },
       "rationale": "Selects failing entries, records, or history rows by exact target ID before 1-based positional fallback.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+        "content": "sha256:15029f52a7feadd49c677a9a604605f6b3cbe36f9aa104208169964c0e92becc",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_prewrite_alignments"
+        }
+      },
+      "id": "RLZ-YEP0EC",
+      "invariant": "INV-9WD3D5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.1",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Supplies ctx.draft.history as known_history when running pre-write alignments on an incremental Stage 3 draft so _sync_inc_back never overwrites valid examined lists or refills blocked changed rows.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`_run_prewrite_alignments`, `_check_mqc`, and `_run_mqc_gate` run `stage2/closure.py` alignments, evaluate MQC via `ctx.bridge.memory_quality_check`, emit `gate_checked` telemetry, and drive single-round halving MQC repair with `GATE_FAILED` on remaining blocking findings.",
+      "note": "`_run_prewrite_alignments`, `_check_mqc`, and `_run_mqc_gate` run `stage2/closure.py` alignments (passing `known_entries` and `known_history` on incremental slices), evaluate MQC via `ctx.bridge.memory_quality_check`, emit `gate_checked` telemetry, and drive single-round halving MQC repair with `GATE_FAILED` on remaining blocking findings.\n\nAnchor: `_run_prewrite_alignments`; `_check_mqc`; `_run_mqc_gate`",
       "targets": [
         {
           "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:a231c47e645021d44a60b5899498d6bc6f111ff98f25ff7dd6a186666a9df54e",
+            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+            "content": "sha256:077a1f0253bde4d7423be344d82b759bf1f2e7674c5160e9d55db304aec92da3",
             "locator": {
-              "kind": "symbol",
-              "name": "_run_prewrite_alignments"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_mqc"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:52079440d9b60a59ac37ee5ac6246189101b0bbac86dcc55c5e0020175cfad8d",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_mqc_gate"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -186,12 +181,12 @@
       ]
     },
     "2": {
-      "note": "`_validate_patch_pre`, `_select_affected`, `_apply_staged_commit`, and `_stage_and_commit_mqc_patch` pre-validate patch shapes, live dependent removal bounds (`stage3_dep_removal_bounds`), and per-subject cover ownership, isolate failing rows (including unmatched new-invariant refusals), and perform deep-copy transactional incremental MQC commits.\n\nAnchor: `_validate_patch_pre`; `_select_affected`; `_apply_staged_commit`; `_stage_and_commit_mqc_patch`",
+      "note": "`_validate_patch_pre`, `_bind_patch_payload`, `_bind_scoped_patch`, `_select_affected`, `_apply_staged_commit`, `_stage_and_commit_mqc_patch`, and `build_repair_patch_scope` pre-validate patch shapes, authorize newly authored `handoff:<id>` entries pre-bind and post-bind, opt into Stage-3 in-place new-entry title updates, enforce live dependent removal bounds and per-subject cover ownership, and perform deep-copy transactional incremental MQC commits propagating `deleted_dependent_docs_by_id`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:c55f31f117be3d81c2e1e7d5962be4568a5926b2ca342dbf35c87dbb0772f404",
+            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+            "content": "sha256:077a1f0253bde4d7423be344d82b759bf1f2e7674c5160e9d55db304aec92da3",
             "locator": {
               "kind": "file"
             }
@@ -201,59 +196,25 @@
       ]
     },
     "3": {
-      "note": "`extract_open_worklist_items`, `extract_structured_mqc_findings`, `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` project structured MQC findings without regexes and execute bounded MQC and scoped repair batches (preserving persisted `row_id_to_subject` bindings and structured scoped diffs).",
+      "note": "`extract_open_worklist_items` and `extract_structured_mqc_findings` (defined in `stage3/mqc_findings.py`, re-exported by `stage3/mqc.py`) project structured MQC findings without regexes while `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` execute bounded MQC and scoped repair batches.\n\nAnchor: `extract_open_worklist_items`; `extract_structured_mqc_findings`; `_commit_scoped_rejudgments`; `run_scoped_directive_patch`; `_run_one_mqc_batch`",
       "targets": [
         {
           "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:25e90aca39fef819e6d8b7b4edc3d3a5992da2df4e696fdbdd98aca62c748a6d",
             "locator": {
-              "kind": "symbol",
-              "name": "extract_open_worklist_items"
-            }
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
+            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+            "content": "sha256:077a1f0253bde4d7423be344d82b759bf1f2e7674c5160e9d55db304aec92da3",
             "locator": {
-              "kind": "symbol",
-              "name": "extract_structured_mqc_findings"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:f0a022942a7815a2a48a6e90d5024ca2564600262c891bec0ed2b63998916666",
-            "locator": {
-              "kind": "symbol",
-              "name": "_commit_scoped_rejudgments"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:592e3250d2eb253dd90658e2c461c9684f82f624d18fa4770feeabfbdf780e27",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_scoped_directive_patch"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
-            "content": "sha256:f9f65d41cd18f6370d262396ddb3d8f374faa5e8602af26b554affb938b1b658",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_one_mqc_batch"
+              "kind": "file"
             }
           },
           "kind": "code"

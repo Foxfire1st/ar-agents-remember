@@ -8,7 +8,7 @@ overview.md
 
 `test_settings_kernel_policy.py` (260715-CFGUI-L1) pins the pure settings policy layer: the editable allowlist and effective role levels match the identity registry, path operations are refused outside the allowlist, the patcher preserves untouched keys verbatim and never writes null, and candidate validation reports structured conflicts instead of dropping data.
 
-The cases are unit-regression lane members (`mcp/tests/test-evidence-lanes.toml`). The lifecycle catalog declares this module as an exact consumer on three artifact rows. Lane membership and dependency ownership are selection metadata, not execution evidence; this card records source inspection, not a test run.
+The cases are unit-regression lane members (`mcp/tests/test-evidence-lanes.toml`). The lifecycle catalog declares this module as an exact consumer on two artifact rows. Lane membership and dependency ownership are selection metadata, not execution evidence; this card records source inspection, not a test run.
 
 ## Code Commentary
 
@@ -51,7 +51,9 @@ Twelve cases run entirely in memory over plain dictionaries and `tmp_path` sourc
 
 
 
-- The lifecycle catalog declares this module as an exact consumer on three artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
+- The lifecycle catalog declares this module as an exact consumer on two artifact rows; the dependency-ownership reader consumes that catalog for selection. [2]
+
 
 
 

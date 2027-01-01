@@ -10,13 +10,14 @@
   "covers": {
     "clauseSummary": "Proves over all deferred x stale x DependentAction inputs that StateLive, StateEdited, StateRenamed, and StateUnknown never set emitRemove=True and never require DispRetired.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 10,
+    "targetRevision": 11,
     "uncoveredClauses": [
       "Imperative Git diff-tree, sparse skip-worktree, candidate DPD-* current-document binding, and confined os.lstat projection into DocumentState (covered by ASM git-diff-tree-and-confined-lstat-projection and Python unit/E2E tests).",
       "Stage 2B reply dispatch, cross-channel remove rejection, canonical_dependent_removal synthesis, Stage 3 last-write-wins validate_patch_pre, and outgoing-draft guards (covered by ASM stage2b-dispatch-and-canonical-removal-wiring and Python unit/E2E tests).",
       "Worklist marks, bundle obligations, changed_document_open gate predicate, and knowledge_writer DPD-* removal agreement (covered by ASM worklist-gate-and-writer-removal-contract and real InProcessARBridge E2E tests).",
       "Operator-legible reason_code / error message strings on denied decisions (verified by exhaustive 80-state Python table-parity pytest).",
-      "Stage 2B blocking due-deferral joining (merge_obligation_deferrals), redefer/lift target and confirmation-field validation (validate_blocking_deferral_reply, deferral_record_allows_lift), and deferral-only sanitize_dependent_record hygiene added in 261112-BUG-L120 leave the 80-state decide_dependent_action table untouched and are verified by pytest outside this proof."
+      "Stage 2B blocking due-deferral joining (merge_obligation_deferrals), redefer/lift target and confirmation-field validation (validate_blocking_deferral_reply, deferral_record_allows_lift), and deferral-only sanitize_dependent_record hygiene added in 261112-BUG-L120 leave the 80-state decide_dependent_action table untouched and are verified by pytest outside this proof.",
+      "261112-BUG-L121 hardened Stage 2B/3 dependent alias resolution, key-only handle checks, strict split_record_filename parsing, fail-closed unreadable/contract/bridge bounds, persisted reverse-retarget docs, and early redefer disposition parity while leaving the 80-state decide_dependent_action table untouched (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:e63c22d9614cb1b43b2453447fd983d285a5d771da671542ddce6f702b2e578c",
@@ -31,18 +32,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J1Z84Y",
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-formal-claim/v1",
   "title": "Live, edited, renamed, and unknown dependent documents never retire or emit remove",
   "writer": {
-    "at": "2027-01-01T09:38:41+01:00",
+    "at": "2027-01-01T12:54:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L120",
+    "leaf": "261112-BUG-L121",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010106-0003-4000-8000-261112000120",
+    "seat": "27010109-0003-4000-8000-261112000121",
     "task": "261112-BUG"
   }
 }

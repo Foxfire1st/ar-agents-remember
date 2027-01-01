@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/dependent_removal.py, stage2/dependent_evidence.py, knowledge_worklist/marks.py, and post_mqc_checkpoint.py and is guarded by three regression tests closing alias, ancestor, malformed-file, reverse-retarget, and fail-open contract bypasses."
+  },
+  "applicability": "Every dependent document deletion mark, dependent removal bound computation, Stage 3 repair validation, and post-MQC checkpoint restore in knowledge_worklist/marks.py, post_mqc_checkpoint.py, stage2/dependent_removal.py, stage2/dependent_evidence.py, and stage2/dtos.py.",
+  "conditions": [
+    "effective_dependent_handoff_aliases and dependent_handoff_handles resolve same-owner DPD-* aliases and key-only kind=='dependent' handles while preserving unrelated record kinds, and knowledge_worklist/marks.py::_resolve_dependent_document excludes paths whose proper ancestor is a regular file in candidate_files.",
+    "parse_dpd_filename_id uses canonical split_record_filename strictly, authorized_deleted_dependent_ids fails closed on unreadable_unknown or directory scan OSError, _load_ws_contract/_ctx_contract/_resolve_memory_base_ref fail closed on missing/corrupt contract_path, raising bridge.contract, or failed recorded_memory_base, and PostMqcCheckpoint persists verified deleted_dependent_docs across rounds without superseding present disk records."
+  ],
+  "exclusions": [
+    "Live non-deleted dependent documents and non-dependent record kinds."
+  ],
+  "id": "INV-JKPXDF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.6",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Dependent removal authority and bounds must resolve same-owner handoff aliases and key-only dependent handles, guard directory-replaced-by-file ancestors, separate malformed DPD files via strict split_record_filename and fail closed on unreadable_unknown or directory scan errors, persist verified reverse-retarget deleted documents across checkpoints without superseding present disk records, and fail closed on missing/corrupt contract_path, raising bridge.contract, or failed recorded_memory_base.",
+  "supersedes": [],
+  "title": "Dependent bounds enforce aliases, ancestor/DPD guards, and fail-closed base",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

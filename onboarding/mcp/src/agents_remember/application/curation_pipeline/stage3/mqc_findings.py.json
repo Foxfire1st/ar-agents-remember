@@ -1,0 +1,82 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+        "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_open_worklist_items"
+        }
+      },
+      "id": "RLZ-NJYX5V",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-4C4TPB",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Selects distinct open non-advisory worklist item IDs directly from structured MQC payloads.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+        "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_structured_mqc_findings"
+        }
+      },
+      "id": "RLZ-PPVA08",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-4C4TPB",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Reads structured MQC gate findings and worklist dicts directly with zero regexes or Markdown table scraping.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_dedup_key`, `extract_open_worklist_items`, and `extract_structured_mqc_findings` extract structured actionable findings and open non-advisory worklist items directly from AR MQC dictionaries with zero regexes or Markdown scraping while preserving distinct typed item IDs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:489c7339d3363bc77c101b3260ef91537674fb5fd1317e95c7371ed670468caa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_dedup_key"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_open_worklist_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_structured_mqc_findings"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/relations.py and stage2/candidate_briefs.py and is guarded by regression tests ensuring route-matched families are not demoted and truncated to 220 characters."
+  },
+  "applicability": "Every Stage 2B family candidate brief construction in stage2/relations.py and stage2/candidate_briefs.py.",
+  "conditions": [
+    "stage2/relations.py::_active_family_briefs passes inp.stage0.changed_files as touched_routes into build_family_candidate_briefs.",
+    "build_family_candidate_briefs expands touched_routes with directory route prefixes and root route matching so route-matched families stay Tier 1 with full guarantees."
+  ],
+  "exclusions": [
+    "Retired families and families matching neither active invariants nor any touched route prefix."
+  ],
+  "id": "INV-3KXGK9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.4",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 2B family candidate brief construction must receive stage0.changed_files as touched_routes and match route prefixes so route-matching families remain Tier 1 without 220-character guarantee truncation.",
+  "supersedes": [],
+  "title": "Stage 2B family briefs keep route-matched families Tier 1 without truncation",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

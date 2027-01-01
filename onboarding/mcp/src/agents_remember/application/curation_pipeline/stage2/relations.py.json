@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
         "content": "sha256:4f5059c1e9e690a16a3ee5a73c9b977d164889f2a0a7525738018fd2339b9153",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
         "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
-        "content": "sha256:654e296ede2093e241a306f407126b54faa44ea460946bcb907a5e3057cd0a62",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:99e4c5d88615d5a4686edcdbae26d3b12125c784b364ce5a4030ca590d76dbcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_active_family_briefs"
+        }
+      },
+      "id": "RLZ-FEVYGQ",
+      "invariant": "INV-3KXGK9",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.4",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Passes inp.stage0.changed_files into build_family_candidate_briefs as touched_routes for Stage 2B family prompts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+        "content": "sha256:838eea643a703bf71d7165f73c8ca9f87093dc5694214739a5154740ce8e130a",
         "locator": {
           "kind": "symbol",
           "name": "_run_dependents"
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
         "content": "sha256:8a7435b8b864b5560aba71f8d22b6e3e09f8811848c98bbf9dd9bd6c4e4f56d9",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
         "content": "sha256:cdbc316bdc6985347273efd87424682a55a7c6da9745034d4599ea54ddb6823c",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+        "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
         "content": "sha256:82ee35fd962f63baee33ff593803856f2225a2d18bdbce132f490ab9a0e1661c",
         "locator": {
           "kind": "symbol",
@@ -112,12 +130,12 @@
   ],
   "references": {
     "1": {
-      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, propagate authoritative `familyCatalog` `base_members`, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, enforce exact `base U proposed` `examined[]` (`extra_family_examined`) on replacement `fields.members`, and triage unassigned invariant memberships using bounded family briefs.",
+      "note": "`run_stage2b`, `_run_families`, `_active_family_briefs`, `_collect_family_items`, `_disk_spillover_families`, `_check_family_row`, and `_validate_family_reply` reconcile reached and spillover families, pass `stage0.changed_files` as `touched_routes` to keep route-matched families Tier 1, propagate authoritative `familyCatalog` `base_members`, forbid `remove` keys across family/membership channels, attach scratch open-history `prior_leaf_changed_row` without downgrading prior changed families, and enforce exact `base U proposed` `examined[]` on replacement `fields.members`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
-            "content": "sha256:7f70ec0eb7dfa301f4f35a7e436489425447a988c45c5f29bfb469132b28ac91",
+            "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+            "content": "sha256:406361f3e07fa63fca4b6f92d25abe051b407e6e6e3be5086e22a5d5696de3c7",
             "locator": {
               "kind": "file"
             }
@@ -127,12 +145,12 @@
       ]
     },
     "2": {
-      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_check_dependent_row`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action`, `validate_blocking_deferral_reply`, `deferral_record_allows_lift` (`deferral_lifted`), and live deletion-authority re-verification for canonical `action='retire'` removals (bypassing `sanitize_dependent_record`), reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_check_dependent_row`, `_run_generic`, and `_validate_generic_reply` enforce `decide_dependent_action`, `validate_blocking_deferral_reply`, `allowed_deferral_dispositions` (early `redefer`/`defer`/`lift` parity), and live deletion-authority re-verification (persisting `deleted_dependent_docs_by_id`) for canonical `action='retire'` removals, reject spoofed `remove` keys / `confirm`+`effect='retire'` / conflicting subjects / omitted `record`, and reconcile dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
-            "content": "sha256:7f70ec0eb7dfa301f4f35a7e436489425447a988c45c5f29bfb469132b28ac91",
+            "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+            "content": "sha256:406361f3e07fa63fca4b6f92d25abe051b407e6e6e3be5086e22a5d5696de3c7",
             "locator": {
               "kind": "file"
             }

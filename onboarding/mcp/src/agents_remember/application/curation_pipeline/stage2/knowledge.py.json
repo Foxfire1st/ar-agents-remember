@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-        "content": "sha256:81db1da2e25b826b62fdac897394bd6e089063a086c099543e8a1e950976ce6a",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "content": "sha256:9ceb72a31b2cf923c4d8a564277981dffcf7936b562582c6b4104b799731fe9a",
         "locator": {
           "kind": "symbol",
           "name": "_run_same_file"
@@ -21,25 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-        "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "content": "sha256:0e40a03ba0fb2a16f1838b3211233b0680983ff2b5d12a84b0bad4baa493977b",
         "locator": {
           "kind": "symbol",
-          "name": "_attach_entries_grounded"
+          "name": "prepare_invariant_payload"
         }
       },
-      "id": "RLZ-6JFMDF",
-      "invariant": "INV-0GBWN7",
+      "id": "RLZ-AS2DMV",
+      "invariant": "INV-1D7XBW",
       "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
+        "handoffEntry": "BUG-R121@v1 §2.1",
+        "leaf": "261112-BUG-L121"
       },
-      "rationale": "Checks every target path of an unexplained attach entry against the cited hunk path and invariant quote corpus.",
-      "role": "enforcement"
+      "rationale": "Checks non-removed required_cover_ids preservation before downgrading ungrounded changed/extended verdicts to moved and strips handoff and remove:true entries on moved/no_impact.",
+      "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
         "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
         "locator": {
           "kind": "symbol",
@@ -57,25 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-        "content": "sha256:43625fb6cc25b02f8582a734c407b3188d4a860562cbd1e5c8201a9740607f47",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "content": "sha256:9ceb72a31b2cf923c4d8a564277981dffcf7936b562582c6b4104b799731fe9a",
         "locator": {
           "kind": "symbol",
-          "name": "_collect_unexplained_items"
+          "name": "_run_same_file"
         }
       },
-      "id": "RLZ-RDYJN6",
-      "invariant": "INV-5T9178",
+      "id": "RLZ-F9VXS7",
+      "invariant": "INV-CKRWRM",
       "origin": {
-        "handoffEntry": "BUG-R120@v1 §1.2",
-        "leaf": "261112-BUG-L120"
+        "handoffEntry": "BUG-R121@v1 §2.2",
+        "leaf": "261112-BUG-L121"
       },
-      "rationale": "Routes unexplained-hunk diff resolution through resolve_stage2_hunk_diff and removes clamped diffText from prompt facts so triage and quote verification stay hunk-scoped on full diff evidence.",
+      "rationale": "Validates same-file replies against unioned owned_entry_ids across touched files and rank-guards res.invariant_outcomes using verdict_strength so a weaker second file never overwrites a stronger disposition.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
         "content": "sha256:33009c5983d363478499d621518f27a88b46fb329d5ed5185c36cd535be9c78c",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-        "content": "sha256:e43d196d364b292dbf8007fb8060c8336c56949602f1c1b49de78f817a275cba",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+        "content": "sha256:4f3f9978e393ed299289ab559b8a2543fefc000e8aadf9d741e72ebab333c3e5",
         "locator": {
           "kind": "symbol",
           "name": "Stage2Result"
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+        "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
         "content": "sha256:65565683e309666b86a53a42aa1524d7ce03b221c90a231a6a41148380e644b0",
         "locator": {
           "kind": "symbol",
@@ -130,12 +130,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` merge duplicate `stale_invariant` + `touched_invariant` rows (`merge_invariant_source_rows`), resolve clamped invariant diffs via `bundle_gate.resolve_invariant_hunk_diffs`, run typed quote-grounded Stage 2A triage (persisting `owned_entry_ids_by_inv` and `required_cover_ids_by_inv` on `Stage2Result`), and hand off to `run_stage2b`.",
+      "note": "`Stage2Result`, `Stage2Inputs`, `InvariantPrepContext`, `_preserved_required_covers`, `_strip_entry_set_cover_edits`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` merge duplicate `stale_invariant` + `touched_invariant` rows, require preserved non-removed required covers on ungrounded downgrades, validate same-file replies against unioned owned IDs with `verdict_strength` rank guards, persist `deleted_dependent_docs_by_id`, and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-            "content": "sha256:eb12e64e1213bbedd0529bf8507fec607a0d76fb922693b397d0ef8f063aadeb",
+            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+            "content": "sha256:01d40d419d4b7f4e3ee6512bb9b8a6e5038b288f61dbdc587103051fd1321a9b",
             "locator": {
               "kind": "file"
             }
@@ -145,12 +145,12 @@
       ]
     },
     "2": {
-      "note": "`_validate_unexplained`, `_attach_entries_grounded`, and `_run_unexplained` (using `candidate_briefs.load_same_file_live_invariants` and `bundle_gate.resolve_stage2_hunk_diff`) strip clamped `diffText` from prompt facts, verify per-target path and hunk-scoped full-diff quote grounding on `attach`, downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
+      "note": "`_run_unexplained` enforces `_allowed_unexplained_decisions` and delegates unexplained collection, validation, and attach grounding to `stage2/unexplained.py` (re-exported by `stage2/knowledge.py`).\n\nAnchor: `_run_unexplained`",
       "targets": [
         {
           "anchor": {
-            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
-            "content": "sha256:eb12e64e1213bbedd0529bf8507fec607a0d76fb922693b397d0ef8f063aadeb",
+            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+            "content": "sha256:01d40d419d4b7f4e3ee6512bb9b8a6e5038b288f61dbdc587103051fd1321a9b",
             "locator": {
               "kind": "file"
             }

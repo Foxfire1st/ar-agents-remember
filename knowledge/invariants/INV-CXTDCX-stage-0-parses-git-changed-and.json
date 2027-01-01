@@ -9,7 +9,8 @@
   "applicability": "Every Stage 0 capture_file_diffs and scan_test_files invocation in application/curation_pipeline/stage0/prep.py and bundle_gate.py.",
   "conditions": [
     "Git path listing uses -z NUL delimiters and diff uses --literal-pathspecs so quoted or glob-metacharacter paths cannot misparse or expand.",
-    "Untracked paths, staged-deleted/recreated paths, and test-file scans walk path components via os.lstat without following symlinks, emitting symlink metadata rather than target content."
+    "Untracked paths, staged-deleted/recreated paths, and test-file scans walk path components via os.lstat without following symlinks, emitting symlink metadata rather than target content.",
+    "stage0/prep.py::capture_file_diffs derives _STAGE0_DIFF_ARGS from knowledge_worklist.code.BLOB_DIFF_ARGS (--unified=3, -c diff.context=3, -c diff.noprefix=false, --literal-pathspecs, --inter-hunk-context=0, cleared GIT_DIFF_OPTS) so user git diff settings never coalesce neighboring hunks, and bundle_gate.py::_format_recreated_regular_diff emits contiguous unified headers (---/+++/@@) preserving EOF trailing-newline diffs via splitlines(keepends=True)."
   ],
   "exclusions": [
     "Tracked unmodified regular files outside the base-to-candidate diff set."
@@ -26,20 +27,20 @@
     "leaf": "261112-BUG-L120",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Stage 0 parses Git changed and untracked paths using NUL-delimited -z output and --literal-pathspecs, confines untracked and staged-deleted/recreated diff reads and test file scans via component-wise lstat, and captures exact base-vs-live diffs for staged deletions recreated on disk without following symlinks.",
+  "statement": "Stage 0 parses Git changed and untracked paths using NUL-delimited -z output and --literal-pathspecs, confines untracked and staged-deleted/recreated diff reads and test file scans via component-wise lstat, and captures exact base-vs-live diffs for staged deletions recreated on disk without following symlinks. Canonical diff capture derives _STAGE0_DIFF_ARGS from BLOB_DIFF_ARGS (--unified=3, --inter-hunk-context=0, cleared GIT_DIFF_OPTS) to prevent hunk coalescing, and recreated/untracked regular diffs emit contiguous unified headers preserving EOF trailing-newline differences.",
   "supersedes": [],
   "title": "Stage 0 uses Git -z literal pathspecs and lstat-confined diff/test reads",
   "writer": {
-    "at": "2027-01-01T09:32:35+01:00",
+    "at": "2027-01-01T12:54:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L120",
+    "leaf": "261112-BUG-L121",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010106-0003-4000-8000-261112000120",
+    "seat": "27010109-0003-4000-8000-261112000121",
     "task": "261112-BUG"
   }
 }

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
+        "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
         "content": "sha256:9428509633f5c2f648dc78f90c43bcba02044a44d15a0b749985fe644da374cf",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
+        "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
         "content": "sha256:dd291498b10df763d83189eed5b59dac510ea2225a847bf8644b4ac3975e6ee0",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
+        "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
         "content": "sha256:7f9ea2e5da3698db4c5aeacf17535e88548880d3d33c1b0099f2a00793f4ef05",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
-        "content": "sha256:03c47a9b3a8d4b552777ed9afdb84f03f42390b7d05d75f2cf29ccd703282860",
+        "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+        "content": "sha256:23a0e0da53304ba746b51618b82b0371c072a82c9138d3d918a576d937cdd583",
         "locator": {
           "kind": "symbol",
           "name": "test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
@@ -68,53 +68,36 @@
         "handoffEntry": "BUG-R120@v1 §3.4",
         "leaf": "261112-BUG-L120"
       }
+    },
+    {
+      "anchor": {
+        "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+        "content": "sha256:23a0e0da53304ba746b51618b82b0371c072a82c9138d3d918a576d937cdd583",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
+        }
+      },
+      "facet": "Proves real-writer + recomputed-gate A->AB->A non-empty transient cycle parity and _base_family_is_empty delimiter prefix isolation.",
+      "id": "PRF-JTFRD3",
+      "invariant": "INV-N0WQ0D",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.7",
+        "leaf": "261112-BUG-L121"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 0, sidecar, and family tests prove symlink-confined Git `-z`/`--literal-pathspecs` diffing and recreated-file overlap, nested `onboarding/onboarding/...` keying, Stage 2/3 confined strict sidecar JSON loading, and exact `baseMembers`/replacement-membership/`∅ -> B -> ∅` family writer-gate parity.",
+      "note": "Stage 0, sidecar, and family tests prove symlink-confined Git `-z`/`--literal-pathspecs` diffing and recreated-file overlap, nested `onboarding/onboarding/...` keying, Stage 2/3 confined strict sidecar JSON loading, and exact `baseMembers`/replacement-membership/`∅ -> B -> ∅`/`A -> AB -> A` family writer-gate parity and delimiter prefix isolation.\n\nAnchor: `test_stage0_symlink_confinement_git_z_pathspecs_and_recreated_diff`; `test_nested_onboarding_prefix_keying_and_pass2_resolution`; `test_stage2_stage3_sidecar_confinement_and_malformed_json_aborts`; `test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end`",
       "targets": [
         {
           "anchor": {
-            "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
-            "content": "sha256:dd291498b10df763d83189eed5b59dac510ea2225a847bf8644b4ac3975e6ee0",
+            "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+            "content": "sha256:fa5c2489bcb4fbafc7a09a893976208cefbbd7d384c7159ed83fb3c6d163d035",
             "locator": {
-              "kind": "symbol",
-              "name": "test_stage0_symlink_confinement_git_z_glob_and_recreated_overlap"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
-            "content": "sha256:9428509633f5c2f648dc78f90c43bcba02044a44d15a0b749985fe644da374cf",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_onboarding_nested_prefix_keying_symlink_lstat_and_unplanned_cards"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
-            "content": "sha256:7f9ea2e5da3698db4c5aeacf17535e88548880d3d33c1b0099f2a00793f4ef05",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_sidecar_confinement_whitespace_and_stage3_malformed_json_abort"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
-            "content": "sha256:03c47a9b3a8d4b552777ed9afdb84f03f42390b7d05d75f2cf29ccd703282860",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
+              "kind": "file"
             }
           },
           "kind": "test"

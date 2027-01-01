@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
+        "blob": "06d150a39a3468b3be892a0a3b35c633f39c2672",
         "content": "sha256:df3c39979ef1fc426901f674e4e68385087e6c3139ac1647866eea6a1baddae4",
         "locator": {
           "kind": "symbol",
@@ -17,34 +17,17 @@
         "handoffEntry": "BUG-R109-upd-SXH9ZM",
         "leaf": "261112-BUG-L109"
       }
-    },
-    {
-      "anchor": {
-        "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
-        "content": "sha256:c19cb66fd4b7d43f533c78bb7d1820760d4946b4f3355c4e35d31b3d3026f0ad",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_unexplained_prompt_criteria_and_attach_quote_downgrade"
-        }
-      },
-      "facet": "Proves unexplained-hunk prompt criteria and per-target path and quote grounding downgrade in _attach_entries_grounded.",
-      "id": "PRF-GGAGMH",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
-      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2A tests prove quote-grounding downgrades, canonical entry/proof validation, non-short-circuiting error collection, leaf-only disposition filtering, and unexplained-hunk attach/keep hygiene.",
+      "note": "Stage 2A tests prove quote-grounding downgrades, canonical entry/proof validation, non-short-circuiting error collection, leaf-only disposition filtering, and unexplained-hunk attach/keep hygiene (with companion unexplained/brief tests in `test_curation_pipeline_stage2a_unexplained_and_briefs.py`).",
       "targets": [
         {
           "anchor": {
-            "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
-            "content": "sha256:140278569eeb9c07a34d25406879a47ac4daec5d19010af0d9aa4cf540c23a61",
+            "blob": "06d150a39a3468b3be892a0a3b35c633f39c2672",
+            "content": "sha256:f10a46bca2c7ed53033a2be23c54ccd5a4fc0b453cdc91fea2b5ad8de916e74d",
             "locator": {
               "kind": "file"
             }

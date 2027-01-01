@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
+        "content": "sha256:037cb5db51de1a021d396b1c0dba9b34d5d3a64f52a756ce9b5f4dfd798f6cb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_carry_forward_restated_family_examined"
+        }
+      },
+      "id": "RLZ-23VFE7",
+      "invariant": "INV-5BJJV7",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.5",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Blocks carrying forward prior family examined lists when upsert_entries alters member invariant meaning fields (including supersedes and status) or requests member rejudgment, while allowing sidecar-only entries.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
         "content": "sha256:71d7dd40156850b130d501766c8f344ecd4a45eabe237a6198bbe849c0cadac6",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
         "content": "sha256:b8c3e2b885251c82949698cd210c55d9188caf82f9836cdbe17f8c3a4311b810",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
         "content": "sha256:7725315aa971df14fc2cde8e583a6a1015b7d6960a5440d977eac77c4f169e2e",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
         "content": "sha256:536f8a1f344142dbcdbd0be8e3f8e6e337a2f0b5fb7c1f12935d6908c1d556ce",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
+        "blob": "550622349beec44f9a38903e77e86ae230662fa6",
         "content": "sha256:891ecf305ec8e7626b0483847878460a0953f900c58cc10b03f6f2827606e7d7",
         "locator": {
           "kind": "symbol",
@@ -94,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`run_stage3`, `_try_align`, `_bundle_family_facts`, `_build_stored_family_info`, `_select_writer_repair_context`, `_prior_member_revisions_current`, `_try_carry_forward_family_row`, `_commit_with_bounded_repair`, `_run_writer_repair_round`, and `_run_pre_coherence_kic` enforce outgoing-draft dependent removal guards before dry-run, orchestrate deterministic dry-run cleanup, `FAM-*`-enriched single-round deduped writer-repair (aligning replacement `fields.members` to exact `base U proposed` `required_members` alongside narrow `examined[]` carry-forward and live dependent-removal + ownership bounds), MQC closure, pre-coherence KIC gating (`GATE_FAILED`), and coherence execution.",
+      "note": "`run_stage3`, `_try_align`, `_bundle_family_facts`, `_build_stored_family_info`, `_select_writer_repair_context`, `_prior_member_revisions_current`, `_entry_changes_invariant_meaning`, `_carry_forward_restated_family_examined`, `_try_carry_forward_family_row`, `_commit_with_bounded_repair`, `_run_writer_repair_round`, and `_run_pre_coherence_kic` enforce outgoing-draft dependent removal guards before dry-run, orchestrate deterministic dry-run cleanup, `FAM-*`-enriched single-round deduped writer-repair (blocking `examined[]` carry-forward on meaning-changing member entry edits including `supersedes`/`status` or member rejudgments while allowing sidecar-only additions), MQC closure, pre-coherence KIC gating (`GATE_FAILED`), and coherence execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "e2df059c15064e9543ac42ab3b3db46199ab76a1",
-            "content": "sha256:38c2d847ac86a99775bea1148373bbb044484a9ada4c1d989d3881ad3c7157ff",
+            "blob": "550622349beec44f9a38903e77e86ae230662fa6",
+            "content": "sha256:61bdd47acb0df3347dd0859320ac80bcf3c04e96ed59d20207fe74edb20ea931",
             "locator": {
               "kind": "file"
             }

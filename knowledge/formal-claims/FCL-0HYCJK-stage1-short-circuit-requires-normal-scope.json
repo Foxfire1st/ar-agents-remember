@@ -16,7 +16,8 @@
       "Post-Stage-1 bundle rebuild reconfirmation and AR authoring_rows._onboarding_row group binding (covered by ASM post-stage1-bundle-and-authoring-row-boundary and real-Git E2E tests).",
       "Stage 2A/2B/3 prompt guidance in prompts.py outside the finite Stage 1 target/action policy table (verified by pytest).",
       "Stage 2B document_deleted/action='retire' prompt guidance in prompts.py and Stage 2B dependent removal policy added in 261112-BUG-L118 (covered by PPK-J1Z84Y and pytest outside this Stage 1 policy proof).",
-      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
+      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:4aff4466e2eaeca6f3d4efcbe0ed26a4df6f0b6f675e1967c318a01ca1dbbbc7",
@@ -32,18 +33,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-formal-claim/v1",
   "title": "Stage 1 short-circuit never fires under scoped repair directives",
   "writer": {
-    "at": "2027-01-01T09:38:41+01:00",
+    "at": "2027-01-01T12:54:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L120",
+    "leaf": "261112-BUG-L121",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010106-0003-4000-8000-261112000120",
+    "seat": "27010109-0003-4000-8000-261112000121",
     "task": "261112-BUG"
   }
 }

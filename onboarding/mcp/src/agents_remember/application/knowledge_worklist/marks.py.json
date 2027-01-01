@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
         "content": "sha256:26126dd81ddece6c2769c243c9047d1432410d0a789afb6bf1eae4343e128125",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
+        "content": "sha256:66dafe3894989c8dad41cceb4f0f173c983fb9e68e2d389916322e725c4038c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_dependent_document"
+        }
+      },
+      "id": "RLZ-8G43YD",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Excludes recorded dependent document paths whose proper ancestor is a regular file in candidate_files so documentDeleted is never emitted when a directory is replaced by a file.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
         "content": "sha256:616f446448e68827b88a798fd42082bc4da5750fc3e0b6aa20404c0c5fbd87e3",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "0d6e42177d6d733af6c144f996cf86e069c0352d",
+        "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
         "content": "sha256:1023ce9a2ee81e2dd5d8eaea342d3296b059176820ddea06a54fbdafd7b9818d",
         "locator": {
           "kind": "symbol",

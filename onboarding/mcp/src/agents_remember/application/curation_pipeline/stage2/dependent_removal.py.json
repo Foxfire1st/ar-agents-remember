@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
         "content": "sha256:98c260cf0cfa0cd3095eb47c8d91011eb0cade6f4aba68b23346dc5cff0c0b9a",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
-        "content": "sha256:466f5feaa381925ae87da0dab51aec6e50620c86682d256c1dc345e1613acc90",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "content": "sha256:c198b43075a01f3473ce12993d9af52cb0eee75f9fa22ee04f2eb0b5940bf4b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "dependent_handoff_handles"
+        }
+      },
+      "id": "RLZ-573R1F",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Tracks key-only kind=='dependent' handles so retired/retire history rows targeting handoff:<key> cannot bypass dependent removal bounds while preserving unrelated record kinds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "content": "sha256:b9d94ef3af9087597a5165574273b5d3bd978ca6887279e46084ccadcaea3286",
+        "locator": {
+          "kind": "symbol",
+          "name": "effective_dependent_handoff_aliases"
+        }
+      },
+      "id": "RLZ-7WEVAH",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Merges stored same-owner DPD-* handoff aliases with bound draft/patch records while letting non-dependent in-handoff bindings shadow stored DPD aliases.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "content": "sha256:92220ff189ffb68e722dd526ac6efde8105eb86299ca8afd98dfcfbe2cad40e1",
         "locator": {
           "kind": "symbol",
           "name": "validate_outgoing_draft_dependent_removals"
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
         "content": "sha256:782a6805315e15a6ecb9797a86187ae6b22f6e89f16b14461c6883d06c43e041",
         "locator": {
           "kind": "symbol",
@@ -57,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
         "content": "sha256:b12d9c39204935ee2b271e8839d38fc5218f775f205278f4326927260960c2ba",
         "locator": {
           "kind": "symbol",
@@ -75,7 +111,43 @@
     },
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "content": "sha256:8465eaf3b882b51565116513d366cce68941b8d19c6db0bf528d22b5ee508149",
+        "locator": {
+          "kind": "symbol",
+          "name": "parse_dpd_filename_id"
+        }
+      },
+      "id": "RLZ-JCNPFW",
+      "invariant": "INV-JKPXDF",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.6",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Parses DPD-*.json record IDs strictly through canonical split_record_filename so corrupt arbitrary filenames trigger unreadable_unknown fail-closed protection.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+        "content": "sha256:65363e831e41bcbdea23d655cfaea6808540b19ebd3c9e5c98a2575a373605c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "allowed_deferral_dispositions"
+        }
+      },
+      "id": "RLZ-JK87JB",
+      "invariant": "INV-N0WQ0D",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.7",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Enforces early Stage 2B disposition parity with knowledge_writer.deferrals by rejecting deferred on pure fields.redefer and re_deferred on pure fields.defer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
         "content": "sha256:274b35b957bd1c7fc29953ef8dee2de3dce0e47c65d708e33efae661b274ea0a",
         "locator": {
           "kind": "symbol",
@@ -93,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+        "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
         "content": "sha256:4f1d4bd72a3eeea8fc514fa64da8eed5654736c5271435c2b3a09ef586a3ab0c",
         "locator": {
           "kind": "symbol",
@@ -116,8 +188,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
-            "content": "sha256:b20ee159229a4121eff33aca22e1f97892e339277522b76663c62672934fc5bc",
+            "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+            "content": "sha256:04565ccb87a01cbc6b241962d581c87a7d054855189680f11e7647f24ddf15dc",
             "locator": {
               "kind": "file"
             }
@@ -127,12 +199,12 @@
       ]
     },
     "2": {
-      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `has_spoofed_remove`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `deferral_record_allows_lift`, and `validate_blocking_deferral_reply` enforce canonical `remove: true, fields: {}` shape, cross-channel `remove` blocking, outgoing-draft bounds, and blocking due-deferral join and `redefer`/`lift` target/confirmation-field guards.",
+      "note": "`canonical_dependent_removal`, `is_canonical_dependent_removal`, `normalize_dependent_subject`, `effective_dependent_handoff_aliases`, `dependent_handoff_handles`, `is_dependent_subject`, `parse_dpd_filename_id`, `has_spoofed_remove`, `check_forbidden_record_removes`, `validate_outgoing_draft_dependent_removals`, `merge_obligation_deferrals`, `deferral_record_allows_lift`, `allowed_deferral_dispositions`, and `validate_blocking_deferral_reply` enforce canonical removal shape, stored-alias and key-only handle bounds, strict `split_record_filename` parsing, cross-channel `remove` blocking, early `redefer` disposition parity, and blocking due-deferral guards.",
       "targets": [
         {
           "anchor": {
-            "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
-            "content": "sha256:b20ee159229a4121eff33aca22e1f97892e339277522b76663c62672934fc5bc",
+            "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+            "content": "sha256:04565ccb87a01cbc6b241962d581c87a7d054855189680f11e7647f24ddf15dc",
             "locator": {
               "kind": "file"
             }

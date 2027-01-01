@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:9302128ceb82fd3e3fb240c31bd9a545105e40434d673307b2feca793ed2cc2e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:94fab03806289a579e784f9498c726103d4ad5ffca8e553a11f377494db9e9c8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:5b3c29170c3c3b0823a9915e69d235c5b68d5163183c37c1759be151dd163dc9",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-        "content": "sha256:3067da3defeb25f39becf2b5d985e64cf20f330afe507649615729467c8057c2",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
+        "content": "sha256:fe83e497692cdfabd8124afd6b10e09b21ac323187729e53b55c8100413d5823",
         "locator": {
           "kind": "symbol",
           "name": "_rejudge_one_invariant"
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:7a64a28b5896d1809cf79d6441f4851cc8f1862b7c852e24da46f16b221a09c6",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:ca30d254bb3202fd74ebd97a0ac52002c0e12c1679ce9197e0d72a5b21193fde",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,25 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
+        "content": "sha256:fe83e497692cdfabd8124afd6b10e09b21ac323187729e53b55c8100413d5823",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rejudge_one_invariant"
+        }
+      },
+      "id": "RLZ-NB2E81",
+      "invariant": "INV-1D7XBW",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.1",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Passes cev.required_cover_ids into InvariantPrepContext so Stage 3 rejudgment uses the same required-cover downgrade contract.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:e2ca879da5adea0dc24cec0e1bc2721093c5dd0e075fe2a7e67cc65206fa1bc5",
         "locator": {
           "kind": "symbol",
@@ -165,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
         "locator": {
           "kind": "symbol",
@@ -183,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+        "blob": "df8526052af92130dce825b6edb615848117adcb",
         "content": "sha256:bbb92095c01be34be257d03bab4dae346a20d968506ef1332db9d40f86c277fc",
         "locator": {
           "kind": "symbol",
@@ -206,8 +224,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:25dbec9ee76efdcdfb428ff2e46e319ab9da05ed76c2a12248eb3cf1e369b0ad",
+            "blob": "df8526052af92130dce825b6edb615848117adcb",
+            "content": "sha256:1c24d0d08d07c644cf9ad16b577162f1b0ada19e14be1daa7cf16864c272cdfb",
             "locator": {
               "kind": "file"
             }
@@ -221,7 +239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+            "blob": "df8526052af92130dce825b6edb615848117adcb",
             "content": "sha256:d0b4baf7f581b6867f294b4aab9232e527675040cc49e149353386c820540b99",
             "locator": {
               "kind": "symbol",
@@ -232,7 +250,7 @@
         },
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:c3ba354946acf982308426d933021c90c3475a4c2fa3017d50b7d9f2a30eba1f",
             "locator": {
               "kind": "symbol",
@@ -244,7 +262,7 @@
         },
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
             "locator": {
               "kind": "symbol",
@@ -256,7 +274,7 @@
         },
         {
           "anchor": {
-            "blob": "df19cc5d034a9570855907696ea1a591c56bf191",
+            "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
             "content": "sha256:ce2d718278293fab3c19d05a62618adff6b1aa4ee48948e7f466ac2a1472883e",
             "locator": {
               "kind": "symbol",
@@ -269,114 +287,14 @@
       ]
     },
     "3": {
-      "note": "`_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `build_rejudgment_diffs_for_ctx`, `collect_structured_scoped_linkage`, `compact_scoped_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` scope diffs including retained draft target/proof paths, enforce authoritative `SubjectCoverEvidence` and duplicate-item rejection, filter carried covers, admit scratch-stored `INV-*` rejudgments, and record sibling-preserving withdrawals and provenance flips.",
+      "note": "`_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `build_rejudgment_diffs_for_ctx`, `collect_structured_scoped_linkage`, `compact_scoped_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` scope diffs including retained draft target/proof paths, pass `cev.required_cover_ids` into `InvariantPrepContext`, enforce authoritative `SubjectCoverEvidence` and duplicate-item rejection, filter carried covers, admit scratch-stored `INV-*` rejudgments, and record sibling-preserving withdrawals and provenance flips.\n\nAnchor: `_MAX_REJUDGMENTS`; `build_scoped_rejudgment_diffs`; `build_rejudgment_diffs_for_ctx`; `collect_structured_scoped_linkage`; `compact_scoped_diffs`; `apply_non_destructive_withdrawal`; `_call_rejudge_validated`; `_merge_rejudge_covers`; `_rejudge_one_invariant`; `_execute_rejudgments`",
       "targets": [
         {
           "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:4bed5b79c480c47ed06d45bd67e1a330b13181f3c12a65926bb1dd92f9b3d7c2",
+            "blob": "df8526052af92130dce825b6edb615848117adcb",
+            "content": "sha256:1c24d0d08d07c644cf9ad16b577162f1b0ada19e14be1daa7cf16864c272cdfb",
             "locator": {
-              "kind": "symbol",
-              "name": "_MAX_REJUDGMENTS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_scoped_rejudgment_diffs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:94fab03806289a579e784f9498c726103d4ad5ffca8e553a11f377494db9e9c8",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_rejudgment_diffs_for_ctx"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:4f6a26f931462727aa5ba9db8745234e0a4f3d5f82c05be10f9a928439179024",
-            "locator": {
-              "kind": "symbol",
-              "name": "collect_structured_scoped_linkage"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:b7da885262c7072a2e4a8b5aaf7a8b5bca2560ed5289fb848cd3c585b91b9246",
-            "locator": {
-              "kind": "symbol",
-              "name": "compact_scoped_diffs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
-            "locator": {
-              "kind": "symbol",
-              "name": "apply_non_destructive_withdrawal"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:9302128ceb82fd3e3fb240c31bd9a545105e40434d673307b2feca793ed2cc2e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_call_rejudge_validated"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:e2ca879da5adea0dc24cec0e1bc2721093c5dd0e075fe2a7e67cc65206fa1bc5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_merge_rejudge_covers"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:3067da3defeb25f39becf2b5d985e64cf20f330afe507649615729467c8057c2",
-            "locator": {
-              "kind": "symbol",
-              "name": "_rejudge_one_invariant"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
-            "content": "sha256:5b3c29170c3c3b0823a9915e69d235c5b68d5163183c37c1759be151dd163dc9",
-            "locator": {
-              "kind": "symbol",
-              "name": "_execute_rejudgments"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage0/prep.py, bundle_gate.py, stage2/dependent_removal.py, and knowledge_writer/family_rows.py and is guarded by regression tests preventing hunk coalescing, blank-line diff headers, EOF-only diff loss, redefer mismatch, and family filename prefix collisions."
+  },
+  "applicability": "Every Stage 0 file diff capture, bundle_gate hunk extraction and recreated diff formatting, Stage 2B deferral disposition check, and knowledge_writer empty-base family prefix check.",
+  "conditions": [
+    "stage0/prep.py::capture_file_diffs derives canonical flags from BLOB_DIFF_ARGS with --unified=3, -c diff.context=3, -c diff.noprefix=false, --literal-pathspecs, and cleared GIT_DIFF_OPTS, while bundle_gate.py::extract_hunk_block_from_diff returns None on metadata-less or headerless/binary diffs and _format_recreated_regular_diff emits contiguous unified headers preserving trailing-newline diffs.",
+    "stage2/dependent_removal.py::allowed_deferral_dispositions rejects deferred on pure fields.redefer and re_deferred on pure fields.defer, and knowledge_writer/family_rows.py::_base_family_is_empty matches only exact subject.json or subject-dash filenames."
+  ],
+  "exclusions": [
+    "Mixed defer+redefer operations (which retain canonical mixed-op rules) and tracked regular diffs without recreated untracked shadows."
+  ],
+  "id": "INV-N0WQ0D",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.7",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 0 diff capture and bundle_gate hunk extraction must derive canonical flags from BLOB_DIFF_ARGS (--unified=3, --inter-hunk-context=0, --diff-algorithm=myers, --no-indent-heuristic, --no-textconv, cleared GIT_DIFF_OPTS), emit contiguous unified headers for untracked and recreated files including EOF trailing-newline diffs, reject headerless/binary or metadata-less clamped evidence, enforce early redefer disposition parity, and match family base filenames with explicit delimiter checks.",
+  "supersedes": [],
+  "title": "Stage 0 diffs, hunk clamping, redefer parity, and family prefixes stay strict",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

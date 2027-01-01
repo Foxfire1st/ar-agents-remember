@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/family_history.py and stage3/publish.py and is guarded by regression tests preserving INV-3ETQAF and blocking unmatched record smuggling."
+  },
+  "applicability": "Every Stage 2B changed-family record validation and Stage 3 family examined carry-forward check in stage2/family_history.py and stage3/publish.py.",
+  "conditions": [
+    "check_changed_family_record admits the unchanged-prior history-only restatement branch only when recs is empty.",
+    "_carry_forward_restated_family_examined blocks carrying forward prior examined lists whenever upsert_entries edits member invariant meaning fields (including supersedes and status) or requested_rejudgments targets a member, while preserving pure sidecar-only additions."
+  ],
+  "exclusions": [
+    "Sidecar-only member target/proof additions that do not alter invariant meaning fields or request member rejudgment."
+  ],
+  "id": "INV-5BJJV7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.5",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Unchanged-prior history-only family restatement requires an empty records list, and Stage 3 family examined carry-forward must refuse when meaning-changing member entry edits (including supersedes and status) or member rejudgments occur in the same repair patch while preserving pure sidecar-only additions.",
+  "supersedes": [],
+  "title": "Family restatement needs empty records and guards member-meaning carry-forward",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

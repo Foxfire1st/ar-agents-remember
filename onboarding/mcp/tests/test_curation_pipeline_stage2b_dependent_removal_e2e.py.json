@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:25dde6bb68485c6d8a02dd876a84092c0caf8bb805e9f7b20bad5d776d208d11",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:cc78ee8c8480b67328568d6208199f02e9fbd6dcc9a626cdd7099ba524d4be58",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
-        "content": "sha256:f92997005b66c0d8ab1ef52515e5582217e1654a588791f511001db6bfe58a38",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+        "content": "sha256:2af53c647e1425fa104178fcc6beabd5ca464871a6563b08be04d1afd4552c70",
         "locator": {
           "kind": "symbol",
           "name": "test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip"
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:f7ad03efa9042c763e41788693cce6d8b8b2b9c3f8b1abc04853d5b9e249e866",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:3a6e23c8d27ef8677736b19653e6b6c110bed943502b4b69bc5a115df198e9df",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:ff4f18a5d6e6be1e75d259d35ee79e64ef38f20defa1fd8dbc73e2071a0f8a9e",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:0c2442c2aa4803001011feed3b078e5a1c2ed9c9b0e54936be87485e6a2d9f48",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:20f180b6d896c889be5e227a7ad58e0cdd28a91dd89ce8330fddd5cf64113154",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:01b0b769127d35ec3a1b5c859936ddb2ceb8e548e0aae12052c20969133eb714",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:4e60690d1fb6ff835b3aa380c02926b541558d56be6963392cd180180b6383cc",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+        "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
         "content": "sha256:04b8aa143818205a6734f8844984a506d2d8696fc0fd5982176e2e886f13bdfe",
         "locator": {
           "kind": "symbol",
@@ -192,12 +192,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Council `C-01`–`C-06` and `P2-1`–`P2-3` regressions proving Stage 3 last-write-wins bounds, cross-channel `remove` blocking, outgoing-draft guards, worklist-vs-Stage-2B agreement, candidate-document binding, checkpoint `memoryBaseCommit` restoration, Stage 2B reply validation, and fail-closed Git handling.",
+      "note": "Council `C-01`–`C-06` and `P2-1`–`P2-3` regressions proving Stage 3 last-write-wins bounds, cross-channel `remove` blocking, outgoing-draft guards, worklist-vs-Stage-2B agreement, candidate-document binding, checkpoint `memoryBaseCommit` restoration (with both `stage0.bundle` and `stage1.post_stage1_bundle` cleared in contract-fallback), Stage 2B reply validation, and fail-closed Git handling.",
       "targets": [
         {
           "anchor": {
-            "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
-            "content": "sha256:25eafb9cfcf311af0068f27dcd6d8260f5cd41a43a8cf03adddfb74591bab6ba",
+            "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+            "content": "sha256:cad4b4305154512e2fd7c7256856d212352d9d44abeab603f793d3c464b810c2",
             "locator": {
               "kind": "file"
             }
@@ -211,8 +211,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
-            "content": "sha256:25eafb9cfcf311af0068f27dcd6d8260f5cd41a43a8cf03adddfb74591bab6ba",
+            "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+            "content": "sha256:cad4b4305154512e2fd7c7256856d212352d9d44abeab603f793d3c464b810c2",
             "locator": {
               "kind": "file"
             }

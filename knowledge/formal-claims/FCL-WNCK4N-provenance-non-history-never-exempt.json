@@ -10,11 +10,12 @@
   "covers": {
     "clauseSummary": "Proves over all ProvenanceAdmissionObs inputs that deterministic_provenance_exempt returns False for KindEntry and KindRecord.",
     "targetId": "INV-0GBWN7",
-    "targetRevision": 10,
+    "targetRevision": 11,
     "uncoveredClauses": [
       "Imperative projection of HandoffDraft rows, ProvenanceLedger items, logged_call_ids, and SHA-256 hex digest validation into ProvenanceAdmissionObs, plus post_mqc_checkpoint JSON round-trip and _apply_patch_core key purge (covered by ASM provenance-projection-and-checkpoint-roundtrip and Python tests).",
       "Stage 2B scratch open-history FAM-* preservation, Stage 3 FAM-* writer-repair enrichment/carry-forward, and Stage 3 cover-evidence/ownership/checkpoint clauses (verified by pytest outside this finite Bend2 policy proof).",
-      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
+      "261112-BUG-L120 moved inspect_confined_lstat into bundle_gate.py (re-exported by stage1/targets.py) and added bundle-completeness, diff-truncation, nested onboarding keying, and sidecar confinement guards without changing Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof).",
+      "261112-BUG-L121 extracted draft_patches.py, hardened Stage 2/3 closure/scope/title/disposition/dependent paths, persisted deletedDependentDocs in post_mqc_checkpoint.py, and tightened bundle_gate.py hunk/recreated-diff handling without modifying Stage1TargetObs, should_short_circuit_deleted_uncarded, derive_allowed_actions, or provenance_item_admitted (verified by pytest outside this proof)."
     ]
   },
   "declarationDigest": "sha256:65558528ad5eab6d6dccfca2b09f0e0850e066c12db2ce37bcef92942b686d1f",
@@ -30,18 +31,18 @@
     "task": "261112-BUG"
   },
   "packageId": "PPK-J74STG",
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-formal-claim/v1",
   "title": "Entry and record items are never deterministically exempt from LLM calls",
   "writer": {
-    "at": "2027-01-01T09:38:41+01:00",
+    "at": "2027-01-01T12:54:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L120",
+    "leaf": "261112-BUG-L121",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010106-0003-4000-8000-261112000120",
+    "seat": "27010109-0003-4000-8000-261112000121",
     "task": "261112-BUG"
   }
 }

@@ -1,0 +1,3502 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L121",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fb01f9c5e724efe6a0c5e157132f56016968889d00fb1b5073fe186f0e927585",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-0APAHP",
+          "packageRevision": 5,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:4baa101bc79b68bbc75c1da4cabfd910548b0ea2f476a8fecd879ac10b71626c"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:fa85efaf360a5ad1da5d337ae6a678ee9bdae71e9244146eba27bd039b4beff0",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J1Z84Y",
+          "packageRevision": 4,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:38b97a131bed783ee803419efa8f2496c1e10c73fcf669e1c40360446472329d"
+        },
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:0c2b6752b6b3b91c451789da69034f7f15a43d57496c2d1516346228165063e8",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-J74STG",
+          "packageRevision": 6,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:524922c516aafcdd69c4a32cf4b1aff1de8fe1f5d5e501d90315981221dff230"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2027-01-01T13:24:42+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L121",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "27010109-0003-4000-8000-261112000121",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2027-01-01T13:24:42+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L121",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "27010109-0002-4000-8000-261112000121",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "d8e6ba20dda784f429fc1daf4c45888f031a99a1",
+    "verdictRef": "notes/reports/reviewer/27010109-0002-4000-8000-261112000121/261112-BUG-L121-memory-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-013B5F",
+      "items": [
+        "sha256:ea64adf351a607f1a1708b864e27409c5575020743b01d606681a1c074217677"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:ea64adf351a607f1a1708b864e27409c5575020743b01d606681a1c074217677"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-078XKQ",
+      "items": [
+        "sha256:81f68d4977503c46201956fcf7ad981758cbaebd6c14f63ea29fdd09da80656d"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:81f68d4977503c46201956fcf7ad981758cbaebd6c14f63ea29fdd09da80656d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-099XA9",
+      "items": [
+        "sha256:2f2724dfc21b0c5a9faf040592a7713c41ede06332e6b5cc043aeb587e34ea24"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:2f2724dfc21b0c5a9faf040592a7713c41ede06332e6b5cc043aeb587e34ea24"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0AR31D",
+      "items": [
+        "sha256:68dfcafb6a5f3aa309c79582dd7b7c9fe144424f7a5f54125ca0eb9423101922"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:68dfcafb6a5f3aa309c79582dd7b7c9fe144424f7a5f54125ca0eb9423101922"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0SCK2A",
+      "items": [
+        "sha256:c5da2c96ce954e53e156f2c24255943026aa117186e871718fdc1b18c0b53a98"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:c5da2c96ce954e53e156f2c24255943026aa117186e871718fdc1b18c0b53a98"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-11NM7G",
+      "items": [
+        "sha256:0115d93debd79dc21a1956509af2a63d346545b1eb85b4c589f935f8a388cb15"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:0115d93debd79dc21a1956509af2a63d346545b1eb85b4c589f935f8a388cb15"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-192RP5",
+      "items": [
+        "sha256:93b65f79850711b4ae5d8a5df1f440c1a05e452025905b684ba9bc30d3a00cec"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "df8526052af92130dce825b6edb615848117adcb",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1F3A2J",
+      "items": [
+        "sha256:0530952fc2883f94173060bba097d61cf6b2e841c9806cf8609aa14a8dd9934a"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:0530952fc2883f94173060bba097d61cf6b2e841c9806cf8609aa14a8dd9934a"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1FJ8VJ",
+      "items": [
+        "sha256:2378746a0cd93f410402644c172a16238a3335a688de4cb8d67404fff697c807"
+      ],
+      "reason": "Confirmed docs/design/python-evidence-system.md stays accurate after BUG-R121 registered four new unit-regression test modules in test-evidence-lanes.toml and evidence-lifecycle.toml.",
+      "revision": 81,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1MHAMC",
+      "items": [
+        "sha256:da25caa602cf7f9f220f65afdd24572589484be8bcb9d4493d4deb4a3b020ca4"
+      ],
+      "reason": "Supporting import cleanup and re-export wiring in stage2/closure.py after extracting family-history helpers into stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:da25caa602cf7f9f220f65afdd24572589484be8bcb9d4493d4deb4a3b020ca4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1ZZAWX",
+      "items": [
+        "sha256:bcf9df401448debfcc80b3b5df038089fe2e84456c7595f7623329e9cc31b2aa"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-22X3ZH",
+      "items": [
+        "sha256:4ef7e7dd8cfbf1312ba7fbff8d96c5c00687f26abddd4d37168dc622655dc31d"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:4ef7e7dd8cfbf1312ba7fbff8d96c5c00687f26abddd4d37168dc622655dc31d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-26QP0H",
+      "items": [
+        "sha256:5bbb6c4f5c4fc9258a52f976942c3a010e5e03f7a42b90e7e462714b5c9e92bf"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3236EN",
+      "items": [
+        "sha256:949982dfd978ff40094902e4cc01ba8e1a8290b39561eb481b597a3b2ca08718"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/knowledge_worklist/marks.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-33RP6P",
+      "items": [
+        "sha256:4b044a03c1591d2029d87595afa2d996522ff3e106cefa2b2ffe41044a64df10"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:4b044a03c1591d2029d87595afa2d996522ff3e106cefa2b2ffe41044a64df10"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3D3HGN",
+      "items": [
+        "sha256:bcfbcb10bc97b62f69423d1d1ca9ea2a9b39bee22d87fa2892050b53a76a1eaa"
+      ],
+      "reason": "Supporting BLOB_DIFF_ARGS import, _STAGE0_DIFF_ARGS constant, and GIT_DIFF_OPTS isolation inside stage0/prep.py alongside INV-5BJJV7.",
+      "subject": "hunk:sha256:bcfbcb10bc97b62f69423d1d1ca9ea2a9b39bee22d87fa2892050b53a76a1eaa"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3QRF94",
+      "items": [
+        "sha256:276897b7f569b1962a4612d5de726b9fc4b175112f9d4e4e82acdb2d216729bf"
+      ],
+      "reason": "Supporting _proper_ancestor_in helper in knowledge_worklist/marks.py alongside INV-SXH9ZM.",
+      "subject": "hunk:sha256:276897b7f569b1962a4612d5de726b9fc4b175112f9d4e4e82acdb2d216729bf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3T1H5M",
+      "items": [
+        "sha256:f6fc89252d2f7cb1797d3ae78b30d6665add7b2b3b3b4e50c00d07b0fb97e7db"
+      ],
+      "reason": "Supporting imports from stage3/mqc_findings.py, delete-only import cleanup, deleted_dependent_docs_by_id propagation, and bind_item_handles formatting in stage3/mqc.py alongside INV-T4TS9R and INV-4C4TPB.",
+      "subject": "hunk:sha256:f6fc89252d2f7cb1797d3ae78b30d6665add7b2b3b3b4e50c00d07b0fb97e7db"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3Y0XZF",
+      "items": [
+        "sha256:29c5378196ec250f898e0a1dbf4466a8a890d498e5529f155683f8323f1f521b"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-41NZA2",
+      "items": [
+        "sha256:681716e15daeb81b4f39c0407bc66c3ef94e30c3a8498697b677bda52cdbb55f"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:681716e15daeb81b4f39c0407bc66c3ef94e30c3a8498697b677bda52cdbb55f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-489QFE",
+      "items": [
+        "sha256:6dec56cbdfa106d338c787899d871afef855b7320de752398764f4920208edd3"
+      ],
+      "reason": "Supporting imports from stage3/mqc_findings.py, delete-only import cleanup, deleted_dependent_docs_by_id propagation, and bind_item_handles formatting in stage3/mqc.py alongside INV-T4TS9R and INV-4C4TPB.",
+      "subject": "hunk:sha256:6dec56cbdfa106d338c787899d871afef855b7320de752398764f4920208edd3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4K1P2W",
+      "items": [
+        "sha256:9709bdeef57e7a5d93263339b98ba5886b672a177528edf26e7c902162ecb123"
+      ],
+      "reason": "Supporting _ENTRY_MEANING_KEYS constant definition in stage3/publish.py alongside INV-CKRWRM.",
+      "subject": "hunk:sha256:9709bdeef57e7a5d93263339b98ba5886b672a177528edf26e7c902162ecb123"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4S3FDZ",
+      "items": [
+        "sha256:858498cb062ca89db9e4cbf7409de36c1c7bac39ca1098917ac48609b7d873d9"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:858498cb062ca89db9e4cbf7409de36c1c7bac39ca1098917ac48609b7d873d9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4VG3A9",
+      "items": [
+        "sha256:ef0bec57459bb44249f188f6ea6c52a4945a972e103ec8de8ed26006466884a5"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:ef0bec57459bb44249f188f6ea6c52a4945a972e103ec8de8ed26006466884a5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-57RR10",
+      "items": [
+        "sha256:58220967245fa403bb82a9a340edd2935f6892323e6307ea2d39e4f41219ecb5"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/knowledge_writer/family_rows.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "ad84ff09e0cee262a912897176d6fd2c7b1e395d",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/family_rows.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_writer/family_rows.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-583ZVX",
+      "items": [
+        "sha256:a32a0eb538787457cb6400bb646121a2f74cbe3a8ef6a1d1eac807326c85a481"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:a32a0eb538787457cb6400bb646121a2f74cbe3a8ef6a1d1eac807326c85a481"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+            "content": "sha256:ab4f0f81831bf63ccdc278b7e89bd518466456271c93e40bbb6002f9d0aee64e",
+            "locator": {
+              "kind": "symbol",
+              "name": "capture_file_diffs"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+          },
+          "before": {
+            "blob": "ad3b5a0e65df2f43e09e0423d1823a5496d60c47",
+            "content": "sha256:06821eeb8a425d566852366275179bc3ea09fe6c03888cf51568507f639bef05",
+            "locator": {
+              "kind": "symbol",
+              "name": "capture_file_diffs"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+          },
+          "id": "RLZ-QZQH9Q"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-5DF414",
+      "items": [
+        "sha256:6a97c0dbf8ae8bf131e0d0b04dcf19a5d9c3a738bd165670e567148225f1dfd4"
+      ],
+      "reason": "BUG-R121@v1: derived _STAGE0_DIFF_ARGS from BLOB_DIFF_ARGS (--unified=3, --inter-hunk-context=0, cleared GIT_DIFF_OPTS) in capture_file_diffs and emitted contiguous unified headers preserving EOF trailing-newline diffs in bundle_gate.py::_format_recreated_regular_diff.",
+      "revision": 2,
+      "subject": "INV-CXTDCX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5J8JRB",
+      "items": [
+        "sha256:9a85dacfca2ee5531921bae9c26e7c067f6cfb8a14e68c4090ebe363a53217c8"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:9a85dacfca2ee5531921bae9c26e7c067f6cfb8a14e68c4090ebe363a53217c8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-63AM83",
+      "items": [
+        "sha256:3ae25580207a1fcfa3e52229ce6712fb26dd07006694a3dd4963b282f17710b7"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:3ae25580207a1fcfa3e52229ce6712fb26dd07006694a3dd4963b282f17710b7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-64D81H",
+      "items": [
+        "sha256:8c288ea0103b8f11e700a95abe629026325e988f0cb944f9c4fb12c4a5fc8ba5"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:8c288ea0103b8f11e700a95abe629026325e988f0cb944f9c4fb12c4a5fc8ba5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6AR8AS",
+      "items": [
+        "sha256:5f26d1b4e67173643bca56bad1393a26e5fe96298db7ddb02c42acc99fbb84a4"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:5f26d1b4e67173643bca56bad1393a26e5fe96298db7ddb02c42acc99fbb84a4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6E86A1",
+      "items": [
+        "sha256:2ea838ffe56139f2cccaa923f3e86937dea3c58528cc552c1d2901dfba5c2370"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:2ea838ffe56139f2cccaa923f3e86937dea3c58528cc552c1d2901dfba5c2370"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+            "content": "sha256:cd33b0f47f86d52f02e0c23de8400b7067da01fc18cfa8f3b98cb613deb47e8e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1be038e76392392204bc8efb5be612aea168d275",
+            "content": "sha256:92c0cc1ccade535ba36b1fcfb62e96de09a976482e4c890b6d6115dc73f40f1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "602609bdfd89c69a7c3e3d48bdd2599a064d0c58",
+            "content": "sha256:f3ef1925a75713ccc7c0a23fe5fa3f2aae44dfa75a2607afbe3cb8b2d1f48b2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "aa7ab2229f7e68d233d9f274ab81acfb1bb8b7a9",
+            "content": "sha256:ddfd05c48a7f4a335842f1d109856f11eee2da93d6e52ac1f54e1c13996fc03b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6HHPQT",
+      "items": [
+        "sha256:5d3cd65a366e7760bbab638c02352355a6f5f0414bfa73e9880731b84a46ed00"
+      ],
+      "reason": "Whole-file anchors on mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml only registered four new BUG-R121 unit-regression curation_pipeline test modules; silent turn-end wake semantics are unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6HVN5W",
+      "items": [
+        "sha256:714034ee41094f4927c6e4dc2c321c478c96d72e66ec9a57a1ac86d5ba61fea0"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:714034ee41094f4927c6e4dc2c321c478c96d72e66ec9a57a1ac86d5ba61fea0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6P3CH8",
+      "items": [
+        "sha256:3661e70cea35198d53a910587d7a4c27700ffa2cdbc77f478a10443989e730df"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:3661e70cea35198d53a910587d7a4c27700ffa2cdbc77f478a10443989e730df"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6PSE29",
+      "items": [
+        "sha256:b3dba7756bb5bfc98b1d2e922f79f3c791465f14296fad6c525674c788887b67"
+      ],
+      "reason": "Supporting error-handling, parent-walk, and delete-only cleanup in bundle_gate.py alongside INV-1D7XBW and INV-0GBWN7.",
+      "subject": "hunk:sha256:b3dba7756bb5bfc98b1d2e922f79f3c791465f14296fad6c525674c788887b67"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6V4H9X",
+      "items": [
+        "sha256:ba5aad29fbd3b613ed9eb824e38ae105846b99252cc83628221ffef3039125ba"
+      ],
+      "reason": "Supporting kw_family_rows import in test_curation_pipeline_stage0_sidecar_and_family.py alongside INV-4706Q5.",
+      "subject": "hunk:sha256:ba5aad29fbd3b613ed9eb824e38ae105846b99252cc83628221ffef3039125ba"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-729VXR",
+      "items": [
+        "sha256:143976ba5bda9cff1462079831e8fdfcf37f88c687087cee72752fb0fcbdfe5b"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "4d925d7ca82892a578ffec6883c4de929f3f2f3d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-72PVB6",
+      "items": [
+        "sha256:8567d3e72fff623f822768fb8b2e31815ac50cd8b2d14e6e3403b42689381328"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-740CS6",
+      "items": [
+        "sha256:3e2a326106b783d5afba33ee2ae2b463af0fa34e1deb7b1d1db60c3dbcb13422"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_stage2a_unexplained_and_briefs.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "dbb668f092e79adea7cb46f211f07cdc1e249c7c",
+          "path": "mcp/tests/test_curation_pipeline_stage2a_unexplained_and_briefs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2a_unexplained_and_briefs.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-76NXTE",
+      "items": [
+        "sha256:498e77e3cda4fc69bc80334304550be8f1cb0b5ce62e23eb9adcb3f16f4317b3"
+      ],
+      "reason": "Supporting imports in stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:498e77e3cda4fc69bc80334304550be8f1cb0b5ce62e23eb9adcb3f16f4317b3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-785BKD",
+      "items": [
+        "sha256:ddcb338575494d59171caae41ceeb676eca747411c4966b92fb5804f67fc9385"
+      ],
+      "reason": "Supporting BLOB_DIFF_ARGS import, _STAGE0_DIFF_ARGS constant, and GIT_DIFF_OPTS isolation inside stage0/prep.py alongside INV-5BJJV7.",
+      "subject": "hunk:sha256:ddcb338575494d59171caae41ceeb676eca747411c4966b92fb5804f67fc9385"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7J2SZ2",
+      "items": [
+        "sha256:267a1c72ee4232c6c5f126d9c102caec9c01e8388350c28c5b8ce00cca1e866f"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+            "content": "sha256:23a0e0da53304ba746b51618b82b0371c072a82c9138d3d918a576d937cdd583",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py"
+          },
+          "before": {
+            "blob": "8c53419731e46674e3fc61a09c722851eacba5be",
+            "content": "sha256:03c47a9b3a8d4b552777ed9afdb84f03f42390b7d05d75f2cf29ccd703282860",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_family_base_members_exactness_replacement_and_empty_cycle_end_to_end"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py"
+          },
+          "id": "PRF-JRM9R5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7K9TX0",
+      "items": [
+        "sha256:60675e757fd9738f5d7c5ad07bf27d111bbfc5345569e52ad0d8f8f6eaa6dc49"
+      ],
+      "reason": "test_curation_pipeline_stage0_sidecar_and_family.py added an additive non-empty A->AB->A transient-cycle witness and family_rows.py prefix guard test; family baseMembers, replacement examined[], and empty-cycle semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-63X5B2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8547XY",
+      "items": [
+        "sha256:6eaa95d62fbb43db507b6b025bc5ddbf65e88f47d77e3fd4ca818a1f6c264720"
+      ],
+      "reason": "Supporting imports in stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:6eaa95d62fbb43db507b6b025bc5ddbf65e88f47d77e3fd4ca818a1f6c264720"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8HCFVA",
+      "items": [
+        "sha256:e306a7fe1ef4bf380caf356c4a69f2c9177145f3c1f5e8c0b069d0df4b1427b0"
+      ],
+      "reason": "Supporting imports from stage3/mqc_findings.py, delete-only import cleanup, deleted_dependent_docs_by_id propagation, and bind_item_handles formatting in stage3/mqc.py alongside INV-T4TS9R and INV-4C4TPB.",
+      "subject": "hunk:sha256:e306a7fe1ef4bf380caf356c4a69f2c9177145f3c1f5e8c0b069d0df4b1427b0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8PXZVH",
+      "items": [
+        "sha256:26cbb95e7ecf8921b7a47062eaa3ebe855a749d54cf102fd3a304a3f15c2cf01"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "049c5299ea4fe60d4c2f46531972bd5841ea4560",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:90167f0e36df1821d9565b32820f9b43b85e4b4a8a1ee77bb630fecb1ca4b8a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_unexplained_items"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py"
+          },
+          "before": {
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:43625fb6cc25b02f8582a734c407b3188d4a860562cbd1e5c8201a9740607f47",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_unexplained_items"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "id": "RLZ-RDYJN6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8QAJXB",
+      "items": [
+        "sha256:e50bc833d810bbcb3a254919f49d83bb4a87ef676fdd5145ab4ff1c37db840a3"
+      ],
+      "reason": "Moved RLZ-RDYJN6 (_collect_unexplained_items) to stage2/unexplained.py where it is now defined (re-exported by stage2/knowledge.py to keep knowledge.py within the 650-line rail); clamped diff detection and hunk-scoped full-diff grounding semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-5T9178"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9282WZ",
+      "items": [
+        "sha256:adda3e347fc9756c4d10e0e5e3b9f8e010e3aa805fccee38a414b86adc861b9c"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:adda3e347fc9756c4d10e0e5e3b9f8e010e3aa805fccee38a414b86adc861b9c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4d925d7ca82892a578ffec6883c4de929f3f2f3d",
+            "content": "sha256:3e068b5532802761c1716ef4688537fec5c08634ecc482ef98ad12baaa55e547",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_rec"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+            "content": "sha256:1de6a13d7ed05d87f33d04510bfb4e05b38d7673e1e8248866c95a4ea16995f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_rec"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-9Q42TZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-96CVGF",
+      "items": [
+        "sha256:dee1033f2acca94899480e9c2728bfda0488f0e0da49a6805ac80e4735e49fcd"
+      ],
+      "reason": "stage2/dtos.py::_check_patch_rec added an optional aliases parameter forwarded to _check_patch_rec_remove for dependent removal bounds; deterministic ASM-* materialization and assumption record admission are unchanged.",
+      "revision": 1,
+      "subject": "INV-H5V43V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-97J3DT",
+      "items": [
+        "sha256:e9d0f08095e4e5ea05ae75228f3957a0eeff22916502dfb60042b9d3ebb5f7ae"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-99WAMS",
+      "items": [
+        "sha256:9783b0368e2740b504579f02cc757ecd4c46a7db5223af4965d64171a417f415"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:9783b0368e2740b504579f02cc757ecd4c46a7db5223af4965d64171a417f415"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9AQH3W",
+      "items": [
+        "sha256:2a0d1f0efcfbe975fef3badc4b6cec23151c4fdc32b1e4724e9b488f4ddefed8"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:2a0d1f0efcfbe975fef3badc4b6cec23151c4fdc32b1e4724e9b488f4ddefed8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9DEKNY",
+      "items": [
+        "sha256:b4d189306985ad399fcff244b6a7ddd398e44392e6e087eeacf4009ee155eb3a"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "d0ef271c125ac411b0591446ed21c79c561eb822",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A0XTJX",
+      "items": [
+        "sha256:7f66b37e55ca972a1058fad46ab446831fd0ae609751d66c923d153670316c5a"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AAPT3F",
+      "items": [
+        "sha256:89cdbddf18e922aef2cd08ddf26729397347667e5394b15620203aa229a6de23"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:89cdbddf18e922aef2cd08ddf26729397347667e5394b15620203aa229a6de23"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ADZ4ZK",
+      "items": [
+        "sha256:db39f302977e4c6f01e1dd95f3d8ae37d4374d805703922489a59d31a2cf9741"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md stays accurate after BUG-R121 registered four new unit-regression test modules in test-evidence-lanes.toml and evidence-lifecycle.toml.",
+      "revision": 91,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dbb668f092e79adea7cb46f211f07cdc1e249c7c",
+            "content": "sha256:7f6865326b740f6b59b52b618eee8265b1ec7bc894e0d25e5ebd7f0493dcfca8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unexplained_prompt_criteria_and_attach_quote_downgrade"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2a_unexplained_and_briefs.py"
+          },
+          "before": {
+            "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
+            "content": "sha256:c19cb66fd4b7d43f533c78bb7d1820760d4946b4f3355c4e35d31b3d3026f0ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unexplained_prompt_criteria_and_attach_quote_downgrade"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2a_knowledge.py"
+          },
+          "id": "PRF-GGAGMH"
+        },
+        {
+          "after": {
+            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+            "content": "sha256:0d14e727ebce4ea04d7df4569944ccda704cac252c0cebbb25b818bd2eefbee0",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_repair_patch_scope"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:23372c4918bad396b77d0ad510692410de95037c9b876d35f58e0fa4202755c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_repair_patch_scope"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-15AR11"
+        },
+        {
+          "after": {
+            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+            "content": "sha256:9ceb72a31b2cf923c4d8a564277981dffcf7936b562582c6b4104b799731fe9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_same_file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "before": {
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:81db1da2e25b826b62fdac897394bd6e089063a086c099543e8a1e950976ce6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_same_file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "id": "RLZ-5NM4VC"
+        },
+        {
+          "after": {
+            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+            "content": "sha256:d06e7c07a57b5ccd1707638e4ac041d7124f64b58160348b362945f7b16c5cf8",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage3_dep_removal_bounds"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": {
+            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+            "content": "sha256:e1f674b20f712d1c1a7f0a9964889120d8ba57079afd875d3b45fc1ff4f64973",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage3_dep_removal_bounds"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "id": "RLZ-5PKYP7"
+        },
+        {
+          "after": {
+            "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+            "content": "sha256:80ea975903c40288d59cbf24d188d400e2ec2f73c5fbfbdb3330f273d0b405d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "guard_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "before": {
+            "blob": "5f778bd501bf8dd07804adc2aeac644c844d9d02",
+            "content": "sha256:7de4b8153c466b041d99ca182c6f4be1bc1ceeada62cac8063e9a43a22d3107d",
+            "locator": {
+              "kind": "symbol",
+              "name": "guard_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+          },
+          "id": "RLZ-699GF0"
+        },
+        {
+          "after": {
+            "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+            "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_entries_grounded"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py"
+          },
+          "before": {
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_entries_grounded"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "id": "RLZ-6JFMDF"
+        },
+        {
+          "after": {
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "content": "sha256:c7a35651399c3792ae634a531b92655a77bbb8e50056ba45151664e20f294fab",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_stored_family_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+          },
+          "before": {
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "content": "sha256:7733299691c8a06787df02c09f4c627aa89be98a4010f390328a767a85cda012",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_stored_family_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "id": "RLZ-A7YSJC"
+        },
+        {
+          "after": {
+            "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+            "content": "sha256:d2cfb47100ec4c26140a8fe132725acc5fdda1cb53791610a3b74065c9c4d48d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stage_and_commit_mqc_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "before": {
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:e2049fca9b0c5a532312dcee6d509f94e6c9cfcc6be7321a31c046cae45d6bc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stage_and_commit_mqc_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-C4RW4X"
+        },
+        {
+          "after": {
+            "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+            "content": "sha256:92220ff189ffb68e722dd526ac6efde8105eb86299ca8afd98dfcfbe2cad40e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "before": {
+            "blob": "a70f83a51e71c211f1a31e3a019c98f989f524d8",
+            "content": "sha256:466f5feaa381925ae87da0dab51aec6e50620c86682d256c1dc345e1613acc90",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_outgoing_draft_dependent_removals"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+          },
+          "id": "RLZ-E6MQ38"
+        },
+        {
+          "after": {
+            "blob": "df8526052af92130dce825b6edb615848117adcb",
+            "content": "sha256:fe83e497692cdfabd8124afd6b10e09b21ac323187729e53b55c8100413d5823",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rejudge_one_invariant"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "before": {
+            "blob": "ac96b63d2104d414647ecf69e01acd1f0260293c",
+            "content": "sha256:3067da3defeb25f39becf2b5d985e64cf20f330afe507649615729467c8057c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rejudge_one_invariant"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+          },
+          "id": "RLZ-HR7JYB"
+        },
+        {
+          "after": {
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "content": "sha256:3508d3a16039935910b005a3eede5dcf32aecfd36207c5d7a849bfc54deb3bf1",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_family_member_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+          },
+          "before": {
+            "blob": "98d8aa2e344a03a7adb890035cbb8531e2cf9e36",
+            "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_family_member_routes"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "id": "RLZ-J08PAE"
+        },
+        {
+          "after": {
+            "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+            "content": "sha256:838eea643a703bf71d7165f73c8ca9f87093dc5694214739a5154740ce8e130a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_dependents"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "before": {
+            "blob": "3185265d2d71b196160df29ed29b9b402d83679a",
+            "content": "sha256:654e296ede2093e241a306f407126b54faa44ea460946bcb907a5e3057cd0a62",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_dependents"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+          },
+          "id": "RLZ-KMB92K"
+        },
+        {
+          "after": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:dfe0535da509b9e7cf97009748ea13e350a6c6e62903b067cbcba83fbd1be2ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_patch_core"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
+          },
+          "before": {
+            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "content": "sha256:1ca49758c9f5a87455bc08fc8f5ad9e105666e36be973141df1d466a43069743",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_patch_core"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+          },
+          "id": "RLZ-N50EGN"
+        },
+        {
+          "after": {
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "content": "sha256:46d01b6a9631489d9103d4941eb90389a23ec79fdd73ddb92c0657cb8da7ffb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_changed_family_record"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+          },
+          "before": {
+            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_changed_family_record"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+          },
+          "id": "RLZ-WTCM8D"
+        },
+        {
+          "after": {
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_repair_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
+          },
+          "before": {
+            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_repair_patch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+          },
+          "id": "RLZ-YDBSDH"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-AQNN49",
+      "items": [
+        "sha256:2c0cafdc98381aa8a8f0a1bd97b59b370f11cce86d4464f3b74e0ef969e2ad3b"
+      ],
+      "reason": "BUG-R121@v1: removed dead _confined_sidecar_path reference and strengthened Stage 2-3 closure/examined/trigger-provenance, strict scoped new-entry authorization, family restatement/carry-forward guards, required-cover ungrounded downgrades, same-file rank/union guards, covered delete-only admissions, and fail-closed dependent removal alias/malformed/contract/redefer bounds.",
+      "revision": 11,
+      "subject": "INV-0GBWN7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AW39M7",
+      "items": [
+        "sha256:72bc6fc7defaab6bcbf46f290c143b58d79b74ef6abea0e40f28995c7152b338"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:72bc6fc7defaab6bcbf46f290c143b58d79b74ef6abea0e40f28995c7152b338"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AXC3KJ",
+      "items": [
+        "sha256:d1db3783cd89c5441f8afcfe56c6b2c16a6fcaf744b40f9abf76baf6aae9f58e"
+      ],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md stays accurate after BUG-R121 and re-anchored shifted test-evidence-lanes.toml lines 987-989.",
+      "revision": 92,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B38DBN",
+      "items": [
+        "sha256:91683761fb4d4cb96b4355d35d667422a0cfafce7acd9348c718b179257efaff"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:91683761fb4d4cb96b4355d35d667422a0cfafce7acd9348c718b179257efaff"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B4CM40",
+      "items": [
+        "sha256:d188572f41e4186e197c1dd7af3a1bbb88a9870ab74d17d1514122d1073e5b3c"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:d188572f41e4186e197c1dd7af3a1bbb88a9870ab74d17d1514122d1073e5b3c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BNRBCK",
+      "items": [
+        "sha256:cc23d1e1cef60af58cc2bf0c9e7381200967653b7a2047188d1441fa76f106a1"
+      ],
+      "reason": "Supporting imports in stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:cc23d1e1cef60af58cc2bf0c9e7381200967653b7a2047188d1441fa76f106a1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C1BA5Y",
+      "items": [
+        "sha256:8a83190896986da86202d5ceb9e28cd4f51a89960a3d04b2a1b8bb64cee63e9d"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:8a83190896986da86202d5ceb9e28cd4f51a89960a3d04b2a1b8bb64cee63e9d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C20QYQ",
+      "items": [
+        "sha256:195437a9b1ffe74163834d74244532c0f50b6aebcf4834c939c9d2b2687fd47e"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:195437a9b1ffe74163834d74244532c0f50b6aebcf4834c939c9d2b2687fd47e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C4Y5NY",
+      "items": [
+        "sha256:3ae4b5e79967877ac260d9538b2d060d58c46e41a1aee3b9d854e064b3fd5d06"
+      ],
+      "reason": "Supporting error-handling, parent-walk, and delete-only cleanup in bundle_gate.py alongside INV-1D7XBW and INV-0GBWN7.",
+      "subject": "hunk:sha256:3ae4b5e79967877ac260d9538b2d060d58c46e41a1aee3b9d854e064b3fd5d06"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C6XKS4",
+      "items": [
+        "sha256:395f35fe2cf17c2c8cc28ba529442ac99b841ec211031bf3750a8dd2f7069860"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:395f35fe2cf17c2c8cc28ba529442ac99b841ec211031bf3750a8dd2f7069860"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CB4BPB",
+      "items": [
+        "sha256:17b45050247cf8b08bea7bc3ecd70494a8e62cf3f72e5f01aa57dfbd3dad14b7"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:17b45050247cf8b08bea7bc3ecd70494a8e62cf3f72e5f01aa57dfbd3dad14b7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CP56H0",
+      "items": [
+        "sha256:cff21c5309bac840079f3afb432513b64998707cc7733349cbdbe53852ce1cd8"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:cff21c5309bac840079f3afb432513b64998707cc7733349cbdbe53852ce1cd8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CQBEFH",
+      "items": [
+        "sha256:fa541d0a3b2d8d4c796e33510f491bece224b45a3d4db14be460151886c1295c"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:fa541d0a3b2d8d4c796e33510f491bece224b45a3d4db14be460151886c1295c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D6GT0G",
+      "items": [
+        "sha256:c8e4e974f0615ae7e82c82d1982c94ede472aaaf055061fe51f89249d1c4b0f4"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:c8e4e974f0615ae7e82c82d1982c94ede472aaaf055061fe51f89249d1c4b0f4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D73AXA",
+      "items": [
+        "sha256:79625424b3f1ff1d48693584639b89bb9108a9f10a5b6179d18e511b7d4e315f"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:79625424b3f1ff1d48693584639b89bb9108a9f10a5b6179d18e511b7d4e315f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DAZTHH",
+      "items": [
+        "sha256:b71f2902cd2f5d2e9504755825ba0c972c72c522a28b1ca7444123725407c063"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:b71f2902cd2f5d2e9504755825ba0c972c72c522a28b1ca7444123725407c063"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DFJ70D",
+      "items": [
+        "sha256:accb267d2a89d1343c89c51d6815defecbe26bb107e1a064deb6f018a658e3a0"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:accb267d2a89d1343c89c51d6815defecbe26bb107e1a064deb6f018a658e3a0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DH0WEF",
+      "items": [
+        "sha256:cc57550319200045b2b9a76fa2288ab472e580697f2b9926e1077bf30c2552a9"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/draft_patches.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DXBGRG",
+      "items": [
+        "sha256:3661e70cea35198d53a910587d7a4c27700ffa2cdbc77f478a10443989e730df",
+        "sha256:59cdf9801cde4b46644a09f6a48fff13a819c0a52e90d9a3a403f562ff5c680d",
+        "sha256:68dfcafb6a5f3aa309c79582dd7b7c9fe144424f7a5f54125ca0eb9423101922",
+        "sha256:8c288ea0103b8f11e700a95abe629026325e988f0cb944f9c4fb12c4a5fc8ba5",
+        "sha256:8f78d7bb1f715c0d921b1fdc1f8ada76fb9607f2807b4374e0ef52237be86750",
+        "sha256:9a85dacfca2ee5531921bae9c26e7c067f6cfb8a14e68c4090ebe363a53217c8",
+        "sha256:a3ef76489ac55e580abca6218d02cbaa8266e95069aa21008f53932d05facab4",
+        "sha256:c8e4e974f0615ae7e82c82d1982c94ede472aaaf055061fe51f89249d1c4b0f4",
+        "sha256:cff21c5309bac840079f3afb432513b64998707cc7733349cbdbe53852ce1cd8"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_stage2a_knowledge.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "06d150a39a3468b3be892a0a3b35c633f39c2672",
+          "path": "mcp/tests/test_curation_pipeline_stage2a_knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage2a_knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E03616",
+      "items": [
+        "sha256:2cfab60d748fb43a87003db7bba0f6387a14e92ca9b16e31b00a03d9f62189a4"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:2cfab60d748fb43a87003db7bba0f6387a14e92ca9b16e31b00a03d9f62189a4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E37MZK",
+      "items": [
+        "sha256:fc4f74d76475c8466363d2bad1d2c005fe0281c48241ea4d5254a41f1e31e8e0"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:fc4f74d76475c8466363d2bad1d2c005fe0281c48241ea4d5254a41f1e31e8e0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E5D524",
+      "items": [
+        "sha256:9a3b23061f4b2a2cbbfa6de83d625ea1e59d281d1d25f8c1dd3f4b1ecffb105c"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:9a3b23061f4b2a2cbbfa6de83d625ea1e59d281d1d25f8c1dd3f4b1ecffb105c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E5KN8R",
+      "items": [
+        "sha256:9514db176beacc330b5a2b15bc9e085ab697c1b2b14f914bdee92d55f0949ae8"
+      ],
+      "reason": "Supporting checkpoint serialization field wiring for required_cover_ids_by_inv alongside INV-3KXGK9.",
+      "subject": "hunk:sha256:9514db176beacc330b5a2b15bc9e085ab697c1b2b14f914bdee92d55f0949ae8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EC20CD",
+      "items": [
+        "sha256:fff92e254b29eaf6a2d8315c20f624c318ad0c8dfcb5684e130c20b0dcf6ba37"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:fff92e254b29eaf6a2d8315c20f624c318ad0c8dfcb5684e130c20b0dcf6ba37"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+            "content": "sha256:cd33b0f47f86d52f02e0c23de8400b7067da01fc18cfa8f3b98cb613deb47e8e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1be038e76392392204bc8efb5be612aea168d275",
+            "content": "sha256:92c0cc1ccade535ba36b1fcfb62e96de09a976482e4c890b6d6115dc73f40f1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "602609bdfd89c69a7c3e3d48bdd2599a064d0c58",
+            "content": "sha256:f3ef1925a75713ccc7c0a23fe5fa3f2aae44dfa75a2607afbe3cb8b2d1f48b2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "aa7ab2229f7e68d233d9f274ab81acfb1bb8b7a9",
+            "content": "sha256:ddfd05c48a7f4a335842f1d109856f11eee2da93d6e52ac1f54e1c13996fc03b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ECQXQH",
+      "items": [
+        "sha256:95c68798e49ceabb3fcb5981ebf5a872689c81e97fefdf3d22c3cc5bc6076cd9"
+      ],
+      "reason": "Whole-file anchors on mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml only registered four new BUG-R121 unit-regression test modules; enclosure private scratch root invariant is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EDA4MF",
+      "items": [
+        "sha256:27fb1927e92fea5bbc8baa5813ec5188e30639ccb2c6a9ff5a88ce61ea4c93aa"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:27fb1927e92fea5bbc8baa5813ec5188e30639ccb2c6a9ff5a88ce61ea4c93aa"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EJBTV1",
+      "items": [
+        "sha256:b11b7b459024e7b98f1768b401c67b12ef241f4b292302254e18463468449e90"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EV38SE",
+      "items": [
+        "sha256:1e0123a6130097743a4134b26391feb43867ecade55cb2eb5ff9ec8378d7e997"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EZV2G4",
+      "items": [
+        "sha256:b7cf7da5f24333414cea1880c146985c925608655c4729cfec6db311797a4444"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:b7cf7da5f24333414cea1880c146985c925608655c4729cfec6db311797a4444"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F75QD8",
+      "items": [
+        "sha256:52f12fe4f1ab9192a9935ad7706565552cd5b674219bc814d55fb194db75d0a7"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "61514c38c9ed1d07309ad004cd7d2643ecac43e2",
+          "path": "mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FZ0K8T",
+      "items": [
+        "sha256:e046500223870293936f4fc82ef4d7a2f71928f4d0e33777d11fc38a6fd1bf95"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "550622349beec44f9a38903e77e86ae230662fa6",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+            "content": "sha256:768e42ee645921f752361ad8454628da0ad11174eabf8b994527c5a1c8b7f22d",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_invariant_source_rows"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
+          },
+          "before": {
+            "blob": "8e3d418b72ddbfa9565a78fd5f05deac0479e25d",
+            "content": "sha256:493242d1409b745d92d1cb0efb4739e64f63e1f7f5e20b553744b308eff5ce82",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_invariant_source_rows"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
+          },
+          "id": "RLZ-F1PN33"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GDPS36",
+      "items": [
+        "sha256:9018ece71e305baf2dbe71720000fa91b0bc64d0e55f8e456dda420c5aad78d6"
+      ],
+      "reason": "candidate_briefs.py::merge_invariant_source_rows extracted _merge_into_bucket preserving stale_invariant precedence across duplicate INV-* rows; invariant meaning and 1:1 required_covers parity are unchanged.",
+      "revision": 1,
+      "subject": "INV-B2MCDT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GWRGSE",
+      "items": [
+        "sha256:6cf6e3599580d260bddd7f187ce2bc0933eeed2b5894f3232acc55a96b9c19e3"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:6cf6e3599580d260bddd7f187ce2bc0933eeed2b5894f3232acc55a96b9c19e3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HHC7XS",
+      "items": [
+        "sha256:03f2596aafbd68ff56db9486a7b97814645bde17cb179d74e29d68d7944fc9bf"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:03f2596aafbd68ff56db9486a7b97814645bde17cb179d74e29d68d7944fc9bf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HRZ32X",
+      "items": [
+        "sha256:7edf31dc9cdbb7233915df91a1e98a8159e1e7bec07f4bdff001518b5034820e"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:7edf31dc9cdbb7233915df91a1e98a8159e1e7bec07f4bdff001518b5034820e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HTXKQJ",
+      "items": [
+        "sha256:d9e295051b265b599cc87bd3b51405f6f651d8904ed13e4c2d2b70ada8d92247"
+      ],
+      "reason": "Supporting import cleanup and re-export wiring in stage2/closure.py after extracting family-history helpers into stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:d9e295051b265b599cc87bd3b51405f6f651d8904ed13e4c2d2b70ada8d92247"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HWAX77",
+      "items": [
+        "sha256:9040d41befa703ceccbc1e59745b46ea4555f647b219ab746b2ea452932a7c64",
+        "sha256:ba5aad29fbd3b613ed9eb824e38ae105846b99252cc83628221ffef3039125ba"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+          "path": "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HXBTKA",
+      "items": [
+        "sha256:3d330c837e21fe68bf4da880fd56c8bdb4b5818d46104bc595bae1b904fffada"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:3d330c837e21fe68bf4da880fd56c8bdb4b5818d46104bc595bae1b904fffada"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J1PE7Z",
+      "items": [
+        "sha256:03fc8ada3dc3c1664d6e6c2c4ecceb8ad77732a7c8a4051c1cd994ed11102265"
+      ],
+      "reason": "Supporting delegation to allowed_deferral_dispositions in stage2/relations.py alongside INV-JKPXDF.",
+      "subject": "hunk:sha256:03fc8ada3dc3c1664d6e6c2c4ecceb8ad77732a7c8a4051c1cd994ed11102265"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4d925d7ca82892a578ffec6883c4de929f3f2f3d",
+            "content": "sha256:fa11220f464e0fd4b8d3f14e38777c323492316e09eb2128ca7a1ee9d1f6028d",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "f2c4e1d11181f6c99bf92df3f5ae2de9fa4d2a3e",
+            "content": "sha256:3bffd467e62fd02966513855df67e4317da190ffe8bff7a1801f8c9b5494729e",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-ASMHX4"
+        },
+        {
+          "after": {
+            "blob": "049c5299ea4fe60d4c2f46531972bd5841ea4560",
+            "content": "sha256:2dbdd92452ad4e27d0560c620449d26a9a849eaffc45cc18732c53524dd92244",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+          },
+          "before": {
+            "blob": "003d60c17a3fda4ca11e03e24582348ee79da85e",
+            "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+          },
+          "id": "RLZ-VFEQ98"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-J5H246",
+      "items": [
+        "sha256:6d5bc66cbf9bc2f865d8d28a707f43b0caace6e2b84f3f32d98372006e87cfd6"
+      ],
+      "reason": "BUG-R121@v1: gated in-place new-entry title repair behind allow_new_entry_title_update=False (enabled only in Stage 3 _bind_patch_payload via entry_owners_compatible), wired touched_routes prefix expansion in build_family_candidate_briefs, and enforced stored same-owner DPD aliases and key-only dependent handles in validate_patch_pre.",
+      "revision": 8,
+      "subject": "INV-SXH9ZM"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JHJAA5",
+      "items": [
+        "sha256:c59b6bc32fb90df5ac77cacca280e4242accc445bd2806b6d0163446b7f35937"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:c59b6bc32fb90df5ac77cacca280e4242accc445bd2806b6d0163446b7f35937"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K62CC4",
+      "items": [
+        "sha256:840eea8c2b57975fc30264de369c1764dd8f8d7ec7c4d75ae77df02aca327480"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:840eea8c2b57975fc30264de369c1764dd8f8d7ec7c4d75ae77df02aca327480"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KBBQK3",
+      "items": [
+        "sha256:934c10186a24607c26a8ea003ceaae9dac73d77a46effe3735d14527da1c7b2a"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KCSQ06",
+      "items": [
+        "sha256:7030429f07a4a22d92ca26a3cb6f5056ff8e734800684c5a6ad73312bca68294"
+      ],
+      "reason": "Supporting imports from stage3/mqc_findings.py, delete-only import cleanup, deleted_dependent_docs_by_id propagation, and bind_item_handles formatting in stage3/mqc.py alongside INV-T4TS9R and INV-4C4TPB.",
+      "subject": "hunk:sha256:7030429f07a4a22d92ca26a3cb6f5056ff8e734800684c5a6ad73312bca68294"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KJWTTG",
+      "items": [
+        "sha256:5817d367818ba08fc154cf4fd6475d1baab8bbb441b0edac6118c3ff68cc73af"
+      ],
+      "reason": "Supporting error-handling, parent-walk, and delete-only cleanup in bundle_gate.py alongside INV-1D7XBW and INV-0GBWN7.",
+      "subject": "hunk:sha256:5817d367818ba08fc154cf4fd6475d1baab8bbb441b0edac6118c3ff68cc73af"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KM7SP5",
+      "items": [
+        "sha256:dc0d45c91d373bf68119e1c5a4e5fb22989a2fd6568c6cc8830d1809c8ce6e64"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:dc0d45c91d373bf68119e1c5a4e5fb22989a2fd6568c6cc8830d1809c8ce6e64"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KXV916",
+      "items": [
+        "sha256:d91fd5b412a21328008de63bf6c0e1cb8634ab6e6539ee01aea789a56e8314e0"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:d91fd5b412a21328008de63bf6c0e1cb8634ab6e6539ee01aea789a56e8314e0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M4DKEJ",
+      "items": [
+        "sha256:1d9577054d7e8a1c226e0fb5fa4c96317306cbaa2a4566110fccd30f5d8a4f58"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M67AVB",
+      "items": [
+        "sha256:ab0a30cd0d1ea79e04b3667e84363f15c4919b22765b862e58de96f4db82085c"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:ab0a30cd0d1ea79e04b3667e84363f15c4919b22765b862e58de96f4db82085c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MRV1FT",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test-evidence-lanes.toml to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MVZFH0",
+      "items": [
+        "sha256:eca1381305721889c519fa687d32d6fe0fbada710084330190302f83bc203bd8"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:eca1381305721889c519fa687d32d6fe0fbada710084330190302f83bc203bd8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N4G0J1",
+      "items": [
+        "sha256:ed254973a5cb2f1877f51283d3f76f7a44ef38b5de58386d84897440e84ea34c"
+      ],
+      "reason": "Supporting import cleanup and re-export wiring in stage2/closure.py after extracting family-history helpers into stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:ed254973a5cb2f1877f51283d3f76f7a44ef38b5de58386d84897440e84ea34c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NNBTN4",
+      "items": [
+        "sha256:7605e3756b9df272a4004a83d7102187ac2ea94f50d6c5d73def702f43c9296a"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:7605e3756b9df272a4004a83d7102187ac2ea94f50d6c5d73def702f43c9296a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NQSDY2",
+      "items": [
+        "sha256:c3269d71af6c686dbf204fe4b03be8733ce4581e8b8dc0be81bfde5dbaa6c7d6"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NR324B",
+      "items": [
+        "sha256:669281dde564edd22505503d02d79d48a7edea8815c140ab57ec647af855327a"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:669281dde564edd22505503d02d79d48a7edea8815c140ab57ec647af855327a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_open_worklist_items"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": {
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_open_worklist_items"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-NJYX5V"
+        },
+        {
+          "after": {
+            "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+            "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_structured_mqc_findings"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+          },
+          "before": {
+            "blob": "2844e32a015592013bfa9de948ce8763351fc64c",
+            "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_structured_mqc_findings"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+          },
+          "id": "RLZ-PPVA08"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PNN7K2",
+      "items": [
+        "sha256:e760a877b250a255692adce86fa2cc6dc2c22cda84e2054c368a1997030aac6d"
+      ],
+      "reason": "Moved RLZ-NJYX5V (extract_open_worklist_items) and RLZ-PPVA08 (extract_structured_mqc_findings) to stage3/mqc_findings.py where both functions are now defined (re-exported by stage3/mqc.py to keep mqc.py within the 650-line rail); structured MQC/worklist extraction semantics are unchanged.",
+      "revision": 6,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q64RBS",
+      "items": [
+        "sha256:874cf996682d751ae2d3e17af1230243f82441ec43a4e97b3393b1ba31db44d9"
+      ],
+      "reason": "Supporting import cleanup and re-export wiring in stage2/closure.py after extracting family-history helpers into stage2/family_history.py alongside INV-4706Q5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:874cf996682d751ae2d3e17af1230243f82441ec43a4e97b3393b1ba31db44d9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QK7F0W",
+      "items": [
+        "sha256:b6d1e0d2120c185e4f9a14450bace35ca8b0200433b3edfd522202656c5bdcde"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:b6d1e0d2120c185e4f9a14450bace35ca8b0200433b3edfd522202656c5bdcde"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RKVM0G",
+      "items": [
+        "sha256:8f78d7bb1f715c0d921b1fdc1f8ada76fb9607f2807b4374e0ef52237be86750"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:8f78d7bb1f715c0d921b1fdc1f8ada76fb9607f2807b4374e0ef52237be86750"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RNY4D6",
+      "items": [
+        "sha256:ff9399cb077f50ec952b5cd57b5b5115f5edbfaf2cb20397551e0d75d567d35f"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/overview to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "602609bdfd89c69a7c3e3d48bdd2599a064d0c58",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+          "path": "mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py"
+        },
+        {
+          "blob": "61514c38c9ed1d07309ad004cd7d2643ecac43e2",
+          "path": "mcp/tests/test_curation_pipeline_l121_p0_and_stage2_parity.py"
+        },
+        {
+          "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+          "path": "mcp/tests/test_curation_pipeline_l121_stage2_parity.py"
+        },
+        {
+          "blob": "fc4f17d6a0c09aeca828506c578d583b05c62cb7",
+          "path": "mcp/tests/test_curation_pipeline_stage0_sidecar_and_family.py"
+        },
+        {
+          "blob": "06d150a39a3468b3be892a0a3b35c633f39c2672",
+          "path": "mcp/tests/test_curation_pipeline_stage2a_knowledge.py"
+        },
+        {
+          "blob": "dbb668f092e79adea7cb46f211f07cdc1e249c7c",
+          "path": "mcp/tests/test_curation_pipeline_stage2a_unexplained_and_briefs.py"
+        },
+        {
+          "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+          "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RNYT4S",
+      "items": [
+        "sha256:267a37307eb92881e5c3d8edfb3d23e3188919e98334574f673ec904b3c51819"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:267a37307eb92881e5c3d8edfb3d23e3188919e98334574f673ec904b3c51819"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S45BYP",
+      "items": [
+        "sha256:1417b1b25712bb5eebdb561bc55f4c3a7cd034de229a084d5fdd84cafa654cb4"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:1417b1b25712bb5eebdb561bc55f4c3a7cd034de229a084d5fdd84cafa654cb4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S4MFBM",
+      "items": [
+        "sha256:4c262c08857cfdeb81f62eb22784037a9a05647a324347617b43e1c6e24b6230"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:4c262c08857cfdeb81f62eb22784037a9a05647a324347617b43e1c6e24b6230"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SF36VP",
+      "items": [
+        "sha256:7a2201e5b693777c8816fa0565018f2a2445d578d33b10451fa3b6c23083b92e"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:7a2201e5b693777c8816fa0565018f2a2445d578d33b10451fa3b6c23083b92e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "602609bdfd89c69a7c3e3d48bdd2599a064d0c58",
+            "content": "sha256:f3ef1925a75713ccc7c0a23fe5fa3f2aae44dfa75a2607afbe3cb8b2d1f48b2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "aa7ab2229f7e68d233d9f274ab81acfb1bb8b7a9",
+            "content": "sha256:ddfd05c48a7f4a335842f1d109856f11eee2da93d6e52ac1f54e1c13996fc03b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+            "content": "sha256:cd33b0f47f86d52f02e0c23de8400b7067da01fc18cfa8f3b98cb613deb47e8e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1be038e76392392204bc8efb5be612aea168d275",
+            "content": "sha256:92c0cc1ccade535ba36b1fcfb62e96de09a976482e4c890b6d6115dc73f40f1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SH4WHY",
+      "items": [
+        "sha256:06dc614b067ec38867c230f8fe5d875fd5005994ce95ee8635d820ab2b05cc08"
+      ],
+      "reason": "Whole-file anchors on mcp/tests/evidence-lifecycle.toml and test-evidence-lanes.toml only registered four new BUG-R121 unit-regression test modules and their existing support consumers; catalog integrity invariant is unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SJXG4B",
+      "items": [
+        "sha256:9406b5f94bc15db237e95ab7790c54c5c1fd301bd259aa54642274e8706486d1"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:9406b5f94bc15db237e95ab7790c54c5c1fd301bd259aa54642274e8706486d1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ST264S",
+      "items": [
+        "sha256:c5c4b014328f6f06f304ed37a580fe86716c1c12d90e2b3a5d6ffbd74306de83"
+      ],
+      "reason": "Supporting imports from stage3/mqc_findings.py, delete-only import cleanup, deleted_dependent_docs_by_id propagation, and bind_item_handles formatting in stage3/mqc.py alongside INV-T4TS9R and INV-4C4TPB.",
+      "subject": "hunk:sha256:c5c4b014328f6f06f304ed37a580fe86716c1c12d90e2b3a5d6ffbd74306de83"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SWC7PR",
+      "items": [
+        "sha256:c451aabf91c8e9950e9c46ae94c81dd3f04181e925355b1dc1e04be199b62bcd"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:c451aabf91c8e9950e9c46ae94c81dd3f04181e925355b1dc1e04be199b62bcd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T8JMP8",
+      "items": [
+        "sha256:690de70a3eb9c263b268592d0a2aac79d398c09be04ee955ecc6c0652aeb1ed5"
+      ],
+      "reason": "Supporting required_cover_ids field, stage2/unexplained imports, delete-only helper extraction, quote-corpus refactor, and fallback wiring in stage2/knowledge.py alongside INV-3KXGK9, INV-08811C, and INV-0GBWN7.",
+      "subject": "hunk:sha256:690de70a3eb9c263b268592d0a2aac79d398c09be04ee955ecc6c0652aeb1ed5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c182b2a79412a84e43b3120f98e017ff00675e37",
+            "content": "sha256:cd33b0f47f86d52f02e0c23de8400b7067da01fc18cfa8f3b98cb613deb47e8e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1be038e76392392204bc8efb5be612aea168d275",
+            "content": "sha256:92c0cc1ccade535ba36b1fcfb62e96de09a976482e4c890b6d6115dc73f40f1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T9NT5B",
+      "items": [
+        "sha256:dd25fa08a5d86680efa4aa0594d9b8d93719a716e21ccce0a4aab16e926b6453"
+      ],
+      "reason": "Whole-file anchor on mcp/tests/test-evidence-lanes.toml only registered four existing BUG-R121 unit-regression test modules; lane catalog survival invariant is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TX4SEZ",
+      "items": [
+        "sha256:657d3758954751daa737817b5dcda902e80779caf65749d960c33f88ed444d92"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-61S4SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-64SF86",
+          "revision": 1
+        },
+        {
+          "id": "INV-A2P54N",
+          "revision": 1
+        },
+        {
+          "id": "INV-H5V43V",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9A19X",
+          "revision": 1
+        },
+        {
+          "id": "INV-XNMKM3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-TYFJE0",
+      "items": [
+        "sha256:a8d41a346fe4ea6c78b2ae575ab213464b88f90e0354c76efb0670aa1411bc22"
+      ],
+      "reason": "Examined all 6 members after optional aliases parameter touch on INV-H5V43V (no_impact); attributable assumption custody and typed producer handoff guarantee remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-JGJEJY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TZZR3B",
+      "items": [
+        "sha256:00d3fb817543392711590eb525a4f4ce626b33ab4d2b72fe6a38f4f8679ab8f2"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_l121_stage2_parity.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+          "path": "mcp/tests/test_curation_pipeline_l121_stage2_parity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_l121_stage2_parity.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V1JQMF",
+      "items": [
+        "sha256:5e384b864485c2b87e1f22a7dc2950b66d7093201019988bc1f91ccb31bf3567"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:5e384b864485c2b87e1f22a7dc2950b66d7093201019988bc1f91ccb31bf3567"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V2V952",
+      "items": [
+        "sha256:606b5da1562571e49fb14309f5970c237ef177c7a59a0ad4edef47ebe6b269dd"
+      ],
+      "reason": "Created onboarding card and refreshed sidecar citations for onboarding:mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "9ffd62ddfc46fc0e3cc26a404974818aa053f11d",
+          "path": "mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_l121_l118_l120_hardening.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V9VCJT",
+      "items": [
+        "sha256:b0add7003294f7948d2f571ed5fe7c55797b010a69594888bc57d880c0fc4496"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:b0add7003294f7948d2f571ed5fe7c55797b010a69594888bc57d880c0fc4496"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VCC58P",
+      "items": [
+        "sha256:8683317730d7e96d659d7e300f7c69f11449fac43c5a653e8fef85c21f2bba88"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/draft.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/draft.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VRRXGW",
+      "items": [
+        "sha256:af41047d14a7741271cb5b604ca27bfa5c0046c4ee3d65f2cf89fbb720ec3d32"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:af41047d14a7741271cb5b604ca27bfa5c0046c4ee3d65f2cf89fbb720ec3d32"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VW1GK7",
+      "items": [
+        "sha256:76ef37bfbdaa5623292e526c78d34979c986e866d21584cd64077e4816cd1bc2"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:76ef37bfbdaa5623292e526c78d34979c986e866d21584cd64077e4816cd1bc2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W0720A",
+      "items": [
+        "sha256:e8baeab3c92982eab4ec24f6cfb3930d76505bd7fb2f804477fee8e5916dc9e3"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:e8baeab3c92982eab4ec24f6cfb3930d76505bd7fb2f804477fee8e5916dc9e3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WG1T3N",
+      "items": [
+        "sha256:992fe009f47211029f12fc178b434a3d23c3aeefe8e63b5cedace1486f2cc136"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:992fe009f47211029f12fc178b434a3d23c3aeefe8e63b5cedace1486f2cc136"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WK85KQ",
+      "items": [
+        "sha256:181da0be7b5287cda950cac3f4bd3da7029fec8e42b25aa073500815a867db92"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WS5N79",
+      "items": [
+        "sha256:d87dd9b9fe41ee825d6688ebaa814caaf150c78e8bd4ab64ed3fffa761d76c63"
+      ],
+      "reason": "Supporting BLOB_DIFF_ARGS import, _STAGE0_DIFF_ARGS constant, and GIT_DIFF_OPTS isolation inside stage0/prep.py alongside INV-5BJJV7.",
+      "subject": "hunk:sha256:d87dd9b9fe41ee825d6688ebaa814caaf150c78e8bd4ab64ed3fffa761d76c63"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WXGHV5",
+      "items": [
+        "sha256:cae8b561eacfe49b78306e60c985615ece5b2555fa9107908baf60c490119368"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/src/agents_remember/application/overview to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "d0ef271c125ac411b0591446ed21c79c561eb822",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/bundle_gate.py"
+        },
+        {
+          "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+        },
+        {
+          "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
+        },
+        {
+          "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        },
+        {
+          "blob": "5857356ef1e14a3a87f0563085d9fca1fbf4e53d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+        },
+        {
+          "blob": "dfd037c16c29f85be9bd19a192eb02d3e300b63d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py"
+        },
+        {
+          "blob": "d4e1d56c017662d29052e2dde3bb65db879f092f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+        },
+        {
+          "blob": "7dbc080b2c9fd923df953654fc7de41eb9080a7f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_evidence.py"
+        },
+        {
+          "blob": "59a8c7d4c3d169d298c3bd936517f022c54de272",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dependent_removal.py"
+        },
+        {
+          "blob": "4d925d7ca82892a578ffec6883c4de929f3f2f3d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        },
+        {
+          "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/family_history.py"
+        },
+        {
+          "blob": "049c5299ea4fe60d4c2f46531972bd5841ea4560",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/handles.py"
+        },
+        {
+          "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+        },
+        {
+          "blob": "71db0544d87f440525d84b49cd3fedd10725cbca",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py"
+        },
+        {
+          "blob": "9ca9439d1d858f40159ec2df4fdfca3c05bac07e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/unexplained.py"
+        },
+        {
+          "blob": "ddf35c928511b2e7f5cda98a73d7c7290966262a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
+        },
+        {
+          "blob": "ba36a08db90cd7fed67635e3b27e99840fbbaf2a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc_findings.py"
+        },
+        {
+          "blob": "550622349beec44f9a38903e77e86ae230662fa6",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py"
+        },
+        {
+          "blob": "df8526052af92130dce825b6edb615848117adcb",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py"
+        },
+        {
+          "blob": "b67d644aa95040d793f8abe8e4ec5e6e33f4080e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge_context.py"
+        },
+        {
+          "blob": "b260b6065fee1bb86320a9d6847b6ad9440c489e",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/marks.py"
+        },
+        {
+          "blob": "ad84ff09e0cee262a912897176d6fd2c7b1e395d",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/family_rows.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WYKY7K",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated onboarding card and refreshed sidecar citations for onboarding:mcp/tests/evidence-lifecycle.toml to reflect BUG-R121@v1.",
+      "sources": [
+        {
+          "blob": "602609bdfd89c69a7c3e3d48bdd2599a064d0c58",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X6RQX3",
+      "items": [
+        "sha256:b95b2201e51979f2c286c33d05a4dc0f6b470d97d0283ef77b0b03ecfeb3c010"
+      ],
+      "reason": "Supporting import, git_run env parameter threading, _cover_identity helper, and delete-only extraction/re-export of draft_patches.py alongside INV-9WD3D5 and INV-0GBWN7.",
+      "subject": "hunk:sha256:b95b2201e51979f2c286c33d05a4dc0f6b470d97d0283ef77b0b03ecfeb3c010"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-08811C",
+          "revision": 1
+        },
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 3
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 11
+        },
+        {
+          "id": "INV-19MXS9",
+          "revision": 1
+        },
+        {
+          "id": "INV-1D7XBW",
+          "revision": 1
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3KXGK9",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4706Q5",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-5BJJV7",
+          "revision": 1
+        },
+        {
+          "id": "INV-5T9178",
+          "revision": 1
+        },
+        {
+          "id": "INV-63X5B2",
+          "revision": 1
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 5
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-9WD3D5",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 7
+        },
+        {
+          "id": "INV-B2MCDT",
+          "revision": 1
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-CKRWRM",
+          "revision": 1
+        },
+        {
+          "id": "INV-CXTDCX",
+          "revision": 2
+        },
+        {
+          "id": "INV-E2F20H",
+          "revision": 1
+        },
+        {
+          "id": "INV-FJEF7N",
+          "revision": 1
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 5
+        },
+        {
+          "id": "INV-JKPXDF",
+          "revision": 1
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 8
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-N0WQ0D",
+          "revision": 1
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 8
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-T4TS9R",
+          "revision": 1
+        },
+        {
+          "id": "INV-TC2R90",
+          "revision": 1
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 2
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 6
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 7
+        }
+      ],
+      "id": "ROW-X7NYY3",
+      "items": [
+        "sha256:da61ef88aaf9d76ceec1c3213c51ac210e0f6550eb4f502dc25e6a9c72abf125"
+      ],
+      "reason": "BUG-R121@v1: examined all 46 members (36 existing including strengthened INV-0GBWN7, INV-SXH9ZM, INV-K478W9, INV-CXTDCX plus 10 newly authored BUG-R121@v1 invariants) and extended the guided curation core joint guarantee for Stage 2/3 closure provenance, strict scoped new-entry authorization, Stage-3-only in-place title repair, Stage 2 disposition/brief parity, and L117/L118/L120 micro-hardening.",
+      "revision": 18,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XBR899",
+      "items": [
+        "sha256:79c28f01984dade394d5bda2ec1f2984a3b8c4c089302b0b5efe4088fb8108c4"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:79c28f01984dade394d5bda2ec1f2984a3b8c4c089302b0b5efe4088fb8108c4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XJVKNH",
+      "items": [
+        "sha256:59cdf9801cde4b46644a09f6a48fff13a819c0a52e90d9a3a403f562ff5c680d"
+      ],
+      "reason": "Supporting delete-only import/fixture cleanup after split to test_curation_pipeline_stage2a_unexplained_and_briefs.py and updated zero-cover no_impact assertion alongside INV-3KXGK9 and INV-0GBWN7.",
+      "subject": "hunk:sha256:59cdf9801cde4b46644a09f6a48fff13a819c0a52e90d9a3a403f562ff5c680d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XMS9M2",
+      "items": [
+        "sha256:abb5bb5797fa6ed9d24cce02dd0e1d63d407ad488aacc1905c584c3ee3821da2"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:abb5bb5797fa6ed9d24cce02dd0e1d63d407ad488aacc1905c584c3ee3821da2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "37b70b469c14656deceb2a50df85d289a8a17ae2",
+            "content": "sha256:2af53c647e1425fa104178fcc6beabd5ca464871a6563b08be04d1afd4552c70",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "before": {
+            "blob": "a5381bcad2f9c43b65134fe6b0e5dd0e0ce4e222",
+            "content": "sha256:f92997005b66c0d8ab1ef52515e5582217e1654a588791f511001db6bfe58a38",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_c04_last_dpd_missing_dependents_dir_and_post_mqc_checkpoint_roundtrip"
+            },
+            "path": "mcp/tests/test_curation_pipeline_stage2b_dependent_removal_e2e.py"
+          },
+          "id": "PRF-AZDWM9"
+        },
+        {
+          "after": {
+            "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+            "content": "sha256:78745a6c010bad945ed5c46f4bd2089d70c424e7a9557ca4bd176ad5c9ed1055",
+            "locator": {
+              "kind": "symbol",
+              "name": "PostMqcCheckpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:9b51ac16f1636a54414f895675ed0d06ab9aab25becdde3d18879cceed17fc39",
+            "locator": {
+              "kind": "symbol",
+              "name": "PostMqcCheckpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-37YGD5"
+        },
+        {
+          "after": {
+            "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+            "content": "sha256:8fc232ad67a1736ed96ea8f2b7c88fdadec5b4faf501aea840a79fa3fd93fac7",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_stage_objects"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:99eb76d70100ea5cdb87bffe8149afda0ee55b673562618216cd683dc535b78f",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_stage_objects"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-606J5M"
+        },
+        {
+          "after": {
+            "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+            "content": "sha256:af8337094223f3556b8bf9c6b5dde5e88ed976d7f39f2375807264c9e3378960",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:6c5506c0232b91b1ebd5098b6689ffe81e5c363ad7a8864ffc34995b2b58d2af",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-E554S9"
+        },
+        {
+          "after": {
+            "blob": "d0f28d7177832999a60cc475d6af1e326cfb8021",
+            "content": "sha256:251308062b0570f3dabd483909ebe6a79c023884a8ac9120093aaa8f24163644",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "before": {
+            "blob": "a7c30f7d0b424cd389335be96b1493bbd6fb4ec1",
+            "content": "sha256:8d13147ad13e2cd320fdd2c4988a6edc774757866a699880116f3ec82b0aac57",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_post_mqc_checkpoint"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+          },
+          "id": "RLZ-Y95EJV"
+        },
+        {
+          "after": {
+            "blob": "5360218f68d962d4dcb6b562bf9e3b0db5cb56ea",
+            "content": "sha256:4f3f9978e393ed299289ab559b8a2543fefc000e8aadf9d741e72ebab333c3e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage2Result"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "before": {
+            "blob": "f477f9415fef1bf4d1905f167e4051c2bd3316b6",
+            "content": "sha256:e43d196d364b292dbf8007fb8060c8336c56949602f1c1b49de78f817a275cba",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage2Result"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py"
+          },
+          "id": "RLZ-Z4B19K"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-Y0922W",
+      "items": [
+        "sha256:34f7efd1454e9440bc225b276488c746d0e97b0123728a83544cd4244ee75ab9"
+      ],
+      "reason": "BUG-R121@v1: added deleted_dependent_docs (deletedDependentDocs / Stage2Result.deleted_dependent_docs_by_id) to PostMqcCheckpoint and checkpoint_refs.json so verified reverse-retarget dependent deletions persist across repair rounds.",
+      "revision": 8,
+      "subject": "INV-K478W9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YC40YM",
+      "items": [
+        "sha256:c1e98795469f46931e8cbb53222f6c2a9bc76a24f140a40f1d2091aaff4286f7"
+      ],
+      "reason": "Supporting imports, alias parameter threading, and dependent-token wiring in stage2/dtos.py alongside INV-T4TS9R, INV-CKRWRM, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:c1e98795469f46931e8cbb53222f6c2a9bc76a24f140a40f1d2091aaff4286f7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z04NW1",
+      "items": [
+        "sha256:9955610e0eecf9f10edb89cb71270181a39cb9c3aa629f17d87bb324f3a1a7ef"
+      ],
+      "reason": "Supporting imports, exports, docstrings, and deferral/alias helper wiring in stage2/dependent_removal.py alongside INV-T4TS9R, INV-JKPXDF, and INV-N0WQ0D.",
+      "subject": "hunk:sha256:9955610e0eecf9f10edb89cb71270181a39cb9c3aa629f17d87bb324f3a1a7ef"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z6K4QN",
+      "items": [
+        "sha256:1777f0087228512337a806f62648460ba8fc6bacf9b4136d4efc1c4ea6af992c"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:1777f0087228512337a806f62648460ba8fc6bacf9b4136d4efc1c4ea6af992c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZX8FM2",
+      "items": [
+        "sha256:cdb3effa2d4ebd86cd747108ca903cda468c8bf0921abd2cac06ab752a68f774"
+      ],
+      "reason": "Supporting dataclass fields, imports/re-exports, contract-error/unreadable-doc plumbing, and delete-only extraction of moved helpers in stage2/dependent_evidence.py alongside INV-T4TS9R and INV-N0WQ0D.",
+      "subject": "hunk:sha256:cdb3effa2d4ebd86cd747108ca903cda468c8bf0921abd2cac06ab752a68f774"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZYH5QD",
+      "items": [
+        "sha256:ba88bf42f263a5ed48559c21fa916543d73774809e42400a7912817497313ddc"
+      ],
+      "reason": "Delete-only removal of dead _confined_sidecar_path helper in stage3/rejudge_context.py reflected in INV-0GBWN7.",
+      "subject": "hunk:sha256:ba88bf42f263a5ed48559c21fa916543d73774809e42400a7912817497313ddc"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bdcf73103a96aa706f09a58f023334e170818f25c50f9c242fa6e850004911f7",
+      "record": "DPD-78737N",
+      "revision": 91,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b68ecebc32bb3b3aab77fd1a1986b6d4a990313930dba47fb3ac903b1da4d63e",
+      "record": "DPD-ZMQ523",
+      "revision": 81,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:4f1a4e1a10fcf10726a2b72e1cda32e5cef2d56a547a631106b42c63c0a988f6",
+      "record": "DPD-ZT8YY7",
+      "revision": 92,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b0e73779ec5baacd3dbdee92f2df9da34074ade5cf44ccfda25a61c3eed50d6",
+      "record": "FAM-Q20PAQ",
+      "revision": 18,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6023321c55ccacb95c08b82b13fa2de1c84cf475da208ec9126710878a79b41a",
+      "record": "FCL-0HYCJK",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:202e2b4adecebd4ee918b2b3e546e5d420f905724f70e12a78700b93175140cd",
+      "record": "FCL-0WNVHE",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:83e304904116f83c5405520b18faa27da6528d5b7d4a0ba46f426eeb40a8dce6",
+      "record": "FCL-147BR8",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:27f3fddcb84ec6679dac73ce1131816920ae9f2be25f7e20dace2ac22a7ab30f",
+      "record": "FCL-1EF2MY",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:46c220ff8e35961715d5e0ebde3a318ea1b5badc2de5f15383f499f4247dbacd",
+      "record": "FCL-1XSH1W",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ad5d03616221e79056f28011f92a6b1894d7d114a7df5975c4e192b325c16702",
+      "record": "FCL-23Q775",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0f38d31149e80de406c57d61952654ad67beac6b9ba50f3fe09cc29a6e0c33d4",
+      "record": "FCL-52DQ0F",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6ec1532d1f902c6251121681a00fdbf96efcd85cf7258c0c434c12d095770f08",
+      "record": "FCL-594054",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:81866351dbc718d6f28ed325599dc700b9cdd56159f3dff9a42a0635f5bd67f2",
+      "record": "FCL-6Z6CBZ",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b72dbdf0700fa82226978f3fe89357b6983c3ecf1a22da3ca716d35a54feecc",
+      "record": "FCL-77SYA3",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:229d507bdbc04d1eb560f8a475efd2fe09cfaf8ff846d623b8fcb5342c86b6a7",
+      "record": "FCL-9AT0MD",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:131157732d2a64e6ee1391a20959f33d3d4c8121340deaeb64ffe704f56c8b19",
+      "record": "FCL-B31Y0Z",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:16e3661d1292a18d06fbbbc6e5de772bdcc1e92009b78933ce846f005f3dbebc",
+      "record": "FCL-BBN5J2",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5f66a1cdd18ba14c225804621841f8820f708454466ea4bca5b7799ed5419540",
+      "record": "FCL-C8VNBG",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:37460d348763d397f19dbd4083c1319cbf22277b328ab5c6dab3998ba875b2b5",
+      "record": "FCL-ET7YG8",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b951f02ff8e27755c472478332a1f4d0dc8a51c84fa41ded1e385a8c5aa20666",
+      "record": "FCL-ETP9QR",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e8a0102bda47fda635b80e2f8ec8f42289e6ee195e6d964ffbf8275fc08f33fc",
+      "record": "FCL-N2RR54",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:64c389aa128a766cca7db464db7a00d87a5b8693087f9aa6c741b87d1cb8c4f4",
+      "record": "FCL-NXXVNM",
+      "revision": 3,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:43feb2fa326b849b23c8471b406f8f1d294f78fa4a34f68b45951e12a9bf118e",
+      "record": "FCL-V62AM8",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a73064c16abfc0f756bc1da110bf8d5e72b0d1a088d06e78feeff750a9f60cf5",
+      "record": "FCL-WNCK4N",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:38b166c4a9079b3a3e0b00f76597e53c6deade5a11c07ba8682faf1e95c1fa5b",
+      "record": "FCL-Y8D1D0",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a7c3c4b14843e51e7847d24cd46ffffc872d61e246ecb921260b579e5d78d9e8",
+      "record": "FCL-YC1J8S",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c3376058a06c753abd9a53782193ec8be3d6f207b51f0e4445de1dac25bb100a",
+      "record": "FCL-YYJJTF",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:92562fc1beef79213aa855e2c72d1a9575ea4da57a50cb4bf13e7e5194d15fb9",
+      "record": "INV-08811C",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:987ee3dcba793895da167dcb29fc80122bf8d172c26a9e4cf1c876a38b9f7c80",
+      "record": "INV-0GBWN7",
+      "revision": 11,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3d78eb4d9c85c788e29c7f2e87736552fb889a9379a1c84e51d2dc784dd25327",
+      "record": "INV-1D7XBW",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e59e7847eb9ae9b8eda4d9b0577300396521c28ba691dafd704c9cd1a61ca16f",
+      "record": "INV-3KXGK9",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a70edd3b36a2d4314bf22e77f499b594467501c89b2e3b4cdade9f3c5f94d1cf",
+      "record": "INV-4706Q5",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a461c8652729ec567e46210dad67e78f8257102b6cf4488762d0c4811980121c",
+      "record": "INV-5BJJV7",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c42fc398045d037750cbdc91b60cef003ec72858ba4fde9291d262742ecb78a2",
+      "record": "INV-9WD3D5",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8d6549db63b564e54158db3efc2bc883e19a629e8db1de275a8b6d691d965d7d",
+      "record": "INV-CKRWRM",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d29316e85058629b320e3697472e1ce90ec8e80d93f19eb174071600afa147eb",
+      "record": "INV-CXTDCX",
+      "revision": 2,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1f888d26610440814116175a38cb30b02e9b51267a1db59a9a34d5f888ddb68e",
+      "record": "INV-JKPXDF",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:500d42360eb19cc59cd4e62dda53b7ff81ff888a57e0f7d79a9b6b1f8e7bd51d",
+      "record": "INV-K478W9",
+      "revision": 8,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a1ed209fdc13b3db1bc53ec3a01f8f59026af86becb1e442f0b98f3e4b48a1a5",
+      "record": "INV-N0WQ0D",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:dc067d2f5af85c197b3ad7b22dd6c9e9076e24a67f913773af2135598342dad6",
+      "record": "INV-SXH9ZM",
+      "revision": 8,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c2640c6c39ac1c85b9ae905bc58159ff4fbf3b9e405f93502b258c24ff763460",
+      "record": "INV-T4TS9R",
+      "revision": 1,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:882fd3b4eca5cf05af3345f778b7fa74a2f000d321ae071c6ecd163c8d06cb08",
+      "record": "PPK-0APAHP",
+      "revision": 5,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c12cb44794817edca482e7ad354deebf5e52d609c0b6ef0caabb2f5f3bd967fb",
+      "record": "PPK-J1Z84Y",
+      "revision": 4,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c82c5c9c0fbc7b31d713830ec5df27edefbad02d1b1fe125b329327bf53dee2f",
+      "record": "PPK-J74STG",
+      "revision": 6,
+      "writer": {
+        "at": "2027-01-01T12:54:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L121",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "27010109-0003-4000-8000-261112000121",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

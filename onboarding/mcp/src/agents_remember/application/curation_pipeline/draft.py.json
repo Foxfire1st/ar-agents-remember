@@ -3,25 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-        "content": "sha256:1ca49758c9f5a87455bc08fc8f5ad9e105666e36be973141df1d466a43069743",
+        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+        "content": "sha256:40cd5ceb4d2822611c3928f1949fc5e1f2b19d19c9f96b602b7124bf97e4afc9",
         "locator": {
           "kind": "symbol",
-          "name": "_apply_patch_core"
+          "name": "merge_history_rows"
         }
       },
-      "id": "RLZ-N50EGN",
-      "invariant": "INV-0GBWN7",
+      "id": "RLZ-NERR7E",
+      "invariant": "INV-1D7XBW",
       "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
+        "handoffEntry": "BUG-R121@v1 §2.1",
+        "leaf": "261112-BUG-L121"
       },
-      "rationale": "Atomically validates entry/record removal permissions, handle owner conflicts, and baseline disposition flip/removal bans on a staged copy before mutating draft state.",
+      "rationale": "Deduplicates merged history covers by semantic id/handoff identity so string and object forms never produce duplicate cover entries.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
         "content": "sha256:6f73f6e01fab6db9e6bdc5cda582af575f0504d087c7e2e1364df1edf096a618",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
         "content": "sha256:1df9c39cc685dd23d0095affcb0a124d3b7b0eb09fe6aa8cd8ed1380777e127a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+        "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
         "content": "sha256:4afac36c99020230de2ed380a8b9162b4c165318533e0592ee6df3785149a68c",
         "locator": {
           "kind": "symbol",
@@ -72,48 +72,18 @@
       },
       "rationale": "Derives record subdirectories from RECORD_PREFIXES and RECORD_DIRECTORIES so PPK and FCL resolve to proof-packages and formal-claims within the 650-line file cap.",
       "role": "propagation-persistence"
-    },
-    {
-      "anchor": {
-        "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-        "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
-        "locator": {
-          "kind": "symbol",
-          "name": "apply_repair_patch"
-        }
-      },
-      "id": "RLZ-YDBSDH",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-0GBWN7",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Enforces baseline_dispositions flip-ban (blocking unauthorized history flips and removals unless in authorized_flip_subjects) and forbids all remove_record_keys and remove_entry_ids removals during guarded repair patch application (no PatchScope).",
-      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and supports strength-ranked `merge_same_pass` history merges without semantic disposition flip-ban vetoes.",
+      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and supports strength-ranked `merge_same_pass` history merges with semantic cover deduplication (`_cover_identity`, `_merge_cover_items`, `merge_history_rows`) without semantic disposition flip-ban vetoes.\n\nAnchor: `HandoffDraft`; `_cover_identity`; `_merge_cover_items`; `merge_history_rows`",
       "targets": [
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:1711674700d4e0bbe61bdb9fc04149c87bc479b04ed3f0b943e9b34907cd75dc",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
+            "content": "sha256:c8cddbc121d92ff24922831d0f4f8d884e65900afa4b46b9e5c8006238688194",
             "locator": {
-              "kind": "symbol",
-              "name": "merge_history_rows"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:689dc178a066afdc6689a06dc1b75ba3703810874a746acbab82054675e2f94c",
-            "locator": {
-              "kind": "symbol",
-              "name": "HandoffDraft"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -125,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
             "content": "sha256:6b49b121e7d21d8047b27a687f80d6992b9bb38ceead9f3c5d938efa3a4f39f1",
             "locator": {
               "kind": "symbol",
@@ -161,71 +131,16 @@
       ]
     },
     "3": {
-      "note": "`apply_scoped_repair_patch` enforces `PatchScope` (with non-`INV-*` default and explicit `allowed_remove_history_subjects`) and `apply_repair_patch` restricts unscoped removals; both check `_draft_owner_conflicts`, purge removed keys from `ProvenanceLedger`, and record disposition changes atomically via `_apply_patch_core`.",
+      "note": "`apply_scoped_repair_patch`, `apply_repair_patch`, `_check_patch_scope`, `_draft_owner_conflicts`, and `_apply_patch_core` live in `draft_patches.py` (re-exported by `draft.py`) and enforce `PatchScope`, new-entry title-repair-compatible owner checks, provenance purges, and atomic staged commits.\n\nAnchor: `apply_scoped_repair_patch`; `apply_repair_patch`; `_check_patch_scope`; `_draft_owner_conflicts`; `_apply_patch_core`",
       "targets": [
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:416053bf81aed87548c749d2a5efa36e4ec40b101ad6a8a553f4880aafbdaaf0",
+            "blob": "3eb32dc7d2e75c9f11047cd1f633cc7ce31fce5e",
+            "content": "sha256:c5ca4e7c481172881d80ad6b67afdb1975dce69192f2bd968d0ac0c24b0dc85c",
             "locator": {
-              "kind": "symbol",
-              "name": "PatchScope"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:9d8b54c2162f13723007035eeff2b26888c5df2e939cdca71316693ef80ef03f",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_patch_scope"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:6dfa335a03d4c16e5f9e8beec32603db950d41bebc518b106d65e5a183ffdbcd",
-            "locator": {
-              "kind": "symbol",
-              "name": "_draft_owner_conflicts"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:1ca49758c9f5a87455bc08fc8f5ad9e105666e36be973141df1d466a43069743",
-            "locator": {
-              "kind": "symbol",
-              "name": "_apply_patch_core"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:b1777880b584ee58347d6655e2f5b36cf029b4826ebb5efeb25879f37254a0c1",
-            "locator": {
-              "kind": "symbol",
-              "name": "apply_scoped_repair_patch"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
-            "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
-            "locator": {
-              "kind": "symbol",
-              "name": "apply_repair_patch"
-            }
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft_patches.py"
           },
           "kind": "code"
         }
@@ -236,7 +151,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
             "content": "sha256:df7e76bb1d9e1939220c4fcab3d4f0bcfa9a737bfc8b00c81db97169617aec6e",
             "locator": {
               "kind": "symbol",
@@ -247,7 +162,7 @@
         },
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
             "content": "sha256:a28f0142a26a5fd7e2ed96c71a43832c65108765706572bb7c619d52d5cca700",
             "locator": {
               "kind": "symbol",
@@ -258,7 +173,7 @@
         },
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
             "content": "sha256:23d5acb3f13e3a5649eb9c64d4792692d262b8388e737d868bf1b0906142c071",
             "locator": {
               "kind": "symbol",
@@ -269,7 +184,7 @@
         },
         {
           "anchor": {
-            "blob": "ad84d8257fcb2f79cfe45fd855c225cf7ff46331",
+            "blob": "c3d33feb5b887d3086d46f22c5e8e868b1a404ab",
             "content": "sha256:6cad754901660992f4354d91f12e9175066ad0de187dfea317cc6b983d969d59",
             "locator": {
               "kind": "symbol",

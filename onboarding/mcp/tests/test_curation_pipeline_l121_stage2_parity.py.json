@@ -1,0 +1,109 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_l121_stage2_parity.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "content": "sha256:683a488575a7b9faa0ef88ffb39d11033a5d07a33b81181561211aa96de020e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_p1_and_c06_ungrounded_downgrade_remove_covers_and_merge"
+        }
+      },
+      "facet": "Proves ungrounded downgrades require non-removed required covers, strip handoff and remove:true cover edits, and deduplicate string vs object covers in merge_history_rows.",
+      "id": "PRF-4YKNX5",
+      "invariant": "INV-1D7XBW",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.1",
+        "leaf": "261112-BUG-L121"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "content": "sha256:5f59c83ac98bc5953e839d67e7d2301a6558e85b0431c256871c369fb14289d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_p1_delete_only_hunks_and_route_matched_family_briefs"
+        }
+      },
+      "facet": "Proves covered delete-only unexplained hunks reject author and attach decisions and accept only no_invariant.",
+      "id": "PRF-96YNAD",
+      "invariant": "INV-08811C",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.3",
+        "leaf": "261112-BUG-L121"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "content": "sha256:c92e17d92eea4a503fc8442ac3c16bb458faaa9c12a7ae3108efb4067601bd63",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_p1_same_file_unions_owned_and_rank_guards_outcomes"
+        }
+      },
+      "facet": "Proves same-file screening validates against unioned owned IDs and prevents a weaker second file from overwriting a stronger invariant outcome.",
+      "id": "PRF-DW0N34",
+      "invariant": "INV-CKRWRM",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.2",
+        "leaf": "261112-BUG-L121"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "content": "sha256:b6442496164db997cc4a1a9cfb10411672433ae0879b9d64b32e029a19f435f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_p1_duplicate_iid_merge_preserves_stale_precedence"
+        }
+      },
+      "facet": "Proves duplicate INV-* rows merge with stale_invariant precedence and unioned owned entry IDs.",
+      "id": "PRF-FD2631",
+      "invariant": "INV-CKRWRM",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.2",
+        "leaf": "261112-BUG-L121"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+        "content": "sha256:5f59c83ac98bc5953e839d67e7d2301a6558e85b0431c256871c369fb14289d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_p1_delete_only_hunks_and_route_matched_family_briefs"
+        }
+      },
+      "facet": "Proves _active_family_briefs passes changed_files as touched_routes and keeps route-prefix-matched families Tier 1 without guarantee truncation.",
+      "id": "PRF-GANPN1",
+      "invariant": "INV-3KXGK9",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.4",
+        "leaf": "261112-BUG-L121"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Stage 2 parity tests verify required-cover ungrounded downgrades, `remove: true` cover stripping and semantic merge deduplication, duplicate `INV-*` stale-precedence merge, same-file unioned-owned validation and rank guards, covered delete-only `no_invariant` admissions, and route-matched Tier-1 family briefs.\n\nAnchor: `test_stage2_p1_and_c06_ungrounded_downgrade_remove_covers_and_merge`; `test_stage2_p1_duplicate_iid_merge_preserves_stale_precedence`; `test_stage2_p1_same_file_unions_owned_and_rank_guards_outcomes`; `test_stage2_p1_delete_only_hunks_and_route_matched_family_briefs`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4ac2f7d118ceebdce16fe2c102a30184e78ff31d",
+            "content": "sha256:79aca9c0b3b21ba206a60d8832e79e2746df28a813dbe0875d130f2f948eb992",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

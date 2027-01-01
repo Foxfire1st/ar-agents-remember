@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
         "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
         "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,79 @@
     },
     {
       "anchor": {
-        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:c7a35651399c3792ae634a531b92655a77bbb8e50056ba45151664e20f294fab",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_stored_family_routes"
+        }
+      },
+      "id": "RLZ-A7YSJC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Synthesizes route patches and provenance for stored non-retired families without conflicting keep/routes fields.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:f5af84bfca891394bc32cd544b14527d89ff8dfabc2706605bb86df160ea56f7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_flip_family_history"
+        }
+      },
+      "id": "RLZ-DDQ5A3",
+      "invariant": "INV-9WD3D5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.1",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Unions known_ex, stored members, and INV-* draft family members on eligible rerouted rows without ever backfilling examined onto existing changed rows, and records history provenance from the triggering member call.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:46d01b6a9631489d9103d4941eb90389a23ec79fdd73ddb92c0657cb8da7ffb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_changed_family_record"
+        }
+      },
+      "id": "RLZ-E94MDE",
+      "invariant": "INV-5BJJV7",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §2.5",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Requires not recs before accepting the unchanged-prior history-only restatement branch so non-empty key-only or unmatched records are rejected.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:3508d3a16039935910b005a3eede5dcf32aecfd36207c5d7a849bfc54deb3bf1",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_family_member_routes"
+        }
+      },
+      "id": "RLZ-J08PAE",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Normalizes family examined lists and closes uncovered member routes across both draft records and stored FAM-*.json files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
         "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
         "locator": {
           "kind": "symbol",
@@ -57,8 +129,26 @@
     },
     {
       "anchor": {
-        "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
-        "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:3508d3a16039935910b005a3eede5dcf32aecfd36207c5d7a849bfc54deb3bf1",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_family_member_routes"
+        }
+      },
+      "id": "RLZ-WT0SM2",
+      "invariant": "INV-9WD3D5",
+      "origin": {
+        "handoffEntry": "BUG-R121@v1 §1.1",
+        "leaf": "261112-BUG-L121"
+      },
+      "rationale": "Threads stored family bases, provenance, optional known_history, and triggering member entry provenance through family route closure so incremental drafts retain full examined sets and exact causal lineage.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+        "content": "sha256:46d01b6a9631489d9103d4941eb90389a23ec79fdd73ddb92c0657cb8da7ffb5",
         "locator": {
           "kind": "symbol",
           "name": "check_changed_family_record"
@@ -80,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:33d2baf6e4495f4bb6a873cf0752fe6672d3cc81770b002debedc1cbfdc06d30",
             "locator": {
               "kind": "symbol",
@@ -91,7 +181,7 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:7fb6adf4359ae9aa5a28a1c1d8961f9bcc8866cd93b83d7182af3a7fe50bd57b",
             "locator": {
               "kind": "symbol",
@@ -102,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:e2bec945170ee029ac13252cabe0595c4b8f5aab8a7c5f64cd19c984ef88f06b",
             "locator": {
               "kind": "symbol",
@@ -113,7 +203,7 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:68d2eebb810292b3a7e1beca8f1cec0eed2266f05b6ade70410a05e592af7d17",
             "locator": {
               "kind": "symbol",
@@ -125,26 +215,14 @@
       ]
     },
     "2": {
-      "note": "`_is_unchanged_family_restatement` and `check_changed_family_record` enforce fail-closed integer-revision and member-set equality for history-only `changed` family restatements and require matching `FAM-*` records (`id == tid`, `kind in (\"\", \"family\")`) otherwise.",
+      "note": "`_is_unchanged_family_restatement` and `check_changed_family_record` require `not recs` plus fail-closed integer-revision and member-set equality for history-only `changed` family restatements and require matching `FAM-*` records (`id == tid`, `kind in (\"\", \"family\")`) otherwise.\n\nAnchor: `_is_unchanged_family_restatement`; `check_changed_family_record`",
       "targets": [
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
-            "content": "sha256:2dd61f30f6c6a22d93b75d68eb6f7efe447365ecd966de2fd4d11cdfb3221f07",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "content": "sha256:abdf29feef4e6e861bccd09db60411003a9284feb87f4fac3059d73834785c83",
             "locator": {
-              "kind": "symbol",
-              "name": "_is_unchanged_family_restatement"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
-            "content": "sha256:d69936347930ea8c0b1b61c28f0395404ae37ea007efc838cc6f87db0f404a6c",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_changed_family_record"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -156,7 +234,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:522249a16dda235e08ee08d4cc1482279459c84e22fdd9b7a0f8993fe59eeaef",
             "locator": {
               "kind": "symbol",
@@ -167,7 +245,7 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:4504daec57055ea655ac379798357568514dc85ae21dee1e8c0219eb3d985338",
             "locator": {
               "kind": "symbol",
@@ -178,7 +256,7 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:05792aea343d470ef9931021b9e8289e0f626273d9adeeeacfa0291ad69da3ca",
             "locator": {
               "kind": "symbol",
@@ -189,11 +267,26 @@
         },
         {
           "anchor": {
-            "blob": "521f58f995ae34f7458ccbfdcfc41248c755aa72",
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
             "content": "sha256:0dec510a4061b3a8957eb7e4e3a60e8104d61d376e2dd52ba0a310c4fe7114f6",
             "locator": {
               "kind": "symbol",
               "name": "merge_family_entry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`sync_family_member_routes`, `_flip_family_history`, `_reroute_row_in_place`, `_apply_stored_family_routes`, and `_record_synthesized_family_prov` close uncovered family routes, populate `examined` strictly on eligible `rerouted` rows (never backfilling `changed` rows), and bind synthesized record and history provenance to triggering member entry calls.\n\nAnchor: `sync_family_member_routes`; `_flip_family_history`; `_reroute_row_in_place`; `_apply_stored_family_routes`; `_record_synthesized_family_prov`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc0836de4ce33c4d8e8c88cf0f5c64e1acc3e758",
+            "content": "sha256:abdf29feef4e6e861bccd09db60411003a9284feb87f4fac3059d73834785c83",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

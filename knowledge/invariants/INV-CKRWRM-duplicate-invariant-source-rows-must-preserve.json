@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stage2/candidate_briefs.py and stage2/knowledge.py and is guarded by regression tests preventing stale_invariant loss and weaker second-file disposition clobbers."
+  },
+  "applicability": "Every Stage 2A invariant row merge and same-file screening pass in stage2/candidate_briefs.py and stage2/knowledge.py.",
+  "conditions": [
+    "candidate_briefs.py::_merge_into_bucket preserves stale_invariant precedence and unions owned entry IDs when merging duplicate rows for the same INV-*.",
+    "stage2/knowledge.py::_run_same_file validates replies against unioned per-invariant owned entry IDs and updates res.invariant_outcomes only when verdict_strength does not regress."
+  ],
+  "exclusions": [
+    "Single-file invariants appearing once with no same-file secondary screening hits."
+  ],
+  "id": "INV-CKRWRM",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.2",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Duplicate invariant source rows must preserve stale_invariant precedence with unioned owned IDs, and same-file screening must validate against unioned per-invariant owned IDs and rank-guard invariant_outcomes via verdict_strength.",
+  "supersedes": [],
+  "title": "Duplicate invariant merges preserve stale precedence and rank-guard outcomes",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}

@@ -186,7 +186,7 @@
       }
     ],
     "emittedBendttSha256": "sha256:fb01f9c5e724efe6a0c5e157132f56016968889d00fb1b5073fe186f0e927585",
-    "executedAt": "2027-01-01T08:37:14.018251+00:00",
+    "executedAt": "2027-01-01T11:49:44.514548+00:00",
     "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
     "negativeControlPassed": true,
     "outcome": "passed",
@@ -202,7 +202,7 @@
     "leaf": "261112-BUG-L115",
     "task": "261112-BUG"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-proof-package/v1",
   "sourceFiles": [
     {
@@ -213,14 +213,14 @@
   "title": "Dependent-removal absent-subject admission policy Bend2 proof",
   "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
   "writer": {
-    "at": "2027-01-01T09:38:41+01:00",
+    "at": "2027-01-01T12:54:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L120",
+    "leaf": "261112-BUG-L121",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010106-0003-4000-8000-261112000120",
+    "seat": "27010109-0003-4000-8000-261112000121",
     "task": "261112-BUG"
   }
 }

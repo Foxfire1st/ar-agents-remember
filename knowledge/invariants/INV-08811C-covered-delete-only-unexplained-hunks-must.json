@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by regression tests and prevents Stage 2A from authoring or attaching entries to covered delete-only hunks that the canonical writer unconditionally refuses."
+  },
+  "applicability": "Every Stage 2A unexplained-hunk validation and execution step in stage2/unexplained.py and stage2/knowledge.py.",
+  "conditions": [
+    "_allowed_unexplained_decisions enforces deleteOnly and admits metadata matching knowledge_worklist.unexplained so covered delete-only hunks admit only no_invariant.",
+    "_validate_unexplained rejects author and attach decisions on covered delete-only hunks before any entry is emitted."
+  ],
+  "exclusions": [
+    "Uncovered files (answered via onboarding_trace) and non-delete covered hunks admitting attach or author."
+  ],
+  "id": "INV-08811C",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_curation_pipeline_l121_stage2_parity.py (271 passed, 203 subtests passed on clean tree 8631a69f5734a1a0502b1b8ca08744ca4b32bfb6)"
+      ],
+      "path": "handoff-pass2-semantic.json"
+    },
+    "handoffEntry": "BUG-R121@v1 §2.3",
+    "leaf": "261112-BUG-L121",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Covered delete-only unexplained hunks must enforce worklist admits so only no_invariant is permitted and author or attach decisions are rejected.",
+  "supersedes": [],
+  "title": "Covered delete-only unexplained hunks admit exclusively no_invariant",
+  "writer": {
+    "at": "2027-01-01T12:54:04+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L121",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "27010109-0003-4000-8000-261112000121",
+    "task": "261112-BUG"
+  }
+}
