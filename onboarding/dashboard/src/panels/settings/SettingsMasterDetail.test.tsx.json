@@ -3,11 +3,11 @@
   "proves": [
     {
       "anchor": {
-        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
-        "content": "sha256:127d7d0c4636fba09af5df7f4827ddae82269d174c6cb3df4998f7bd8fe81d2a",
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:617cad2e219a6d3e4a75990201d5baa2763dcdf961fa42de536372e97bed0868",
         "locator": {
           "kind": "symbol",
-          "name": "Settings v2 native Master–Detail console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
+          "name": "Settings centered single-column & progressive-disclosure console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
         }
       },
       "facet": "Verifies <=40rem narrow drill-in resets tabpanel scrollTop from 220 to 0, Back to roles restores scrollTop 220 and row focus, and section switch resets scrollTop from 215 to 0.",
@@ -20,11 +20,28 @@
     },
     {
       "anchor": {
-        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
-        "content": "sha256:127d7d0c4636fba09af5df7f4827ddae82269d174c6cb3df4998f7bd8fe81d2a",
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:5d2b05f851158a1f0f29d2d5b8a4a43d43488026c075d3e48c4503429d4114db",
         "locator": {
           "kind": "symbol",
-          "name": "Settings v2 native Master–Detail console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
+          "name": "Settings centered single-column & progressive-disclosure console > ignores Escape while inactive (keep-alive) and moves focus into swapped Role detail without inert overlays"
+        }
+      },
+      "facet": "Proves keep-alive active=false Escape isolation and in-place Role detail focus entry with zero inert overlays.",
+      "id": "PRF-0GA3XN",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "upd-inv-g0aam7",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:617cad2e219a6d3e4a75990201d5baa2763dcdf961fa42de536372e97bed0868",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings centered single-column & progressive-disclosure console > handles byte-safe Append/Overwrite toggle, Escape diff focus return, Fix error jump, and narrow Back-to-roles focus return"
         }
       },
       "facet": "Verifies byte-safe Append/Overwrite transitions, empty <overwrite> alert and Save blocking, Fix error jump, and Escape diff focus return.",
@@ -37,11 +54,28 @@
     },
     {
       "anchor": {
-        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
-        "content": "sha256:218d16772fc302230632a8535ea4cb80972b5e826cb5c0f6193c29229651cc7b",
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:b553ec25e94e77d6c7d2745a30a5cb324dbb1f66158c9a9a0f59e50a4c26c6ff",
         "locator": {
           "kind": "symbol",
-          "name": "Settings v2 native Master–Detail console > supports Fleet Roster keyboard traversal, amber caution modes, quiet user provenance, Revert vs Clear overrides, and Step-Up More disclosure"
+          "name": "Settings centered single-column & progressive-disclosure console > keeps step-up and level-override disclosures open mid-keystroke and reopens + focuses collapsed errors on Fix error"
+        }
+      },
+      "facet": "Proves error-aware Step-Up and Advanced disclosures stay open mid-keystroke during recovery and reopen plus focus invalid controls on Fix error.",
+      "id": "PRF-6Q7ZAH",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "upd-inv-g0aam7",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:154c5883272d89d83bc517feeadcbe936e94790a6da24938d558a54300669db7",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings centered single-column & progressive-disclosure console > swaps Role detail page in place on click, returns via Back/Escape/active-tab with focus return, collapses step-up details, and omits eyebrow kickers"
         }
       },
       "facet": "Verifies clean inspector title, quiet user vs repo provenance badges, amber caution mode cells, Fleet keyboard traversal, amber tri-state Auto Accept with Clear override, isolated Revert vs Clear overrides, numeric After Tries, and More step-up disclosure.",
@@ -54,11 +88,11 @@
     },
     {
       "anchor": {
-        "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
-        "content": "sha256:a84996d77f6e8a58f369cb3d59935c4c1c6f20deeee6b9b1cd170fcfd590556b",
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:b1daca3dc03cb49a11e635c9553d0c91c73a2ae12d915a54fbb4c21d3b336948",
         "locator": {
           "kind": "symbol",
-          "name": "Settings v2 native Master–Detail console > renders single-row top tablist with roving tabIndex, ArrowLeft/ArrowRight, Read-only tag, hoisted Catalog, and slim footer"
+          "name": "Settings centered single-column & progressive-disclosure console > renders centered single-column resting state with top tablist, hoisted Catalog, slim footer, and 0 axe violations"
         }
       },
       "facet": "Verifies single-row horizontal role=tablist, roving tabIndex, ArrowLeft/ArrowRight switching, Read-only Installation badge, hoisted Catalog refresh, copyable slim footer, absence of left rail/SidebarToggle, and 0 axe-core violations.",
@@ -68,21 +102,55 @@
         "handoffEntry": "SETUI-R01@v1 §1",
         "leaf": "270101-SETUI-L1"
       }
+    },
+    {
+      "anchor": {
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:5dc7f474e4f209b8c00843155665e5f5ba984b7a06ac0f1fde51bfa84770baba",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings centered single-column & progressive-disclosure console > preserves pending Global Defaults custom-harness draft across role detail swap and resets on Done, submit, and Reload"
+        }
+      },
+      "facet": "Proves lifted Global Defaults draft survives role detail swaps and resets cleanly on Done, submit, and Reload.",
+      "id": "PRF-S4P68W",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "upd-inv-g0aam7",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+        "content": "sha256:054f29f0e5616ef694d631e6618c0e238b1567ede26f07db3c90f98409e68e2d",
+        "locator": {
+          "kind": "symbol",
+          "name": "Settings centered single-column & progressive-disclosure console > captures menu scrollTop before swap and scrolls lower role rows into view across Back, Escape, and active-tab returns"
+        }
+      },
+      "facet": "Proves synchronous pre-unmount Agent Roles menu scrollTop capture/restore and visible lower-row scrollIntoView across Back, Escape, and active-tab returns.",
+      "id": "PRF-ZYM9V5",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "upd-inv-kan8g5",
+        "leaf": "270101-SETUI2-L1"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Covers single-row horizontal tablist, Fleet Roster keyboard traversal and caution modes, amber tri-state permission features, Revert vs Clear overrides, numeric Step-Up After Tries, byte-safe Append/Overwrite, Escape diff focus return, Fix error jump, `<= 40rem` scroll-resetting drill-in, and zero `axe-core` violations.\n\nAnchor: `Settings v2 native Master–Detail console`",
+      "note": "Covers centered single-column resting state, horizontal tablist, in-place Role `DetailSubpage` swap and Back/Escape/active-tab return, scroll capture and lower-row focus restoration, lifted Global Defaults draft preservation, error-aware disclosures, keep-alive `active={false}` Escape gating, byte-safe Append/Overwrite, Escape diff focus return, Fix error jump, and zero `axe-core` violations.\n\nAnchor: `Settings centered single-column & progressive-disclosure console`",
       "targets": [
         {
           "anchor": {
-            "blob": "17b353510c2210601dcac4c545ce2b729c77c5d1",
-            "content": "sha256:9fadb57fd98ea186e7a80f5e46aaaa6e31556b650af1a75c296e513d4926a010",
+            "blob": "7f07a27dd16728359eb0aa663fa378fdb87efbde",
+            "content": "sha256:a4dca6a28035ade422b103b6c4946ac3c2eb9a600392802441dc2b250c611ba9",
             "locator": {
-              "end": 400,
+              "end": 651,
               "kind": "line_range",
-              "start": 215
+              "start": 230
             }
           },
           "kind": "test"

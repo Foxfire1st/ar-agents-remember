@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-        "content": "sha256:c52d8ef5aad2d62d2e90009fae727cc124630ae5fd86fdabca57129a8fc95695",
+        "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+        "content": "sha256:bd5ca943c6fc467966058b02502f0ad04642efdd238123213b43d2bad38a3ce7",
         "locator": {
           "kind": "symbol",
           "name": "CuratorProfileFields"
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:4419f145241e00651bd2a1b576f038fcb1d89568128453bcae41640821e6ced0",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:9a7636af38785d3fb59a16a57c55553359ae3271273f1c5ac5df1378fc0baaf3",
             "locator": {
               "kind": "symbol",
               "name": "PromptBudgetBanner"
@@ -37,8 +37,8 @@
         },
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:dc7698928de9e13c1477b7fa151b1275694a581ec4de96565cdf957b743610e9",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:ec95497b9f7fc69bf0ba0b753417c32f4ea49e6fa1503e242c4ece9f5ab4b0aa",
             "locator": {
               "kind": "symbol",
               "name": "CliCheckRow"
@@ -48,8 +48,8 @@
         },
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:02b75315aab89e190b5a8ec3904adde0668c3f48c8df2b33c0748bfd212bb7b4",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:9fcf4b0d7b126521b8db128a380e1998094f34e5d857e26cbcdbde71c20a9c5b",
             "locator": {
               "kind": "symbol",
               "name": "ExtraBodyEditor"
@@ -60,12 +60,12 @@
       ]
     },
     "2": {
-      "note": "`CuratorProfileFields` and `OpenAiAuthAndOutputRow` enforce env-var-only `apiKeyEnv` validation, `structuredOutput` selection, collapsed `Advanced` disclosure, and `openai_compatible` vs `host_seat` dispatch.",
+      "note": "`CuratorProfileFields`, `OpenAiAuthAndOutputRow`, and `OpenAiAdvancedDisclosure` enforce env-var-only `apiKeyEnv` validation, `structuredOutput` selection, error-aware `Advanced` disclosure with `advancedForceOpenSeq`, and `openai_compatible` vs `host_seat` dispatch.",
       "targets": [
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:3d4e597928bdb863863528417ea345eb0d52bad0ea93e1b20034cdc6f3ac47e8",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:958cc2fd081bf67e8b6cb9ad9e377c186c9b6183902280988a89ab17d98173dd",
             "locator": {
               "kind": "symbol",
               "name": "OpenAiAuthAndOutputRow"
@@ -75,8 +75,8 @@
         },
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:c52d8ef5aad2d62d2e90009fae727cc124630ae5fd86fdabca57129a8fc95695",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:bd5ca943c6fc467966058b02502f0ad04642efdd238123213b43d2bad38a3ce7",
             "locator": {
               "kind": "symbol",
               "name": "CuratorProfileFields"
@@ -86,12 +86,11 @@
         },
         {
           "anchor": {
-            "blob": "a3c02da30e08f6d069701334c958dc584052a9dc",
-            "content": "sha256:d0839310970ec6caceee4df0f16b768a87df73091b93a14532f8a4642fcabb83",
+            "blob": "09bd716fc35595a441fb45c2ca7752f0631dd1cc",
+            "content": "sha256:85f11f542d24eeca6cfd431f9a213e61d0e7798e83da0ede1eab13b916054285",
             "locator": {
-              "end": 312,
-              "kind": "line_range",
-              "start": 251
+              "kind": "symbol",
+              "name": "OpenAiAdvancedDisclosure"
             }
           },
           "kind": "code"

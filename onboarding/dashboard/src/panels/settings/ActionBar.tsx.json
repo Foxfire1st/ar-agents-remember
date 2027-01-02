@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:2de2f7bba4ce32c6a6fb823aef651b280629d3581f9147f414a15fd3ba4d54b9",
         "locator": {
           "kind": "symbol",
           "name": "SettingsDiffPanel"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:2de2f7bba4ce32c6a6fb823aef651b280629d3581f9147f414a15fd3ba4d54b9",
         "locator": {
           "kind": "symbol",
           "name": "SettingsDiffPanel"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:3db1331f9025ee6e7e0e7daeaed585e4b9d68d03a72aff8a60de20699fe2280e",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:3db1331f9025ee6e7e0e7daeaed585e4b9d68d03a72aff8a60de20699fe2280e",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:3db1331f9025ee6e7e0e7daeaed585e4b9d68d03a72aff8a60de20699fe2280e",
         "locator": {
           "kind": "symbol",
           "name": "SettingsActionBar"
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-        "content": "sha256:477e18904eaf8e24ec8df16e8f92e5bf5696b74c71520241254483d04e470d33",
+        "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+        "content": "sha256:f0b8cf2879ecab13f1ebc9bb2be675c6c291f34cc4c74057288c555377f0bb75",
         "locator": {
           "kind": "symbol",
           "name": "SettingsFooter"
@@ -112,11 +112,11 @@
   ],
   "references": {
     "1": {
-      "note": "`SettingsActionBar`, `ProtectionStatus`, and `SettingsFooter` render live host/protection chips, hoisted `Catalog ↻` refresh, `Review JSON diff`, `Fix error`, `canDiscard`-gated `Discard`, `Reload`, `Save`, and the copyable slim status footer.",
+      "note": "`SettingsActionBar`, `ProtectionStatus`, and `SettingsFooter` render live host/protection chips, hoisted `Catalog ↻` refresh, `Review JSON diff`, `Fix error`, `canDiscard`-gated `Discard`, `Reload`, `Save`, and the aligned copyable slim status footer.",
       "targets": [
         {
           "anchor": {
-            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
+            "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
             "content": "sha256:5b1a38c26e288c56bbef9fd96b673fd321e17c0744a0a745ff9bdfb5cc67e187",
             "locator": {
               "kind": "symbol",
@@ -127,8 +127,8 @@
         },
         {
           "anchor": {
-            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-            "content": "sha256:792b4b98ad0944de6ac71157fd09e105ecfda9a8d90d0d16f15bb7f12f380f85",
+            "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+            "content": "sha256:3db1331f9025ee6e7e0e7daeaed585e4b9d68d03a72aff8a60de20699fe2280e",
             "locator": {
               "kind": "symbol",
               "name": "SettingsActionBar"
@@ -138,23 +138,11 @@
         },
         {
           "anchor": {
-            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-            "content": "sha256:477e18904eaf8e24ec8df16e8f92e5bf5696b74c71520241254483d04e470d33",
+            "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+            "content": "sha256:f0b8cf2879ecab13f1ebc9bb2be675c6c291f34cc4c74057288c555377f0bb75",
             "locator": {
               "kind": "symbol",
               "name": "SettingsFooter"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-            "content": "sha256:58ace183e05f64f87d1d18088846fb13c4f504c73548cc9953840afefff7dbb0",
-            "locator": {
-              "end": 87,
-              "kind": "line_range",
-              "start": 70
             }
           },
           "kind": "code"
@@ -162,12 +150,12 @@
       ]
     },
     "2": {
-      "note": "`SettingsDiffPanel` renders the closed-by-default non-modal JSON diff preview from server validation and closes on `Escape`.",
+      "note": "`SettingsDiffPanel` renders the centered closed-by-default non-modal JSON diff preview from server validation and closes on `Escape` only when `active && open`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5867845eb2d5078e28c861cd088eec6f73b60727",
-            "content": "sha256:1e384bb980b7925f97f535621fa421ddf563c073b84379c3dbf1375710b12e06",
+            "blob": "678dad9dfd1fdb85cfb64b8d77ea4d23b0a4eb4b",
+            "content": "sha256:2de2f7bba4ce32c6a6fb823aef651b280629d3581f9147f414a15fd3ba4d54b9",
             "locator": {
               "kind": "symbol",
               "name": "SettingsDiffPanel"

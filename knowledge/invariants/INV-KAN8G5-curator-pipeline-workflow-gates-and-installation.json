@@ -5,15 +5,15 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans all three secondary Settings sections, shared style modules, and Vitest/pytest proofs to enforce unified 2-pane blueprint layouts, Paseo allowance counts, and <=40rem scroll/focus handoff."
+    "justification": "Spans all four Settings tabs, DetailSubpage, shared style modules, and Vitest/pytest proofs to enforce the centered 57.5rem single-column progressive-disclosure layout, all-viewport in-place swap scroll/focus restoration, Paseo allowance counts, and <=40rem narrow column hiding without horizontal overflow."
   },
-  "applicability": "Dashboard Settings CuratorPipelineSection, WorkflowQualitySection, InstallationSection, SettingsPanel scroll handoff, and shared styles.ts/secondaryStyles.ts responsive grids.",
+  "applicability": "Dashboard Settings CuratorPipelineSection, WorkflowQualitySection, InstallationSection, DetailSubpage, SettingsPanel scroll/focus handoff, and shared styles.ts/secondaryStyles.ts recipes.",
   "conditions": [
-    "Curator Pipeline (38/62), Workflow & Gates (58/42), and Installation (55/45) share the native 2-3px OKLCH blueprint 2-pane layout while preserving validation, referential integrity, redaction, and exact Paseo allowance counts.",
-    "Layout collapses cleanly at <=64rem and drills into Role Inspector at scrollTop=0 with Back-to-roles scroll and focus restoration at <=40rem without horizontal overflow."
+    "All four Settings tabs align inside a centered 57.5rem (920px) single column without floating drawers, backdrops, portals, or inert overlays while preserving validation, referential integrity, redaction, and exact Paseo allowance counts.",
+    "Agent Roles and Curator Pipeline swap in place to DetailSubpage at scrollTop=0 and restore pre-unmount menu scrollTop plus visible lower-row focus (restoreTriggerFocus) on Back, active-gated Escape, and active-tab return across all viewports, with <=40rem narrow column hiding and zero horizontal overflow."
   ],
   "exclusions": [
-    "docs/dashboard.md prose updates, intentionally deferred for parallel-master isolation with 261112-BUG."
+    "Shared viewTabLook.ts metrics and backend /api/settings/* contracts, which remain unchanged."
   ],
   "id": "INV-KAN8G5",
   "origin": {
@@ -27,20 +27,20 @@
     "leaf": "270101-SETUI-L1",
     "task": "270101-SETUI"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Curator Pipeline, Workflow & Gates, and Installation share the native Mission Control two-pane blueprint grammar while preserving all existing validation, referential-integrity, redaction, and Paseo allowance invariants, and the shell collapses cleanly at <=64rem and drills into Role Inspector at scrollTop=0 with Back-to-roles scroll and focus restoration at <=40rem without horizontal overflow.",
+  "statement": "All four Settings tabs share a centered 57.5rem (920px) single-column progressive-disclosure grammar without horizontal overflow or floating drawers: Agent Roles and Curator Pipeline swap in place between centered menu lists and DetailSubpage views (resetting tabpanel scrollTop to 0 on enter and restoring pre-unmount menu scrollTop and visible lower-row focus via restoreTriggerFocus across Back, Escape, and active-tab returns), while Workflow & Gates and Installation render single hairline-divided centered columns with <=40rem narrow column hiding and reconciled docs/dashboard.md.",
   "supersedes": [],
-  "title": "Secondary Settings tabs share 2-pane blueprint grammar and narrow drill-in",
+  "title": "Settings tabs share centered 920px layout and in-place detail swap",
   "writer": {
-    "at": "2027-01-01T15:35:43+01:00",
+    "at": "2027-01-02T02:21:28+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "270101-SETUI-L1",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-f7b0-4000-8300-270101000001",
-    "task": "270101-SETUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

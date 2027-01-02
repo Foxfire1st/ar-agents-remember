@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-        "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
+        "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+        "content": "sha256:5bbd48d55bfc1a74775b3b181aa7e07754b77a4032d31bfc5c5f866073f289a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "ProfileActionPanel"
+        }
+      },
+      "id": "RLZ-9Z5BKV",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "upd-inv-8m9rtx",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Keys RenameProfilePanel and DeleteProfilePanel by profileId and resetGeneration for synchronous inline action-panel reset inside DetailSubpage.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+        "content": "sha256:0a5c41589bb791488257b4ecbdbda35f2f02f10480033acd3d3d58d04c30ad31",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineSection"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-        "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
+        "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+        "content": "sha256:0a5c41589bb791488257b4ecbdbda35f2f02f10480033acd3d3d58d04c30ad31",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineSection"
@@ -34,21 +52,32 @@
         "handoffEntry": "SETUI-R01@v1 §3",
         "leaf": "270101-SETUI-L1"
       },
-      "rationale": "Renders the 38/62 Curator Pipeline split with pinned Default Profile card, hairline Profile Roster with dirty/error dots, grouped Profile Inspector, collapsed Advanced extraBody/timeout disclosure, and copyable CLI curate --check footer.",
+      "rationale": "Renders the centered single-column Curator Pipeline menu swapping in place into DetailSubpage (<- Back to Curator Profiles) with pre-unmount scroll capture, visible lower-row focus restoration, and lifted Add profile draft.",
       "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`CuratorPipelineSection` resolves `effectiveId` with `Object.hasOwn`, derives `actionMode` synchronously against `(effectiveId, resetGeneration)`, and coordinates the 38/62 profile roster and inspector split.",
+      "note": "`CuratorPipelineSection` and `useCuratorSelectionState` resolve `effectiveId` with `Object.hasOwn`, start in resting menu state, consume one-shot `Fix error` profile jumps, capture menu scroll before swapping to `DetailSubpage`, and derive `actionMode` synchronously against `(effectiveId, resetGeneration)`.",
       "targets": [
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:ef698bb1cd1b183010cc5111c6650475cd9a4c1f00fce3b0319f6d3800bf257d",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:0a5c41589bb791488257b4ecbdbda35f2f02f10480033acd3d3d58d04c30ad31",
             "locator": {
               "kind": "symbol",
               "name": "CuratorPipelineSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:8945eb43ab6c28723a8ac00148ace6fb7fea99c8e3acdcecfbb5f10d92dfd335",
+            "locator": {
+              "kind": "symbol",
+              "name": "useCuratorSelectionState"
             }
           },
           "kind": "code"
@@ -56,27 +85,26 @@
       ]
     },
     "2": {
-      "note": "`ProfileActionDrawer` keys `RenameProfilePanel` and `DeleteProfilePanel` by `${selectedId}:${resetGeneration}` and synchronizes lifted `extraBodyDrafts` on rename and delete.",
+      "note": "`ProfileActionPanel` and `SelectedProfileDetail` wrap profile editing in `DetailSubpage` (`← Back to Curator Profiles`), key `RenameProfilePanel` and `DeleteProfilePanel` by `${selectedId}:${resetGeneration}`, and synchronize lifted `extraBodyDrafts` on rename and delete.",
       "targets": [
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:de301cb113503706ffe89d6a3d7d324da713bb7597af28df8ddba21d2cfa7d45",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:5bbd48d55bfc1a74775b3b181aa7e07754b77a4032d31bfc5c5f866073f289a8",
             "locator": {
               "kind": "symbol",
-              "name": "ProfileActionDrawer"
+              "name": "ProfileActionPanel"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:69753545b32921bb6bc570f27913cc51334e32b395963b86b5b0422bb0de0f85",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:161d0550d4b31106a64004685ec96e28920c0c19fe9c2e12c0fb92daa36c0935",
             "locator": {
-              "end": 369,
-              "kind": "line_range",
-              "start": 317
+              "kind": "symbol",
+              "name": "SelectedProfileDetail"
             }
           },
           "kind": "code"
@@ -84,23 +112,23 @@
       ]
     },
     "3": {
-      "note": "`ProfileRosterPane`, `DefaultProfileBar`, and `AddProfileBar` render `defaultProfile` selection, duplicate-checked profile creation, dirty/error dots, and live reference-count badges.",
+      "note": "`ProfileRosterColumn`, `DefaultProfileBar`, `AddProfileInlineForm`, and `ProfileRosterList` render `defaultProfile` selection, collapsed duplicate-checked profile creation with lifted `AddProfileDraft`, `low budget` warning badges, dirty/error dots, and live reference-count badges.",
       "targets": [
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:d968ae8322c8942c2941ed95435902ce3aeac5ca86178fb74ca6f15d17305a3d",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:25013eeeeaef108ca8ca110486aa749c72dbe7f18b137f1cd3a6d31ae2fc5ad9",
             "locator": {
               "kind": "symbol",
-              "name": "ProfileRosterPane"
+              "name": "ProfileRosterColumn"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:d04af09c05de69d8d5adab41ae11d0be2e95826ba1ba5f5cd7536d0320a69c3f",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:86b5e92b60d1123b2da718ea21e968060af3722d21a1eb50982d798df6a13223",
             "locator": {
               "kind": "symbol",
               "name": "DefaultProfileBar"
@@ -110,23 +138,22 @@
         },
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:7ccabb827dff94be3a345e3119c61b27d6926e3f88a28181576264f06f95617a",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:4707afd4f9237bae535ee0f033f2d6b8f0f75c95ca31aac610759c0eb226a4e3",
             "locator": {
               "kind": "symbol",
-              "name": "AddProfileBar"
+              "name": "AddProfileInlineForm"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "dd5fb3ede02e465db23ebd3a58bad3f1b038d6e2",
-            "content": "sha256:21dc5c26582bcf96c300b4e540864925e7888af9f097d73389e8b6227dd06008",
+            "blob": "eacdfdbcdc41ca3fd41f537b91488a728c8bee02",
+            "content": "sha256:00a8842b12e28fd9d8c2d7075ca7f0926e0440e14f9e55e8f12f82efab7ef1fb",
             "locator": {
-              "end": 304,
-              "kind": "line_range",
-              "start": 222
+              "kind": "symbol",
+              "name": "ProfileRosterList"
             }
           },
           "kind": "code"

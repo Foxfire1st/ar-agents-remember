@@ -5,7 +5,7 @@
     ],
     "justification": "The shared catalog seam, permission-gated feature control, keep-alive Settings tab, safety chrome, Agent Roles editor, and cross-tab RoleChatsPane invalidation jointly deliver safe live user-settings editing without reload or launcher permission regression, which no individual member guarantees alone."
   },
-  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab (without a left rail or SidebarToggle) that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing amber-caution tri-state/select controls in Settings), navigates via a single-row horizontal top role=\"tablist\" paired with a compact utility bar (hoisted Catalog refresh, non-modal Escape-closable JSON diff, Fix error jump) and slim copyable status footer, renders a two-pane Agent Roles Master-Detail console (pinned 1-line Global Defaults, 11-role keyboard-traversable Fleet Roster with amber caution modes and unclipped step-up afterTries, numeric Step-Up After Tries with secondary disclosure, byte-safe Append/Overwrite <overwrite> toggle, and scoped Revert vs Clear overrides), unifies Curator Pipeline CRUD (referential integrity guards, live prompt-budget readouts, env-var apiKeyEnv and lifted extraBody validation, Paseo 0.17.4 claude host_seat notice, synchronous drawer resets, copyable CLI --check), Workflow & Quality Gates (editing only five per-use runtime-read keys with read-only preserved/deferred disclosure), and strictly read-only redacted Installation & Protection (counted in paseo_allowance_table.py) on two-pane blueprint splits with <=64rem collapse and <=40rem scroll-resetting drill-in, enforces memory-only write tokens, host-offline read-only locks, lifted local validation gating across switches/Discard/Reload, conflict/restore banners, StrictMode-safe initialization, post-edit diff invalidation, and minimal non-overlapping set/remove patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
+  "guarantee": "The dashboard mounts Settings as a fifth keep-alive React.memo bottom tab (without a left rail or SidebarToggle) that lazily loads user settings and shares one cycle-free Paseo catalog and feature-control seam with RoleLauncher (keeping launcher permission-bearing features read-only while exposing amber-caution tri-state/select controls in Settings), aligns all four sections inside a centered 57.5rem (920px) single-column progressive-disclosure shell with a single-row horizontal top role=\"tablist\", compact utility bar (hoisted Catalog refresh, active-gated non-modal Escape-closable JSON diff, targeted Fix error jump), and slim copyable status footer, swaps Agent Roles and Curator Pipeline in place between centered menu lists and DetailSubpage views (<- Back to Agent Roles / <- Back to Curator Profiles, active-gated diff-first Escape, active-tab return, synchronous pre-unmount menu scrollTop capture/restore, visible lower-row focus restoration via restoreTriggerFocus, lifted Global Defaults and Add profile menu drafts, zero floating drawer/backdrop/portal/inert, non-collapsing error-aware Step-Up and Advanced disclosures, byte-safe Append/Overwrite <overwrite> toggle, scoped Revert vs Clear overrides, Curator CRUD with referential integrity guards, live prompt-budget readouts and low-budget roster badges, env-var apiKeyEnv and lifted extraBody validation, Paseo 0.17.4 claude host_seat notice, synchronous inline ProfileActionPanel resets, one-shot Fix-error jump consumption, and copyable CLI --check), renders Workflow & Quality Gates (editing only five per-use runtime-read keys with collapsed read-only Preserved on disk disclosure) and strictly read-only redacted Installation & Protection (counted in paseo_allowance_table.py) as calm centered hairline-divided single columns with <=40rem narrow column hiding and zero horizontal overflow, enforces memory-only write tokens, host-offline read-only locks, lifted local validation gating across switches/Discard/Reload, conflict/restore banners, StrictMode-safe initialization, immediate post-edit and local-invalid-edit diff/validation invalidation, and minimal non-overlapping set/remove patch operations without nulls, and on save immediately clears remembered launcher defaults and increments dashboardStore.settingsRevision so mounted RoleChatsPane instances drop stale caches without losing explicit overrides or active request receipts.",
   "id": "FAM-QRZBJP",
   "members": [
     "INV-DZ9G2K",
@@ -32,7 +32,7 @@
     "leaf": "260715-CFGUI-L2",
     "task": "260715-CFGUI"
   },
-  "revision": 3,
+  "revision": 4,
   "routes": [
     "dashboard/src/cockpit",
     "dashboard/src/data",
@@ -46,14 +46,14 @@
   "schema": "ar-family/v1",
   "title": "Dashboard Settings tab, shared Paseo catalog, and cross-tab invalidation",
   "writer": {
-    "at": "2027-01-01T14:25:53+01:00",
+    "at": "2027-01-02T02:11:14+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "270101-SETUI-L1",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-f7b0-4000-8300-270101000001",
-    "task": "270101-SETUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

@@ -5,12 +5,12 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans seven Settings and grammar modules with Vitest proofs to guard byte-safe <overwrite> mapping, scoped Revert vs Clear isolation, amber-caution permission controls, and unclipped 2-pane Master-Detail semantics."
+    "justification": "Spans Settings and grammar modules (FleetTable, RoleEditor, RoleFields, DetailSubpage, CatalogFeatureControl, useSettingsController) with Vitest proofs to guard centered menu-to-DetailSubpage swap, error-aware disclosures, byte-safe <overwrite> mapping, scoped Revert vs Clear isolation, and amber-caution permission controls."
   },
-  "applicability": "Dashboard Settings Agent Roles 2-pane Master-Detail console (FleetTable, RoleEditor, RoleFields, CatalogFeatureControl settings variant, model instruction/revert/clear helpers, and useSettingsController).",
+  "applicability": "Dashboard Settings Agent Roles centered menu and in-place swapped RoleEditor subpage (FleetTable, RoleEditor, RoleFields, DetailSubpage, CatalogFeatureControl settings variant, model instruction/revert/clear helpers, and useSettingsController).",
   "conditions": [
-    "Left pane pins a 1-line expandable GlobalRoleDefaultsStrip above a single-source 11-role FleetOverviewTable with amber caution mode tint, non-shrinking step-up afterTries suffix, quiet user provenance, and keyboard traversal.",
-    "Right pane RoleEditor fits above the fold at 1440x900 with clean display title, scoped Revert vs Clear overrides, amber-caution tri-state permission features via CatalogFeatureControl, numeric AfterTriesField with More step-up disclosure, byte-safe Append/Overwrite <overwrite> toggle, and collapsed Advanced disclosure."
+    "Resting view renders an expandable GlobalRoleDefaultsStrip (preserving pending GlobalDefaultsDraft across swaps) above a 5-column 11-role FleetOverviewTable with amber caution tint, non-shrinking step-up afterTries suffix, quiet user provenance, trailing chevron, and keyboard traversal.",
+    "Selecting a role swaps the menu in place inside the 57.5rem column for DetailSubpage-wrapped RoleEditor (<- Back to Agent Roles, Escape, and active-tab return without eyebrow kickers or inert overlays) with scoped Revert vs Clear overrides, amber-caution tri-state permission features, numeric AfterTriesField, non-collapsing error-aware More step-up and Advanced disclosures, and byte-safe Append/Overwrite <overwrite> toggle."
   ],
   "exclusions": [
     "RoleLauncher read-only permission chips (allowPermissionBearing=false) and backend Settings API/schema contracts, which remain unchanged."
@@ -27,20 +27,20 @@
     "leaf": "270101-SETUI-L1",
     "task": "270101-SETUI"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Agent Roles renders a true two-pane Master-Detail console fitting above the fold at 1440x900 with a pinned one-line expandable Global Defaults strip, a single-source 11-role Fleet Roster highlighting caution modes in amber and rendering unclipped slugs and step-up afterTries counts, an Inspector with amber-caution tri-state permission features, a numeric Step-Up After Tries field with secondary step-up disclosure, a byte-safe Append/Overwrite notes toggle, scoped Revert vs Clear overrides actions, and a collapsed Advanced disclosure.",
+  "statement": "Agent Roles renders inside the centered 57.5rem (920px) single-column shell as a resting menu (expandable Global Defaults with lifted draft and 5-column 11-role Fleet Roster with amber caution modes, quiet user provenance, unclipped step-up afterTries, and trailing chevron) that swaps in place into a DetailSubpage-wrapped RoleEditor (<- Back to Agent Roles, Escape, and active-tab return with zero floating drawer, backdrop, portal, or inert) with amber-caution tri-state permission features, numeric Step-Up After Tries, non-collapsing error-aware Step-Up and Advanced disclosures with Fix-error focus targeting, byte-safe Append/Overwrite notes toggle, and scoped Revert vs Clear overrides.",
   "supersedes": [],
-  "title": "Agent Roles renders 2-pane Master-Detail console with caution and notes safety",
+  "title": "Agent Roles uses centered menu and in-place DetailSubpage swap",
   "writer": {
-    "at": "2027-01-01T15:35:43+01:00",
+    "at": "2027-01-02T02:21:28+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "270101-SETUI-L1",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-f7b0-4000-8300-270101000001",
-    "task": "270101-SETUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

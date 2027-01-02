@@ -2,11 +2,11 @@
   "path": "dashboard/src/panels/settings",
   "references": {
     "1": {
-      "note": "`SettingsPanel` composes `SettingsTabs`, compact utility bar, safety banners, non-modal Escape-closable diff, two-pane Master–Detail tabs with narrow scroll handoff, and slim status footer behind `React.memo`.",
+      "note": "`SettingsPanel` composes `SettingsTabs`, aligned utility bar, safety banners, active-gated Escape-closable diff, centered `57.5rem` single-column sections with in-place `DetailSubpage` swaps, and slim status footer behind `React.memo`.",
       "targets": [
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
             "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
             "locator": {
               "kind": "symbol",
@@ -27,16 +27,28 @@
             "path": "dashboard/src/panels/settings/SettingsTabs.tsx"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:0d2e222ca901095b2fa5d0ef9f643704bf0ec5d27fa220835ed2ae62513a8dcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "DetailSubpage"
+            },
+            "path": "dashboard/src/panels/settings/DetailSubpage.tsx"
+          },
+          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "`useSettingsController` coordinates lazy abort-safe loading, focus revalidation, validation invalidation, memory-only write tokens, and cross-tab `settingsRevision` invalidation.",
+      "note": "`useSettingsController` coordinates lazy abort-safe loading, focus revalidation, `invalidateValidation` / draft validation invalidation, memory-only write tokens, and cross-tab `settingsRevision` invalidation.",
       "targets": [
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
-            "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
+            "content": "sha256:63faa1c322839e6a4f0bd0890a196f052ed794d41c33b1bfb2f6f0e788725633",
             "locator": {
               "kind": "symbol",
               "name": "useSettingsController"

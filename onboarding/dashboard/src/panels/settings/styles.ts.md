@@ -6,16 +6,16 @@
 
 ## Purpose
 
-Panda CSS (`css`/`cva`) style tokens and layout recipes for the native Mission Control blueprint Settings shell: single-row top `role="tablist"` and utility bar, non-modal JSON diff viewer, 53/47 two-pane Agent Roles Master–Detail grid, balanced 23.5/30.5/19.5/26.5% hairline 11-role fleet roster table, role inspector sections, safety banners, and slim status footer.
+Panda CSS (`css`/`cva`) style tokens and layout recipes for the centered `57.5rem` (`920px`) single-column Settings shell: aligned two-tier top header (`role="tablist"` + utility bar), centered safety banners and non-modal JSON diff viewer, centered single-column section stacks (`singleColumnStack`, `sectionSurface`, `flowSection`), 5-column hairline 11-role Agent Roles menu table (`fleetTable` with trailing chevron), bounded numeric inputs, and aligned slim status footer.
 
 ## Code Commentary
 
-Defines all core Settings presentation recipes using native 2–3px OKLCH tokens (`bg`, `bgPanel`, `grid`, `ink`, `muted`, `amber`, `cyan`, `mint`, `alarm`), including `settingsShell`, `topHeaderBar`, `sectionTabList`, `sectionTabButton`, `utilityBar`, `masterDetailGrid` (`53fr/47fr` on `> 64rem`, collapsing to a single column at `<= 64rem`), `paneScrollColumn`, `tabPanelContainer`, `fleetTable` (fixed 23.5/30.5/19.5/26.5% columns hiding secondary columns at `<= 40rem`), `fleetRowButton` (3px amber selection rule), `cautionCell`, `bannerBox`, `diffContainer`, `primarySaveButton`, and `statusFooter`. Leaves shared `viewTabLook.ts` metrics untouched.
+Defines all core Settings presentation recipes using native 2–3px OKLCH tokens (`bg`, `bgPanel`, `grid`, `ink`, `muted`, `amber`, `cyan`, `mint`, `alarm`), including `settingsShell`, `topHeaderBar`, `topHeaderInner` (`max-width: 57.5rem`), `sectionTabList`, `sectionTabButton`, `utilityBar`, `bannerStack`, `diffWrap`, `singleColumnStack` (`max-width: 57.5rem`, `margin-inline: auto`), `sectionSurface`, `surfaceHeader`, `flowSection`, `tabPanelContainer`, `fleetTable` (`21.5% / 28.5% / 22.5% / auto / 2.1rem`, hiding columns 3–4 at `<= 40rem`), stretched `fleetRowButton` + `rowChevron`, `boundedNumericInput` (`max-width: 14rem` / `224px`), `cautionCell`, `bannerBox`, `diffContainer`, `primarySaveButton`, `statusFooter`, and `statusFooterInner`. Leaves shared `viewTabLook.ts` metrics untouched and uses `<= 40rem` as the sole responsive breakpoint.
 
 ## Invariants And Boundaries
 
-Pure styling module with zero runtime state, network calls, or invented icon dependencies; responsive breakpoints align with `<= 64rem` collapse and `useNarrowCockpit` at `<= 40rem`.
+Pure styling module with zero runtime state, network calls, or invented icon dependencies; `<= 40rem` aligns with narrow table column hiding and footer compactness while keeping all views inside the centered `57.5rem` single column.
 
 ## Evidence
 
-- Declares native 2–3px OKLCH blueprint Panda styles and `<= 64rem` / `<= 40rem` responsive recipes for the Settings top header, 53/47 Master–Detail grid, balanced hairline fleet table, banners, diff panel, and status footer. [1]
+- Declares native 2–3px OKLCH blueprint Panda styles for the centered `57.5rem` Settings shell, aligned top header (`topHeaderInner`), `singleColumnStack`/`flowSection` layout, 5-column hairline `fleetTable` (`<= 40rem` column hiding), `boundedNumericInput`, banners, diff panel, and `statusFooter`. [1]

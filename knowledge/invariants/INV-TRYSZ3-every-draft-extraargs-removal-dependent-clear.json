@@ -4,11 +4,11 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Prevents displaying stale pre-edit JSON diffs or wedging the Review JSON diff button during overlapping validate replies; guarded by two dedicated SettingsPanel tests."
+    "justification": "Prevents displaying stale pre-edit JSON diffs or wedging the Review JSON diff button during overlapping validate replies across draft and local invalid workflow/extraBody edits; guarded by three dedicated SettingsPanel and SettingsSecondarySections tests."
   },
-  "applicability": "Every draft, extraArgs-removal, dependent-clear, or discard mutation and overlapping POST /api/settings/user/validate call in useSettingsController.",
+  "applicability": "Every draft, local invalid workflow/extraBody draft edit, extraArgs-removal, dependent-clear, or discard mutation and overlapping POST /api/settings/user/validate call in useSettingsController and SettingsPanel.",
   "conditions": [
-    "invalidateDraftValidation increments both draftMutationGenRef and validateSeqRef and clears validating, validation, diffOpen, saveNotice, and errorNotice immediately on any draft mutation.",
+    "invalidateDraftValidation (and controller.invalidateValidation wired into SettingsPanel useLocalValidationDrafts) increments both draftMutationGenRef and validateSeqRef and clears validating, validation, diffOpen, saveNotice, and errorNotice immediately on any draft or local invalid draft mutation.",
     "useValidateAction compares seq and draftMutationGenRef so discarded pre-edit replies neither publish stale diffs nor lock the Review JSON diff button."
   ],
   "exclusions": [
@@ -26,20 +26,20 @@
     "leaf": "260715-CFGUI-L2",
     "task": "260715-CFGUI"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Every draft, extraArgs-removal, dependent-clear, or discard mutation immediately invalidates cached validation, closes the inline JSON diff panel, and releases validating state using an independent validate request sequence so in-flight pre-edit validate replies never lock the Review JSON diff button and the next click re-validates immediately.",
+  "statement": "Every draft, local invalid workflow/extraBody draft edit, extraArgs-removal, dependent-clear, or discard mutation immediately invalidates cached validation, closes the inline JSON diff panel, and releases validating state using an independent validate request sequence so in-flight pre-edit validate replies never reopen a stale diff or lock the Review JSON diff button and the next click re-validates immediately.",
   "supersedes": [],
   "title": "Settings draft mutations invalidate cached diff and isolate in-flight validate",
   "writer": {
-    "at": "2026-12-31T23:11:16+01:00",
+    "at": "2027-01-02T02:21:28+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L2",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071502-cf02-4000-8000-260715000202",
-    "task": "260715-CFGUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
-        "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
+        "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+        "content": "sha256:5f8abebe7c856a40c8c2a5edd6468c591ab01c6e26fed9268bf5ef7264a9e772",
         "locator": {
           "kind": "symbol",
           "name": "InstallationSection"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
-        "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
+        "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+        "content": "sha256:5f8abebe7c856a40c8c2a5edd6468c591ab01c6e26fed9268bf5ef7264a9e772",
         "locator": {
           "kind": "symbol",
           "name": "InstallationSection"
@@ -34,32 +34,43 @@
         "handoffEntry": "SETUI-R01@v1 §3",
         "leaf": "270101-SETUI-L1"
       },
-      "rationale": "Renders the read-only 55/45 Installation & Paseo Runtime vs Protection & Trust Boundary split while preserving the exact two Paseo ADDRESS references counted by paseo_allowance_table.py.",
+      "rationale": "Renders Installation & Protection as one centered single read-only column of hairline-divided blocks with section-level Redacted badges and exact Paseo allowance references.",
       "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`PaseoRuntimeSummary` and `AppSettingsCard` render allowlist-projected installation settings and provider `envKeys` with `Read-only`/`redacted` badges and zero editable inputs.",
+      "note": "`AppSettingsDetails`, `PaseoRuntimeSection`, and `ConfiguredProvidersSection` render allowlist-projected installation settings and provider `envKeys` with section-level `Read-only · Redacted` / `redacted` / `Redacted` badges and zero editable inputs.",
       "targets": [
         {
           "anchor": {
-            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
-            "content": "sha256:bf18fb93b82efc8321e5fbe63b01bd71cb7839b41ee5b05b5daf3b1090b83f37",
+            "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+            "content": "sha256:975dbc99decacd5a220109546655a5b0f9dd748aee6a3524707f317848379a37",
             "locator": {
               "kind": "symbol",
-              "name": "PaseoRuntimeSummary"
+              "name": "ConfiguredProvidersSection"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
-            "content": "sha256:d777c149287b2255d1933daf626d22a09aa44a57dfce4b061d1bc445c7df8446",
+            "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+            "content": "sha256:56fb854671bf818e90184a32cf7590be812362987d86fc5d29122d8fc0bc1f64",
             "locator": {
               "kind": "symbol",
-              "name": "AppSettingsCard"
+              "name": "PaseoRuntimeSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+            "content": "sha256:b308eb165230df3aa812aff8e491d965f963eb2eecacd056a70c7b94cad84f58",
+            "locator": {
+              "kind": "symbol",
+              "name": "AppSettingsDetails"
             }
           },
           "kind": "code"
@@ -67,12 +78,12 @@
       ]
     },
     "2": {
-      "note": "`InstallationSection` and `CopyCommandRow` display the 55/45 split, file/folder protection status, dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows.",
+      "note": "`InstallationSection` and `CopyCommandRow` render the centered single-column read-only stack, file/folder protection status, dirfd/loopback trust-boundary note, and copyable `closeCommand` and `editCommand` rows.",
       "targets": [
         {
           "anchor": {
-            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
-            "content": "sha256:1f71e41eeeca8f342e0e4415eadc73875865b0c84688072ffe90e43e0ea11a29",
+            "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
+            "content": "sha256:5f8abebe7c856a40c8c2a5edd6468c591ab01c6e26fed9268bf5ef7264a9e772",
             "locator": {
               "kind": "symbol",
               "name": "InstallationSection"
@@ -82,7 +93,7 @@
         },
         {
           "anchor": {
-            "blob": "8e549efbbd5c09e3ab7a842a5ebbbc73caac859d",
+            "blob": "eab5bc581d8bd6e8ac59e72d5f02bf4c5dfe08f8",
             "content": "sha256:64e4d619f412422b64ba901aa1a1962ca47fa19d50359ad2d90d0e5ef5025709",
             "locator": {
               "kind": "symbol",

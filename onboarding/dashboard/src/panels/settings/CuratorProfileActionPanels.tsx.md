@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Inline rename and delete confirmation drawers for Curator Pipeline profiles that enforce the frontend referential integrity guard when a profile is still referenced by `defaultProfile`, `roles.curator.model`, or `rolesPerLevel.*.curator.model`.
+Inline rename and delete confirmation action panels for Curator Pipeline profiles that enforce the frontend referential integrity guard when a profile is still referenced by `defaultProfile`, `roles.curator.model`, or `rolesPerLevel.*.curator.model`.
 
 ## Code Commentary
 
@@ -16,7 +16,7 @@ Inline rename and delete confirmation drawers for Curator Pipeline profiles that
 
 ## Relationships
 
-Rendered inside `ProfileActionDrawer` in `CuratorPipelineSection.tsx` with key `${selectedId}:${resetGeneration}`. Uses `CuratorProfileReference` from `curatorPipelineModel.ts`.
+Rendered inside `ProfileActionPanel` in `CuratorPipelineSection.tsx` with key `${selectedId}:${resetGeneration}`. Uses `CuratorProfileReference` from `curatorPipelineModel.ts`.
 
 ## Evidence
 

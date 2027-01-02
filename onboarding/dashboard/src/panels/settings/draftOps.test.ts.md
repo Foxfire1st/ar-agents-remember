@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Unit tests verifying `buildSettingsOperations`, `applyDependentClears`, `hasEmptyInstructionOverwrite`, `model.ts` Master–Detail helpers (`parseInstructionNotes`, `switchInstructionMode`, `applyInstructionTextChange`, `isCautionMode`, `dirtySectionsForOperations`, `revertRoleInDraft`, `clearRoleOverridesInDraft`), and `curatorPipelineModel.ts` helpers (`computePromptBudgetReadout`, `findCuratorProfileReferences`, `renameProfileInDraft`, `deleteProfileInDraft`, `isValidEnvVarName`, `parseExtraBodyJson`, `curateCheckCommand`, `formatBytesHuman`).
+Unit tests verifying `buildSettingsOperations`, `applyDependentClears`, `hasEmptyInstructionOverwrite`, `model.ts` Settings helpers (`parseInstructionNotes`, `switchInstructionMode`, `applyInstructionTextChange`, `isCautionMode`, `dirtySectionsForOperations`, `revertRoleInDraft`, `clearRoleOverridesInDraft`), and `curatorPipelineModel.ts` helpers (`computePromptBudgetReadout`, `findCuratorProfileReferences`, `renameProfileInDraft`, `deleteProfileInDraft`, `isValidEnvVarName`, `parseExtraBodyJson`, `curateCheckCommand`, `formatBytesHuman`).
 
 ## Code Commentary
 
