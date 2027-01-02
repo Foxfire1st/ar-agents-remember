@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-        "content": "sha256:928d5282efdb6fdbfc06c676071826adf3524ebaffbe7d4acd0b60b28a70d279",
+        "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+        "content": "sha256:e18a61a8cb433cd5f8cf522a4a4c4052cc7a9e17eb665530b68f4dee4b1d43a2",
         "locator": {
           "kind": "symbol",
           "name": "GlobalRoleDefaultsStrip"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-        "content": "sha256:928d5282efdb6fdbfc06c676071826adf3524ebaffbe7d4acd0b60b28a70d279",
+        "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+        "content": "sha256:e18a61a8cb433cd5f8cf522a4a4c4052cc7a9e17eb665530b68f4dee4b1d43a2",
         "locator": {
           "kind": "symbol",
           "name": "GlobalRoleDefaultsStrip"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-        "content": "sha256:394d43a6d1eeffbeb22a0d97b9932bb313effa8e759b64bc205ca40a45790313",
+        "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+        "content": "sha256:7fdd42449e4bc4f605fb360f23f0b2ddbfa1564ce999265e374e08dfe4a64588",
         "locator": {
           "kind": "symbol",
           "name": "FleetOverviewTable"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-        "content": "sha256:394d43a6d1eeffbeb22a0d97b9932bb313effa8e759b64bc205ca40a45790313",
+        "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+        "content": "sha256:7fdd42449e4bc4f605fb360f23f0b2ddbfa1564ce999265e374e08dfe4a64588",
         "locator": {
           "kind": "symbol",
           "name": "FleetOverviewTable"
@@ -70,18 +70,18 @@
         "handoffEntry": "SETUI-R01@v1 §2",
         "leaf": "270101-SETUI-L1"
       },
-      "rationale": "Renders the single-source 11-role hairline roster with 3px amber selection rule, amber caution mode tint on bypass/full-access, quiet non-user-only provenance badges, dirty/error indicators, non-shrinking step-up afterTries suffix, and ArrowUp/ArrowDown/Home/End keyboard traversal.",
+      "rationale": "Renders the 5-column hairline 11-role Agent Roles menu table with keyboard traversal, amber caution modes, quiet user provenance, non-shrinking step-up afterTries counts, trailing disclosure chevron, and rowRefs return-focus hooks.",
       "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`FleetOverviewTable` and `StepUpCell` display all 11 roles in a hairline keyboard-traversable roster with amber caution modes, quiet user provenance, and non-shrinking step-up `(<afterTries>)` spans.",
+      "note": "`FleetOverviewTable` and `StepUpCell` display all 11 roles in a 5-column hairline keyboard-traversable menu with trailing disclosure chevrons, `rowRefs` return-focus hooks, amber caution modes, quiet user provenance, and non-shrinking step-up `(<afterTries>)` spans.",
       "targets": [
         {
           "anchor": {
-            "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-            "content": "sha256:394d43a6d1eeffbeb22a0d97b9932bb313effa8e759b64bc205ca40a45790313",
+            "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+            "content": "sha256:7fdd42449e4bc4f605fb360f23f0b2ddbfa1564ce999265e374e08dfe4a64588",
             "locator": {
               "kind": "symbol",
               "name": "FleetOverviewTable"
@@ -91,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
+            "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
             "content": "sha256:a91038eec37f77f50dbb3085927108c6703087a2492e68a784731eb13f8401fc",
             "locator": {
               "kind": "symbol",
@@ -99,28 +99,16 @@
             }
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-            "content": "sha256:9510a1553d287fe652a5490e2472c874d08090de01b67a0ed5cb16147d702c18",
-            "locator": {
-              "end": 84,
-              "kind": "line_range",
-              "start": 62
-            }
-          },
-          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "`GlobalRoleDefaultsStrip` renders the pinned 1-line expandable `orchestration.spawn.harness` and `orchestration.harnesses` defaults strip honoring `preservedExtraArgs` removal locks.",
+      "note": "`GlobalRoleDefaultsStrip` renders the compact expandable `orchestration.spawn.harness` and `orchestration.harnesses` defaults strip honoring `preservedExtraArgs` removal locks and lifted `GlobalDefaultsDraft` preservation across detail swaps.",
       "targets": [
         {
           "anchor": {
-            "blob": "9c56425bd356b706b858f6e4bc918a6d533a6a02",
-            "content": "sha256:928d5282efdb6fdbfc06c676071826adf3524ebaffbe7d4acd0b60b28a70d279",
+            "blob": "ddaf10cc2d3bdb3759db25c3228c7c018d628222",
+            "content": "sha256:e18a61a8cb433cd5f8cf522a4a4c4052cc7a9e17eb665530b68f4dee4b1d43a2",
             "locator": {
               "kind": "symbol",
               "name": "GlobalRoleDefaultsStrip"

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-        "content": "sha256:b49af988a7f1673825180327aea9287b0f397a548b9edfa1c49126ecbf7cda82",
+        "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+        "content": "sha256:2d38ef9d21a542dfba44d296c5693c51f0c8baed2526234a26839fe6656e248e",
         "locator": {
           "kind": "file"
         }
@@ -15,18 +15,18 @@
         "handoffEntry": "SETUI-R01@v1 §3",
         "leaf": "270101-SETUI-L1"
       },
-      "rationale": "Defines the shared native 2-3px OKLCH blueprint layout tokens, single-row top header bar, 53/47 master-detail grid, balanced 23.5/30.5/19.5/26.5% hairline roster table, and <=64rem / <=40rem responsive breakpoints without modifying viewTabLook.ts.",
+      "rationale": "Declares the centered 57.5rem (920px) single-column layout recipes (singleColumnStack, topHeaderInner, flowSection, 5-column fleetTable with <=40rem narrow column hiding, boundedNumericInput, statusFooterInner) in styles.ts without horizontal overflow.",
       "role": "support"
     }
   ],
   "references": {
     "1": {
-      "note": "Declares native 2–3px OKLCH blueprint Panda styles and `<= 64rem` / `<= 40rem` responsive recipes for the Settings top header, 53/47 Master–Detail grid, balanced hairline fleet table, banners, diff panel, and status footer.",
+      "note": "Declares native 2–3px OKLCH blueprint Panda styles for the centered `57.5rem` Settings shell, aligned top header (`topHeaderInner`), `singleColumnStack`/`flowSection` layout, 5-column hairline `fleetTable` (`<= 40rem` column hiding), `boundedNumericInput`, banners, diff panel, and `statusFooter`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-            "content": "sha256:1ee25801fd227c64dd0fee25e9be53508967d2591a09e4f6a883207cc9fdc0a9",
+            "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+            "content": "sha256:d38c80fc7f786f355d3433f42e8cbba8542ac1e1a7d78ea97953b5cd1de90f09",
             "locator": {
               "kind": "symbol",
               "name": "settingsShell"
@@ -36,8 +36,8 @@
         },
         {
           "anchor": {
-            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-            "content": "sha256:fe544beb9cde88622251ab4f721c291759a5331b205dcf108677f66a680be568",
+            "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+            "content": "sha256:515b2eeba787ad63af2e807e8dc68475f523bace62490d09defd4a81111720ab",
             "locator": {
               "kind": "symbol",
               "name": "topHeaderBar"
@@ -47,19 +47,19 @@
         },
         {
           "anchor": {
-            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-            "content": "sha256:194c4bcce4fd538b9f3734b777b2d54ef9a187d2f58fa79e3ebc63efa645f05f",
+            "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+            "content": "sha256:461eef61a5dcf0ab6ca566dedd45ef519ab2f38cbc9890ce55bb373804270a99",
             "locator": {
               "kind": "symbol",
-              "name": "masterDetailGrid"
+              "name": "singleColumnStack"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-            "content": "sha256:9de50485dc3177fb5dcb30a3b6a330dc0de770803b9f8a05ecb24466a96a3072",
+            "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+            "content": "sha256:2b07d22e4e57791290a3e432d51c4b4f38c65d0b8b3a0bfe52a00ecf574e40e6",
             "locator": {
               "kind": "symbol",
               "name": "fleetTable"
@@ -69,8 +69,8 @@
         },
         {
           "anchor": {
-            "blob": "3ecb3845d6e6029bebb7595829646b86247e75c7",
-            "content": "sha256:f2550337022a885b64bbc01b8a2fab496779ad3587372446bfd3287f5636608f",
+            "blob": "9218e05dad848033f1e990961a191ccd59d10d28",
+            "content": "sha256:a9c461bf1e660d47a43f6ad421bf15ce27d5893bfdb6424c5f3fcb1ec214cee7",
             "locator": {
               "kind": "symbol",
               "name": "statusFooter"

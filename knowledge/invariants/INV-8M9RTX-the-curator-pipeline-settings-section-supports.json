@@ -6,12 +6,12 @@
       "family_guarantee",
       "prevents_costly_mistake"
     ],
-    "justification": "Spans five Curator Pipeline UI and model modules with Vitest proofs to prevent broken profile references, inline secret leakage in apiKeyEnv, browser SSRF preflight, and stale drawer or validation state."
+    "justification": "Spans Curator Pipeline UI and model modules with Vitest proofs to prevent broken profile references, inline secret leakage in apiKeyEnv, browser SSRF preflight, and stale inline action-panel or validation state."
   },
-  "applicability": "Dashboard Settings Curator Pipeline section (orchestration.curatorPipeline) and its model/action helpers.",
+  "applicability": "Dashboard Settings Curator Pipeline section (orchestration.curatorPipeline) and its model/action/detail helpers.",
   "conditions": [
-    "Supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles with live prompt-budget readouts and env-var-only apiKeyEnv plus lifted JSON-object extraBody validation.",
-    "Enforces inline referential integrity guards on rename/delete for profiles referenced by defaultProfile, roles.curator.model, or rolesPerLevel.*.curator.model with optional atomic reference updates and synchronous drawer resets.",
+    "Supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles via a centered menu and in-place DetailSubpage swap with live prompt-budget readouts, discoverable low-budget roster badges, env-var-only apiKeyEnv validation, and lifted JSON-object extraBody validation inside an error-aware Advanced disclosure.",
+    "Enforces inline referential integrity guards on rename/delete for profiles referenced by defaultProfile, roles.curator.model, or rolesPerLevel.*.curator.model with optional atomic reference updates, synchronous inline ProfileActionPanel resets, and one-shot Fix-error jump consumption.",
     "Displays a copyable POSIX-quoted agents-remember curate --check --profile <id> command with no browser-triggered preflight endpoint."
   ],
   "exclusions": [
@@ -29,20 +29,20 @@
     "leaf": "260715-CFGUI-L3",
     "task": "260715-CFGUI"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The Curator Pipeline settings section supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles with live effective_max_tokens and prompt-budget readouts, env-var-only apiKeyEnv validation, JSON-object extraBody validation preserved across switches, a pinned Paseo 0.17.4 claude host_seat notice, a referential integrity guard with optional atomic reference updates, synchronous action-drawer reset on profile shifts or Discard/Reload, and a copyable CLI curate --check command without browser preflight.",
+  "statement": "The Curator Pipeline settings section supports adding, editing, renaming, and deleting openai_compatible and host_seat profiles inside a centered single-column menu swapping in place to DetailSubpage, with live effective_max_tokens and prompt-budget readouts (plus discoverable low-budget roster badges), env-var-only apiKeyEnv validation, JSON-object extraBody validation inside an error-aware Advanced disclosure preserved across switches, a pinned Paseo 0.17.4 claude host_seat notice, a referential integrity guard with optional atomic reference updates, synchronous inline action-panel reset on profile shifts or Discard/Reload, one-shot Fix-error jump consumption, and a copyable CLI curate --check command without browser preflight.",
   "supersedes": [],
   "title": "Curator Pipeline Settings CRUD, referential guard, and CLI-only check",
   "writer": {
-    "at": "2027-01-01T01:24:02+01:00",
+    "at": "2027-01-02T02:21:28+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "260715-CFGUI-L3",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26071503-cf03-4000-8000-260715000305",
-    "task": "260715-CFGUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

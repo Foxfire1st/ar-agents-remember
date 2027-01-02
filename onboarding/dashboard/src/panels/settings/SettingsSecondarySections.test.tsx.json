@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:86c88f06d0452d306cf0759b36b45983642b1874841c9a0c924704cf9e9c091d",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:98d0ffefe2e51256422bf0583ee6df2ca001e333cffd046483a831290472607c",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > supports Curator Pipeline CRUD, live effective_max_tokens, apiKeyEnv/extraBody validation, host_seat note, and copyable CLI --check"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:b77c96d64ffcd6a2dc13c16a18cb0907f18db950605c9fac68aac7fa0e270d6a",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:24a986ecab06c2c55438f8d090d231eaaa1d69c9950cb52c16592e8c1bbb3f74",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > supports keyboard section navigation, locks all editable sections when host is offline, collapses at <=40rem, and passes axe-core across all secondary sections"
@@ -37,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:7c06f6ac6a5cffb506d98e063ff2d7de7846231537457684c2bfd3aadc99044c",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > ignores a delayed validation response that resolves after a local invalid workflow edit"
+        }
+      },
+      "facet": "Proves a delayed in-flight validate reply cannot reopen a stale JSON diff after a local invalid workflow edit calls invalidateValidation.",
+      "id": "PRF-82N4TS",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "upd-inv-trysz3",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
         "content": "sha256:2236348207ea3f4a590a41f737a3bc1222861654697e4a2a95a328b911a47616",
         "locator": {
           "kind": "symbol",
@@ -54,8 +71,25 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:b77c96d64ffcd6a2dc13c16a18cb0907f18db950605c9fac68aac7fa0e270d6a",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:c05546e93d347bc32973a06a9727b294ddd1213e634568fb7bf05d953a4fb7f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > captures Curator menu scrollTop before swap, scrolls lower profile rows into view, and preserves Add profile draft across swap"
+        }
+      },
+      "facet": "Proves synchronous pre-unmount Curator menu scrollTop capture/restore, lower-row scrollIntoView, and Add profile draft preservation across swaps.",
+      "id": "PRF-DSG224",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "upd-inv-kan8g5",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:24a986ecab06c2c55438f8d090d231eaaa1d69c9950cb52c16592e8c1bbb3f74",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > supports keyboard section navigation, locks all editable sections when host is offline, collapses at <=40rem, and passes axe-core across all secondary sections"
@@ -71,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:c51869b65dd05a167ae0d4aa7ac46458f8ef455f2a2030422a6c50401db32ab1",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:0e249d80fa4c206017fdb170245385fa2f27b79fce55a0f9f56e094a76a0eac4",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > keeps local validation gating consistent across dirty-0, section/profile switches, and Discard/Reload, and resets profile action drawers"
@@ -88,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:43872e206c25cecb0934fabdf65e450a16556029867887d7ed24b47e9b26d4a5",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:35c47d9b35e9840ad02f51a788d6a89abed96ae9581f84ba29628ff53d2c8caa",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > renders strictly read-only redacted Installation summary, protection status, and copyable commands"
@@ -105,8 +139,42 @@
     },
     {
       "anchor": {
-        "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
-        "content": "sha256:f930f2f06b6e252f03b1ca61fc8cf135b70a19a5acb5ba9a9e730528ce491e0f",
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:dc1f43271247e8675faf1f42501084dc46342db15ad30868fe9c4d95ef9c8a29",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > keeps Curator Advanced open on recovery, reopens + focuses on Fix error, and exposes low-budget warning when closed"
+        }
+      },
+      "facet": "Proves Curator Advanced stays open mid-keystroke on recovery, reopens and focuses on Fix error, and surfaces low-budget warning badges on the resting menu.",
+      "id": "PRF-VKD6VN",
+      "invariant": "INV-8M9RTX",
+      "origin": {
+        "handoffEntry": "upd-inv-8m9rtx",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:3c6c0092f135bb67d11b3942d3da8fe8ad702a7f3f1dcf6a7a29365db80de845",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > consumes Fix-error Curator profile jumps once so the drawer stays closed across subsequent edits and tab switches"
+        }
+      },
+      "facet": "Proves one-shot Fix-error Curator profile jump consumption so subsequent edits and tab switches do not replay stale detail opens.",
+      "id": "PRF-W9Y84V",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "upd-inv-zdaj6x",
+        "leaf": "270101-SETUI2-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:f9d3c4432563d5dfdafab362776de8fb14c1eff78f22be9d9d5a8565b232d573",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > edits Workflow & Quality Gates with GiB readout and discloses preserved inert/deferred keys read-only"
@@ -119,20 +187,49 @@
         "handoffEntry": "CFGUI-R03@v1 §1.2",
         "leaf": "260715-CFGUI-L3"
       }
+    },
+    {
+      "anchor": {
+        "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+        "content": "sha256:76bf9f3c71cd686a158ead767122f2c78e3e2d694388eb615961e14d3d40d789",
+        "locator": {
+          "kind": "symbol",
+          "name": "SettingsPanel secondary sections (Curator Pipeline, Workflow & Quality Gates, Installation) > swaps Curator detail in place without inert overlays, returns via Back/Escape/active-tab, gates Escape on active, and dismisses diff on local edits"
+        }
+      },
+      "facet": "Proves in-place Curator detail swap with zero inert overlays, Back/Escape/active-tab return, active-gated Escape, and local-edit diff dismissal.",
+      "id": "PRF-ZBRQVK",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "upd-inv-kan8g5",
+        "leaf": "270101-SETUI2-L1"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Secondary Settings test suite exercises Curator Pipeline CRUD, referential guards, lifted validation gating, drawer reset, Workflow & Quality Gates, Installation redaction, keyboard nav, host-offline lock, and `axe-core`.",
+      "note": "Secondary Settings test suite exercises Curator Pipeline CRUD, in-place `DetailSubpage` swap and scroll/focus/draft preservation, referential guards, lifted validation gating and local-edit validation invalidation, synchronous `ProfileActionPanel` reset, Workflow & Quality Gates, Installation redaction, keyboard nav, host-offline lock, and `axe-core`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8cbfdd91a7e9c2780596ff845527890299f415ba",
+            "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
             "content": "sha256:5332ca8bd8b3d9adcae373e6737b90e4853605b882b0a210d53fb167454fde65",
             "locator": {
               "kind": "symbol",
               "name": "secondaryState"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "e13b4972dc1f1234d2310bd82278a6bfcbe07098",
+            "content": "sha256:717fe748b4a0c0f0e3ee3f874e25d504b1535ffadb0d50a1553f2dbc5e03f6fd",
+            "locator": {
+              "end": 930,
+              "kind": "line_range",
+              "start": 198
             }
           },
           "kind": "test"

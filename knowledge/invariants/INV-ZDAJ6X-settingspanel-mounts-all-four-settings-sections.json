@@ -8,14 +8,14 @@
     ],
     "justification": "Spans SettingsPanel, ActionBar, draftOps, and secondaryStyles with Vitest proofs to prevent Save bypassing visible validation alerts across tab/profile switches or dirty-0 reverts and prevent null-valued patches."
   },
-  "applicability": "Dashboard SettingsPanel section shell, SettingsActionBar Discard enablement, buildSettingsOperations secondary diffing, and secondaryStyles responsive layout.",
+  "applicability": "Dashboard SettingsPanel section shell, SettingsActionBar Discard enablement, buildSettingsOperations secondary diffing, and secondaryStyles swap/responsive layout.",
   "conditions": [
-    "Mounts all four Settings sections via a single-row horizontal top role=\"tablist\" (replacing the retired left rail) with roving tabIndex, keyboard Arrow/Home/End navigation, <= 64rem collapse, <= 40rem Roster-to-Inspector drill-in that resets tabpanel scrollTop to 0 and restores roster scroll and focus on Back, Fix error navigation, and host-offline read-only locking.",
-    "Lifts local validation drafts (workflowDrafts, extraBodyDrafts) with explicit resetGeneration reset only on Discard, Reload, or successful Save, enabling Discard on lone invalid drafts even at dirtyCount === 0.",
-    "Emits minimal non-overlapping set/remove patch operations without null values for Curator Pipeline and Workflow & Quality Gates."
+    "Mounts all four Settings sections inside a centered 57.5rem single column via a single-row horizontal top role=\"tablist\" with roving tabIndex, keyboard Arrow/Home/End navigation, all-viewport in-place DetailSubpage swaps on Agent Roles and Curator Pipeline with synchronous pre-unmount scrollTop capture/restore and visible trigger focus return, active-gated diff-first Escape, active-tab return, lifted menu form drafts, targeted Fix error navigation, and host-offline read-only locking.",
+    "Lifts local validation drafts (workflowDrafts, extraBodyDrafts) wired to invalidateValidation with explicit resetGeneration reset only on Discard, Reload, or successful Save, enabling Discard on lone local invalid drafts and blocking Save across switches and dirty-0 reverts.",
+    "buildSettingsOperations emits minimal non-overlapping set and remove operations for Curator Pipeline and Workflow & Quality Gates without null-valued patches."
   ],
   "exclusions": [
-    "Modal confirmation dialogs for diff review, which stay replaced by the inline collapsible diff panel."
+    "Unrelated top-level, deferred orchestration, extraArgs, and unused settings keys, which must remain untouched on disk unless explicitly cleared."
   ],
   "id": "INV-ZDAJ6X",
   "origin": {
@@ -29,20 +29,20 @@
     "leaf": "260715-CFGUI-L3",
     "task": "260715-CFGUI"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "SettingsPanel mounts all four Settings sections via a single-row horizontal top role=\"tablist\" with keyboard arrow/Home/End navigation and narrow scroll-resetting drill-in, lifted local validation gating reset solely on explicit Discard/Reload/Save, Discard enablement for local invalid drafts, and host-offline read-only locking, while buildSettingsOperations emits minimal non-overlapping set and remove patch operations without nulls for Curator Pipeline and Workflow & Quality Gates edits.",
+  "statement": "SettingsPanel mounts all four Settings sections inside a centered 57.5rem single column via a single-row horizontal top role=\"tablist\" with keyboard arrow/Home/End navigation, all-viewport in-place DetailSubpage swaps on Agent Roles and Curator Pipeline (synchronous pre-unmount menu scrollTop capture/restore, visible lower-row focus return, active-gated diff-first Escape, active-tab return, and lifted Global Defaults / Add profile menu drafts), lifted local validation gating wired to invalidateValidation and reset solely on explicit Discard/Reload/Save, Discard enablement for local invalid drafts, and host-offline read-only locking, while buildSettingsOperations emits minimal non-overlapping set and remove patch operations without nulls.",
   "supersedes": [],
-  "title": "SettingsPanel four-section nav, lifted validation gating, and null-free ops",
+  "title": "SettingsPanel four-section nav, in-place swap, and lifted validation",
   "writer": {
-    "at": "2027-01-01T14:25:53+01:00",
+    "at": "2027-01-02T02:11:14+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "270101-SETUI-L1",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010101-f7b0-4000-8300-270101000001",
-    "task": "270101-SETUI"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

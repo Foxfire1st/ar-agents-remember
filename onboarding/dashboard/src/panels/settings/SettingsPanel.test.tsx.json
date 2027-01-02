@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:86ec9f4c24eb81b8ad32dc8d2244d57c8a7aacc850e41b84350dc37d81b23a27",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:78e72744121b79e402ee0f16498d37e4056fcbd93dde6878d1cec8524e5163de",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > invalidates the open inline JSON diff on subsequent draft or extraArgs edits and re-validates on the next click"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:da867c9f1800495c8e0891006e9ac970fa0fd11f88993c4fd68816ae5740d4b5",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:369b316883c5202e97d9180f35a98b435b279ceebdb98ef226b03b10149930c2",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > releases the Review JSON diff button and allows immediate re-validation when an edit lands during an in-flight validate"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:86ec9f4c24eb81b8ad32dc8d2244d57c8a7aacc850e41b84350dc37d81b23a27",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:78e72744121b79e402ee0f16498d37e4056fcbd93dde6878d1cec8524e5163de",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > invalidates the open inline JSON diff on subsequent draft or extraArgs edits and re-validates on the next click"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:b98193b3851ddea47eeb06dc210c248e371771231c693480a99f55471f8d81a9",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:24c2bfc2241563b4f939c49a1c55813a2efde2c44d6e11022c96c92a575532d9",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > handles off-claude extraArgs prompt, role-specific stepUp/level rules, provenance repo selector, and empty <overwrite> live error"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:0a4553f0f9c0418082492e7ae430d292e771a20df80cd436a1197b5dd77ecbbb",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:4c02ee5856e80783bfb4cea06cac2c0f776bb6fcd48fe9ba577f224dda33fb39",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > completes initial state and catalog load under an AbortSignal-honoring fetch in plain and StrictMode renders"
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
         "content": "sha256:3defdab856306dce516469084bfc5621595eb07e2e2b4711e3293aa86b407049",
         "locator": {
           "kind": "symbol",
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:990d6c6da8a4eccf499eba2de983852a13e3187efc78f3328b092f88e8a8dd3e",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:6d5e29a5223bf03a91cea87bc984eb6b2abfea90721c60146dc83b707f07f059",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > edits role + permission-bearing feature, previews inline diff, saves with X-AR-Settings-Token, and bumps settingsRevision"
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:990d6c6da8a4eccf499eba2de983852a13e3187efc78f3328b092f88e8a8dd3e",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:6d5e29a5223bf03a91cea87bc984eb6b2abfea90721c60146dc83b707f07f059",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > edits role + permission-bearing feature, previews inline diff, saves with X-AR-Settings-Token, and bumps settingsRevision"
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
         "content": "sha256:853beb5d2668c1d0018a9bbf707ea7b455024935d7767fe631de04dab7e2767b",
         "locator": {
           "kind": "symbol",
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:b1627c0d0f400ae90e78d0d4131114869abfa0457f7a36c7e1819a6065f24815",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:16bb56676749364b710439ad6a1d0cc24122525582f836e4c3c8e43996971568",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > renders 409 external conflict (preserving draft), protectionRestoreError, and corrupt loadError cleanly"
@@ -173,8 +173,8 @@
     },
     {
       "anchor": {
-        "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-        "content": "sha256:052aacd65030bee23e11e6053daa558d631272bd2b1226228206157291ebd0c9",
+        "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+        "content": "sha256:744a2c1ebc44fb6831a1bbf0390d655fb530c400466a9927bb2d17a488bde08b",
         "locator": {
           "kind": "symbol",
           "name": "SettingsPanel core behavior and safety chrome > locks read-only when host is offline and preserves dirty drafts across offline/online recovery"
@@ -192,14 +192,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, `<= 40rem` Roster->Inspector drill-in without left rail, StrictMode abort-safe init, validation invalidation, and zero axe violations.\n\nAnchor: `SettingsPanel core behavior and safety chrome`",
+      "note": "Covers lazy loading, diff/save with memory-only token, offline lock, 409/restore/loadError banners, all 11 role rules, `<= 40rem` drill-in without left rail, StrictMode abort-safe init, validation invalidation, and zero axe violations.\n\nAnchor: `SettingsPanel core behavior and safety chrome`",
       "targets": [
         {
           "anchor": {
-            "blob": "b56a8abb33b7d1410555473b8bf3c57d79a219b6",
-            "content": "sha256:11b3c1b4ae42d765b175f28c18460e0263e126dc61d633ba9c885c8dbe3e44a2",
+            "blob": "808554eee8627e27096d00ba8c4861b4c8c923fd",
+            "content": "sha256:dd643e01c7aa0651881fb739af11985fba4cfe24cefd5b44a346c1c4886113af",
             "locator": {
-              "end": 931,
+              "end": 959,
               "kind": "line_range",
               "start": 296
             }

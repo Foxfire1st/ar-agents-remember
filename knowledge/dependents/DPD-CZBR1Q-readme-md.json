@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c668d2677684bfc60bd6b19a6e039f9bf6172f89",
-    "commit": "247dc1e8586b6c410c87b5e6b3f267bd79e0dcbd",
+    "codeTree": "31f03320aa46cec1e45fe6f82c1c48731979aff6",
+    "commit": "aca8c30fffe32481d18ade34325ad88bec347e65",
     "role": "curator",
-    "statement": "Confirmed README.md accurately reports package version 3.9.2 (line 187) while keeping the untouched pre-base Paseo-only role-host passage at lines 80-82 re-deferred.",
-    "task": "261112-BUG-L123",
+    "statement": "README.md Status section reports package version 3.9.3 matching mcp/pyproject.toml and Python 3.14 while preserving the pre-existing 261112-BUG deferral on lines 80-82.",
+    "task": "270101-SETUI2-L1",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2027-01-01T20:03:46.382626Z",
-      "createdByLeaf": "261112-BUG-L123",
-      "fileBlob": "bade39b4b21a31ea42e243b35bfabdd244d60195",
-      "id": "DFR-F670R3",
+      "createdAt": "2027-01-02T01:11:17.247403Z",
+      "createdByLeaf": "270101-SETUI2-L1",
+      "fileBlob": "e379bebb9c4f2c050598da8aaeb1c5c0cc0fb806",
+      "id": "DFR-11GMST",
       "owner": "261112-BUG",
       "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats.",
-      "reason": "Pre-existing deferred Paseo-only role-host passage at lines 80-82 untouched by 261112-BUG-L123 (which only updated line 187 from 3.9.1 to 3.9.2); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
+      "reason": "Pre-existing deferred Paseo-only role-host passage at lines 80-82 untouched by 270101-SETUI2-L1 (which only updated line 187 from 3.9.2 to 3.9.3); re-deferred onto the candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "README.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 47,
+  "revision": 48,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "66ec5ac8f9fc640ee0a25e7edeb031e6e7450f42",
+      "blob": "2cd2cf7d78ddc7c4d2d984d43948ba329b36b41c",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,14 +106,14 @@
     }
   ],
   "writer": {
-    "at": "2027-01-01T22:11:59+01:00",
+    "at": "2027-01-02T02:11:14+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L123",
+    "leaf": "270101-SETUI2-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "27010117-0003-4000-8000-261112000123",
-    "task": "261112-BUG"
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
   }
 }

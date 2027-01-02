@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
-        "content": "sha256:399dc6d0aaa92afdaeedccdb30bb1f7b4b81633a7eb7000d16401464fbec94d3",
+        "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
+        "content": "sha256:78c039a4a858ad972abcefef8ea05f9d9d9081973cf4c31cff812d0e45ef77a4",
         "locator": {
           "kind": "file"
         }
@@ -15,13 +15,13 @@
         "handoffEntry": "SETUI-R01@v1 §3",
         "leaf": "270101-SETUI-L1"
       },
-      "rationale": "Defines the shared secondary two-pane split grids, balanced 1.38/1.07/0.72fr step-up primary grid, hairline roster rows, non-shrinking step-up tries cell styles, key-value definition grids, and inspector header controls.",
+      "rationale": "Declares the shared DetailSubpage swap recipes (detailSwapShell, detailBackBar, reduced-motion-safe entrance), hairlineGroup, balanced stepUpPrimaryGrid, and <=40rem definitionGrid collapse in secondaryStyles.ts.",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
-        "content": "sha256:399dc6d0aaa92afdaeedccdb30bb1f7b4b81633a7eb7000d16401464fbec94d3",
+        "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
+        "content": "sha256:78c039a4a858ad972abcefef8ea05f9d9d9081973cf4c31cff812d0e45ef77a4",
         "locator": {
           "kind": "file"
         }
@@ -38,11 +38,11 @@
   ],
   "references": {
     "1": {
-      "note": "Secondary and Master–Detail Settings styles use semantic tokens, two-pane split grids, balanced `stepUpPrimaryGrid`, non-shrinking `stepUpTriesText`, case-preserving `literalChip` and `profileSelectButton`, and `<= 64rem`/`<= 40rem` collapse on `definitionGrid`.",
+      "note": "Secondary and `DetailSubpage` Settings styles use semantic tokens, reduced-motion-safe `detailSwapShell` swap recipes, hairline grouping, balanced `stepUpPrimaryGrid`, non-shrinking `stepUpTriesText`, case-preserving `literalChip` and `profileSelectButton`, and `<= 40rem` collapse on `definitionGrid`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
+            "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
             "content": "sha256:95c950727b1f9f64dd05d93699a48c6711b999220b6fa83db0239a585daf55cc",
             "locator": {
               "kind": "symbol",
@@ -53,8 +53,8 @@
         },
         {
           "anchor": {
-            "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
-            "content": "sha256:a45ea6adffd443e1a47741b98c83a2f76f8aecbab249bacfb660da514845834a",
+            "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
+            "content": "sha256:adca37f5c1a2742c6e061302ffe855daae9e1b8ee642aa8857a82f8abba5449d",
             "locator": {
               "kind": "symbol",
               "name": "definitionGrid"
@@ -64,8 +64,8 @@
         },
         {
           "anchor": {
-            "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
-            "content": "sha256:c17fed732a0a88b8532704a404f5a51a33b87b3822bc7a1aae7a24aae7d20ef9",
+            "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
+            "content": "sha256:ed99259f7b1bc1b7233fe5c9eb510b670f9f6f172bb16f755d5bc117dca152d2",
             "locator": {
               "kind": "symbol",
               "name": "literalChip"
@@ -75,11 +75,22 @@
         },
         {
           "anchor": {
-            "blob": "d55bb6854c9c1fe25c1a4bc372ca0dd68b29e84a",
+            "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
             "content": "sha256:6d88d697ecc856f6f60fccb2e84252597d0310e42aa71ab4334be695ce6e086c",
             "locator": {
               "kind": "symbol",
               "name": "profileSelectButton"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab231db345df5bad3a4d6d6af2b3aad62361c1b0",
+            "content": "sha256:4f1f66a1da4bc4b3ae3b6303a38b1902806085f6e2e4424a4434e5e23f0799ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "detailSwapShell"
             }
           },
           "kind": "code"

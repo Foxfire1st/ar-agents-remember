@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
         "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+        "content": "sha256:ee0b3fd89a4a29eeb7c2ddf6dd13bd60981bcaf59bed8dab97e54272c477cd62",
+        "locator": {
+          "kind": "symbol",
+          "name": "useMenuFormDrafts"
+        }
+      },
+      "id": "RLZ-CGFM3R",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "upd-inv-zdaj6x",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Lifts pending Global Defaults and Add profile menu drafts above the swap boundary so unsubmitted inputs survive detail swaps and tab switches until explicit Done/Cancel/submit/Discard/Reload.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
         "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+        "content": "sha256:87729b1251aa551697a5191ac67c58e3e873203d9bc5651914628bcfc8eebf1d",
+        "locator": {
+          "kind": "symbol",
+          "name": "useTabPanelScroll"
+        }
+      },
+      "id": "RLZ-GJ939W",
+      "invariant": "INV-ZDAJ6X",
+      "origin": {
+        "handoffEntry": "upd-inv-zdaj6x",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Synchronously captures menu scrollTop before detail swap unmount, resets tabpanel scrollTop to 0 on enter/section switch, and restores saved menu scrollTop on return.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
         "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
         "locator": {
           "kind": "symbol",
@@ -54,16 +90,34 @@
       },
       "rationale": "Coordinates the four-section navigation rail, keyboard focus movement, host-offline locking, and lifted local validation drafts/resetGeneration across all sections.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+        "content": "sha256:8755493c76f7709a418ae3ceb23b2ca387f6640d293f7336e44c22e8716910e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "useLocalValidationDrafts"
+        }
+      },
+      "id": "RLZ-ZK9Y96",
+      "invariant": "INV-TRYSZ3",
+      "origin": {
+        "handoffEntry": "upd-inv-trysz3",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Invokes controller.invalidateValidation on local invalid workflow and extraBody draft edits so open JSON diffs close immediately and delayed in-flight validate replies are discarded.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`SettingsPanel` exports a memoized Settings shell composing `SettingsTabs`, compact utility bar, lifted local validation drafts and `resetGeneration`, `Fix error` navigation, read-only lock gating, and slim footer without a left rail or `SidebarToggle`.",
+      "note": "`SettingsPanel` exports a memoized centered single-column Settings shell composing `SettingsTabs`, aligned utility bar, lifted local validation drafts wired to `invalidateValidation`, lifted `useMenuFormDrafts`, targeted `Fix error` jumps, read-only lock gating, and slim footer without a left rail or `SidebarToggle`.",
       "targets": [
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
-            "content": "sha256:732f5e4d8452018613ab663d33d985260b28d618495f1482f9a837e96fb7a6b4",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+            "content": "sha256:3ba2528ead817e0e0fdc3af101d1a938a4b051c85350bd98cc87a48d187e0df8",
             "locator": {
               "kind": "symbol",
               "name": "SettingsPanelImpl"
@@ -73,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
             "content": "sha256:146f879d1e739074b9d38622fbf50d651518409ded0e8c8f187e0eefbf772cc8",
             "locator": {
               "kind": "symbol",
@@ -84,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
             "content": "sha256:8838dc3354b73491b3c50cb2111fb893948fd04d6ca6dd12fc25c88638aa94d6",
             "locator": {
               "kind": "symbol",
@@ -95,12 +149,11 @@
         },
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
-            "content": "sha256:0c0019ab803d5cf1a51fc98bb90cc58a77e1be39066929206465ff926150e3f7",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+            "content": "sha256:ee0b3fd89a4a29eeb7c2ddf6dd13bd60981bcaf59bed8dab97e54272c477cd62",
             "locator": {
-              "end": 44,
-              "kind": "line_range",
-              "start": 41
+              "kind": "symbol",
+              "name": "useMenuFormDrafts"
             }
           },
           "kind": "code"
@@ -108,23 +161,34 @@
       ]
     },
     "2": {
-      "note": "`useTabPanelScrollHandoff` and `usePanelNavigation` reset `tabpanel` `scrollTop` to `0` on section switches and `<= 40rem` narrow drill-in while capturing and restoring roster scroll position and row focus on Back.",
+      "note": "`useTabPanelScroll`, `useRoleReturnFocusEffect`, and `usePanelNavigation` capture pre-unmount menu scrollTop, reset tabpanel scrollTop on section switches and detail entry, restore menu scroll and visible lower-row focus on Back/Escape/active-tab return, and gate Escape on active state.",
       "targets": [
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
-            "content": "sha256:e77e61f60ead8bbf00f2d0d4aba19dc6fb294cfdb516176cacf823410012c646",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+            "content": "sha256:87729b1251aa551697a5191ac67c58e3e873203d9bc5651914628bcfc8eebf1d",
             "locator": {
               "kind": "symbol",
-              "name": "useTabPanelScrollHandoff"
+              "name": "useTabPanelScroll"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7061bb5cda672f333f8780b53e97d6a304d88e36",
-            "content": "sha256:00127b5949796597838bc37eb5a96d96419710147a9b0136495bd98d2ac425e8",
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+            "content": "sha256:13e59d5538e51d02500b00e725249441597c66cc66191e2d427e831c27a2ae69",
+            "locator": {
+              "kind": "symbol",
+              "name": "useRoleReturnFocusEffect"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2355dbc33d1643496f270499a53fedff7ad47e88",
+            "content": "sha256:d103c63f76f4adf8dfb80cb7831378896fb04f9eaba38642a0be03d28dbe4276",
             "locator": {
               "kind": "symbol",
               "name": "usePanelNavigation"

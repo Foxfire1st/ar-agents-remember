@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
         "content": "sha256:919b694e11f4928f560f1c5232f0387910f78fb637e7a6ea5e83b58958c266a0",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
         "content": "sha256:10e994695afda21cf08c670c9fc9fcdf698bb268a566310c1e202078bf8f925d",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
-        "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
+        "content": "sha256:63faa1c322839e6a4f0bd0890a196f052ed794d41c33b1bfb2f6f0e788725633",
         "locator": {
           "kind": "symbol",
           "name": "useSettingsController"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
-        "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
+        "content": "sha256:63faa1c322839e6a4f0bd0890a196f052ed794d41c33b1bfb2f6f0e788725633",
         "locator": {
           "kind": "symbol",
           "name": "useSettingsController"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
         "content": "sha256:aa7f46f20964619ae5faad19305bc5d0097a035b147a84ea097aa4bc289bf10c",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
-        "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+        "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
+        "content": "sha256:63faa1c322839e6a4f0bd0890a196f052ed794d41c33b1bfb2f6f0e788725633",
         "locator": {
           "kind": "symbol",
           "name": "useSettingsController"
@@ -116,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:10e994695afda21cf08c670c9fc9fcdf698bb268a566310c1e202078bf8f925d",
             "locator": {
               "kind": "symbol",
@@ -127,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:aa7f46f20964619ae5faad19305bc5d0097a035b147a84ea097aa4bc289bf10c",
             "locator": {
               "kind": "symbol",
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:4eb6689120f2c597b58988a4df8fe4f59fa0c64bcca1e4723c52fe8ab71d56b1",
             "locator": {
               "kind": "symbol",
@@ -154,7 +154,7 @@
         },
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:1124a068bbeb41b84b29d60958e09f55646db41424af438f0843bdc22fd7923f",
             "locator": {
               "kind": "symbol",
@@ -166,11 +166,11 @@
       ]
     },
     "3": {
-      "note": "`useInitialSettingsLoader` and `useSettingsRevalidation` guard StrictMode/abort initial loading and focus `etag`/`hostOnline` revalidation without wiping dirty drafts.",
+      "note": "`useInitialSettingsLoader`, `useSettingsRevalidation`, and `useSettingsController` guard StrictMode/abort initial loading, focus `etag`/`hostOnline` revalidation without wiping dirty drafts, and expose `invalidateValidation` for local invalid draft edits.",
       "targets": [
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:462c1fa5a88d1f7fa76d3ebe0d29d886239a5a2dd4f7baed2dffa721c5b7cce7",
             "locator": {
               "kind": "symbol",
@@ -181,7 +181,7 @@
         },
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
             "content": "sha256:919b694e11f4928f560f1c5232f0387910f78fb637e7a6ea5e83b58958c266a0",
             "locator": {
               "kind": "symbol",
@@ -192,8 +192,8 @@
         },
         {
           "anchor": {
-            "blob": "39d1bd3a78b3d8ee252f3ed299653501af70542f",
-            "content": "sha256:af9c3f790a563663989f11c96af67742d01d3b15fda26330e6c2e9e53f078cad",
+            "blob": "9d3ef0ec4c3471e112fb4b5a5c837d5e7f19400d",
+            "content": "sha256:63faa1c322839e6a4f0bd0890a196f052ed794d41c33b1bfb2f6f0e788725633",
             "locator": {
               "kind": "symbol",
               "name": "useSettingsController"

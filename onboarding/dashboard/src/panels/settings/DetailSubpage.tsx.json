@@ -1,0 +1,145 @@
+{
+  "path": "dashboard/src/panels/settings/DetailSubpage.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+        "content": "sha256:0d2e222ca901095b2fa5d0ef9f643704bf0ec5d27fa220835ed2ae62513a8dcc",
+        "locator": {
+          "kind": "symbol",
+          "name": "DetailSubpage"
+        }
+      },
+      "id": "RLZ-24MBJA",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "upd-inv-g0aam7",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Provides the centered single-column in-place detail subpage shell with top back bar, reduced-motion-safe swap, focus entry, and Escape return for RoleEditor.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+        "content": "sha256:249a5a8fd3c5b1aa5de8b1933dae39999dbf6e442928a170f1449fb057e034cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "ChevronRightIcon"
+        }
+      },
+      "id": "RLZ-5TDESE",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "upd-inv-kan8g5",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Provides the shared trailing disclosure chevron on both Agent Roles and Curator Pipeline menu rows.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+        "content": "sha256:87b11360253393a35c2f127de4e5b566420c064299061a3fd723c5d8fcbfa853",
+        "locator": {
+          "kind": "symbol",
+          "name": "restoreTriggerFocus"
+        }
+      },
+      "id": "RLZ-CW1YEK",
+      "invariant": "INV-KAN8G5",
+      "origin": {
+        "handoffEntry": "upd-inv-kan8g5",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Focuses the triggering menu row with preventScroll and invokes scrollIntoView({ block: 'nearest' }) when a lower row sits outside the visible tabpanel/viewport intersection.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+        "content": "sha256:4916b79d84b55f68d1d9ab085ba22b3463031f9e15feaab977b05be87af86fca",
+        "locator": {
+          "kind": "symbol",
+          "name": "useErrorAwareDisclosure"
+        }
+      },
+      "id": "RLZ-RJ2SA6",
+      "invariant": "INV-G0AAM7",
+      "origin": {
+        "handoffEntry": "upd-inv-g0aam7",
+        "leaf": "270101-SETUI2-L1"
+      },
+      "rationale": "Keeps Step-Up and Advanced disclosures collapsed by default, auto-opens on active error or Fix-error jump, and never collapses mid-keystroke while an error is repaired.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`DetailSubpage` renders the centered in-place subpage with top back bar, reduced-motion-safe entrance, focus entry, and `escapeBlocked`-gated `Escape` return without backdrops or `inert` overlays.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:0d2e222ca901095b2fa5d0ef9f643704bf0ec5d27fa220835ed2ae62513a8dcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "DetailSubpage"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`useErrorAwareDisclosure`, `focusControlByAriaLabel`, `restoreTriggerFocus`, and `ChevronRightIcon` provide non-collapsing error disclosures, `Fix error` control targeting, visible lower-row return focus, and trailing menu row chevrons.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:249a5a8fd3c5b1aa5de8b1933dae39999dbf6e442928a170f1449fb057e034cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChevronRightIcon"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:ea566a246d486a1930fcc155d3f814876ead5d6b781abccd4e1d877eef9b34c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "focusControlByAriaLabel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:87b11360253393a35c2f127de4e5b566420c064299061a3fd723c5d8fcbfa853",
+            "locator": {
+              "kind": "symbol",
+              "name": "restoreTriggerFocus"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6d0f41b81e27ad4a1d5cc1cecbe90876eb20875b",
+            "content": "sha256:4916b79d84b55f68d1d9ab085ba22b3463031f9e15feaab977b05be87af86fca",
+            "locator": {
+              "kind": "symbol",
+              "name": "useErrorAwareDisclosure"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

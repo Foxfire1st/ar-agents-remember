@@ -1,0 +1,98 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed two-pane blueprint splits and floating right-hand inspector drawers against the centered 920px in-place DetailSubpage swap, constraining future Settings layout and navigation work."
+  },
+  "alternatives": [
+    {
+      "option": "Retain the single-row horizontal top role=\"tablist\" (no left rail or SidebarToggle), constrain all four Settings sections inside a centered 920px (57.5rem) single column, and swap Agent Roles and Curator Pipeline in place between menu lists and DetailSubpage views with a top back bar, active-gated Escape, and active-tab return (SETUI2-R01@v2/@v3).",
+      "reason": "Gives the menu and detail views generous single-column reading width across 2560x1080, 1440x900, and 390x844 with zero floating drawers, backdrops, portals, or inert races, while preserving menu scroll position, lower-row focus restoration, and pending menu drafts.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain the v3.9.1 two-pane Master-Detail blueprint splits across all four Settings tabs (DEC-AFPWTD / SETUI-R01@v1).",
+      "reason": "Splits horizontal width across two persistent panes on every tab and relies on <=64rem stacking and <=40rem narrow-only drill-in rather than a calm centered progressive-disclosure flow.",
+      "reconsider_when": "Settings workflows require simultaneous side-by-side comparison of multiple roles or profiles rather than focused single-item editing.",
+      "status": "rejected"
+    },
+    {
+      "option": "Pair a centered single-column menu with a floating right-hand inspector drawer, dimmed backdrop, and portal overlay (SETUI2-R01@v1 Freeze #2).",
+      "reason": "Explicitly rejected by Developer visual review on 2560x1080 screenshots because pinning a drawer to the far right edge while leaving the centered menu visible splits visual focus.",
+      "reconsider_when": "Developer explicitly reverses the 2027-01-02 visual ruling and requests an overlay drawer instead of an in-place detail swap.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Supersedes DEC-AFPWTD while preserving its retired left rail and single-row horizontal top role=\"tablist\".",
+    "Updates INV-G0AAM7, INV-KAN8G5, INV-ZDAJ6X, INV-8M9RTX, and FAM-QRZBJP to the centered 920px single-column shell and DetailSubpage in-place swap.",
+    "Leaves shared viewTabLook.ts metrics and backend /api/settings/* contracts untouched."
+  ],
+  "context": "Developer visual review on 2560x1080 screenshots (2027-01-02) evaluated both the v3.9.1 two-pane Master-Detail blueprint splits (DEC-AFPWTD) and the SETUI2-R01@v1 Freeze #2 centered menu paired with a floating right-hand inspector drawer, and ruled that the detail page must swap in place for the menu panel and allow returning to the menu.",
+  "decider": "Developer (direct visual review ruling & ship approval 2027-01-02) with unanimous 4/4 Architect Council approval (SETUI2-R01@v2/@v3)",
+  "id": "DEC-K5S8V3",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-G0AAM7"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-KAN8G5"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-ZDAJ6X"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-QRZBJP"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-WEC5EV"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-8M9RTX"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-TRYSZ3"
+    },
+    {
+      "relation": "constrains",
+      "target": "route:dashboard/src/panels/settings"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "270101-SETUI2-L1-freeze-7-expanded-evidence.md#setui2-r01--v3 (code tree 31f03320aa46cec1e45fe6f82c1c48731979aff6; R4 PASS 270101-SETUI2-L1-code-review-r4-verdict.md)"
+      ],
+      "path": "270101-SETUI2-L1-curator-handoff.json"
+    },
+    "handoffEntry": "entry-dec-settings-centered-swap",
+    "leaf": "270101-SETUI2-L1",
+    "task": "270101-SETUI2"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [
+    "DEC-AFPWTD"
+  ],
+  "writer": {
+    "at": "2027-01-02T02:11:14+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "270101-SETUI2-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "85ec3ee3-78c3-4281-95ff-950233b445ac",
+    "task": "270101-SETUI2"
+  }
+}
